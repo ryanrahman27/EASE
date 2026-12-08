@@ -1,0 +1,20 @@
+{
+  "case": 162,
+  "file": "p162_s142_bias.mp4",
+  "sha256": "3da30d092dc586ac371ddf4b24e09883931c3c62765f89eddd8da649bfbf3341",
+  "frames": 107,
+  "prefix_steps_verified": 83,
+  "shown_states_verified": true,
+  "online": {
+    "success": true,
+    "collision": false,
+    "peak_mm": 4.440892098500626e-13,
+    "steps": 663
+  },
+  "switched": {
+    "success": false,
+    "collision": false,
+    "peak_mm": 4.440892098500626e-13,
+    "steps": 662
+  }
+}

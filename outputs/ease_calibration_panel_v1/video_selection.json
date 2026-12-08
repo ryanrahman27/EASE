@@ -1,0 +1,134 @@
+[
+  {
+    "case": 144,
+    "seed": 47,
+    "swap": "native",
+    "reason": "Four-condition interaction example"
+  },
+  {
+    "case": 16,
+    "seed": 47,
+    "swap": "native",
+    "reason": "Both succeed"
+  },
+  {
+    "case": 144,
+    "seed": 47,
+    "swap": "bias",
+    "reason": "Four-condition interaction example"
+  },
+  {
+    "case": 162,
+    "seed": 142,
+    "swap": "bias",
+    "reason": "Four-condition interaction example"
+  },
+  {
+    "case": 32,
+    "seed": 47,
+    "swap": "native",
+    "reason": "Both succeed"
+  },
+  {
+    "case": 162,
+    "seed": 47,
+    "swap": "native",
+    "reason": "Both fail"
+  },
+  {
+    "case": 80,
+    "seed": 142,
+    "swap": "both",
+    "reason": "E120 only"
+  },
+  {
+    "case": 80,
+    "seed": 47,
+    "swap": "motion",
+    "reason": "Four-condition interaction example"
+  },
+  {
+    "case": 80,
+    "seed": 47,
+    "swap": "native",
+    "reason": "Four-condition interaction example"
+  },
+  {
+    "case": 80,
+    "seed": 1901,
+    "swap": "motion",
+    "reason": "Both fail"
+  },
+  {
+    "case": 120,
+    "seed": 47,
+    "swap": "native",
+    "reason": "Both fail"
+  },
+  {
+    "case": 144,
+    "seed": 47,
+    "swap": "motion",
+    "reason": "Four-condition interaction example"
+  },
+  {
+    "case": 144,
+    "seed": 47,
+    "swap": "both",
+    "reason": "Four-condition interaction example"
+  },
+  {
+    "case": 162,
+    "seed": 142,
+    "swap": "native",
+    "reason": "Four-condition interaction example"
+  },
+  {
+    "case": 162,
+    "seed": 142,
+    "swap": "motion",
+    "reason": "Four-condition interaction example"
+  },
+  {
+    "case": 162,
+    "seed": 142,
+    "swap": "both",
+    "reason": "Four-condition interaction example"
+  },
+  {
+    "case": 80,
+    "seed": 47,
+    "swap": "bias",
+    "reason": "Four-condition interaction example"
+  },
+  {
+    "case": 80,
+    "seed": 47,
+    "swap": "both",
+    "reason": "Four-condition interaction example"
+  },
+  {
+    "case": 144,
+    "seed": 1902,
+    "swap": "native",
+    "reason": "Fresh-seed example in technical report"
+  },
+  {
+    "case": 144,
+    "seed": 1902,
+    "swap": "motion",
+    "reason": "Fresh-seed example in technical report"
+  },
+  {
+    "case": 144,
+    "seed": 1902,
+    "swap": "bias",
+    "reason": "Fresh-seed example in technical report"
+  },
+  {
+    "case": 144,
+    "seed": 1902,
+    "swap": "both",
+    "reason": "Fresh-seed example in technical report"
+  }
+]

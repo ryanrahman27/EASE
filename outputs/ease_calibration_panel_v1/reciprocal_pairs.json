@@ -1,0 +1,210 @@
+[
+  {
+    "case": 16,
+    "body": 1850102,
+    "pair": [
+      47,
+      142
+    ],
+    "strict_directions": 0,
+    "native_winners": [
+      "Both succeed",
+      "Both succeed"
+    ]
+  },
+  {
+    "case": 16,
+    "body": 1850102,
+    "pair": [
+      1901,
+      1902
+    ],
+    "strict_directions": 0,
+    "native_winners": [
+      "Both succeed",
+      "Both succeed"
+    ]
+  },
+  {
+    "case": 144,
+    "body": 1850102,
+    "pair": [
+      47,
+      142
+    ],
+    "strict_directions": 0,
+    "native_winners": [
+      "E120 only",
+      "Both fail"
+    ]
+  },
+  {
+    "case": 144,
+    "body": 1850102,
+    "pair": [
+      1901,
+      1902
+    ],
+    "strict_directions": 0,
+    "native_winners": [
+      "Both succeed",
+      "Both fail"
+    ]
+  },
+  {
+    "case": 32,
+    "body": 1850104,
+    "pair": [
+      47,
+      142
+    ],
+    "strict_directions": 0,
+    "native_winners": [
+      "Both succeed",
+      "Both succeed"
+    ]
+  },
+  {
+    "case": 32,
+    "body": 1850104,
+    "pair": [
+      1901,
+      1902
+    ],
+    "strict_directions": 0,
+    "native_winners": [
+      "Both succeed",
+      "Both succeed"
+    ]
+  },
+  {
+    "case": 162,
+    "body": 1850104,
+    "pair": [
+      47,
+      142
+    ],
+    "strict_directions": 0,
+    "native_winners": [
+      "Both fail",
+      "Both fail"
+    ]
+  },
+  {
+    "case": 162,
+    "body": 1850104,
+    "pair": [
+      1901,
+      1902
+    ],
+    "strict_directions": 0,
+    "native_winners": [
+      "Both fail",
+      "Both fail"
+    ]
+  },
+  {
+    "case": 80,
+    "body": 1850110,
+    "pair": [
+      47,
+      142
+    ],
+    "strict_directions": 0,
+    "native_winners": [
+      "Both succeed",
+      "Both succeed"
+    ]
+  },
+  {
+    "case": 80,
+    "body": 1850110,
+    "pair": [
+      1901,
+      1902
+    ],
+    "strict_directions": 0,
+    "native_winners": [
+      "Both succeed",
+      "Both fail"
+    ]
+  },
+  {
+    "case": 208,
+    "body": 1850110,
+    "pair": [
+      47,
+      142
+    ],
+    "strict_directions": 0,
+    "native_winners": [
+      "Both fail",
+      "Both succeed"
+    ]
+  },
+  {
+    "case": 208,
+    "body": 1850110,
+    "pair": [
+      1901,
+      1902
+    ],
+    "strict_directions": 0,
+    "native_winners": [
+      "Both fail",
+      "Switch only"
+    ]
+  },
+  {
+    "case": 120,
+    "body": 1850115,
+    "pair": [
+      47,
+      142
+    ],
+    "strict_directions": 0,
+    "native_winners": [
+      "Both fail",
+      "Both fail"
+    ]
+  },
+  {
+    "case": 120,
+    "body": 1850115,
+    "pair": [
+      1901,
+      1902
+    ],
+    "strict_directions": 0,
+    "native_winners": [
+      "Both fail",
+      "Both fail"
+    ]
+  },
+  {
+    "case": 250,
+    "body": 1850115,
+    "pair": [
+      47,
+      142
+    ],
+    "strict_directions": 0,
+    "native_winners": [
+      "Both fail",
+      "Both fail"
+    ]
+  },
+  {
+    "case": 250,
+    "body": 1850115,
+    "pair": [
+      1901,
+      1902
+    ],
+    "strict_directions": 0,
+    "native_winners": [
+      "Both fail",
+      "Both fail"
+    ]
+  }
+]

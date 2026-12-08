@@ -1,0 +1,56 @@
+{
+  "all": {
+    "n": 8,
+    "exclusive": 5,
+    "strict": 1,
+    "changed": 7,
+    "either_nonadditive": 4,
+    "reversals": {
+      "motion": 0,
+      "bias": 0,
+      "both": 1
+    },
+    "nonadditive": {
+      "E120": 2,
+      "switch": 2,
+      "switch_advantage": 4
+    }
+  },
+  "known": {
+    "n": 4,
+    "exclusive": 4,
+    "strict": 0,
+    "changed": 3,
+    "either_nonadditive": 2,
+    "reversals": {
+      "motion": 0,
+      "bias": 0,
+      "both": 0
+    },
+    "nonadditive": {
+      "E120": 1,
+      "switch": 1,
+      "switch_advantage": 2
+    }
+  },
+  "fresh": {
+    "n": 4,
+    "exclusive": 1,
+    "strict": 1,
+    "changed": 4,
+    "either_nonadditive": 2,
+    "reversals": {
+      "motion": 0,
+      "bias": 0,
+      "both": 1
+    },
+    "nonadditive": {
+      "E120": 1,
+      "switch": 1,
+      "switch_advantage": 2
+    }
+  },
+  "reciprocal": 0,
+  "paired_conditions": 32,
+  "eligible": 32
+}

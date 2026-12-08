@@ -1,0 +1,20 @@
+{
+  "case": 144,
+  "file": "p144_s47_both.mp4",
+  "sha256": "ce254b59868cf936dd9f7361243413c51e0284f745cd4318ecf43ae6b32c6851",
+  "frames": 117,
+  "prefix_steps_verified": 83,
+  "shown_states_verified": true,
+  "online": {
+    "success": false,
+    "collision": false,
+    "peak_mm": 2.7755575615628914e-13,
+    "steps": 744
+  },
+  "switched": {
+    "success": false,
+    "collision": false,
+    "peak_mm": 38.76006293427142,
+    "steps": 744
+  }
+}

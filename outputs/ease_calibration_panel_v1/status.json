@@ -1,0 +1,9 @@
+{
+  "complete": true,
+  "primary_conditions": 128,
+  "supplementary_conditions": 32,
+  "paired_videos": 36,
+  "primary_rollouts": 256,
+  "supplementary_rollouts": 64,
+  "additional_archive_check_rollouts": 2
+}

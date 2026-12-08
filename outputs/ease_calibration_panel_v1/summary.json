@@ -1,0 +1,211 @@
+{
+  "placements": 8,
+  "arms": 4,
+  "conditions": 128,
+  "eligible": 128,
+  "overall": {
+    "n": 32,
+    "exclusive": 2,
+    "strict": 0,
+    "changed": 14,
+    "either_nonadditive": 11,
+    "reversals": {
+      "motion": 0,
+      "bias": 0,
+      "both": 0
+    },
+    "nonadditive": {
+      "E120": 8,
+      "switch": 5,
+      "switch_advantage": 10
+    }
+  },
+  "by_arm": {
+    "1850102": {
+      "n": 8,
+      "exclusive": 1,
+      "strict": 0,
+      "changed": 3,
+      "either_nonadditive": 2,
+      "reversals": {
+        "motion": 0,
+        "bias": 0,
+        "both": 0
+      },
+      "nonadditive": {
+        "E120": 1,
+        "switch": 2,
+        "switch_advantage": 2
+      }
+    },
+    "1850104": {
+      "n": 8,
+      "exclusive": 0,
+      "strict": 0,
+      "changed": 3,
+      "either_nonadditive": 3,
+      "reversals": {
+        "motion": 0,
+        "bias": 0,
+        "both": 0
+      },
+      "nonadditive": {
+        "E120": 3,
+        "switch": 0,
+        "switch_advantage": 3
+      }
+    },
+    "1850110": {
+      "n": 8,
+      "exclusive": 1,
+      "strict": 0,
+      "changed": 8,
+      "either_nonadditive": 6,
+      "reversals": {
+        "motion": 0,
+        "bias": 0,
+        "both": 0
+      },
+      "nonadditive": {
+        "E120": 4,
+        "switch": 3,
+        "switch_advantage": 5
+      }
+    },
+    "1850115": {
+      "n": 8,
+      "exclusive": 0,
+      "strict": 0,
+      "changed": 0,
+      "either_nonadditive": 0,
+      "reversals": {
+        "motion": 0,
+        "bias": 0,
+        "both": 0
+      },
+      "nonadditive": {
+        "E120": 0,
+        "switch": 0,
+        "switch_advantage": 0
+      }
+    }
+  },
+  "by_sampling": {
+    "broad": {
+      "n": 16,
+      "exclusive": 0,
+      "strict": 0,
+      "changed": 4,
+      "either_nonadditive": 3,
+      "reversals": {
+        "motion": 0,
+        "bias": 0,
+        "both": 0
+      },
+      "nonadditive": {
+        "E120": 2,
+        "switch": 2,
+        "switch_advantage": 2
+      }
+    },
+    "historical_disagreement": {
+      "n": 16,
+      "exclusive": 2,
+      "strict": 0,
+      "changed": 10,
+      "either_nonadditive": 8,
+      "reversals": {
+        "motion": 0,
+        "bias": 0,
+        "both": 0
+      },
+      "nonadditive": {
+        "E120": 6,
+        "switch": 3,
+        "switch_advantage": 8
+      }
+    }
+  },
+  "by_pair": {
+    "(47, 142)": {
+      "n": 16,
+      "exclusive": 1,
+      "strict": 0,
+      "changed": 6,
+      "either_nonadditive": 6,
+      "reversals": {
+        "motion": 0,
+        "bias": 0,
+        "both": 0
+      },
+      "nonadditive": {
+        "E120": 3,
+        "switch": 3,
+        "switch_advantage": 6
+      }
+    },
+    "(1901, 1902)": {
+      "n": 16,
+      "exclusive": 1,
+      "strict": 0,
+      "changed": 8,
+      "either_nonadditive": 5,
+      "reversals": {
+        "motion": 0,
+        "bias": 0,
+        "both": 0
+      },
+      "nonadditive": {
+        "E120": 5,
+        "switch": 2,
+        "switch_advantage": 4
+      }
+    }
+  },
+  "per_swap": {
+    "native": {
+      "E120": {
+        "success": 14,
+        "collision": 0
+      },
+      "switch": {
+        "success": 14,
+        "collision": 0
+      }
+    },
+    "motion": {
+      "E120": {
+        "success": 12,
+        "collision": 2
+      },
+      "switch": {
+        "success": 13,
+        "collision": 4
+      }
+    },
+    "bias": {
+      "E120": {
+        "success": 15,
+        "collision": 0
+      },
+      "switch": {
+        "success": 13,
+        "collision": 1
+      }
+    },
+    "both": {
+      "E120": {
+        "success": 13,
+        "collision": 2
+      },
+      "switch": {
+        "success": 13,
+        "collision": 1
+      }
+    }
+  },
+  "reciprocal": 0,
+  "one_direction": 0,
+  "native_changed_by_placement": 3,
+  "native_opposite_by_placement": 0
+}

@@ -1,0 +1,210 @@
+[
+  {
+    "case": 144,
+    "body": 1850102,
+    "seed": 144,
+    "donor": 1902,
+    "native_exclusive": true,
+    "winners": {
+      "native": "Switch only",
+      "motion": "Both succeed",
+      "bias": "Both fail",
+      "both": "Both succeed"
+    },
+    "full_reversals": {
+      "native": false,
+      "motion": false,
+      "bias": false,
+      "both": false
+    },
+    "strict": false,
+    "task_changed": true,
+    "interaction": {
+      "E120": 0,
+      "switch": 1,
+      "switch_advantage": 1
+    }
+  },
+  {
+    "case": 144,
+    "body": 1850102,
+    "seed": 1902,
+    "donor": 144,
+    "native_exclusive": false,
+    "winners": {
+      "native": "Both fail",
+      "motion": "Both succeed",
+      "bias": "Both fail",
+      "both": "Both succeed"
+    },
+    "full_reversals": {
+      "native": false,
+      "motion": false,
+      "bias": false,
+      "both": false
+    },
+    "strict": false,
+    "task_changed": true,
+    "interaction": {
+      "E120": 0,
+      "switch": 0,
+      "switch_advantage": 0
+    }
+  },
+  {
+    "case": 162,
+    "body": 1850104,
+    "seed": 162,
+    "donor": 1902,
+    "native_exclusive": true,
+    "winners": {
+      "native": "E120 only",
+      "motion": "Both fail",
+      "bias": "Both fail",
+      "both": "Both fail"
+    },
+    "full_reversals": {
+      "native": false,
+      "motion": false,
+      "bias": false,
+      "both": false
+    },
+    "strict": false,
+    "task_changed": true,
+    "interaction": {
+      "E120": 1,
+      "switch": 0,
+      "switch_advantage": -1
+    }
+  },
+  {
+    "case": 162,
+    "body": 1850104,
+    "seed": 1902,
+    "donor": 162,
+    "native_exclusive": false,
+    "winners": {
+      "native": "Both fail",
+      "motion": "Both fail",
+      "bias": "Both fail",
+      "both": "E120 only"
+    },
+    "full_reversals": {
+      "native": false,
+      "motion": false,
+      "bias": false,
+      "both": false
+    },
+    "strict": false,
+    "task_changed": true,
+    "interaction": {
+      "E120": 1,
+      "switch": 0,
+      "switch_advantage": -1
+    }
+  },
+  {
+    "case": 208,
+    "body": 1850110,
+    "seed": 208,
+    "donor": 1902,
+    "native_exclusive": true,
+    "winners": {
+      "native": "Switch only",
+      "motion": "Switch only",
+      "bias": "Switch only",
+      "both": "Switch only"
+    },
+    "full_reversals": {
+      "native": false,
+      "motion": false,
+      "bias": false,
+      "both": false
+    },
+    "strict": false,
+    "task_changed": false,
+    "interaction": {
+      "E120": 0,
+      "switch": 0,
+      "switch_advantage": 0
+    }
+  },
+  {
+    "case": 208,
+    "body": 1850110,
+    "seed": 1902,
+    "donor": 208,
+    "native_exclusive": true,
+    "winners": {
+      "native": "Switch only",
+      "motion": "Both succeed",
+      "bias": "Switch only",
+      "both": "E120 only"
+    },
+    "full_reversals": {
+      "native": false,
+      "motion": false,
+      "bias": false,
+      "both": true
+    },
+    "strict": true,
+    "task_changed": true,
+    "interaction": {
+      "E120": 0,
+      "switch": -1,
+      "switch_advantage": -1
+    }
+  },
+  {
+    "case": 250,
+    "body": 1850115,
+    "seed": 250,
+    "donor": 1902,
+    "native_exclusive": true,
+    "winners": {
+      "native": "E120 only",
+      "motion": "Both fail",
+      "bias": "E120 only",
+      "both": "Both fail"
+    },
+    "full_reversals": {
+      "native": false,
+      "motion": false,
+      "bias": false,
+      "both": false
+    },
+    "strict": false,
+    "task_changed": true,
+    "interaction": {
+      "E120": 0,
+      "switch": 0,
+      "switch_advantage": 0
+    }
+  },
+  {
+    "case": 250,
+    "body": 1850115,
+    "seed": 1902,
+    "donor": 250,
+    "native_exclusive": false,
+    "winners": {
+      "native": "Both fail",
+      "motion": "E120 only",
+      "bias": "Both fail",
+      "both": "E120 only"
+    },
+    "full_reversals": {
+      "native": false,
+      "motion": false,
+      "bias": false,
+      "both": false
+    },
+    "strict": false,
+    "task_changed": true,
+    "interaction": {
+      "E120": 0,
+      "switch": 0,
+      "switch_advantage": 0
+    }
+  }
+]

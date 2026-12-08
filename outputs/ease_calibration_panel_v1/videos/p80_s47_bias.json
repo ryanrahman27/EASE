@@ -1,0 +1,20 @@
+{
+  "case": 80,
+  "file": "p80_s47_bias.mp4",
+  "sha256": "2a8ab9bdfd87b92e844f1393f207675a2f069afacbcd6b7250d3ea97148f925c",
+  "frames": 73,
+  "prefix_steps_verified": 72,
+  "shown_states_verified": true,
+  "online": {
+    "success": true,
+    "collision": false,
+    "peak_mm": 2.7755575615628914e-13,
+    "steps": 378
+  },
+  "switched": {
+    "success": true,
+    "collision": false,
+    "peak_mm": 2.7755575615628914e-13,
+    "steps": 387
+  }
+}

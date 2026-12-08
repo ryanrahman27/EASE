@@ -1,0 +1,20 @@
+{
+  "case": 80,
+  "file": "p80_s1901_motion.mp4",
+  "sha256": "8b187444581f80f9168beb9cccae984352f90dcdb6ee2c6f15b069c03509de0c",
+  "frames": 111,
+  "prefix_steps_verified": 83,
+  "shown_states_verified": true,
+  "online": {
+    "success": false,
+    "collision": false,
+    "peak_mm": 37.94058449919696,
+    "steps": 698
+  },
+  "switched": {
+    "success": false,
+    "collision": false,
+    "peak_mm": 15.94573402647495,
+    "steps": 692
+  }
+}

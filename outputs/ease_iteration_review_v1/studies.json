@@ -346,5 +346,11 @@
     "folder": "outputs/ease_calibration_components_v1",
     "report_exists": true,
     "videos": 16
+  },
+  {
+    "experiment": "E190",
+    "folder": "outputs/ease_calibration_panel_v1",
+    "report_exists": true,
+    "videos": 36
   }
 ]

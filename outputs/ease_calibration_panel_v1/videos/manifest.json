@@ -1,0 +1,552 @@
+[
+  {
+    "case": 144,
+    "file": "p144_s47_native.mp4",
+    "sha256": "0c40a4424b36be4c48f6fa1c4955215d274b5014c0e9a93a34ee4cb3794a8233",
+    "frames": 117,
+    "prefix_steps_verified": 83,
+    "shown_states_verified": true,
+    "online": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 1.411622659080607,
+      "steps": 479
+    },
+    "switched": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 2.7755575615628914e-13,
+      "steps": 744
+    },
+    "seed": 47,
+    "swap": "native",
+    "reason": "Four-condition interaction example",
+    "body": 1850102,
+    "donor": 142
+  },
+  {
+    "case": 16,
+    "file": "p16_s47_native.mp4",
+    "sha256": "317917d4544e8fa933d96c91ce204f899ec5901a0933e5c0cc9896a039848da9",
+    "frames": 71,
+    "prefix_steps_verified": 21,
+    "shown_states_verified": true,
+    "online": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 320
+    },
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 286
+    },
+    "seed": 47,
+    "swap": "native",
+    "reason": "Both succeed",
+    "body": 1850102,
+    "donor": 142
+  },
+  {
+    "case": 144,
+    "file": "p144_s47_bias.mp4",
+    "sha256": "0854edab109a661f603571e5758dc98ebd38cfb168fd3b2c021c9cbab3109e98",
+    "frames": 117,
+    "prefix_steps_verified": 83,
+    "shown_states_verified": true,
+    "online": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 2.7755575615628914e-13,
+      "steps": 744
+    },
+    "switched": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 2.7755575615628914e-13,
+      "steps": 744
+    },
+    "seed": 47,
+    "swap": "bias",
+    "reason": "Four-condition interaction example",
+    "body": 1850102,
+    "donor": 142
+  },
+  {
+    "case": 144,
+    "file": "p144_s47_motion.mp4",
+    "sha256": "f539cf68a6286472729824c1ac1ddc78eb1b136b64e23f48760602ce5ad9615a",
+    "frames": 81,
+    "prefix_steps_verified": 83,
+    "shown_states_verified": true,
+    "online": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 0.8711514337495956,
+      "steps": 389
+    },
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 2.7755575615628914e-13,
+      "steps": 459
+    },
+    "seed": 47,
+    "swap": "motion",
+    "reason": "Four-condition interaction example",
+    "body": 1850102,
+    "donor": 142
+  },
+  {
+    "case": 144,
+    "file": "p144_s47_both.mp4",
+    "sha256": "ce254b59868cf936dd9f7361243413c51e0284f745cd4318ecf43ae6b32c6851",
+    "frames": 117,
+    "prefix_steps_verified": 83,
+    "shown_states_verified": true,
+    "online": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 2.7755575615628914e-13,
+      "steps": 744
+    },
+    "switched": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 38.76006293427142,
+      "steps": 744
+    },
+    "seed": 47,
+    "swap": "both",
+    "reason": "Four-condition interaction example",
+    "body": 1850102,
+    "donor": 142
+  },
+  {
+    "case": 144,
+    "file": "p144_s1902_native.mp4",
+    "sha256": "aeb2f98abd2c8ab1d8e7d674501bd32a43439b281da5df75b7f33ae38d261467",
+    "frames": 117,
+    "prefix_steps_verified": 83,
+    "shown_states_verified": true,
+    "online": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 15.507605738529502,
+      "steps": 744
+    },
+    "switched": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 2.7755575615628914e-13,
+      "steps": 744
+    },
+    "seed": 1902,
+    "swap": "native",
+    "reason": "Fresh-seed example in technical report",
+    "body": 1850102,
+    "donor": 1901
+  },
+  {
+    "case": 144,
+    "file": "p144_s1902_motion.mp4",
+    "sha256": "56edb8a0c3709bef4fbe52b5ebfa4b1fb681ef7664d74227878a71cc7e31a0ce",
+    "frames": 117,
+    "prefix_steps_verified": 83,
+    "shown_states_verified": true,
+    "online": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 2.7755575615628914e-13,
+      "steps": 532
+    },
+    "switched": {
+      "success": false,
+      "collision": true,
+      "peak_mm": 28.80910928035137,
+      "steps": 744
+    },
+    "seed": 1902,
+    "swap": "motion",
+    "reason": "Fresh-seed example in technical report",
+    "body": 1850102,
+    "donor": 1901
+  },
+  {
+    "case": 144,
+    "file": "p144_s1902_bias.mp4",
+    "sha256": "fd76fd00017acc061e50db6ee98da27df563c8bb80166e7af02630e8a521104d",
+    "frames": 117,
+    "prefix_steps_verified": 83,
+    "shown_states_verified": true,
+    "online": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 2.7755575615628914e-13,
+      "steps": 461
+    },
+    "switched": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 2.7755575615628914e-13,
+      "steps": 744
+    },
+    "seed": 1902,
+    "swap": "bias",
+    "reason": "Fresh-seed example in technical report",
+    "body": 1850102,
+    "donor": 1901
+  },
+  {
+    "case": 144,
+    "file": "p144_s1902_both.mp4",
+    "sha256": "f85e01dc395d1d80c986d10447ef570a2259d060e39423a463d6cfbaef1c66a9",
+    "frames": 82,
+    "prefix_steps_verified": 83,
+    "shown_states_verified": true,
+    "online": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 2.7755575615628914e-13,
+      "steps": 386
+    },
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 2.7755575615628914e-13,
+      "steps": 465
+    },
+    "seed": 1902,
+    "swap": "both",
+    "reason": "Fresh-seed example in technical report",
+    "body": 1850102,
+    "donor": 1901
+  },
+  {
+    "case": 162,
+    "file": "p162_s142_bias.mp4",
+    "sha256": "3da30d092dc586ac371ddf4b24e09883931c3c62765f89eddd8da649bfbf3341",
+    "frames": 107,
+    "prefix_steps_verified": 83,
+    "shown_states_verified": true,
+    "online": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 663
+    },
+    "switched": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 662
+    },
+    "seed": 142,
+    "swap": "bias",
+    "reason": "Four-condition interaction example",
+    "body": 1850104,
+    "donor": 47
+  },
+  {
+    "case": 32,
+    "file": "p32_s47_native.mp4",
+    "sha256": "8e72ffde048a9194358cabaaf276e6393eccab3d9fd5345abfa6a3a952286691",
+    "frames": 69,
+    "prefix_steps_verified": 40,
+    "shown_states_verified": true,
+    "online": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 317
+    },
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 313
+    },
+    "seed": 47,
+    "swap": "native",
+    "reason": "Both succeed",
+    "body": 1850104,
+    "donor": 142
+  },
+  {
+    "case": 162,
+    "file": "p162_s47_native.mp4",
+    "sha256": "13d49be31c386b91c7175ddb2c7f1f48bd6f7d34a08165ffba3e9b60e0ae75e2",
+    "frames": 107,
+    "prefix_steps_verified": 83,
+    "shown_states_verified": true,
+    "online": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 665
+    },
+    "switched": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 663
+    },
+    "seed": 47,
+    "swap": "native",
+    "reason": "Both fail",
+    "body": 1850104,
+    "donor": 142
+  },
+  {
+    "case": 162,
+    "file": "p162_s142_native.mp4",
+    "sha256": "c0feee18d38cbbc610cd586e87b965f3bf5039aa225318c975515d6568ffbae7",
+    "frames": 107,
+    "prefix_steps_verified": 83,
+    "shown_states_verified": true,
+    "online": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 664
+    },
+    "switched": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 663
+    },
+    "seed": 142,
+    "swap": "native",
+    "reason": "Four-condition interaction example",
+    "body": 1850104,
+    "donor": 47
+  },
+  {
+    "case": 162,
+    "file": "p162_s142_motion.mp4",
+    "sha256": "13c9f51d789052a315451b0e180e6f6ff5b8522c1fe70a2839aa78feca439bd5",
+    "frames": 107,
+    "prefix_steps_verified": 83,
+    "shown_states_verified": true,
+    "online": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 665
+    },
+    "switched": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 664
+    },
+    "seed": 142,
+    "swap": "motion",
+    "reason": "Four-condition interaction example",
+    "body": 1850104,
+    "donor": 47
+  },
+  {
+    "case": 162,
+    "file": "p162_s142_both.mp4",
+    "sha256": "b62a717135efdb7c5ac5bf52d4e94adb5463b94d2a0aa1e407aee1a2f2d43efe",
+    "frames": 107,
+    "prefix_steps_verified": 83,
+    "shown_states_verified": true,
+    "online": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 665
+    },
+    "switched": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 663
+    },
+    "seed": 142,
+    "swap": "both",
+    "reason": "Four-condition interaction example",
+    "body": 1850104,
+    "donor": 47
+  },
+  {
+    "case": 80,
+    "file": "p80_s142_both.mp4",
+    "sha256": "6e0648a69076dd98b19a8f4f256eea79d16d1a77ca62ed26946db243494c9f9f",
+    "frames": 108,
+    "prefix_steps_verified": 83,
+    "shown_states_verified": true,
+    "online": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 7.221697241094755,
+      "steps": 438
+    },
+    "switched": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 21.187776009295618,
+      "steps": 672
+    },
+    "seed": 142,
+    "swap": "both",
+    "reason": "E120 only",
+    "body": 1850110,
+    "donor": 47
+  },
+  {
+    "case": 80,
+    "file": "p80_s47_motion.mp4",
+    "sha256": "18b9dcbe38be6c932d23b5d88889eb2425020741ab15bf6deb42daa5d16db989",
+    "frames": 108,
+    "prefix_steps_verified": 83,
+    "shown_states_verified": true,
+    "online": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 20.486387926454128,
+      "steps": 674
+    },
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 2.7755575615628914e-13,
+      "steps": 415
+    },
+    "seed": 47,
+    "swap": "motion",
+    "reason": "Four-condition interaction example",
+    "body": 1850110,
+    "donor": 142
+  },
+  {
+    "case": 80,
+    "file": "p80_s47_native.mp4",
+    "sha256": "919ef5483faaf6ffb3cfb7d908f3c18f85f112436cb52db9d6255dbb09976ef8",
+    "frames": 77,
+    "prefix_steps_verified": 74,
+    "shown_states_verified": true,
+    "online": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 2.7755575615628914e-13,
+      "steps": 418
+    },
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 2.7755575615628914e-13,
+      "steps": 386
+    },
+    "seed": 47,
+    "swap": "native",
+    "reason": "Four-condition interaction example",
+    "body": 1850110,
+    "donor": 142
+  },
+  {
+    "case": 80,
+    "file": "p80_s1901_motion.mp4",
+    "sha256": "8b187444581f80f9168beb9cccae984352f90dcdb6ee2c6f15b069c03509de0c",
+    "frames": 111,
+    "prefix_steps_verified": 83,
+    "shown_states_verified": true,
+    "online": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 37.94058449919696,
+      "steps": 698
+    },
+    "switched": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 15.94573402647495,
+      "steps": 692
+    },
+    "seed": 1901,
+    "swap": "motion",
+    "reason": "Both fail",
+    "body": 1850110,
+    "donor": 1902
+  },
+  {
+    "case": 80,
+    "file": "p80_s47_bias.mp4",
+    "sha256": "2a8ab9bdfd87b92e844f1393f207675a2f069afacbcd6b7250d3ea97148f925c",
+    "frames": 73,
+    "prefix_steps_verified": 72,
+    "shown_states_verified": true,
+    "online": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 2.7755575615628914e-13,
+      "steps": 378
+    },
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 2.7755575615628914e-13,
+      "steps": 387
+    },
+    "seed": 47,
+    "swap": "bias",
+    "reason": "Four-condition interaction example",
+    "body": 1850110,
+    "donor": 142
+  },
+  {
+    "case": 80,
+    "file": "p80_s47_both.mp4",
+    "sha256": "b457008417482ad1035c11b4e593e7a383640f3d94b2ee874adcc753fd05e434",
+    "frames": 79,
+    "prefix_steps_verified": 83,
+    "shown_states_verified": true,
+    "online": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 5.068936857947891,
+      "steps": 444
+    },
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 2.7755575615628914e-13,
+      "steps": 393
+    },
+    "seed": 47,
+    "swap": "both",
+    "reason": "Four-condition interaction example",
+    "body": 1850110,
+    "donor": 142
+  },
+  {
+    "case": 120,
+    "file": "p120_s47_native.mp4",
+    "sha256": "81b9982407aa9a6dd2cddff14974f7d34dd2027149b30c6c750ab5999ffd18a2",
+    "frames": 117,
+    "prefix_steps_verified": 33,
+    "shown_states_verified": true,
+    "online": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 694
+    },
+    "switched": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 694
+    },
+    "seed": 47,
+    "swap": "native",
+    "reason": "Both fail",
+    "body": 1850115,
+    "donor": 142
+  }
+]

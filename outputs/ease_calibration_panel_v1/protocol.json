@@ -1,0 +1,65 @@
+{
+  "study": "E190",
+  "source": "outputs/ease_push_cohort_v1",
+  "placements": [
+    16,
+    144,
+    32,
+    162,
+    80,
+    208,
+    120,
+    250
+  ],
+  "selection": "Four existing simulated six-joint fitting arms, one per axis family, excluding E189's arm. Each contributes its first E185 broad placement and a historical E185 case where the two controllers differed. Selection uses the earlier outcomes. No new-seed outcome selection.",
+  "calibration_id_pairs": [
+    [
+      47,
+      142
+    ],
+    [
+      1901,
+      1902
+    ]
+  ],
+  "rng_offset": 38000,
+  "swaps": [
+    "native",
+    "motion",
+    "bias",
+    "both"
+  ],
+  "design": "At each fixed placement test four physical 32-probe calibration sequences. Pair 47 with 142 and 1901 with 1902; transplant the paired donor's initial motion matrices, six-joint bias, or both. Native control and all swaps retain recipient history, joint state and velocity. Motion updates continue. Compare online E120 with a permanent switch after three descent commands under frozen recovery and identical budgets.",
+  "endpoints": "Directional E189 pattern = both components reverse the sole native winner while neither single swap does. Reciprocal replication = pattern in both directions for a placement/seed pair. Report ties, all eligible denominators, native seed sensitivity and successes, and the within-state factorial interaction on binary completion (both - motion - bias + native) for each branch. These are dependent deterministic contrasts.",
+  "videos": "Archive paired replays at each arm for available examples of E120-only, switch-only, both-success and both-failure outcomes. For any placement exhibiting a joint-only reversal also show its four conditions for the first such physical calibration.",
+  "frozen": {
+    "outputs/ease_push_cohort_v1/protocol.json": "6977d7d5afa03008615ce6faf073f2427b4fcdd05372dd949858a24bfc4e1d1a",
+    "outputs/ease_push_cohort_v1/source/descent_fitting_extension.py": "7146ee52da5c9e0a85a96c7906f27abd4ba2b00ccbd392776ddb6c0351009c33",
+    "outputs/ease_push_cohort_v1/source/descent_history_switch.py": "b4c3a8de4707e8f0795ca9deb1305e8fd81ffacb1f6060852df5b13215118f1a",
+    "outputs/ease_push_cohort_v1/source/fresh_recovery.py": "e1ceed0007d3d00add9a7545b335f81e12e581147f2f355ecf288faca0d2a94b",
+    "outputs/ease_push_cohort_v1/source/push_cohort.py": "92dd2374ca666cae49be94e0d17eaea859cefc6b0f1bef4cde429534db81ed40",
+    "outputs/ease_task_retention_training_v1/retained/seed_0/policy.pt": "3190e96c2d867237db6f5aedbc46f71ef61ca35f36e0dc3df663018141c50627",
+    "outputs/ease_task_retention_training_v1/retained/seed_1/policy.pt": "4a0495a5b7f719a1d3586554545e11ba39c58840ccdcc78e9fecf1aa2a5993ad",
+    "outputs/ease_task_retention_training_v1/retained/seed_2/policy.pt": "d351c6b49b8252a903ed98f2840207e8881f064b1902bc3b71ceb678273345a2",
+    "outputs/ease_estimator_repair_v1/seed_0/policy.pt": "26dd3d2785e3da7f7daeda03b588f19a5d1572e5db961d09d33c124ec8a733b1",
+    "outputs/ease_estimator_repair_v1/seed_1/policy.pt": "7b9727d0a1f583f158f454fcd1f3d1807636973e455d432f4927fcdc83cf7a7b",
+    "outputs/ease_estimator_repair_v1/seed_2/policy.pt": "62506dc0d29746b80fdeaa1fe549e3010dafe33eb6c6a97284beb9848a96ec37",
+    "outputs/ease_broad_history_v1/seed_0/policy.pt": "2d809ac80788ba548c19a2b577e3228eae32af4a59f591010dc6fa8972ec5a80",
+    "outputs/ease_broad_history_v1/seed_1/policy.pt": "69bec791582226b1fff68ac3432476f3d1881e40b7ffc39ea850fed2262027a0",
+    "outputs/ease_broad_history_v1/seed_2/policy.pt": "5d3303a645c6b540e606cd7dcbcbe1ee4b1574148e47d981a00b2184e83674b2",
+    "outputs/ease_candidate_history_v1/seed_0/policy.pt": "b2f775ea86ba60b82ff71b972c8fc36daf29caca051ea4cc8493ac3cbc26a6a9",
+    "outputs/ease_candidate_history_v1/seed_1/policy.pt": "918cccdf8aae26426069fb6f8c567906bcbe9722fafc2ac5813bebb5698e403b",
+    "outputs/ease_candidate_history_v1/seed_2/policy.pt": "4ef24d776eacaea79098f6f8c8134012b8c72c441d9b6228d0baacdca8a7f5b3",
+    "outputs/ease_push_cohort_v1/paired.json": "7fcf32d8bbf83bc8d087c6f5d14f2dd1e8a6f69babc91d3624cc3ec995fd5a41",
+    "outputs/ease_push_cohort_v1/cases.json": "959ad2d66c3001a55bd6a2920be19bef93cd54c9007ec4ba44713f4d5e24ee03",
+    "outputs/ease_push_cohort_v1/held_body_predictions.json": "20ab088b1d1e449b0a8cc5de76806840203140d9609807cab1ba2b0f209bffe7",
+    "outputs/ease_candidate_action_v1/fold_models.json": "040eb8508e3a7535a2938c05156bb704bd5e86b2c69c97d00059d91c88e0c6bd",
+    "outputs/ease_same_arm_switch_v1/models.json": "ade8452f639e15680c36e32e74195a5e5682403fa849b077e0fe217eb00c63a7",
+    "outputs/ease_same_arm_switch_v1/protocol.json": "189293916d594684a245c35d652914627b045eec1da9f717ff71ea29a050fd08",
+    "outputs/ease_same_arm_switch_v1/source/candidate_action_audit.py": "ffe91d521dbb20e8ab7f4dea91804d1b722ae2f7175f64b736c77f7b0c2184f2",
+    "outputs/ease_same_arm_switch_v1/source/descent_history_switch.py": "b4c3a8de4707e8f0795ca9deb1305e8fd81ffacb1f6060852df5b13215118f1a",
+    "outputs/ease_same_arm_switch_v1/source/fresh_recovery.py": "e1ceed0007d3d00add9a7545b335f81e12e581147f2f355ecf288faca0d2a94b",
+    "outputs/ease_same_arm_switch_v1/source/push_cohort.py": "92dd2374ca666cae49be94e0d17eaea859cefc6b0f1bef4cde429534db81ed40",
+    "outputs/ease_same_arm_switch_v1/source/same_arm_switch.py": "8170f232152ad6b42907c0ec7b6068c4fc7c6a9c2360a971b42846f34687ba4b"
+  }
+}

@@ -1,0 +1,834 @@
+[
+  {
+    "case": 16,
+    "body": 1850102,
+    "seed": 47,
+    "donor": 142,
+    "native_exclusive": false,
+    "winners": {
+      "native": "Both succeed",
+      "motion": "Both succeed",
+      "bias": "Both succeed",
+      "both": "Both succeed"
+    },
+    "full_reversals": {
+      "native": false,
+      "motion": false,
+      "bias": false,
+      "both": false
+    },
+    "strict": false,
+    "task_changed": false,
+    "interaction": {
+      "E120": 0,
+      "switch": 0,
+      "switch_advantage": 0
+    }
+  },
+  {
+    "case": 16,
+    "body": 1850102,
+    "seed": 142,
+    "donor": 47,
+    "native_exclusive": false,
+    "winners": {
+      "native": "Both succeed",
+      "motion": "Both succeed",
+      "bias": "Both succeed",
+      "both": "Both succeed"
+    },
+    "full_reversals": {
+      "native": false,
+      "motion": false,
+      "bias": false,
+      "both": false
+    },
+    "strict": false,
+    "task_changed": false,
+    "interaction": {
+      "E120": 0,
+      "switch": 0,
+      "switch_advantage": 0
+    }
+  },
+  {
+    "case": 16,
+    "body": 1850102,
+    "seed": 1901,
+    "donor": 1902,
+    "native_exclusive": false,
+    "winners": {
+      "native": "Both succeed",
+      "motion": "Both succeed",
+      "bias": "Both succeed",
+      "both": "Both succeed"
+    },
+    "full_reversals": {
+      "native": false,
+      "motion": false,
+      "bias": false,
+      "both": false
+    },
+    "strict": false,
+    "task_changed": false,
+    "interaction": {
+      "E120": 0,
+      "switch": 0,
+      "switch_advantage": 0
+    }
+  },
+  {
+    "case": 16,
+    "body": 1850102,
+    "seed": 1902,
+    "donor": 1901,
+    "native_exclusive": false,
+    "winners": {
+      "native": "Both succeed",
+      "motion": "Both succeed",
+      "bias": "Both succeed",
+      "both": "Both succeed"
+    },
+    "full_reversals": {
+      "native": false,
+      "motion": false,
+      "bias": false,
+      "both": false
+    },
+    "strict": false,
+    "task_changed": false,
+    "interaction": {
+      "E120": 0,
+      "switch": 0,
+      "switch_advantage": 0
+    }
+  },
+  {
+    "case": 144,
+    "body": 1850102,
+    "seed": 47,
+    "donor": 142,
+    "native_exclusive": true,
+    "winners": {
+      "native": "E120 only",
+      "motion": "Both succeed",
+      "bias": "Both fail",
+      "both": "Both fail"
+    },
+    "full_reversals": {
+      "native": false,
+      "motion": false,
+      "bias": false,
+      "both": false
+    },
+    "strict": false,
+    "task_changed": true,
+    "interaction": {
+      "E120": 0,
+      "switch": -1,
+      "switch_advantage": -1
+    }
+  },
+  {
+    "case": 144,
+    "body": 1850102,
+    "seed": 142,
+    "donor": 47,
+    "native_exclusive": false,
+    "winners": {
+      "native": "Both fail",
+      "motion": "Both fail",
+      "bias": "Both fail",
+      "both": "Both fail"
+    },
+    "full_reversals": {
+      "native": false,
+      "motion": false,
+      "bias": false,
+      "both": false
+    },
+    "strict": false,
+    "task_changed": false,
+    "interaction": {
+      "E120": 0,
+      "switch": 0,
+      "switch_advantage": 0
+    }
+  },
+  {
+    "case": 144,
+    "body": 1850102,
+    "seed": 1901,
+    "donor": 1902,
+    "native_exclusive": false,
+    "winners": {
+      "native": "Both succeed",
+      "motion": "Both fail",
+      "bias": "Both succeed",
+      "both": "Both fail"
+    },
+    "full_reversals": {
+      "native": false,
+      "motion": false,
+      "bias": false,
+      "both": false
+    },
+    "strict": false,
+    "task_changed": true,
+    "interaction": {
+      "E120": 0,
+      "switch": 0,
+      "switch_advantage": 0
+    }
+  },
+  {
+    "case": 144,
+    "body": 1850102,
+    "seed": 1902,
+    "donor": 1901,
+    "native_exclusive": false,
+    "winners": {
+      "native": "Both fail",
+      "motion": "E120 only",
+      "bias": "E120 only",
+      "both": "Both succeed"
+    },
+    "full_reversals": {
+      "native": false,
+      "motion": false,
+      "bias": false,
+      "both": false
+    },
+    "strict": false,
+    "task_changed": true,
+    "interaction": {
+      "E120": -1,
+      "switch": 1,
+      "switch_advantage": 2
+    }
+  },
+  {
+    "case": 32,
+    "body": 1850104,
+    "seed": 47,
+    "donor": 142,
+    "native_exclusive": false,
+    "winners": {
+      "native": "Both succeed",
+      "motion": "Both succeed",
+      "bias": "Both succeed",
+      "both": "Both succeed"
+    },
+    "full_reversals": {
+      "native": false,
+      "motion": false,
+      "bias": false,
+      "both": false
+    },
+    "strict": false,
+    "task_changed": false,
+    "interaction": {
+      "E120": 0,
+      "switch": 0,
+      "switch_advantage": 0
+    }
+  },
+  {
+    "case": 32,
+    "body": 1850104,
+    "seed": 142,
+    "donor": 47,
+    "native_exclusive": false,
+    "winners": {
+      "native": "Both succeed",
+      "motion": "Both succeed",
+      "bias": "Both succeed",
+      "both": "Both succeed"
+    },
+    "full_reversals": {
+      "native": false,
+      "motion": false,
+      "bias": false,
+      "both": false
+    },
+    "strict": false,
+    "task_changed": false,
+    "interaction": {
+      "E120": 0,
+      "switch": 0,
+      "switch_advantage": 0
+    }
+  },
+  {
+    "case": 32,
+    "body": 1850104,
+    "seed": 1901,
+    "donor": 1902,
+    "native_exclusive": false,
+    "winners": {
+      "native": "Both succeed",
+      "motion": "Both succeed",
+      "bias": "Both succeed",
+      "both": "Both succeed"
+    },
+    "full_reversals": {
+      "native": false,
+      "motion": false,
+      "bias": false,
+      "both": false
+    },
+    "strict": false,
+    "task_changed": false,
+    "interaction": {
+      "E120": 0,
+      "switch": 0,
+      "switch_advantage": 0
+    }
+  },
+  {
+    "case": 32,
+    "body": 1850104,
+    "seed": 1902,
+    "donor": 1901,
+    "native_exclusive": false,
+    "winners": {
+      "native": "Both succeed",
+      "motion": "Both succeed",
+      "bias": "Both succeed",
+      "both": "Both succeed"
+    },
+    "full_reversals": {
+      "native": false,
+      "motion": false,
+      "bias": false,
+      "both": false
+    },
+    "strict": false,
+    "task_changed": false,
+    "interaction": {
+      "E120": 0,
+      "switch": 0,
+      "switch_advantage": 0
+    }
+  },
+  {
+    "case": 162,
+    "body": 1850104,
+    "seed": 47,
+    "donor": 142,
+    "native_exclusive": false,
+    "winners": {
+      "native": "Both fail",
+      "motion": "Both fail",
+      "bias": "Both fail",
+      "both": "Both fail"
+    },
+    "full_reversals": {
+      "native": false,
+      "motion": false,
+      "bias": false,
+      "both": false
+    },
+    "strict": false,
+    "task_changed": false,
+    "interaction": {
+      "E120": 0,
+      "switch": 0,
+      "switch_advantage": 0
+    }
+  },
+  {
+    "case": 162,
+    "body": 1850104,
+    "seed": 142,
+    "donor": 47,
+    "native_exclusive": false,
+    "winners": {
+      "native": "Both fail",
+      "motion": "Both fail",
+      "bias": "E120 only",
+      "both": "Both fail"
+    },
+    "full_reversals": {
+      "native": false,
+      "motion": false,
+      "bias": false,
+      "both": false
+    },
+    "strict": false,
+    "task_changed": true,
+    "interaction": {
+      "E120": -1,
+      "switch": 0,
+      "switch_advantage": 1
+    }
+  },
+  {
+    "case": 162,
+    "body": 1850104,
+    "seed": 1901,
+    "donor": 1902,
+    "native_exclusive": false,
+    "winners": {
+      "native": "Both fail",
+      "motion": "Both fail",
+      "bias": "E120 only",
+      "both": "Both fail"
+    },
+    "full_reversals": {
+      "native": false,
+      "motion": false,
+      "bias": false,
+      "both": false
+    },
+    "strict": false,
+    "task_changed": true,
+    "interaction": {
+      "E120": -1,
+      "switch": 0,
+      "switch_advantage": 1
+    }
+  },
+  {
+    "case": 162,
+    "body": 1850104,
+    "seed": 1902,
+    "donor": 1901,
+    "native_exclusive": false,
+    "winners": {
+      "native": "Both fail",
+      "motion": "Both fail",
+      "bias": "Both fail",
+      "both": "E120 only"
+    },
+    "full_reversals": {
+      "native": false,
+      "motion": false,
+      "bias": false,
+      "both": false
+    },
+    "strict": false,
+    "task_changed": true,
+    "interaction": {
+      "E120": 1,
+      "switch": 0,
+      "switch_advantage": -1
+    }
+  },
+  {
+    "case": 80,
+    "body": 1850110,
+    "seed": 47,
+    "donor": 142,
+    "native_exclusive": false,
+    "winners": {
+      "native": "Both succeed",
+      "motion": "Switch only",
+      "bias": "Both succeed",
+      "both": "Both succeed"
+    },
+    "full_reversals": {
+      "native": false,
+      "motion": false,
+      "bias": false,
+      "both": false
+    },
+    "strict": false,
+    "task_changed": true,
+    "interaction": {
+      "E120": 1,
+      "switch": 0,
+      "switch_advantage": -1
+    }
+  },
+  {
+    "case": 80,
+    "body": 1850110,
+    "seed": 142,
+    "donor": 47,
+    "native_exclusive": false,
+    "winners": {
+      "native": "Both succeed",
+      "motion": "Both succeed",
+      "bias": "Both succeed",
+      "both": "E120 only"
+    },
+    "full_reversals": {
+      "native": false,
+      "motion": false,
+      "bias": false,
+      "both": false
+    },
+    "strict": false,
+    "task_changed": true,
+    "interaction": {
+      "E120": 0,
+      "switch": -1,
+      "switch_advantage": -1
+    }
+  },
+  {
+    "case": 80,
+    "body": 1850110,
+    "seed": 1901,
+    "donor": 1902,
+    "native_exclusive": false,
+    "winners": {
+      "native": "Both succeed",
+      "motion": "Both fail",
+      "bias": "Both fail",
+      "both": "Both fail"
+    },
+    "full_reversals": {
+      "native": false,
+      "motion": false,
+      "bias": false,
+      "both": false
+    },
+    "strict": false,
+    "task_changed": true,
+    "interaction": {
+      "E120": 1,
+      "switch": 1,
+      "switch_advantage": 0
+    }
+  },
+  {
+    "case": 80,
+    "body": 1850110,
+    "seed": 1902,
+    "donor": 1901,
+    "native_exclusive": false,
+    "winners": {
+      "native": "Both fail",
+      "motion": "Both succeed",
+      "bias": "Both fail",
+      "both": "Both succeed"
+    },
+    "full_reversals": {
+      "native": false,
+      "motion": false,
+      "bias": false,
+      "both": false
+    },
+    "strict": false,
+    "task_changed": true,
+    "interaction": {
+      "E120": 0,
+      "switch": 0,
+      "switch_advantage": 0
+    }
+  },
+  {
+    "case": 208,
+    "body": 1850110,
+    "seed": 47,
+    "donor": 142,
+    "native_exclusive": false,
+    "winners": {
+      "native": "Both fail",
+      "motion": "Both fail",
+      "bias": "Both fail",
+      "both": "Switch only"
+    },
+    "full_reversals": {
+      "native": false,
+      "motion": false,
+      "bias": false,
+      "both": false
+    },
+    "strict": false,
+    "task_changed": true,
+    "interaction": {
+      "E120": 0,
+      "switch": 1,
+      "switch_advantage": 1
+    }
+  },
+  {
+    "case": 208,
+    "body": 1850110,
+    "seed": 142,
+    "donor": 47,
+    "native_exclusive": false,
+    "winners": {
+      "native": "Both succeed",
+      "motion": "Both fail",
+      "bias": "Switch only",
+      "both": "Both fail"
+    },
+    "full_reversals": {
+      "native": false,
+      "motion": false,
+      "bias": false,
+      "both": false
+    },
+    "strict": false,
+    "task_changed": true,
+    "interaction": {
+      "E120": 1,
+      "switch": 0,
+      "switch_advantage": -1
+    }
+  },
+  {
+    "case": 208,
+    "body": 1850110,
+    "seed": 1901,
+    "donor": 1902,
+    "native_exclusive": false,
+    "winners": {
+      "native": "Both fail",
+      "motion": "Switch only",
+      "bias": "E120 only",
+      "both": "Switch only"
+    },
+    "full_reversals": {
+      "native": false,
+      "motion": false,
+      "bias": false,
+      "both": false
+    },
+    "strict": false,
+    "task_changed": true,
+    "interaction": {
+      "E120": -1,
+      "switch": 0,
+      "switch_advantage": 1
+    }
+  },
+  {
+    "case": 208,
+    "body": 1850110,
+    "seed": 1902,
+    "donor": 1901,
+    "native_exclusive": true,
+    "winners": {
+      "native": "Switch only",
+      "motion": "Both fail",
+      "bias": "Switch only",
+      "both": "Both fail"
+    },
+    "full_reversals": {
+      "native": false,
+      "motion": false,
+      "bias": false,
+      "both": false
+    },
+    "strict": false,
+    "task_changed": true,
+    "interaction": {
+      "E120": 0,
+      "switch": 0,
+      "switch_advantage": 0
+    }
+  },
+  {
+    "case": 120,
+    "body": 1850115,
+    "seed": 47,
+    "donor": 142,
+    "native_exclusive": false,
+    "winners": {
+      "native": "Both fail",
+      "motion": "Both fail",
+      "bias": "Both fail",
+      "both": "Both fail"
+    },
+    "full_reversals": {
+      "native": false,
+      "motion": false,
+      "bias": false,
+      "both": false
+    },
+    "strict": false,
+    "task_changed": false,
+    "interaction": {
+      "E120": 0,
+      "switch": 0,
+      "switch_advantage": 0
+    }
+  },
+  {
+    "case": 120,
+    "body": 1850115,
+    "seed": 142,
+    "donor": 47,
+    "native_exclusive": false,
+    "winners": {
+      "native": "Both fail",
+      "motion": "Both fail",
+      "bias": "Both fail",
+      "both": "Both fail"
+    },
+    "full_reversals": {
+      "native": false,
+      "motion": false,
+      "bias": false,
+      "both": false
+    },
+    "strict": false,
+    "task_changed": false,
+    "interaction": {
+      "E120": 0,
+      "switch": 0,
+      "switch_advantage": 0
+    }
+  },
+  {
+    "case": 120,
+    "body": 1850115,
+    "seed": 1901,
+    "donor": 1902,
+    "native_exclusive": false,
+    "winners": {
+      "native": "Both fail",
+      "motion": "Both fail",
+      "bias": "Both fail",
+      "both": "Both fail"
+    },
+    "full_reversals": {
+      "native": false,
+      "motion": false,
+      "bias": false,
+      "both": false
+    },
+    "strict": false,
+    "task_changed": false,
+    "interaction": {
+      "E120": 0,
+      "switch": 0,
+      "switch_advantage": 0
+    }
+  },
+  {
+    "case": 120,
+    "body": 1850115,
+    "seed": 1902,
+    "donor": 1901,
+    "native_exclusive": false,
+    "winners": {
+      "native": "Both fail",
+      "motion": "Both fail",
+      "bias": "Both fail",
+      "both": "Both fail"
+    },
+    "full_reversals": {
+      "native": false,
+      "motion": false,
+      "bias": false,
+      "both": false
+    },
+    "strict": false,
+    "task_changed": false,
+    "interaction": {
+      "E120": 0,
+      "switch": 0,
+      "switch_advantage": 0
+    }
+  },
+  {
+    "case": 250,
+    "body": 1850115,
+    "seed": 47,
+    "donor": 142,
+    "native_exclusive": false,
+    "winners": {
+      "native": "Both fail",
+      "motion": "Both fail",
+      "bias": "Both fail",
+      "both": "Both fail"
+    },
+    "full_reversals": {
+      "native": false,
+      "motion": false,
+      "bias": false,
+      "both": false
+    },
+    "strict": false,
+    "task_changed": false,
+    "interaction": {
+      "E120": 0,
+      "switch": 0,
+      "switch_advantage": 0
+    }
+  },
+  {
+    "case": 250,
+    "body": 1850115,
+    "seed": 142,
+    "donor": 47,
+    "native_exclusive": false,
+    "winners": {
+      "native": "Both fail",
+      "motion": "Both fail",
+      "bias": "Both fail",
+      "both": "Both fail"
+    },
+    "full_reversals": {
+      "native": false,
+      "motion": false,
+      "bias": false,
+      "both": false
+    },
+    "strict": false,
+    "task_changed": false,
+    "interaction": {
+      "E120": 0,
+      "switch": 0,
+      "switch_advantage": 0
+    }
+  },
+  {
+    "case": 250,
+    "body": 1850115,
+    "seed": 1901,
+    "donor": 1902,
+    "native_exclusive": false,
+    "winners": {
+      "native": "Both fail",
+      "motion": "Both fail",
+      "bias": "Both fail",
+      "both": "Both fail"
+    },
+    "full_reversals": {
+      "native": false,
+      "motion": false,
+      "bias": false,
+      "both": false
+    },
+    "strict": false,
+    "task_changed": false,
+    "interaction": {
+      "E120": 0,
+      "switch": 0,
+      "switch_advantage": 0
+    }
+  },
+  {
+    "case": 250,
+    "body": 1850115,
+    "seed": 1902,
+    "donor": 1901,
+    "native_exclusive": false,
+    "winners": {
+      "native": "Both fail",
+      "motion": "Both fail",
+      "bias": "Both fail",
+      "both": "Both fail"
+    },
+    "full_reversals": {
+      "native": false,
+      "motion": false,
+      "bias": false,
+      "both": false
+    },
+    "strict": false,
+    "task_changed": false,
+    "interaction": {
+      "E120": 0,
+      "switch": 0,
+      "switch_advantage": 0
+    }
+  }
+]

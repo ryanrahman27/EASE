@@ -1,0 +1,20 @@
+{
+  "case": 144,
+  "file": "p144_s1902_native.mp4",
+  "sha256": "aeb2f98abd2c8ab1d8e7d674501bd32a43439b281da5df75b7f33ae38d261467",
+  "frames": 117,
+  "prefix_steps_verified": 83,
+  "shown_states_verified": true,
+  "online": {
+    "success": false,
+    "collision": false,
+    "peak_mm": 15.507605738529502,
+    "steps": 744
+  },
+  "switched": {
+    "success": false,
+    "collision": false,
+    "peak_mm": 2.7755575615628914e-13,
+    "steps": 744
+  }
+}

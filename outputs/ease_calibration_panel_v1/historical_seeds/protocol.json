@@ -1,0 +1,16 @@
+{
+  "cases": [
+    144,
+    162,
+    208,
+    250
+  ],
+  "seed_pair": "historical E185 placement ID and calibration ID 1902",
+  "swaps": [
+    "native",
+    "motion",
+    "bias",
+    "both"
+  ],
+  "design": "Supplement prompted by scarcity of sole native winners in the primary panel. Original seed selected for a known controller disagreement on each of four arms. Fresh seed selected as the common second member of the E190 fresh pair. New swaps locked before follow-up collection. Analyze separately; one direction per placement has a guaranteed native winner. Native 1902 replays duplicate the primary panel and are not new independent evidence."
+}

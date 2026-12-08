@@ -1,0 +1,20 @@
+{
+  "case": 80,
+  "file": "p80_s47_motion.mp4",
+  "sha256": "18b9dcbe38be6c932d23b5d88889eb2425020741ab15bf6deb42daa5d16db989",
+  "frames": 108,
+  "prefix_steps_verified": 83,
+  "shown_states_verified": true,
+  "online": {
+    "success": false,
+    "collision": false,
+    "peak_mm": 20.486387926454128,
+    "steps": 674
+  },
+  "switched": {
+    "success": true,
+    "collision": false,
+    "peak_mm": 2.7755575615628914e-13,
+    "steps": 415
+  }
+}

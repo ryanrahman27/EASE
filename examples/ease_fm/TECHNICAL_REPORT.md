@@ -8857,3 +8857,7 @@ All four original E187 trajectories for 47 and 142 replayed exactly. The frozen 
 ## E189 calibration component swaps at fixed placement 142
 
 A single-component swap reversed the winner in 0 of the six primary comparisons. A reversal requires that the former winner fails and the former loser succeeds. Exchanging motion and bias together with native history reversed the winner for 2/2 physical starts. History-buffer contrasts reproduced 16/16 full trajectories. All 16 paired replay videos and the report are in `outputs/ease_calibration_components_v1`.
+
+## E190 cross-arm calibration component panel
+
+The exact E189 winner reversal appeared in 0/32 fixed physical starts (0/2 with a sole native winner), on 0/8 placements and 0/4 arms. It appeared in both directions for 0/16 placement/seed-pair comparisons; 0 had it in one direction only. E120 remains the baseline. The separate historical-seed check restored a verified sole native winner on each arm. The strict reversal appeared in 1/8 directions, including 0/4 selected historical starts. At placement 208, reads from donor calibration 208 flipped the sole winner from the analytical switch to E120 when starting from physical calibration 1902. The reverse swap preserved the analytical win. The bidirectional E189 pattern appeared in 0/4 supplementary pairs. Full results and 36 paired replays in `outputs/ease_calibration_panel_v1`.

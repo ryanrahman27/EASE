@@ -1,0 +1,54 @@
+[
+  {
+    "case": 142,
+    "body": 1850103,
+    "seed": 47,
+    "donor": 142,
+    "native_exclusive": true,
+    "winners": {
+      "native": "Switch only",
+      "motion": "Both fail",
+      "bias": "Switch only",
+      "both": "E120 only"
+    },
+    "full_reversals": {
+      "native": false,
+      "motion": false,
+      "bias": false,
+      "both": true
+    },
+    "strict": true,
+    "task_changed": true,
+    "interaction": {
+      "E120": 1,
+      "switch": 0,
+      "switch_advantage": -1
+    }
+  },
+  {
+    "case": 142,
+    "body": 1850103,
+    "seed": 142,
+    "donor": 47,
+    "native_exclusive": true,
+    "winners": {
+      "native": "E120 only",
+      "motion": "Both succeed",
+      "bias": "Both succeed",
+      "both": "Switch only"
+    },
+    "full_reversals": {
+      "native": false,
+      "motion": false,
+      "bias": false,
+      "both": true
+    },
+    "strict": true,
+    "task_changed": true,
+    "interaction": {
+      "E120": -1,
+      "switch": -1,
+      "switch_advantage": 0
+    }
+  }
+]

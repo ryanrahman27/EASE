@@ -1,0 +1,20 @@
+{
+  "case": 80,
+  "file": "p80_s142_both.mp4",
+  "sha256": "6e0648a69076dd98b19a8f4f256eea79d16d1a77ca62ed26946db243494c9f9f",
+  "frames": 108,
+  "prefix_steps_verified": 83,
+  "shown_states_verified": true,
+  "online": {
+    "success": true,
+    "collision": false,
+    "peak_mm": 7.221697241094755,
+    "steps": 438
+  },
+  "switched": {
+    "success": false,
+    "collision": false,
+    "peak_mm": 21.187776009295618,
+    "steps": 672
+  }
+}

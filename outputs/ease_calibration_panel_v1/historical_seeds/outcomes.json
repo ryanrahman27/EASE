@@ -1,0 +1,1634 @@
+[
+  {
+    "case": 144,
+    "body": 1850102,
+    "family": "six_amb_train_0",
+    "seed": 144,
+    "donor": 1902,
+    "swap": "native",
+    "physical_state": "5f33f527060d0c550af9efce21236ca1714729fd1a3843da14a7b80682735fd3",
+    "calibration": {
+      "native": "bc0b8bef922435d0e36f38175c3ea96b48d7b76e62f024e93309607cf187ff2a",
+      "donor": "ee89ea5885fc73c89f8f23a435193bc45cc2279d0f0341a8323c04a94553124b",
+      "assigned": "bc0b8bef922435d0e36f38175c3ea96b48d7b76e62f024e93309607cf187ff2a",
+      "native_records": "6d56e2da6a90a1f31e12f8e614b5ab8e1c243245e7bc110bdb8c4b028e7803bb",
+      "donor_records": "596be594fb351efd6e5f1532b3b9f093dc2ff2ecef6f5375a461c396075721a0",
+      "initial": {
+        "history": "9c1e2f0ae1049374b7842e8a3ad670de0e2101c0033ea506cf06b6e30e9f002c",
+        "gram": "ba9097cdc73860b231ecb1ce0dcc3ff8ff54a273741dc69e79796a638b3fcb45",
+        "cross": "2f556791154eb4a5529c8a25493f2f93bdb41fb7495a3bb4e14f427740a6ebf3",
+        "bias": "dce23a207ca9a2b38509352594d7564dca7ea9a1ff06340836ed70babb48ea2c"
+      }
+    },
+    "eligible": true,
+    "switch_step": 83,
+    "E120": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 74.66989598332749,
+      "steps": 735
+    },
+    "switch": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 2.7755575615628914e-13,
+      "steps": 478
+    },
+    "task_details": {
+      "E120": {
+        "first_contact_phase": "descend",
+        "recovery_used": false,
+        "grasped": false,
+        "lifted": false
+      },
+      "switch": {
+        "first_contact_phase": "close",
+        "recovery_used": false,
+        "grasped": true,
+        "lifted": true
+      }
+    },
+    "archive_replication": false
+  },
+  {
+    "case": 144,
+    "body": 1850102,
+    "family": "six_amb_train_0",
+    "seed": 144,
+    "donor": 1902,
+    "swap": "motion",
+    "physical_state": "5f33f527060d0c550af9efce21236ca1714729fd1a3843da14a7b80682735fd3",
+    "calibration": {
+      "native": "bc0b8bef922435d0e36f38175c3ea96b48d7b76e62f024e93309607cf187ff2a",
+      "donor": "ee89ea5885fc73c89f8f23a435193bc45cc2279d0f0341a8323c04a94553124b",
+      "assigned": "f933af8afa7c488cfd29ca21b563d890856b541ce00854cca0c8b1d41220b4b8",
+      "native_records": "6d56e2da6a90a1f31e12f8e614b5ab8e1c243245e7bc110bdb8c4b028e7803bb",
+      "donor_records": "596be594fb351efd6e5f1532b3b9f093dc2ff2ecef6f5375a461c396075721a0",
+      "initial": {
+        "history": "9c1e2f0ae1049374b7842e8a3ad670de0e2101c0033ea506cf06b6e30e9f002c",
+        "gram": "0416f09ea4eac9ebc1ba52e8cd473c328143195e87a23acd4e2ed3adccffec4c",
+        "cross": "8a04e453dd3818de85957b146f44a689a66d34608777d2400bf633845d53678a",
+        "bias": "dce23a207ca9a2b38509352594d7564dca7ea9a1ff06340836ed70babb48ea2c"
+      }
+    },
+    "eligible": true,
+    "switch_step": 83,
+    "E120": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 2.7755575615628914e-13,
+      "steps": 392
+    },
+    "switch": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 2.7755575615628914e-13,
+      "steps": 388
+    },
+    "task_details": {
+      "E120": {
+        "first_contact_phase": "close",
+        "recovery_used": false,
+        "grasped": true,
+        "lifted": true
+      },
+      "switch": {
+        "first_contact_phase": "close",
+        "recovery_used": false,
+        "grasped": true,
+        "lifted": true
+      }
+    },
+    "archive_replication": false
+  },
+  {
+    "case": 144,
+    "body": 1850102,
+    "family": "six_amb_train_0",
+    "seed": 144,
+    "donor": 1902,
+    "swap": "bias",
+    "physical_state": "5f33f527060d0c550af9efce21236ca1714729fd1a3843da14a7b80682735fd3",
+    "calibration": {
+      "native": "bc0b8bef922435d0e36f38175c3ea96b48d7b76e62f024e93309607cf187ff2a",
+      "donor": "ee89ea5885fc73c89f8f23a435193bc45cc2279d0f0341a8323c04a94553124b",
+      "assigned": "052a1e6023343cf3999657d50515530c5696a92a92213567adafef4279fd5938",
+      "native_records": "6d56e2da6a90a1f31e12f8e614b5ab8e1c243245e7bc110bdb8c4b028e7803bb",
+      "donor_records": "596be594fb351efd6e5f1532b3b9f093dc2ff2ecef6f5375a461c396075721a0",
+      "initial": {
+        "history": "9c1e2f0ae1049374b7842e8a3ad670de0e2101c0033ea506cf06b6e30e9f002c",
+        "gram": "ba9097cdc73860b231ecb1ce0dcc3ff8ff54a273741dc69e79796a638b3fcb45",
+        "cross": "2f556791154eb4a5529c8a25493f2f93bdb41fb7495a3bb4e14f427740a6ebf3",
+        "bias": "e7a1f579f1734f7f91fa950ea326fa9d7298197215ca456f9c59cb8cb8f52286"
+      }
+    },
+    "eligible": true,
+    "switch_step": 83,
+    "E120": {
+      "success": false,
+      "collision": true,
+      "peak_mm": 2.7755575615628914e-13,
+      "steps": 461
+    },
+    "switch": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 32.952754920293096,
+      "steps": 693
+    },
+    "task_details": {
+      "E120": {
+        "first_contact_phase": "close",
+        "recovery_used": false,
+        "grasped": true,
+        "lifted": true
+      },
+      "switch": {
+        "first_contact_phase": "descend",
+        "recovery_used": false,
+        "grasped": false,
+        "lifted": false
+      }
+    },
+    "archive_replication": false
+  },
+  {
+    "case": 144,
+    "body": 1850102,
+    "family": "six_amb_train_0",
+    "seed": 144,
+    "donor": 1902,
+    "swap": "both",
+    "physical_state": "5f33f527060d0c550af9efce21236ca1714729fd1a3843da14a7b80682735fd3",
+    "calibration": {
+      "native": "bc0b8bef922435d0e36f38175c3ea96b48d7b76e62f024e93309607cf187ff2a",
+      "donor": "ee89ea5885fc73c89f8f23a435193bc45cc2279d0f0341a8323c04a94553124b",
+      "assigned": "b161d4dabe574727a2ea81ddd99603152deeea223cb48607abcba73d215b990b",
+      "native_records": "6d56e2da6a90a1f31e12f8e614b5ab8e1c243245e7bc110bdb8c4b028e7803bb",
+      "donor_records": "596be594fb351efd6e5f1532b3b9f093dc2ff2ecef6f5375a461c396075721a0",
+      "initial": {
+        "history": "9c1e2f0ae1049374b7842e8a3ad670de0e2101c0033ea506cf06b6e30e9f002c",
+        "gram": "0416f09ea4eac9ebc1ba52e8cd473c328143195e87a23acd4e2ed3adccffec4c",
+        "cross": "8a04e453dd3818de85957b146f44a689a66d34608777d2400bf633845d53678a",
+        "bias": "e7a1f579f1734f7f91fa950ea326fa9d7298197215ca456f9c59cb8cb8f52286"
+      }
+    },
+    "eligible": true,
+    "switch_step": 83,
+    "E120": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 2.7755575615628914e-13,
+      "steps": 528
+    },
+    "switch": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 2.7755575615628914e-13,
+      "steps": 503
+    },
+    "task_details": {
+      "E120": {
+        "first_contact_phase": "close",
+        "recovery_used": false,
+        "grasped": true,
+        "lifted": true
+      },
+      "switch": {
+        "first_contact_phase": "close",
+        "recovery_used": false,
+        "grasped": true,
+        "lifted": true
+      }
+    },
+    "archive_replication": false
+  },
+  {
+    "case": 144,
+    "body": 1850102,
+    "family": "six_amb_train_0",
+    "seed": 1902,
+    "donor": 144,
+    "swap": "native",
+    "physical_state": "7c228e0c6e1974626579aaf3d9a7368e47373d4a48ddbbd8a248106279be80d6",
+    "calibration": {
+      "native": "ee89ea5885fc73c89f8f23a435193bc45cc2279d0f0341a8323c04a94553124b",
+      "donor": "bc0b8bef922435d0e36f38175c3ea96b48d7b76e62f024e93309607cf187ff2a",
+      "assigned": "ee89ea5885fc73c89f8f23a435193bc45cc2279d0f0341a8323c04a94553124b",
+      "native_records": "596be594fb351efd6e5f1532b3b9f093dc2ff2ecef6f5375a461c396075721a0",
+      "donor_records": "6d56e2da6a90a1f31e12f8e614b5ab8e1c243245e7bc110bdb8c4b028e7803bb",
+      "initial": {
+        "history": "8a0ead524f19b1e1a2cd06b819cb0bd25807310d40939d942fc9f56e5e12795e",
+        "gram": "0416f09ea4eac9ebc1ba52e8cd473c328143195e87a23acd4e2ed3adccffec4c",
+        "cross": "8a04e453dd3818de85957b146f44a689a66d34608777d2400bf633845d53678a",
+        "bias": "e7a1f579f1734f7f91fa950ea326fa9d7298197215ca456f9c59cb8cb8f52286"
+      }
+    },
+    "eligible": true,
+    "switch_step": 83,
+    "E120": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 15.507605738529502,
+      "steps": 744
+    },
+    "switch": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 2.7755575615628914e-13,
+      "steps": 744
+    },
+    "task_details": {
+      "E120": {
+        "first_contact_phase": "descend",
+        "recovery_used": false,
+        "grasped": false,
+        "lifted": false
+      },
+      "switch": {
+        "first_contact_phase": null,
+        "recovery_used": false,
+        "grasped": false,
+        "lifted": false
+      }
+    },
+    "archive_replication": false
+  },
+  {
+    "case": 144,
+    "body": 1850102,
+    "family": "six_amb_train_0",
+    "seed": 1902,
+    "donor": 144,
+    "swap": "motion",
+    "physical_state": "7c228e0c6e1974626579aaf3d9a7368e47373d4a48ddbbd8a248106279be80d6",
+    "calibration": {
+      "native": "ee89ea5885fc73c89f8f23a435193bc45cc2279d0f0341a8323c04a94553124b",
+      "donor": "bc0b8bef922435d0e36f38175c3ea96b48d7b76e62f024e93309607cf187ff2a",
+      "assigned": "a072198318640f056e8a64974fb804e3adeda0b414a7ef2517891d4d882a9ca0",
+      "native_records": "596be594fb351efd6e5f1532b3b9f093dc2ff2ecef6f5375a461c396075721a0",
+      "donor_records": "6d56e2da6a90a1f31e12f8e614b5ab8e1c243245e7bc110bdb8c4b028e7803bb",
+      "initial": {
+        "history": "8a0ead524f19b1e1a2cd06b819cb0bd25807310d40939d942fc9f56e5e12795e",
+        "gram": "ba9097cdc73860b231ecb1ce0dcc3ff8ff54a273741dc69e79796a638b3fcb45",
+        "cross": "2f556791154eb4a5529c8a25493f2f93bdb41fb7495a3bb4e14f427740a6ebf3",
+        "bias": "e7a1f579f1734f7f91fa950ea326fa9d7298197215ca456f9c59cb8cb8f52286"
+      }
+    },
+    "eligible": true,
+    "switch_step": 83,
+    "E120": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 2.7755575615628914e-13,
+      "steps": 410
+    },
+    "switch": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 2.7755575615628914e-13,
+      "steps": 474
+    },
+    "task_details": {
+      "E120": {
+        "first_contact_phase": "close",
+        "recovery_used": false,
+        "grasped": true,
+        "lifted": true
+      },
+      "switch": {
+        "first_contact_phase": "close",
+        "recovery_used": false,
+        "grasped": true,
+        "lifted": true
+      }
+    },
+    "archive_replication": false
+  },
+  {
+    "case": 144,
+    "body": 1850102,
+    "family": "six_amb_train_0",
+    "seed": 1902,
+    "donor": 144,
+    "swap": "bias",
+    "physical_state": "7c228e0c6e1974626579aaf3d9a7368e47373d4a48ddbbd8a248106279be80d6",
+    "calibration": {
+      "native": "ee89ea5885fc73c89f8f23a435193bc45cc2279d0f0341a8323c04a94553124b",
+      "donor": "bc0b8bef922435d0e36f38175c3ea96b48d7b76e62f024e93309607cf187ff2a",
+      "assigned": "81ca905e1e940e04abb310219215b3b3fc9a048c6d2d8ed3390b9fb09a66de68",
+      "native_records": "596be594fb351efd6e5f1532b3b9f093dc2ff2ecef6f5375a461c396075721a0",
+      "donor_records": "6d56e2da6a90a1f31e12f8e614b5ab8e1c243245e7bc110bdb8c4b028e7803bb",
+      "initial": {
+        "history": "8a0ead524f19b1e1a2cd06b819cb0bd25807310d40939d942fc9f56e5e12795e",
+        "gram": "0416f09ea4eac9ebc1ba52e8cd473c328143195e87a23acd4e2ed3adccffec4c",
+        "cross": "8a04e453dd3818de85957b146f44a689a66d34608777d2400bf633845d53678a",
+        "bias": "dce23a207ca9a2b38509352594d7564dca7ea9a1ff06340836ed70babb48ea2c"
+      }
+    },
+    "eligible": true,
+    "switch_step": 83,
+    "E120": {
+      "success": false,
+      "collision": true,
+      "peak_mm": 44.00413747559147,
+      "steps": 744
+    },
+    "switch": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 70.19303886562594,
+      "steps": 715
+    },
+    "task_details": {
+      "E120": {
+        "first_contact_phase": "descend",
+        "recovery_used": false,
+        "grasped": false,
+        "lifted": false
+      },
+      "switch": {
+        "first_contact_phase": "descend",
+        "recovery_used": false,
+        "grasped": false,
+        "lifted": false
+      }
+    },
+    "archive_replication": false
+  },
+  {
+    "case": 144,
+    "body": 1850102,
+    "family": "six_amb_train_0",
+    "seed": 1902,
+    "donor": 144,
+    "swap": "both",
+    "physical_state": "7c228e0c6e1974626579aaf3d9a7368e47373d4a48ddbbd8a248106279be80d6",
+    "calibration": {
+      "native": "ee89ea5885fc73c89f8f23a435193bc45cc2279d0f0341a8323c04a94553124b",
+      "donor": "bc0b8bef922435d0e36f38175c3ea96b48d7b76e62f024e93309607cf187ff2a",
+      "assigned": "da316cc94e26ca1dedf97904f4c50e79744fe1c459f68c7c4085a027152895a9",
+      "native_records": "596be594fb351efd6e5f1532b3b9f093dc2ff2ecef6f5375a461c396075721a0",
+      "donor_records": "6d56e2da6a90a1f31e12f8e614b5ab8e1c243245e7bc110bdb8c4b028e7803bb",
+      "initial": {
+        "history": "8a0ead524f19b1e1a2cd06b819cb0bd25807310d40939d942fc9f56e5e12795e",
+        "gram": "ba9097cdc73860b231ecb1ce0dcc3ff8ff54a273741dc69e79796a638b3fcb45",
+        "cross": "2f556791154eb4a5529c8a25493f2f93bdb41fb7495a3bb4e14f427740a6ebf3",
+        "bias": "dce23a207ca9a2b38509352594d7564dca7ea9a1ff06340836ed70babb48ea2c"
+      }
+    },
+    "eligible": true,
+    "switch_step": 83,
+    "E120": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 6.8017653136000895,
+      "steps": 391
+    },
+    "switch": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 2.7755575615628914e-13,
+      "steps": 418
+    },
+    "task_details": {
+      "E120": {
+        "first_contact_phase": "descend",
+        "recovery_used": false,
+        "grasped": true,
+        "lifted": true
+      },
+      "switch": {
+        "first_contact_phase": "close",
+        "recovery_used": false,
+        "grasped": true,
+        "lifted": true
+      }
+    },
+    "archive_replication": false
+  },
+  {
+    "case": 162,
+    "body": 1850104,
+    "family": "six_amb_train_1",
+    "seed": 162,
+    "donor": 1902,
+    "swap": "native",
+    "physical_state": "7143cf4030b4928db8ffc7d4ae13971b51b5c85dd60368d7b113de3e870487ff",
+    "calibration": {
+      "native": "4a4b379da2101977a29003bde71fc3007355a87629462cfe8f23fde22c575a3f",
+      "donor": "d50d1906d4d77a4d1d2af2d21a65d2b74545dff9ab36d7fe4d65deadc64ebad7",
+      "assigned": "4a4b379da2101977a29003bde71fc3007355a87629462cfe8f23fde22c575a3f",
+      "native_records": "4884f5b4d7fa7f1fa954662a9dba34265a3b24c86f2e054b4ca89b5eb15d6e51",
+      "donor_records": "b377aef95deda6f360ae1d22465a270e286b39245b9eebc5260c2d54267f665a",
+      "initial": {
+        "history": "b6dc81df604b9bfeef04b2c5af84bb17f7144d9224ac731ada0430ccaadd2811",
+        "gram": "760da676e3d23dc2d96036318473334758a973e1715a86908edd01e4cd6dfebc",
+        "cross": "9031e965d2f37247bf0755fff046eb61f1596a3afb51d047e534ebd059b43c70",
+        "bias": "e29b3bb6e4b3b8b18afb43175752ef4bf5f1bb794d39c18681a8d07bc1d2cabe"
+      }
+    },
+    "eligible": true,
+    "switch_step": 83,
+    "E120": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 664
+    },
+    "switch": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 663
+    },
+    "task_details": {
+      "E120": {
+        "first_contact_phase": "close",
+        "recovery_used": false,
+        "grasped": true,
+        "lifted": true
+      },
+      "switch": {
+        "first_contact_phase": "close",
+        "recovery_used": false,
+        "grasped": true,
+        "lifted": true
+      }
+    },
+    "archive_replication": false
+  },
+  {
+    "case": 162,
+    "body": 1850104,
+    "family": "six_amb_train_1",
+    "seed": 162,
+    "donor": 1902,
+    "swap": "motion",
+    "physical_state": "7143cf4030b4928db8ffc7d4ae13971b51b5c85dd60368d7b113de3e870487ff",
+    "calibration": {
+      "native": "4a4b379da2101977a29003bde71fc3007355a87629462cfe8f23fde22c575a3f",
+      "donor": "d50d1906d4d77a4d1d2af2d21a65d2b74545dff9ab36d7fe4d65deadc64ebad7",
+      "assigned": "c35f25f2267af30944972dbba9bdc2c60a9c0140d20948ac463d49ad2ed12ed0",
+      "native_records": "4884f5b4d7fa7f1fa954662a9dba34265a3b24c86f2e054b4ca89b5eb15d6e51",
+      "donor_records": "b377aef95deda6f360ae1d22465a270e286b39245b9eebc5260c2d54267f665a",
+      "initial": {
+        "history": "b6dc81df604b9bfeef04b2c5af84bb17f7144d9224ac731ada0430ccaadd2811",
+        "gram": "691ad41082de919f1adebe5fe603338ba75f6782d912173ea5988a4458e1168a",
+        "cross": "ca40ca0fa33a201bc2aa4c66c0bcd70757537dbf76f038a937236aec0115240b",
+        "bias": "e29b3bb6e4b3b8b18afb43175752ef4bf5f1bb794d39c18681a8d07bc1d2cabe"
+      }
+    },
+    "eligible": true,
+    "switch_step": 83,
+    "E120": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 664
+    },
+    "switch": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 663
+    },
+    "task_details": {
+      "E120": {
+        "first_contact_phase": "close",
+        "recovery_used": false,
+        "grasped": true,
+        "lifted": true
+      },
+      "switch": {
+        "first_contact_phase": "close",
+        "recovery_used": false,
+        "grasped": true,
+        "lifted": true
+      }
+    },
+    "archive_replication": false
+  },
+  {
+    "case": 162,
+    "body": 1850104,
+    "family": "six_amb_train_1",
+    "seed": 162,
+    "donor": 1902,
+    "swap": "bias",
+    "physical_state": "7143cf4030b4928db8ffc7d4ae13971b51b5c85dd60368d7b113de3e870487ff",
+    "calibration": {
+      "native": "4a4b379da2101977a29003bde71fc3007355a87629462cfe8f23fde22c575a3f",
+      "donor": "d50d1906d4d77a4d1d2af2d21a65d2b74545dff9ab36d7fe4d65deadc64ebad7",
+      "assigned": "c25b658a2c84fc8d06f1ce766cbfc2dceda73918b3d1c873021bff70ee64bd6d",
+      "native_records": "4884f5b4d7fa7f1fa954662a9dba34265a3b24c86f2e054b4ca89b5eb15d6e51",
+      "donor_records": "b377aef95deda6f360ae1d22465a270e286b39245b9eebc5260c2d54267f665a",
+      "initial": {
+        "history": "b6dc81df604b9bfeef04b2c5af84bb17f7144d9224ac731ada0430ccaadd2811",
+        "gram": "760da676e3d23dc2d96036318473334758a973e1715a86908edd01e4cd6dfebc",
+        "cross": "9031e965d2f37247bf0755fff046eb61f1596a3afb51d047e534ebd059b43c70",
+        "bias": "ef0371622604e59b43b7acc6cb311b4fa705e24859eac41eff3f8de0646800eb"
+      }
+    },
+    "eligible": true,
+    "switch_step": 83,
+    "E120": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 664
+    },
+    "switch": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 663
+    },
+    "task_details": {
+      "E120": {
+        "first_contact_phase": "close",
+        "recovery_used": false,
+        "grasped": true,
+        "lifted": true
+      },
+      "switch": {
+        "first_contact_phase": "close",
+        "recovery_used": false,
+        "grasped": true,
+        "lifted": true
+      }
+    },
+    "archive_replication": false
+  },
+  {
+    "case": 162,
+    "body": 1850104,
+    "family": "six_amb_train_1",
+    "seed": 162,
+    "donor": 1902,
+    "swap": "both",
+    "physical_state": "7143cf4030b4928db8ffc7d4ae13971b51b5c85dd60368d7b113de3e870487ff",
+    "calibration": {
+      "native": "4a4b379da2101977a29003bde71fc3007355a87629462cfe8f23fde22c575a3f",
+      "donor": "d50d1906d4d77a4d1d2af2d21a65d2b74545dff9ab36d7fe4d65deadc64ebad7",
+      "assigned": "7547018461635759f903d098b25912081b6b003a110f5f3df9004a70c9c6851f",
+      "native_records": "4884f5b4d7fa7f1fa954662a9dba34265a3b24c86f2e054b4ca89b5eb15d6e51",
+      "donor_records": "b377aef95deda6f360ae1d22465a270e286b39245b9eebc5260c2d54267f665a",
+      "initial": {
+        "history": "b6dc81df604b9bfeef04b2c5af84bb17f7144d9224ac731ada0430ccaadd2811",
+        "gram": "691ad41082de919f1adebe5fe603338ba75f6782d912173ea5988a4458e1168a",
+        "cross": "ca40ca0fa33a201bc2aa4c66c0bcd70757537dbf76f038a937236aec0115240b",
+        "bias": "ef0371622604e59b43b7acc6cb311b4fa705e24859eac41eff3f8de0646800eb"
+      }
+    },
+    "eligible": true,
+    "switch_step": 83,
+    "E120": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 664
+    },
+    "switch": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 663
+    },
+    "task_details": {
+      "E120": {
+        "first_contact_phase": "close",
+        "recovery_used": false,
+        "grasped": true,
+        "lifted": true
+      },
+      "switch": {
+        "first_contact_phase": "close",
+        "recovery_used": false,
+        "grasped": true,
+        "lifted": true
+      }
+    },
+    "archive_replication": false
+  },
+  {
+    "case": 162,
+    "body": 1850104,
+    "family": "six_amb_train_1",
+    "seed": 1902,
+    "donor": 162,
+    "swap": "native",
+    "physical_state": "0a6a986c58ac77f288df4268a24dcbdb6dc49fba5632c8f012a2365b6af095f9",
+    "calibration": {
+      "native": "d50d1906d4d77a4d1d2af2d21a65d2b74545dff9ab36d7fe4d65deadc64ebad7",
+      "donor": "4a4b379da2101977a29003bde71fc3007355a87629462cfe8f23fde22c575a3f",
+      "assigned": "d50d1906d4d77a4d1d2af2d21a65d2b74545dff9ab36d7fe4d65deadc64ebad7",
+      "native_records": "b377aef95deda6f360ae1d22465a270e286b39245b9eebc5260c2d54267f665a",
+      "donor_records": "4884f5b4d7fa7f1fa954662a9dba34265a3b24c86f2e054b4ca89b5eb15d6e51",
+      "initial": {
+        "history": "c28e498a1203bd16fbcd2f512839d8e4d1c6a0fd8df3a52fd359d55a92072eb9",
+        "gram": "691ad41082de919f1adebe5fe603338ba75f6782d912173ea5988a4458e1168a",
+        "cross": "ca40ca0fa33a201bc2aa4c66c0bcd70757537dbf76f038a937236aec0115240b",
+        "bias": "ef0371622604e59b43b7acc6cb311b4fa705e24859eac41eff3f8de0646800eb"
+      }
+    },
+    "eligible": true,
+    "switch_step": 83,
+    "E120": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 664
+    },
+    "switch": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 663
+    },
+    "task_details": {
+      "E120": {
+        "first_contact_phase": "close",
+        "recovery_used": false,
+        "grasped": true,
+        "lifted": true
+      },
+      "switch": {
+        "first_contact_phase": "close",
+        "recovery_used": false,
+        "grasped": true,
+        "lifted": true
+      }
+    },
+    "archive_replication": false
+  },
+  {
+    "case": 162,
+    "body": 1850104,
+    "family": "six_amb_train_1",
+    "seed": 1902,
+    "donor": 162,
+    "swap": "motion",
+    "physical_state": "0a6a986c58ac77f288df4268a24dcbdb6dc49fba5632c8f012a2365b6af095f9",
+    "calibration": {
+      "native": "d50d1906d4d77a4d1d2af2d21a65d2b74545dff9ab36d7fe4d65deadc64ebad7",
+      "donor": "4a4b379da2101977a29003bde71fc3007355a87629462cfe8f23fde22c575a3f",
+      "assigned": "073a66c264b3cf2e5c1fa38bb6bc82143654a271bffa0f6c84112abad8832c65",
+      "native_records": "b377aef95deda6f360ae1d22465a270e286b39245b9eebc5260c2d54267f665a",
+      "donor_records": "4884f5b4d7fa7f1fa954662a9dba34265a3b24c86f2e054b4ca89b5eb15d6e51",
+      "initial": {
+        "history": "c28e498a1203bd16fbcd2f512839d8e4d1c6a0fd8df3a52fd359d55a92072eb9",
+        "gram": "760da676e3d23dc2d96036318473334758a973e1715a86908edd01e4cd6dfebc",
+        "cross": "9031e965d2f37247bf0755fff046eb61f1596a3afb51d047e534ebd059b43c70",
+        "bias": "ef0371622604e59b43b7acc6cb311b4fa705e24859eac41eff3f8de0646800eb"
+      }
+    },
+    "eligible": true,
+    "switch_step": 83,
+    "E120": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 664
+    },
+    "switch": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 663
+    },
+    "task_details": {
+      "E120": {
+        "first_contact_phase": "close",
+        "recovery_used": false,
+        "grasped": true,
+        "lifted": true
+      },
+      "switch": {
+        "first_contact_phase": "close",
+        "recovery_used": false,
+        "grasped": true,
+        "lifted": true
+      }
+    },
+    "archive_replication": false
+  },
+  {
+    "case": 162,
+    "body": 1850104,
+    "family": "six_amb_train_1",
+    "seed": 1902,
+    "donor": 162,
+    "swap": "bias",
+    "physical_state": "0a6a986c58ac77f288df4268a24dcbdb6dc49fba5632c8f012a2365b6af095f9",
+    "calibration": {
+      "native": "d50d1906d4d77a4d1d2af2d21a65d2b74545dff9ab36d7fe4d65deadc64ebad7",
+      "donor": "4a4b379da2101977a29003bde71fc3007355a87629462cfe8f23fde22c575a3f",
+      "assigned": "84d43e24d975e26367abda46395eb0eaa8fdd10e5c9c57260288e98d3cfd14fd",
+      "native_records": "b377aef95deda6f360ae1d22465a270e286b39245b9eebc5260c2d54267f665a",
+      "donor_records": "4884f5b4d7fa7f1fa954662a9dba34265a3b24c86f2e054b4ca89b5eb15d6e51",
+      "initial": {
+        "history": "c28e498a1203bd16fbcd2f512839d8e4d1c6a0fd8df3a52fd359d55a92072eb9",
+        "gram": "691ad41082de919f1adebe5fe603338ba75f6782d912173ea5988a4458e1168a",
+        "cross": "ca40ca0fa33a201bc2aa4c66c0bcd70757537dbf76f038a937236aec0115240b",
+        "bias": "e29b3bb6e4b3b8b18afb43175752ef4bf5f1bb794d39c18681a8d07bc1d2cabe"
+      }
+    },
+    "eligible": true,
+    "switch_step": 83,
+    "E120": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 664
+    },
+    "switch": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 663
+    },
+    "task_details": {
+      "E120": {
+        "first_contact_phase": "close",
+        "recovery_used": false,
+        "grasped": true,
+        "lifted": true
+      },
+      "switch": {
+        "first_contact_phase": "close",
+        "recovery_used": false,
+        "grasped": true,
+        "lifted": true
+      }
+    },
+    "archive_replication": false
+  },
+  {
+    "case": 162,
+    "body": 1850104,
+    "family": "six_amb_train_1",
+    "seed": 1902,
+    "donor": 162,
+    "swap": "both",
+    "physical_state": "0a6a986c58ac77f288df4268a24dcbdb6dc49fba5632c8f012a2365b6af095f9",
+    "calibration": {
+      "native": "d50d1906d4d77a4d1d2af2d21a65d2b74545dff9ab36d7fe4d65deadc64ebad7",
+      "donor": "4a4b379da2101977a29003bde71fc3007355a87629462cfe8f23fde22c575a3f",
+      "assigned": "2bfad18e66aa5ad85c8f409618cf41fc58189be2c0a8b51a1108b2717f1acc55",
+      "native_records": "b377aef95deda6f360ae1d22465a270e286b39245b9eebc5260c2d54267f665a",
+      "donor_records": "4884f5b4d7fa7f1fa954662a9dba34265a3b24c86f2e054b4ca89b5eb15d6e51",
+      "initial": {
+        "history": "c28e498a1203bd16fbcd2f512839d8e4d1c6a0fd8df3a52fd359d55a92072eb9",
+        "gram": "760da676e3d23dc2d96036318473334758a973e1715a86908edd01e4cd6dfebc",
+        "cross": "9031e965d2f37247bf0755fff046eb61f1596a3afb51d047e534ebd059b43c70",
+        "bias": "e29b3bb6e4b3b8b18afb43175752ef4bf5f1bb794d39c18681a8d07bc1d2cabe"
+      }
+    },
+    "eligible": true,
+    "switch_step": 83,
+    "E120": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 664
+    },
+    "switch": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 663
+    },
+    "task_details": {
+      "E120": {
+        "first_contact_phase": "close",
+        "recovery_used": false,
+        "grasped": true,
+        "lifted": true
+      },
+      "switch": {
+        "first_contact_phase": "close",
+        "recovery_used": false,
+        "grasped": true,
+        "lifted": true
+      }
+    },
+    "archive_replication": false
+  },
+  {
+    "case": 208,
+    "body": 1850110,
+    "family": "axis_dev87_6_ZYXYXY",
+    "seed": 208,
+    "donor": 1902,
+    "swap": "native",
+    "physical_state": "05b76ddc5ad848684a59c70408488ae9a93ca37da46aaf7c5a5bc83243afb426",
+    "calibration": {
+      "native": "6e682fa9c40fd4a201fdba6f55fc99e33ad113e38b32f336a5ba5cdbbd9fb6b6",
+      "donor": "407d26cd4807366b69bb37f2c2edc70cf8838f699d5e3c8ed2b0286124e9d418",
+      "assigned": "6e682fa9c40fd4a201fdba6f55fc99e33ad113e38b32f336a5ba5cdbbd9fb6b6",
+      "native_records": "d14fa1540bddeab93839395bed2b5a3ba9bede16372af9a671e8d08b59822ee6",
+      "donor_records": "ebd2ec91e5ded0d30123377079d26b4a819d9ee4c9f3eb224501d47ee6c6f1b1",
+      "initial": {
+        "history": "c4fabe7823a5fdfefaa19c17584d67f0d50598a549eb41b408be6d2b61159573",
+        "gram": "64df1624ee6180387ebfd065acd4b5117691919ef3fb086c6682933e44bc95c7",
+        "cross": "feb1945f384e12d1ed926a060fa2d4af4ad380fa4ad5107408399c4a4a0f8979",
+        "bias": "41a0555425bf02467e00ec25cd853be7b4f41db2c53e9902c6fc7d635f7f2244"
+      }
+    },
+    "eligible": true,
+    "switch_step": 83,
+    "E120": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 23.473889850194706,
+      "steps": 671
+    },
+    "switch": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 0.05775741930991439,
+      "steps": 370
+    },
+    "task_details": {
+      "E120": {
+        "first_contact_phase": "descend",
+        "recovery_used": false,
+        "grasped": false,
+        "lifted": false
+      },
+      "switch": {
+        "first_contact_phase": "descend",
+        "recovery_used": false,
+        "grasped": true,
+        "lifted": true
+      }
+    },
+    "archive_replication": false
+  },
+  {
+    "case": 208,
+    "body": 1850110,
+    "family": "axis_dev87_6_ZYXYXY",
+    "seed": 208,
+    "donor": 1902,
+    "swap": "motion",
+    "physical_state": "05b76ddc5ad848684a59c70408488ae9a93ca37da46aaf7c5a5bc83243afb426",
+    "calibration": {
+      "native": "6e682fa9c40fd4a201fdba6f55fc99e33ad113e38b32f336a5ba5cdbbd9fb6b6",
+      "donor": "407d26cd4807366b69bb37f2c2edc70cf8838f699d5e3c8ed2b0286124e9d418",
+      "assigned": "e7456333bf897050401f04de14ad54a23dd57c1d0e4e6d098c5c2f55a90f7bc3",
+      "native_records": "d14fa1540bddeab93839395bed2b5a3ba9bede16372af9a671e8d08b59822ee6",
+      "donor_records": "ebd2ec91e5ded0d30123377079d26b4a819d9ee4c9f3eb224501d47ee6c6f1b1",
+      "initial": {
+        "history": "c4fabe7823a5fdfefaa19c17584d67f0d50598a549eb41b408be6d2b61159573",
+        "gram": "69b0004e0ea24782ac3e2ef9b76a3cb60b9099fa9f2d07deb73c1a6aad703ef3",
+        "cross": "5d11b32affdbd524254a6f7ed95e99364895ff8b4a1ccf79198c86ece9bb65ff",
+        "bias": "41a0555425bf02467e00ec25cd853be7b4f41db2c53e9902c6fc7d635f7f2244"
+      }
+    },
+    "eligible": true,
+    "switch_step": 53,
+    "E120": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 21.67071251660015,
+      "steps": 646
+    },
+    "switch": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 341
+    },
+    "task_details": {
+      "E120": {
+        "first_contact_phase": "descend",
+        "recovery_used": false,
+        "grasped": false,
+        "lifted": false
+      },
+      "switch": {
+        "first_contact_phase": "close",
+        "recovery_used": false,
+        "grasped": true,
+        "lifted": true
+      }
+    },
+    "archive_replication": false
+  },
+  {
+    "case": 208,
+    "body": 1850110,
+    "family": "axis_dev87_6_ZYXYXY",
+    "seed": 208,
+    "donor": 1902,
+    "swap": "bias",
+    "physical_state": "05b76ddc5ad848684a59c70408488ae9a93ca37da46aaf7c5a5bc83243afb426",
+    "calibration": {
+      "native": "6e682fa9c40fd4a201fdba6f55fc99e33ad113e38b32f336a5ba5cdbbd9fb6b6",
+      "donor": "407d26cd4807366b69bb37f2c2edc70cf8838f699d5e3c8ed2b0286124e9d418",
+      "assigned": "5c3ab021281f7a39210ca578673862334e28ef365bef40e317878ad8e134c375",
+      "native_records": "d14fa1540bddeab93839395bed2b5a3ba9bede16372af9a671e8d08b59822ee6",
+      "donor_records": "ebd2ec91e5ded0d30123377079d26b4a819d9ee4c9f3eb224501d47ee6c6f1b1",
+      "initial": {
+        "history": "c4fabe7823a5fdfefaa19c17584d67f0d50598a549eb41b408be6d2b61159573",
+        "gram": "64df1624ee6180387ebfd065acd4b5117691919ef3fb086c6682933e44bc95c7",
+        "cross": "feb1945f384e12d1ed926a060fa2d4af4ad380fa4ad5107408399c4a4a0f8979",
+        "bias": "016345e178321487120d76d4c62ef1647236e43f78e5906c3462c86ad67ca010"
+      }
+    },
+    "eligible": true,
+    "switch_step": 77,
+    "E120": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 24.711304867465167,
+      "steps": 664
+    },
+    "switch": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 365
+    },
+    "task_details": {
+      "E120": {
+        "first_contact_phase": "descend",
+        "recovery_used": false,
+        "grasped": false,
+        "lifted": false
+      },
+      "switch": {
+        "first_contact_phase": "close",
+        "recovery_used": false,
+        "grasped": true,
+        "lifted": true
+      }
+    },
+    "archive_replication": false
+  },
+  {
+    "case": 208,
+    "body": 1850110,
+    "family": "axis_dev87_6_ZYXYXY",
+    "seed": 208,
+    "donor": 1902,
+    "swap": "both",
+    "physical_state": "05b76ddc5ad848684a59c70408488ae9a93ca37da46aaf7c5a5bc83243afb426",
+    "calibration": {
+      "native": "6e682fa9c40fd4a201fdba6f55fc99e33ad113e38b32f336a5ba5cdbbd9fb6b6",
+      "donor": "407d26cd4807366b69bb37f2c2edc70cf8838f699d5e3c8ed2b0286124e9d418",
+      "assigned": "3ab3959548027989e9ef12eb8429c97dcbc710c094b7440a701314dcd6a6dbdf",
+      "native_records": "d14fa1540bddeab93839395bed2b5a3ba9bede16372af9a671e8d08b59822ee6",
+      "donor_records": "ebd2ec91e5ded0d30123377079d26b4a819d9ee4c9f3eb224501d47ee6c6f1b1",
+      "initial": {
+        "history": "c4fabe7823a5fdfefaa19c17584d67f0d50598a549eb41b408be6d2b61159573",
+        "gram": "69b0004e0ea24782ac3e2ef9b76a3cb60b9099fa9f2d07deb73c1a6aad703ef3",
+        "cross": "5d11b32affdbd524254a6f7ed95e99364895ff8b4a1ccf79198c86ece9bb65ff",
+        "bias": "016345e178321487120d76d4c62ef1647236e43f78e5906c3462c86ad67ca010"
+      }
+    },
+    "eligible": true,
+    "switch_step": 49,
+    "E120": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 22.973467958293053,
+      "steps": 640
+    },
+    "switch": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 338
+    },
+    "task_details": {
+      "E120": {
+        "first_contact_phase": "descend",
+        "recovery_used": false,
+        "grasped": false,
+        "lifted": false
+      },
+      "switch": {
+        "first_contact_phase": "close",
+        "recovery_used": false,
+        "grasped": true,
+        "lifted": true
+      }
+    },
+    "archive_replication": false
+  },
+  {
+    "case": 208,
+    "body": 1850110,
+    "family": "axis_dev87_6_ZYXYXY",
+    "seed": 1902,
+    "donor": 208,
+    "swap": "native",
+    "physical_state": "c71420f65ca733ff36d9347a71b096f0a60985b8675e9b83a532eb31eaf18b91",
+    "calibration": {
+      "native": "407d26cd4807366b69bb37f2c2edc70cf8838f699d5e3c8ed2b0286124e9d418",
+      "donor": "6e682fa9c40fd4a201fdba6f55fc99e33ad113e38b32f336a5ba5cdbbd9fb6b6",
+      "assigned": "407d26cd4807366b69bb37f2c2edc70cf8838f699d5e3c8ed2b0286124e9d418",
+      "native_records": "ebd2ec91e5ded0d30123377079d26b4a819d9ee4c9f3eb224501d47ee6c6f1b1",
+      "donor_records": "d14fa1540bddeab93839395bed2b5a3ba9bede16372af9a671e8d08b59822ee6",
+      "initial": {
+        "history": "f066aa0c97e27e1d8d59e47ca889b71cb614bf7cf17af3828350831e4cb2d240",
+        "gram": "69b0004e0ea24782ac3e2ef9b76a3cb60b9099fa9f2d07deb73c1a6aad703ef3",
+        "cross": "5d11b32affdbd524254a6f7ed95e99364895ff8b4a1ccf79198c86ece9bb65ff",
+        "bias": "016345e178321487120d76d4c62ef1647236e43f78e5906c3462c86ad67ca010"
+      }
+    },
+    "eligible": true,
+    "switch_step": 45,
+    "E120": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 23.57147839368828,
+      "steps": 632
+    },
+    "switch": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 334
+    },
+    "task_details": {
+      "E120": {
+        "first_contact_phase": "descend",
+        "recovery_used": false,
+        "grasped": false,
+        "lifted": false
+      },
+      "switch": {
+        "first_contact_phase": "close",
+        "recovery_used": false,
+        "grasped": true,
+        "lifted": true
+      }
+    },
+    "archive_replication": false
+  },
+  {
+    "case": 208,
+    "body": 1850110,
+    "family": "axis_dev87_6_ZYXYXY",
+    "seed": 1902,
+    "donor": 208,
+    "swap": "motion",
+    "physical_state": "c71420f65ca733ff36d9347a71b096f0a60985b8675e9b83a532eb31eaf18b91",
+    "calibration": {
+      "native": "407d26cd4807366b69bb37f2c2edc70cf8838f699d5e3c8ed2b0286124e9d418",
+      "donor": "6e682fa9c40fd4a201fdba6f55fc99e33ad113e38b32f336a5ba5cdbbd9fb6b6",
+      "assigned": "aac5b6135d50606e87dc07c77f7b07d1cbda18648b1d3323da09e005e461291e",
+      "native_records": "ebd2ec91e5ded0d30123377079d26b4a819d9ee4c9f3eb224501d47ee6c6f1b1",
+      "donor_records": "d14fa1540bddeab93839395bed2b5a3ba9bede16372af9a671e8d08b59822ee6",
+      "initial": {
+        "history": "f066aa0c97e27e1d8d59e47ca889b71cb614bf7cf17af3828350831e4cb2d240",
+        "gram": "64df1624ee6180387ebfd065acd4b5117691919ef3fb086c6682933e44bc95c7",
+        "cross": "feb1945f384e12d1ed926a060fa2d4af4ad380fa4ad5107408399c4a4a0f8979",
+        "bias": "016345e178321487120d76d4c62ef1647236e43f78e5906c3462c86ad67ca010"
+      }
+    },
+    "eligible": true,
+    "switch_step": 83,
+    "E120": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 7.375621730343565,
+      "steps": 386
+    },
+    "switch": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.0126013908704525,
+      "steps": 373
+    },
+    "task_details": {
+      "E120": {
+        "first_contact_phase": "descend",
+        "recovery_used": false,
+        "grasped": true,
+        "lifted": true
+      },
+      "switch": {
+        "first_contact_phase": "descend",
+        "recovery_used": false,
+        "grasped": true,
+        "lifted": true
+      }
+    },
+    "archive_replication": false
+  },
+  {
+    "case": 208,
+    "body": 1850110,
+    "family": "axis_dev87_6_ZYXYXY",
+    "seed": 1902,
+    "donor": 208,
+    "swap": "bias",
+    "physical_state": "c71420f65ca733ff36d9347a71b096f0a60985b8675e9b83a532eb31eaf18b91",
+    "calibration": {
+      "native": "407d26cd4807366b69bb37f2c2edc70cf8838f699d5e3c8ed2b0286124e9d418",
+      "donor": "6e682fa9c40fd4a201fdba6f55fc99e33ad113e38b32f336a5ba5cdbbd9fb6b6",
+      "assigned": "ec6fb10c91722db165c5497900e7721ecd8a9b86c402872d5e5af1c601c95a76",
+      "native_records": "ebd2ec91e5ded0d30123377079d26b4a819d9ee4c9f3eb224501d47ee6c6f1b1",
+      "donor_records": "d14fa1540bddeab93839395bed2b5a3ba9bede16372af9a671e8d08b59822ee6",
+      "initial": {
+        "history": "f066aa0c97e27e1d8d59e47ca889b71cb614bf7cf17af3828350831e4cb2d240",
+        "gram": "69b0004e0ea24782ac3e2ef9b76a3cb60b9099fa9f2d07deb73c1a6aad703ef3",
+        "cross": "5d11b32affdbd524254a6f7ed95e99364895ff8b4a1ccf79198c86ece9bb65ff",
+        "bias": "41a0555425bf02467e00ec25cd853be7b4f41db2c53e9902c6fc7d635f7f2244"
+      }
+    },
+    "eligible": true,
+    "switch_step": 50,
+    "E120": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 21.97916643160185,
+      "steps": 638
+    },
+    "switch": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 337
+    },
+    "task_details": {
+      "E120": {
+        "first_contact_phase": "descend",
+        "recovery_used": false,
+        "grasped": false,
+        "lifted": false
+      },
+      "switch": {
+        "first_contact_phase": "close",
+        "recovery_used": false,
+        "grasped": true,
+        "lifted": true
+      }
+    },
+    "archive_replication": false
+  },
+  {
+    "case": 208,
+    "body": 1850110,
+    "family": "axis_dev87_6_ZYXYXY",
+    "seed": 1902,
+    "donor": 208,
+    "swap": "both",
+    "physical_state": "c71420f65ca733ff36d9347a71b096f0a60985b8675e9b83a532eb31eaf18b91",
+    "calibration": {
+      "native": "407d26cd4807366b69bb37f2c2edc70cf8838f699d5e3c8ed2b0286124e9d418",
+      "donor": "6e682fa9c40fd4a201fdba6f55fc99e33ad113e38b32f336a5ba5cdbbd9fb6b6",
+      "assigned": "bee1cfbfbf9d80187b61e083aee65b370bfa49823ef0299a3d060399577b80c3",
+      "native_records": "ebd2ec91e5ded0d30123377079d26b4a819d9ee4c9f3eb224501d47ee6c6f1b1",
+      "donor_records": "d14fa1540bddeab93839395bed2b5a3ba9bede16372af9a671e8d08b59822ee6",
+      "initial": {
+        "history": "f066aa0c97e27e1d8d59e47ca889b71cb614bf7cf17af3828350831e4cb2d240",
+        "gram": "64df1624ee6180387ebfd065acd4b5117691919ef3fb086c6682933e44bc95c7",
+        "cross": "feb1945f384e12d1ed926a060fa2d4af4ad380fa4ad5107408399c4a4a0f8979",
+        "bias": "41a0555425bf02467e00ec25cd853be7b4f41db2c53e9902c6fc7d635f7f2244"
+      }
+    },
+    "eligible": true,
+    "switch_step": 83,
+    "E120": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.643508718240034,
+      "steps": 390
+    },
+    "switch": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 22.58222454884241,
+      "steps": 668
+    },
+    "task_details": {
+      "E120": {
+        "first_contact_phase": "descend",
+        "recovery_used": false,
+        "grasped": true,
+        "lifted": true
+      },
+      "switch": {
+        "first_contact_phase": "descend",
+        "recovery_used": false,
+        "grasped": false,
+        "lifted": false
+      }
+    },
+    "archive_replication": false
+  },
+  {
+    "case": 250,
+    "body": 1850115,
+    "family": "axis_dev87_6_ZYXYZY",
+    "seed": 250,
+    "donor": 1902,
+    "swap": "native",
+    "physical_state": "1e81759f65a351b74867631354bfd6335d70ece764c1a4d7f9da889137078fe3",
+    "calibration": {
+      "native": "d4f0836e54c157f60db44d8c138b42ef1cdf834694e5d3b25c446e35ff3e7f60",
+      "donor": "8cc6adb53058fd1420c5a724b76ad960f16e2521449f3b13e5417ad1f2db6831",
+      "assigned": "d4f0836e54c157f60db44d8c138b42ef1cdf834694e5d3b25c446e35ff3e7f60",
+      "native_records": "6c19fe929f84052840df2424860939ef5ec064ee1f29c4f4b5c502b542d1aa61",
+      "donor_records": "1bf62a96beb37d43cd177ede87e4ce750738df7be39216e0d8586bd8f882793e",
+      "initial": {
+        "history": "02bbc658524a96f65f4f6ddea17737b2f976b2af4fc0fcad1a9a0ccd00e4375b",
+        "gram": "1fc98d9ecde1bd67b3d3c4e29cbc8fa05032dcc928b1cd250daa91d4b34d2ab7",
+        "cross": "a1c20e4b12f5523c1305da23a276caa7f1fcb24411c686a747720f45876060fd",
+        "bias": "c47c80f72d7e649e47aa4b8f3e1872c25ce04879f82969760de83db0f7309f22"
+      }
+    },
+    "eligible": true,
+    "switch_step": 33,
+    "E120": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 660
+    },
+    "switch": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 22.197411572573348,
+      "steps": 894
+    },
+    "task_details": {
+      "E120": {
+        "first_contact_phase": "close",
+        "recovery_used": true,
+        "grasped": true,
+        "lifted": true
+      },
+      "switch": {
+        "first_contact_phase": "descend",
+        "recovery_used": true,
+        "grasped": false,
+        "lifted": false
+      }
+    },
+    "archive_replication": false
+  },
+  {
+    "case": 250,
+    "body": 1850115,
+    "family": "axis_dev87_6_ZYXYZY",
+    "seed": 250,
+    "donor": 1902,
+    "swap": "motion",
+    "physical_state": "1e81759f65a351b74867631354bfd6335d70ece764c1a4d7f9da889137078fe3",
+    "calibration": {
+      "native": "d4f0836e54c157f60db44d8c138b42ef1cdf834694e5d3b25c446e35ff3e7f60",
+      "donor": "8cc6adb53058fd1420c5a724b76ad960f16e2521449f3b13e5417ad1f2db6831",
+      "assigned": "fbe158b10badb7ac20ed03dc4570ecf5b14223e81b9a6613e2d4cbba327d952d",
+      "native_records": "6c19fe929f84052840df2424860939ef5ec064ee1f29c4f4b5c502b542d1aa61",
+      "donor_records": "1bf62a96beb37d43cd177ede87e4ce750738df7be39216e0d8586bd8f882793e",
+      "initial": {
+        "history": "02bbc658524a96f65f4f6ddea17737b2f976b2af4fc0fcad1a9a0ccd00e4375b",
+        "gram": "3bc480f35681e1926cf2022b9accb0500b512f54dc8b97585394cd90a042ef35",
+        "cross": "1ed6247f1d608d9a240bf0dca23e619783e7d3b78d19a41c495e56ea7d99e2e6",
+        "bias": "c47c80f72d7e649e47aa4b8f3e1872c25ce04879f82969760de83db0f7309f22"
+      }
+    },
+    "eligible": true,
+    "switch_step": 33,
+    "E120": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 694
+    },
+    "switch": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 7.672380380812364,
+      "steps": 694
+    },
+    "task_details": {
+      "E120": {
+        "first_contact_phase": null,
+        "recovery_used": false,
+        "grasped": false,
+        "lifted": false
+      },
+      "switch": {
+        "first_contact_phase": "descend",
+        "recovery_used": false,
+        "grasped": false,
+        "lifted": false
+      }
+    },
+    "archive_replication": false
+  },
+  {
+    "case": 250,
+    "body": 1850115,
+    "family": "axis_dev87_6_ZYXYZY",
+    "seed": 250,
+    "donor": 1902,
+    "swap": "bias",
+    "physical_state": "1e81759f65a351b74867631354bfd6335d70ece764c1a4d7f9da889137078fe3",
+    "calibration": {
+      "native": "d4f0836e54c157f60db44d8c138b42ef1cdf834694e5d3b25c446e35ff3e7f60",
+      "donor": "8cc6adb53058fd1420c5a724b76ad960f16e2521449f3b13e5417ad1f2db6831",
+      "assigned": "15417f6bd6dfc39cc547fbfa0f7c58f24b181a5697240828076acd56d330acf6",
+      "native_records": "6c19fe929f84052840df2424860939ef5ec064ee1f29c4f4b5c502b542d1aa61",
+      "donor_records": "1bf62a96beb37d43cd177ede87e4ce750738df7be39216e0d8586bd8f882793e",
+      "initial": {
+        "history": "02bbc658524a96f65f4f6ddea17737b2f976b2af4fc0fcad1a9a0ccd00e4375b",
+        "gram": "1fc98d9ecde1bd67b3d3c4e29cbc8fa05032dcc928b1cd250daa91d4b34d2ab7",
+        "cross": "a1c20e4b12f5523c1305da23a276caa7f1fcb24411c686a747720f45876060fd",
+        "bias": "99e13772c9f3ee35f440cffd6f335734030e0c093e4982b41f698d6be00aaf3a"
+      }
+    },
+    "eligible": true,
+    "switch_step": 32,
+    "E120": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 630
+    },
+    "switch": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 17.633607168010624,
+      "steps": 893
+    },
+    "task_details": {
+      "E120": {
+        "first_contact_phase": "close",
+        "recovery_used": true,
+        "grasped": true,
+        "lifted": true
+      },
+      "switch": {
+        "first_contact_phase": "descend",
+        "recovery_used": true,
+        "grasped": false,
+        "lifted": false
+      }
+    },
+    "archive_replication": false
+  },
+  {
+    "case": 250,
+    "body": 1850115,
+    "family": "axis_dev87_6_ZYXYZY",
+    "seed": 250,
+    "donor": 1902,
+    "swap": "both",
+    "physical_state": "1e81759f65a351b74867631354bfd6335d70ece764c1a4d7f9da889137078fe3",
+    "calibration": {
+      "native": "d4f0836e54c157f60db44d8c138b42ef1cdf834694e5d3b25c446e35ff3e7f60",
+      "donor": "8cc6adb53058fd1420c5a724b76ad960f16e2521449f3b13e5417ad1f2db6831",
+      "assigned": "7ce488ca4b4a3b518289d3835da429003a279f446dbad30a55960562911c25e1",
+      "native_records": "6c19fe929f84052840df2424860939ef5ec064ee1f29c4f4b5c502b542d1aa61",
+      "donor_records": "1bf62a96beb37d43cd177ede87e4ce750738df7be39216e0d8586bd8f882793e",
+      "initial": {
+        "history": "02bbc658524a96f65f4f6ddea17737b2f976b2af4fc0fcad1a9a0ccd00e4375b",
+        "gram": "3bc480f35681e1926cf2022b9accb0500b512f54dc8b97585394cd90a042ef35",
+        "cross": "1ed6247f1d608d9a240bf0dca23e619783e7d3b78d19a41c495e56ea7d99e2e6",
+        "bias": "99e13772c9f3ee35f440cffd6f335734030e0c093e4982b41f698d6be00aaf3a"
+      }
+    },
+    "eligible": true,
+    "switch_step": 33,
+    "E120": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 694
+    },
+    "switch": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 6.514569268371615,
+      "steps": 694
+    },
+    "task_details": {
+      "E120": {
+        "first_contact_phase": null,
+        "recovery_used": false,
+        "grasped": false,
+        "lifted": false
+      },
+      "switch": {
+        "first_contact_phase": "descend",
+        "recovery_used": false,
+        "grasped": false,
+        "lifted": false
+      }
+    },
+    "archive_replication": false
+  },
+  {
+    "case": 250,
+    "body": 1850115,
+    "family": "axis_dev87_6_ZYXYZY",
+    "seed": 1902,
+    "donor": 250,
+    "swap": "native",
+    "physical_state": "3a48eaaf60d3a05d909397bab74a09ccebfacb72d352811e345ac80c9e40b208",
+    "calibration": {
+      "native": "8cc6adb53058fd1420c5a724b76ad960f16e2521449f3b13e5417ad1f2db6831",
+      "donor": "d4f0836e54c157f60db44d8c138b42ef1cdf834694e5d3b25c446e35ff3e7f60",
+      "assigned": "8cc6adb53058fd1420c5a724b76ad960f16e2521449f3b13e5417ad1f2db6831",
+      "native_records": "1bf62a96beb37d43cd177ede87e4ce750738df7be39216e0d8586bd8f882793e",
+      "donor_records": "6c19fe929f84052840df2424860939ef5ec064ee1f29c4f4b5c502b542d1aa61",
+      "initial": {
+        "history": "22463364230b4f1dedb19cae6e6f31b67ea9505bc804725e70b0388be426e76d",
+        "gram": "3bc480f35681e1926cf2022b9accb0500b512f54dc8b97585394cd90a042ef35",
+        "cross": "1ed6247f1d608d9a240bf0dca23e619783e7d3b78d19a41c495e56ea7d99e2e6",
+        "bias": "99e13772c9f3ee35f440cffd6f335734030e0c093e4982b41f698d6be00aaf3a"
+      }
+    },
+    "eligible": true,
+    "switch_step": 33,
+    "E120": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 694
+    },
+    "switch": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 8.686856155945033,
+      "steps": 894
+    },
+    "task_details": {
+      "E120": {
+        "first_contact_phase": null,
+        "recovery_used": false,
+        "grasped": false,
+        "lifted": false
+      },
+      "switch": {
+        "first_contact_phase": "descend",
+        "recovery_used": true,
+        "grasped": false,
+        "lifted": false
+      }
+    },
+    "archive_replication": false
+  },
+  {
+    "case": 250,
+    "body": 1850115,
+    "family": "axis_dev87_6_ZYXYZY",
+    "seed": 1902,
+    "donor": 250,
+    "swap": "motion",
+    "physical_state": "3a48eaaf60d3a05d909397bab74a09ccebfacb72d352811e345ac80c9e40b208",
+    "calibration": {
+      "native": "8cc6adb53058fd1420c5a724b76ad960f16e2521449f3b13e5417ad1f2db6831",
+      "donor": "d4f0836e54c157f60db44d8c138b42ef1cdf834694e5d3b25c446e35ff3e7f60",
+      "assigned": "1c5b20ac0c64dd6246632fa0aff7836e4ee7c440673996e40df0263c01278309",
+      "native_records": "1bf62a96beb37d43cd177ede87e4ce750738df7be39216e0d8586bd8f882793e",
+      "donor_records": "6c19fe929f84052840df2424860939ef5ec064ee1f29c4f4b5c502b542d1aa61",
+      "initial": {
+        "history": "22463364230b4f1dedb19cae6e6f31b67ea9505bc804725e70b0388be426e76d",
+        "gram": "1fc98d9ecde1bd67b3d3c4e29cbc8fa05032dcc928b1cd250daa91d4b34d2ab7",
+        "cross": "a1c20e4b12f5523c1305da23a276caa7f1fcb24411c686a747720f45876060fd",
+        "bias": "99e13772c9f3ee35f440cffd6f335734030e0c093e4982b41f698d6be00aaf3a"
+      }
+    },
+    "eligible": true,
+    "switch_step": 32,
+    "E120": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 682
+    },
+    "switch": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 23.74127987906956,
+      "steps": 893
+    },
+    "task_details": {
+      "E120": {
+        "first_contact_phase": "close",
+        "recovery_used": true,
+        "grasped": true,
+        "lifted": true
+      },
+      "switch": {
+        "first_contact_phase": "descend",
+        "recovery_used": true,
+        "grasped": false,
+        "lifted": false
+      }
+    },
+    "archive_replication": false
+  },
+  {
+    "case": 250,
+    "body": 1850115,
+    "family": "axis_dev87_6_ZYXYZY",
+    "seed": 1902,
+    "donor": 250,
+    "swap": "bias",
+    "physical_state": "3a48eaaf60d3a05d909397bab74a09ccebfacb72d352811e345ac80c9e40b208",
+    "calibration": {
+      "native": "8cc6adb53058fd1420c5a724b76ad960f16e2521449f3b13e5417ad1f2db6831",
+      "donor": "d4f0836e54c157f60db44d8c138b42ef1cdf834694e5d3b25c446e35ff3e7f60",
+      "assigned": "61fe90fa566fbab8b834e0e9bd4b101f1fe192ac3bbd5ddf5f02a743116d6fcf",
+      "native_records": "1bf62a96beb37d43cd177ede87e4ce750738df7be39216e0d8586bd8f882793e",
+      "donor_records": "6c19fe929f84052840df2424860939ef5ec064ee1f29c4f4b5c502b542d1aa61",
+      "initial": {
+        "history": "22463364230b4f1dedb19cae6e6f31b67ea9505bc804725e70b0388be426e76d",
+        "gram": "3bc480f35681e1926cf2022b9accb0500b512f54dc8b97585394cd90a042ef35",
+        "cross": "1ed6247f1d608d9a240bf0dca23e619783e7d3b78d19a41c495e56ea7d99e2e6",
+        "bias": "c47c80f72d7e649e47aa4b8f3e1872c25ce04879f82969760de83db0f7309f22"
+      }
+    },
+    "eligible": true,
+    "switch_step": 33,
+    "E120": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 694
+    },
+    "switch": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 9.347818241697414,
+      "steps": 894
+    },
+    "task_details": {
+      "E120": {
+        "first_contact_phase": null,
+        "recovery_used": false,
+        "grasped": false,
+        "lifted": false
+      },
+      "switch": {
+        "first_contact_phase": "descend",
+        "recovery_used": true,
+        "grasped": false,
+        "lifted": false
+      }
+    },
+    "archive_replication": false
+  },
+  {
+    "case": 250,
+    "body": 1850115,
+    "family": "axis_dev87_6_ZYXYZY",
+    "seed": 1902,
+    "donor": 250,
+    "swap": "both",
+    "physical_state": "3a48eaaf60d3a05d909397bab74a09ccebfacb72d352811e345ac80c9e40b208",
+    "calibration": {
+      "native": "8cc6adb53058fd1420c5a724b76ad960f16e2521449f3b13e5417ad1f2db6831",
+      "donor": "d4f0836e54c157f60db44d8c138b42ef1cdf834694e5d3b25c446e35ff3e7f60",
+      "assigned": "8adb8c51642a2c9f055f7be7a27bc969394e49ee38a19541a2179903475e1cf2",
+      "native_records": "1bf62a96beb37d43cd177ede87e4ce750738df7be39216e0d8586bd8f882793e",
+      "donor_records": "6c19fe929f84052840df2424860939ef5ec064ee1f29c4f4b5c502b542d1aa61",
+      "initial": {
+        "history": "22463364230b4f1dedb19cae6e6f31b67ea9505bc804725e70b0388be426e76d",
+        "gram": "1fc98d9ecde1bd67b3d3c4e29cbc8fa05032dcc928b1cd250daa91d4b34d2ab7",
+        "cross": "a1c20e4b12f5523c1305da23a276caa7f1fcb24411c686a747720f45876060fd",
+        "bias": "c47c80f72d7e649e47aa4b8f3e1872c25ce04879f82969760de83db0f7309f22"
+      }
+    },
+    "eligible": true,
+    "switch_step": 33,
+    "E120": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 626
+    },
+    "switch": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 27.040832583790444,
+      "steps": 894
+    },
+    "task_details": {
+      "E120": {
+        "first_contact_phase": "close",
+        "recovery_used": true,
+        "grasped": true,
+        "lifted": true
+      },
+      "switch": {
+        "first_contact_phase": "descend",
+        "recovery_used": true,
+        "grasped": false,
+        "lifted": false
+      }
+    },
+    "archive_replication": false
+  }
+]

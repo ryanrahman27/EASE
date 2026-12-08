@@ -17,14 +17,19 @@ def cases():
     return sorted(selected,key=lambda c:(c["case"]!=144,c["baseline"]["success"],c["case"]))
 
 
-def render(c):
-    i=c["case"]; folder=OUT/"videos"
-    dst=folder/f"case_{i}.mp4"; record=folder/f"case_{i}.json"
+def render(c, *, replay_base=None, output_folder=None, file_stem=None, title=None):
+    i=c["case"]; folder=OUT/"videos" if output_folder is None else output_folder
+    file_stem=file_stem or f"case_{i}"
+    title=title or f"Placement {i}"
+    dst=folder/f"{file_stem}.mp4"; record=folder/f"{file_stem}.json"
     if record.exists() and digest(dst)==read(record)["sha256"]:
         return
-    k=read(BASE/f"case_{i}/after_3/result.json")["switch"]
+    base=BASE if replay_base is None else replay_base
+    k=read(base/f"case_{i}/after_3/result.json")["switch"]
     branches=[]
-    for root,stem in paths(i):
+    source_paths=paths(i) if replay_base is None else (
+        (base/"online",f"{i}_e120_ensemble_frozen_bias"),(base/f"case_{i}/after_3",f"{i}_after_3_frozen_bias"))
+    for root,stem in source_paths:
         t=read(root/"trials"/(stem+".json"))
         model=mujoco.MjModel.from_xml_path(str((root/"states"/(stem+".xml")).resolve()))
         data=mujoco.MjData(model)
@@ -46,7 +51,7 @@ def render(c):
             canvas=Image.new("RGB",(896,384),"#131d22"); draw=ImageDraw.Draw(canvas)
             speed="1x" if idx<cut else "4x"
             when="Shared history" if idx<k else "After estimator decision"
-            draw.text((12,5),f"Placement {i}   |   {when}   |   {(idx-k)*.04:+.2f} s   |   {speed}",font=font,fill="white")
+            draw.text((12,5),f"{title}   |   {when}   |   {(idx-k)*.04:+.2f} s   |   {speed}",font=font,fill="white")
             for j,(m,d,r,states,t,cam,site,obj) in enumerate(branches):
                 h=min(idx,len(states)-1)
                 d.qpos[:]=states[h,:m.nq];d.qvel[:]=states[h,m.nq:];mujoco.mj_forward(m,d)
@@ -58,7 +63,7 @@ def render(c):
                 draw.text((448*j+12,27),name,font=font,fill="#b6dfe6")
                 label=row["phase"] if h<len(states)-1 else ("Finished / success" if t["success"] else "Finished / failure")
                 draw.text((448*j+12,357),label,font=font,fill="white")
-            if idx==indices[0]:canvas.save(folder/f"case_{i}.jpg",quality=85)
+            if idx==indices[0]:canvas.save(folder/f"{file_stem}.jpg",quality=85)
             writer.append_data(np.asarray(canvas));frames+=1
         for _ in range(12):
             writer.append_data(np.asarray(canvas));frames+=1
