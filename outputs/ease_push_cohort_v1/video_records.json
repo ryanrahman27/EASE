@@ -1,0 +1,140 @@
+[
+  {
+    "case": 22,
+    "method": "online",
+    "mode": "frozen_bias",
+    "reason": "first_round_example"
+  },
+  {
+    "case": 22,
+    "method": "after_3",
+    "mode": "frozen_bias",
+    "reason": "first_round_example"
+  },
+  {
+    "case": 87,
+    "mode": "frozen_bias",
+    "method": "online",
+    "reason": "gate_prevention",
+    "gate_selected": false
+  },
+  {
+    "case": 87,
+    "mode": "frozen_bias",
+    "method": "after_3",
+    "reason": "gate_prevention",
+    "gate_selected": true
+  },
+  {
+    "case": 0,
+    "mode": "frozen_bias",
+    "method": "online",
+    "reason": "both_success",
+    "gate_selected": true
+  },
+  {
+    "case": 0,
+    "mode": "frozen_bias",
+    "method": "after_3",
+    "reason": "both_success",
+    "gate_selected": false
+  },
+  {
+    "case": 9,
+    "mode": "frozen_bias",
+    "method": "online",
+    "reason": "both_fail",
+    "gate_selected": false
+  },
+  {
+    "case": 9,
+    "mode": "frozen_bias",
+    "method": "after_3",
+    "reason": "both_fail",
+    "gate_selected": false
+  },
+  {
+    "case": 15,
+    "mode": "frozen_bias",
+    "method": "online",
+    "reason": "task_rescue",
+    "gate_selected": true
+  },
+  {
+    "case": 15,
+    "mode": "frozen_bias",
+    "method": "after_3",
+    "reason": "task_rescue",
+    "gate_selected": false
+  },
+  {
+    "case": 25,
+    "mode": "frozen_bias",
+    "method": "online",
+    "reason": "gate_lost_success",
+    "gate_selected": false
+  },
+  {
+    "case": 25,
+    "mode": "frozen_bias",
+    "method": "after_3",
+    "reason": "gate_lost_success",
+    "gate_selected": true
+  },
+  {
+    "case": 28,
+    "mode": "frozen_bias",
+    "method": "online",
+    "reason": "introduced_collision",
+    "gate_selected": true
+  },
+  {
+    "case": 28,
+    "mode": "frozen_bias",
+    "method": "after_3",
+    "reason": "introduced_collision",
+    "gate_selected": false
+  },
+  {
+    "case": 98,
+    "mode": "frozen_bias",
+    "method": "online",
+    "reason": "push_prevented_task_failed",
+    "gate_selected": true
+  },
+  {
+    "case": 98,
+    "mode": "frozen_bias",
+    "method": "after_3",
+    "reason": "push_prevented_task_failed",
+    "gate_selected": false
+  },
+  {
+    "case": 144,
+    "mode": "frozen_bias",
+    "method": "online",
+    "reason": "missed_prevention",
+    "gate_selected": true
+  },
+  {
+    "case": 144,
+    "mode": "frozen_bias",
+    "method": "after_3",
+    "reason": "missed_prevention",
+    "gate_selected": false
+  },
+  {
+    "case": 155,
+    "mode": "frozen_bias",
+    "method": "online",
+    "reason": "introduced_push",
+    "gate_selected": false
+  },
+  {
+    "case": 155,
+    "mode": "frozen_bias",
+    "method": "after_3",
+    "reason": "introduced_push",
+    "gate_selected": true
+  }
+]

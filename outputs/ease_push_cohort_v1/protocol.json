@@ -1,0 +1,39 @@
+{
+  "experiment": "E185",
+  "source": "outputs/ease_readiness_recovery_v1/bounded_alignment",
+  "cases": 48,
+  "checkpoints": [
+    3,
+    6
+  ],
+  "features": [
+    "online_rmse_mm",
+    "analytical_rmse_mm",
+    "model_disagreement_mm",
+    "lateral_travel_mm",
+    "downward_travel_mm",
+    "rms_joint_travel_rad"
+  ],
+  "rule": "After 3 and 6 completed descent commands, if still descending, switch permanently if predicted paired utility gain >0.10, else continue online. Separate fixed ridge fits with lambda 10 per checkpoint, features standardized on training body, intercept unpenalized. Two leave-one-body-out folds. Also fit secondary risk score with same regression for baseline peak drift >1mm. No outcome-based tuning.",
+  "utility": "2*task success - collision + successful placement with peak preclose drift <=1mm. Prefer task success and compare observed peak drift, early timing and ordinal utility. Already moved cases retained. Diagnostic before-motion cutoff 1e-6 mm on sampled XY displacement from original placement.",
+  "evaluation": "Reconstruct sequential rule by selecting an exactly replayed complete branch, with fallback to E180 online. Comparators never switch, always switch at either checkpoint, and retrospective best of available branches.",
+  "weights": {
+    "outputs/ease_task_retention_training_v1/retained/seed_0/policy.pt": "3190e96c2d867237db6f5aedbc46f71ef61ca35f36e0dc3df663018141c50627",
+    "outputs/ease_task_retention_training_v1/retained/seed_1/policy.pt": "4a0495a5b7f719a1d3586554545e11ba39c58840ccdcc78e9fecf1aa2a5993ad",
+    "outputs/ease_task_retention_training_v1/retained/seed_2/policy.pt": "d351c6b49b8252a903ed98f2840207e8881f064b1902bc3b71ceb678273345a2",
+    "outputs/ease_estimator_repair_v1/seed_0/policy.pt": "26dd3d2785e3da7f7daeda03b588f19a5d1572e5db961d09d33c124ec8a733b1",
+    "outputs/ease_estimator_repair_v1/seed_1/policy.pt": "7b9727d0a1f583f158f454fcd1f3d1807636973e455d432f4927fcdc83cf7a7b",
+    "outputs/ease_estimator_repair_v1/seed_2/policy.pt": "62506dc0d29746b80fdeaa1fe549e3010dafe33eb6c6a97284beb9848a96ec37",
+    "outputs/ease_broad_history_v1/seed_0/policy.pt": "2d809ac80788ba548c19a2b577e3228eae32af4a59f591010dc6fa8972ec5a80",
+    "outputs/ease_broad_history_v1/seed_1/policy.pt": "69bec791582226b1fff68ac3432476f3d1881e40b7ffc39ea850fed2262027a0",
+    "outputs/ease_broad_history_v1/seed_2/policy.pt": "5d3303a645c6b540e606cd7dcbcbe1ee4b1574148e47d981a00b2184e83674b2",
+    "outputs/ease_candidate_history_v1/seed_0/policy.pt": "b2f775ea86ba60b82ff71b972c8fc36daf29caca051ea4cc8493ac3cbc26a6a9",
+    "outputs/ease_candidate_history_v1/seed_1/policy.pt": "918cccdf8aae26426069fb6f8c567906bcbe9722fafc2ac5813bebb5698e403b",
+    "outputs/ease_candidate_history_v1/seed_2/policy.pt": "4ef24d776eacaea79098f6f8c8134012b8c72c441d9b6228d0baacdca8a7f5b3"
+  },
+  "seed": 1850100,
+  "body_design": "Four six-joint families; four new procedural variants per family per block. Perturb individual lengths/masses and scalar strength/damping +/-15%. Screen only the common collision-free initial tool posture. All online/switch outcomes retained.",
+  "sampling": "Round 0/first round of each new 16-arm block: eight space-filling XY placements per arm. Follow-up rounds: six small XY perturbations about that arm's previously observed fitting pushes (prefer demonstrated successful preventions), plus two broad placements. If no push on that arm use all eight broad. Fixed RNG per arm/round. Four rounds per block, then new arms if coverage inadequate. This enriched distribution is a fitting diagnostic. Arm exclusion in prediction includes all neighborhoods.",
+  "coverage": "Exploratory minimum 24 distinct baseline push placements across >=6 bodies, and >=8 pre-motion successful prevention placements across >=4 bodies. Count placements once across the two checkpoints. These are event-coverage targets, not a power calculation.",
+  "primary": "Baseline pre-close peak XY drift >1 mm, switch taken before motion (<=1e-6 mm), switched full task success, no collision, peak <=1 mm. Evaluate locked E184 paired-utility ridge/threshold with each body excluded; directly rank/prevent these events using a separately labeled ridge fitted to binary prevention targets, recommending scores above the training 90th percentile and zero. Each policy selects earliest passing checkpoint. Compare unconditional switching, baseline, paired hindsight. Report clean-entry risk and prevention AUROC/AP, false switches and task/collision costs."
+}

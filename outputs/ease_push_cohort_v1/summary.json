@@ -1,0 +1,1433 @@
+{
+  "coverage": [
+    77,
+    13,
+    11,
+    4
+  ],
+  "bodies": 16,
+  "placements": 384,
+  "eligible_branches": 768,
+  "groups": {
+    "all": {
+      "online": {
+        "n": 384,
+        "switches": 0,
+        "prevented": 0,
+        "before_motion_switches": 0,
+        "success": 241,
+        "collision": 44,
+        "preserved_success": 229,
+        "introduced_push": 0,
+        "wins": 0,
+        "losses": 0
+      },
+      "after_3": {
+        "n": 384,
+        "switches": 384,
+        "prevented": 11,
+        "before_motion_switches": 374,
+        "success": 234,
+        "collision": 47,
+        "preserved_success": 226,
+        "introduced_push": 34,
+        "wins": 11,
+        "losses": 18
+      },
+      "after_6": {
+        "n": 384,
+        "switches": 384,
+        "prevented": 2,
+        "before_motion_switches": 372,
+        "success": 232,
+        "collision": 49,
+        "preserved_success": 218,
+        "introduced_push": 38,
+        "wins": 10,
+        "losses": 19
+      },
+      "utility_gate": {
+        "n": 384,
+        "switches": 13,
+        "prevented": 0,
+        "before_motion_switches": 13,
+        "success": 238,
+        "collision": 45,
+        "preserved_success": 227,
+        "introduced_push": 3,
+        "wins": 0,
+        "losses": 3
+      },
+      "prevention_gate": {
+        "n": 384,
+        "switches": 53,
+        "prevented": 3,
+        "before_motion_switches": 51,
+        "success": 236,
+        "collision": 46,
+        "preserved_success": 226,
+        "introduced_push": 5,
+        "wins": 0,
+        "losses": 5
+      }
+    },
+    "broad": {
+      "online": {
+        "n": 264,
+        "switches": 0,
+        "prevented": 0,
+        "before_motion_switches": 0,
+        "success": 203,
+        "collision": 19,
+        "preserved_success": 199,
+        "introduced_push": 0,
+        "wins": 0,
+        "losses": 0
+      },
+      "after_3": {
+        "n": 264,
+        "switches": 264,
+        "prevented": 2,
+        "before_motion_switches": 262,
+        "success": 194,
+        "collision": 24,
+        "preserved_success": 193,
+        "introduced_push": 5,
+        "wins": 2,
+        "losses": 11
+      },
+      "after_6": {
+        "n": 264,
+        "switches": 264,
+        "prevented": 1,
+        "before_motion_switches": 261,
+        "success": 197,
+        "collision": 22,
+        "preserved_success": 193,
+        "introduced_push": 6,
+        "wins": 4,
+        "losses": 10
+      },
+      "utility_gate": {
+        "n": 264,
+        "switches": 10,
+        "prevented": 0,
+        "before_motion_switches": 10,
+        "success": 202,
+        "collision": 20,
+        "preserved_success": 199,
+        "introduced_push": 0,
+        "wins": 0,
+        "losses": 1
+      },
+      "prevention_gate": {
+        "n": 264,
+        "switches": 39,
+        "prevented": 2,
+        "before_motion_switches": 38,
+        "success": 198,
+        "collision": 21,
+        "preserved_success": 197,
+        "introduced_push": 1,
+        "wins": 0,
+        "losses": 5
+      }
+    },
+    "near_push": {
+      "online": {
+        "n": 120,
+        "switches": 0,
+        "prevented": 0,
+        "before_motion_switches": 0,
+        "success": 38,
+        "collision": 25,
+        "preserved_success": 30,
+        "introduced_push": 0,
+        "wins": 0,
+        "losses": 0
+      },
+      "after_3": {
+        "n": 120,
+        "switches": 120,
+        "prevented": 9,
+        "before_motion_switches": 112,
+        "success": 40,
+        "collision": 23,
+        "preserved_success": 33,
+        "introduced_push": 29,
+        "wins": 9,
+        "losses": 7
+      },
+      "after_6": {
+        "n": 120,
+        "switches": 120,
+        "prevented": 1,
+        "before_motion_switches": 111,
+        "success": 35,
+        "collision": 27,
+        "preserved_success": 25,
+        "introduced_push": 32,
+        "wins": 6,
+        "losses": 9
+      },
+      "utility_gate": {
+        "n": 120,
+        "switches": 3,
+        "prevented": 0,
+        "before_motion_switches": 3,
+        "success": 36,
+        "collision": 25,
+        "preserved_success": 28,
+        "introduced_push": 3,
+        "wins": 0,
+        "losses": 2
+      },
+      "prevention_gate": {
+        "n": 120,
+        "switches": 14,
+        "prevented": 1,
+        "before_motion_switches": 13,
+        "success": 38,
+        "collision": 25,
+        "preserved_success": 29,
+        "introduced_push": 4,
+        "wins": 0,
+        "losses": 0
+      }
+    }
+  },
+  "rankings": [
+    {
+      "group": "all",
+      "k": 3,
+      "target": "prevent",
+      "n": 374,
+      "positive": 11,
+      "prevalence": 0.029411764705882353,
+      "auc": 0.5547207613323316,
+      "ap": 0.03419269051158428
+    },
+    {
+      "group": "all",
+      "k": 3,
+      "target": "risk",
+      "n": 374,
+      "positive": 67,
+      "prevalence": 0.17914438502673796,
+      "auc": 0.541056930332053,
+      "ap": 0.18867641588351813
+    },
+    {
+      "group": "all",
+      "k": 3,
+      "target": "gain",
+      "n": 374,
+      "positive": 21,
+      "prevalence": 0.05614973262032086,
+      "auc": 0.23849993255092405,
+      "ap": 0.036098564192547776
+    },
+    {
+      "group": "all",
+      "k": 6,
+      "target": "prevent",
+      "n": 372,
+      "positive": 2,
+      "prevalence": 0.005376344086021506,
+      "auc": 0.5513513513513514,
+      "ap": 0.008946392928428856
+    },
+    {
+      "group": "all",
+      "k": 6,
+      "target": "risk",
+      "n": 372,
+      "positive": 65,
+      "prevalence": 0.17473118279569894,
+      "auc": 0.5400651465798045,
+      "ap": 0.18371523855293925
+    },
+    {
+      "group": "all",
+      "k": 6,
+      "target": "gain",
+      "n": 372,
+      "positive": 15,
+      "prevalence": 0.04032258064516129,
+      "auc": 0.24276377217553688,
+      "ap": 0.026636424897398425
+    },
+    {
+      "group": "broad",
+      "k": 3,
+      "target": "prevent",
+      "n": 262,
+      "positive": 2,
+      "prevalence": 0.007633587786259542,
+      "auc": 0.7442307692307693,
+      "ap": 0.023129791171028286
+    },
+    {
+      "group": "broad",
+      "k": 3,
+      "target": "risk",
+      "n": 262,
+      "positive": 19,
+      "prevalence": 0.07251908396946564,
+      "auc": 0.6062378167641326,
+      "ap": 0.10506551343672314
+    },
+    {
+      "group": "broad",
+      "k": 3,
+      "target": "gain",
+      "n": 262,
+      "positive": 5,
+      "prevalence": 0.019083969465648856,
+      "auc": 0.22334630350194554,
+      "ap": 0.014105621153278606
+    },
+    {
+      "group": "broad",
+      "k": 6,
+      "target": "prevent",
+      "n": 261,
+      "positive": 1,
+      "prevalence": 0.0038314176245210726,
+      "auc": 0.5576923076923077,
+      "ap": 0.008620689655172414
+    },
+    {
+      "group": "broad",
+      "k": 6,
+      "target": "risk",
+      "n": 261,
+      "positive": 18,
+      "prevalence": 0.06896551724137931,
+      "auc": 0.6168267032464564,
+      "ap": 0.10328712416365227
+    },
+    {
+      "group": "broad",
+      "k": 6,
+      "target": "gain",
+      "n": 261,
+      "positive": 5,
+      "prevalence": 0.019157088122605363,
+      "auc": 0.28125,
+      "ap": 0.015229358143268057
+    },
+    {
+      "group": "near_push",
+      "k": 3,
+      "target": "prevent",
+      "n": 112,
+      "positive": 9,
+      "prevalence": 0.08035714285714286,
+      "auc": 0.4519956850053937,
+      "ap": 0.07634072857630193
+    },
+    {
+      "group": "near_push",
+      "k": 3,
+      "target": "risk",
+      "n": 112,
+      "positive": 48,
+      "prevalence": 0.42857142857142855,
+      "auc": 0.4296875,
+      "ap": 0.3721637249456731
+    },
+    {
+      "group": "near_push",
+      "k": 3,
+      "target": "gain",
+      "n": 112,
+      "positive": 16,
+      "prevalence": 0.14285714285714285,
+      "auc": 0.3958333333333333,
+      "ap": 0.11769209782415152
+    },
+    {
+      "group": "near_push",
+      "k": 6,
+      "target": "prevent",
+      "n": 111,
+      "positive": 1,
+      "prevalence": 0.009009009009009009,
+      "auc": 0.5363636363636364,
+      "ap": 0.019230769230769232
+    },
+    {
+      "group": "near_push",
+      "k": 6,
+      "target": "risk",
+      "n": 111,
+      "positive": 47,
+      "prevalence": 0.42342342342342343,
+      "auc": 0.3952792553191489,
+      "ap": 0.3537871604218435
+    },
+    {
+      "group": "near_push",
+      "k": 6,
+      "target": "gain",
+      "n": 111,
+      "positive": 10,
+      "prevalence": 0.09009009009009009,
+      "auc": 0.29108910891089107,
+      "ap": 0.06608171564340629
+    }
+  ],
+  "paired_cluster_intervals_pp": {
+    "utility_gate": {
+      "success": [
+        -2.0833333333333335,
+        0.0
+      ],
+      "preserved_success": [
+        -1.5625,
+        0.0
+      ]
+    },
+    "prevention_gate": {
+      "success": [
+        -2.6041666666666665,
+        -0.2604166666666667
+      ],
+      "preserved_success": [
+        -3.125,
+        1.3020833333333333
+      ]
+    }
+  },
+  "per_body": {
+    "1850100": {
+      "online": {
+        "n": 24,
+        "switches": 0,
+        "prevented": 0,
+        "before_motion_switches": 0,
+        "success": 24,
+        "collision": 0,
+        "preserved_success": 23,
+        "introduced_push": 0,
+        "wins": 0,
+        "losses": 0
+      },
+      "after_3": {
+        "n": 24,
+        "switches": 24,
+        "prevented": 0,
+        "before_motion_switches": 24,
+        "success": 23,
+        "collision": 1,
+        "preserved_success": 23,
+        "introduced_push": 0,
+        "wins": 0,
+        "losses": 1
+      },
+      "after_6": {
+        "n": 24,
+        "switches": 24,
+        "prevented": 0,
+        "before_motion_switches": 24,
+        "success": 23,
+        "collision": 1,
+        "preserved_success": 23,
+        "introduced_push": 0,
+        "wins": 0,
+        "losses": 1
+      },
+      "utility_gate": {
+        "n": 24,
+        "switches": 5,
+        "prevented": 0,
+        "before_motion_switches": 5,
+        "success": 23,
+        "collision": 1,
+        "preserved_success": 23,
+        "introduced_push": 0,
+        "wins": 0,
+        "losses": 1
+      },
+      "prevention_gate": {
+        "n": 24,
+        "switches": 2,
+        "prevented": 0,
+        "before_motion_switches": 2,
+        "success": 23,
+        "collision": 1,
+        "preserved_success": 23,
+        "introduced_push": 0,
+        "wins": 0,
+        "losses": 1
+      }
+    },
+    "1850101": {
+      "online": {
+        "n": 24,
+        "switches": 0,
+        "prevented": 0,
+        "before_motion_switches": 0,
+        "success": 15,
+        "collision": 5,
+        "preserved_success": 13,
+        "introduced_push": 0,
+        "wins": 0,
+        "losses": 0
+      },
+      "after_3": {
+        "n": 24,
+        "switches": 24,
+        "prevented": 0,
+        "before_motion_switches": 15,
+        "success": 16,
+        "collision": 5,
+        "preserved_success": 14,
+        "introduced_push": 0,
+        "wins": 1,
+        "losses": 0
+      },
+      "after_6": {
+        "n": 24,
+        "switches": 24,
+        "prevented": 0,
+        "before_motion_switches": 15,
+        "success": 16,
+        "collision": 5,
+        "preserved_success": 14,
+        "introduced_push": 0,
+        "wins": 1,
+        "losses": 0
+      },
+      "utility_gate": {
+        "n": 24,
+        "switches": 2,
+        "prevented": 0,
+        "before_motion_switches": 2,
+        "success": 15,
+        "collision": 5,
+        "preserved_success": 13,
+        "introduced_push": 0,
+        "wins": 0,
+        "losses": 0
+      },
+      "prevention_gate": {
+        "n": 24,
+        "switches": 4,
+        "prevented": 0,
+        "before_motion_switches": 2,
+        "success": 15,
+        "collision": 5,
+        "preserved_success": 13,
+        "introduced_push": 0,
+        "wins": 0,
+        "losses": 0
+      }
+    },
+    "1850102": {
+      "online": {
+        "n": 24,
+        "switches": 0,
+        "prevented": 0,
+        "before_motion_switches": 0,
+        "success": 16,
+        "collision": 5,
+        "preserved_success": 16,
+        "introduced_push": 0,
+        "wins": 0,
+        "losses": 0
+      },
+      "after_3": {
+        "n": 24,
+        "switches": 24,
+        "prevented": 1,
+        "before_motion_switches": 23,
+        "success": 18,
+        "collision": 4,
+        "preserved_success": 17,
+        "introduced_push": 1,
+        "wins": 2,
+        "losses": 0
+      },
+      "after_6": {
+        "n": 24,
+        "switches": 24,
+        "prevented": 0,
+        "before_motion_switches": 23,
+        "success": 17,
+        "collision": 5,
+        "preserved_success": 16,
+        "introduced_push": 1,
+        "wins": 1,
+        "losses": 0
+      },
+      "utility_gate": {
+        "n": 24,
+        "switches": 1,
+        "prevented": 0,
+        "before_motion_switches": 1,
+        "success": 16,
+        "collision": 5,
+        "preserved_success": 16,
+        "introduced_push": 0,
+        "wins": 0,
+        "losses": 0
+      },
+      "prevention_gate": {
+        "n": 24,
+        "switches": 2,
+        "prevented": 0,
+        "before_motion_switches": 2,
+        "success": 16,
+        "collision": 4,
+        "preserved_success": 16,
+        "introduced_push": 0,
+        "wins": 0,
+        "losses": 0
+      }
+    },
+    "1850103": {
+      "online": {
+        "n": 24,
+        "switches": 0,
+        "prevented": 0,
+        "before_motion_switches": 0,
+        "success": 11,
+        "collision": 1,
+        "preserved_success": 9,
+        "introduced_push": 0,
+        "wins": 0,
+        "losses": 0
+      },
+      "after_3": {
+        "n": 24,
+        "switches": 24,
+        "prevented": 2,
+        "before_motion_switches": 24,
+        "success": 12,
+        "collision": 2,
+        "preserved_success": 9,
+        "introduced_push": 4,
+        "wins": 4,
+        "losses": 3
+      },
+      "after_6": {
+        "n": 24,
+        "switches": 24,
+        "prevented": 0,
+        "before_motion_switches": 24,
+        "success": 10,
+        "collision": 3,
+        "preserved_success": 7,
+        "introduced_push": 5,
+        "wins": 4,
+        "losses": 5
+      },
+      "utility_gate": {
+        "n": 24,
+        "switches": 0,
+        "prevented": 0,
+        "before_motion_switches": 0,
+        "success": 11,
+        "collision": 1,
+        "preserved_success": 9,
+        "introduced_push": 0,
+        "wins": 0,
+        "losses": 0
+      },
+      "prevention_gate": {
+        "n": 24,
+        "switches": 3,
+        "prevented": 0,
+        "before_motion_switches": 3,
+        "success": 10,
+        "collision": 1,
+        "preserved_success": 6,
+        "introduced_push": 2,
+        "wins": 0,
+        "losses": 1
+      }
+    },
+    "1850104": {
+      "online": {
+        "n": 24,
+        "switches": 0,
+        "prevented": 0,
+        "before_motion_switches": 0,
+        "success": 19,
+        "collision": 0,
+        "preserved_success": 19,
+        "introduced_push": 0,
+        "wins": 0,
+        "losses": 0
+      },
+      "after_3": {
+        "n": 24,
+        "switches": 24,
+        "prevented": 0,
+        "before_motion_switches": 24,
+        "success": 18,
+        "collision": 0,
+        "preserved_success": 18,
+        "introduced_push": 0,
+        "wins": 0,
+        "losses": 1
+      },
+      "after_6": {
+        "n": 24,
+        "switches": 24,
+        "prevented": 0,
+        "before_motion_switches": 24,
+        "success": 18,
+        "collision": 0,
+        "preserved_success": 18,
+        "introduced_push": 0,
+        "wins": 0,
+        "losses": 1
+      },
+      "utility_gate": {
+        "n": 24,
+        "switches": 1,
+        "prevented": 0,
+        "before_motion_switches": 1,
+        "success": 19,
+        "collision": 0,
+        "preserved_success": 19,
+        "introduced_push": 0,
+        "wins": 0,
+        "losses": 0
+      },
+      "prevention_gate": {
+        "n": 24,
+        "switches": 6,
+        "prevented": 0,
+        "before_motion_switches": 6,
+        "success": 18,
+        "collision": 0,
+        "preserved_success": 18,
+        "introduced_push": 0,
+        "wins": 0,
+        "losses": 1
+      }
+    },
+    "1850105": {
+      "online": {
+        "n": 24,
+        "switches": 0,
+        "prevented": 0,
+        "before_motion_switches": 0,
+        "success": 24,
+        "collision": 0,
+        "preserved_success": 24,
+        "introduced_push": 0,
+        "wins": 0,
+        "losses": 0
+      },
+      "after_3": {
+        "n": 24,
+        "switches": 24,
+        "prevented": 0,
+        "before_motion_switches": 24,
+        "success": 24,
+        "collision": 0,
+        "preserved_success": 24,
+        "introduced_push": 0,
+        "wins": 0,
+        "losses": 0
+      },
+      "after_6": {
+        "n": 24,
+        "switches": 24,
+        "prevented": 0,
+        "before_motion_switches": 24,
+        "success": 24,
+        "collision": 0,
+        "preserved_success": 24,
+        "introduced_push": 0,
+        "wins": 0,
+        "losses": 0
+      },
+      "utility_gate": {
+        "n": 24,
+        "switches": 0,
+        "prevented": 0,
+        "before_motion_switches": 0,
+        "success": 24,
+        "collision": 0,
+        "preserved_success": 24,
+        "introduced_push": 0,
+        "wins": 0,
+        "losses": 0
+      },
+      "prevention_gate": {
+        "n": 24,
+        "switches": 0,
+        "prevented": 0,
+        "before_motion_switches": 0,
+        "success": 24,
+        "collision": 0,
+        "preserved_success": 24,
+        "introduced_push": 0,
+        "wins": 0,
+        "losses": 0
+      }
+    },
+    "1850106": {
+      "online": {
+        "n": 24,
+        "switches": 0,
+        "prevented": 0,
+        "before_motion_switches": 0,
+        "success": 23,
+        "collision": 0,
+        "preserved_success": 23,
+        "introduced_push": 0,
+        "wins": 0,
+        "losses": 0
+      },
+      "after_3": {
+        "n": 24,
+        "switches": 24,
+        "prevented": 0,
+        "before_motion_switches": 24,
+        "success": 23,
+        "collision": 0,
+        "preserved_success": 23,
+        "introduced_push": 0,
+        "wins": 0,
+        "losses": 0
+      },
+      "after_6": {
+        "n": 24,
+        "switches": 24,
+        "prevented": 0,
+        "before_motion_switches": 24,
+        "success": 23,
+        "collision": 0,
+        "preserved_success": 23,
+        "introduced_push": 0,
+        "wins": 0,
+        "losses": 0
+      },
+      "utility_gate": {
+        "n": 24,
+        "switches": 0,
+        "prevented": 0,
+        "before_motion_switches": 0,
+        "success": 23,
+        "collision": 0,
+        "preserved_success": 23,
+        "introduced_push": 0,
+        "wins": 0,
+        "losses": 0
+      },
+      "prevention_gate": {
+        "n": 24,
+        "switches": 0,
+        "prevented": 0,
+        "before_motion_switches": 0,
+        "success": 23,
+        "collision": 0,
+        "preserved_success": 23,
+        "introduced_push": 0,
+        "wins": 0,
+        "losses": 0
+      }
+    },
+    "1850107": {
+      "online": {
+        "n": 24,
+        "switches": 0,
+        "prevented": 0,
+        "before_motion_switches": 0,
+        "success": 20,
+        "collision": 0,
+        "preserved_success": 20,
+        "introduced_push": 0,
+        "wins": 0,
+        "losses": 0
+      },
+      "after_3": {
+        "n": 24,
+        "switches": 24,
+        "prevented": 0,
+        "before_motion_switches": 24,
+        "success": 19,
+        "collision": 0,
+        "preserved_success": 19,
+        "introduced_push": 0,
+        "wins": 0,
+        "losses": 1
+      },
+      "after_6": {
+        "n": 24,
+        "switches": 24,
+        "prevented": 0,
+        "before_motion_switches": 24,
+        "success": 18,
+        "collision": 0,
+        "preserved_success": 18,
+        "introduced_push": 1,
+        "wins": 0,
+        "losses": 2
+      },
+      "utility_gate": {
+        "n": 24,
+        "switches": 0,
+        "prevented": 0,
+        "before_motion_switches": 0,
+        "success": 20,
+        "collision": 0,
+        "preserved_success": 20,
+        "introduced_push": 0,
+        "wins": 0,
+        "losses": 0
+      },
+      "prevention_gate": {
+        "n": 24,
+        "switches": 1,
+        "prevented": 0,
+        "before_motion_switches": 1,
+        "success": 20,
+        "collision": 0,
+        "preserved_success": 20,
+        "introduced_push": 0,
+        "wins": 0,
+        "losses": 0
+      }
+    },
+    "1850108": {
+      "online": {
+        "n": 24,
+        "switches": 0,
+        "prevented": 0,
+        "before_motion_switches": 0,
+        "success": 21,
+        "collision": 0,
+        "preserved_success": 18,
+        "introduced_push": 0,
+        "wins": 0,
+        "losses": 0
+      },
+      "after_3": {
+        "n": 24,
+        "switches": 24,
+        "prevented": 2,
+        "before_motion_switches": 24,
+        "success": 22,
+        "collision": 0,
+        "preserved_success": 20,
+        "introduced_push": 0,
+        "wins": 1,
+        "losses": 0
+      },
+      "after_6": {
+        "n": 24,
+        "switches": 24,
+        "prevented": 1,
+        "before_motion_switches": 24,
+        "success": 22,
+        "collision": 0,
+        "preserved_success": 19,
+        "introduced_push": 0,
+        "wins": 1,
+        "losses": 0
+      },
+      "utility_gate": {
+        "n": 24,
+        "switches": 0,
+        "prevented": 0,
+        "before_motion_switches": 0,
+        "success": 21,
+        "collision": 0,
+        "preserved_success": 18,
+        "introduced_push": 0,
+        "wins": 0,
+        "losses": 0
+      },
+      "prevention_gate": {
+        "n": 24,
+        "switches": 10,
+        "prevented": 2,
+        "before_motion_switches": 10,
+        "success": 21,
+        "collision": 0,
+        "preserved_success": 20,
+        "introduced_push": 0,
+        "wins": 0,
+        "losses": 0
+      }
+    },
+    "1850109": {
+      "online": {
+        "n": 24,
+        "switches": 0,
+        "prevented": 0,
+        "before_motion_switches": 0,
+        "success": 20,
+        "collision": 2,
+        "preserved_success": 20,
+        "introduced_push": 0,
+        "wins": 0,
+        "losses": 0
+      },
+      "after_3": {
+        "n": 24,
+        "switches": 24,
+        "prevented": 0,
+        "before_motion_switches": 24,
+        "success": 17,
+        "collision": 3,
+        "preserved_success": 17,
+        "introduced_push": 0,
+        "wins": 0,
+        "losses": 3
+      },
+      "after_6": {
+        "n": 24,
+        "switches": 24,
+        "prevented": 0,
+        "before_motion_switches": 24,
+        "success": 18,
+        "collision": 3,
+        "preserved_success": 18,
+        "introduced_push": 0,
+        "wins": 0,
+        "losses": 2
+      },
+      "utility_gate": {
+        "n": 24,
+        "switches": 0,
+        "prevented": 0,
+        "before_motion_switches": 0,
+        "success": 20,
+        "collision": 2,
+        "preserved_success": 20,
+        "introduced_push": 0,
+        "wins": 0,
+        "losses": 0
+      },
+      "prevention_gate": {
+        "n": 24,
+        "switches": 2,
+        "prevented": 0,
+        "before_motion_switches": 2,
+        "success": 20,
+        "collision": 2,
+        "preserved_success": 20,
+        "introduced_push": 0,
+        "wins": 0,
+        "losses": 0
+      }
+    },
+    "1850110": {
+      "online": {
+        "n": 24,
+        "switches": 0,
+        "prevented": 0,
+        "before_motion_switches": 0,
+        "success": 15,
+        "collision": 0,
+        "preserved_success": 12,
+        "introduced_push": 0,
+        "wins": 0,
+        "losses": 0
+      },
+      "after_3": {
+        "n": 24,
+        "switches": 24,
+        "prevented": 6,
+        "before_motion_switches": 24,
+        "success": 18,
+        "collision": 0,
+        "preserved_success": 18,
+        "introduced_push": 0,
+        "wins": 3,
+        "losses": 0
+      },
+      "after_6": {
+        "n": 24,
+        "switches": 24,
+        "prevented": 1,
+        "before_motion_switches": 24,
+        "success": 17,
+        "collision": 0,
+        "preserved_success": 13,
+        "introduced_push": 0,
+        "wins": 2,
+        "losses": 0
+      },
+      "utility_gate": {
+        "n": 24,
+        "switches": 0,
+        "prevented": 0,
+        "before_motion_switches": 0,
+        "success": 15,
+        "collision": 0,
+        "preserved_success": 12,
+        "introduced_push": 0,
+        "wins": 0,
+        "losses": 0
+      },
+      "prevention_gate": {
+        "n": 24,
+        "switches": 3,
+        "prevented": 1,
+        "before_motion_switches": 3,
+        "success": 15,
+        "collision": 0,
+        "preserved_success": 13,
+        "introduced_push": 0,
+        "wins": 0,
+        "losses": 0
+      }
+    },
+    "1850111": {
+      "online": {
+        "n": 24,
+        "switches": 0,
+        "prevented": 0,
+        "before_motion_switches": 0,
+        "success": 16,
+        "collision": 1,
+        "preserved_success": 16,
+        "introduced_push": 0,
+        "wins": 0,
+        "losses": 0
+      },
+      "after_3": {
+        "n": 24,
+        "switches": 24,
+        "prevented": 0,
+        "before_motion_switches": 24,
+        "success": 12,
+        "collision": 4,
+        "preserved_success": 12,
+        "introduced_push": 1,
+        "wins": 0,
+        "losses": 4
+      },
+      "after_6": {
+        "n": 24,
+        "switches": 24,
+        "prevented": 0,
+        "before_motion_switches": 22,
+        "success": 14,
+        "collision": 3,
+        "preserved_success": 13,
+        "introduced_push": 1,
+        "wins": 1,
+        "losses": 3
+      },
+      "utility_gate": {
+        "n": 24,
+        "switches": 1,
+        "prevented": 0,
+        "before_motion_switches": 1,
+        "success": 16,
+        "collision": 1,
+        "preserved_success": 16,
+        "introduced_push": 0,
+        "wins": 0,
+        "losses": 0
+      },
+      "prevention_gate": {
+        "n": 24,
+        "switches": 4,
+        "prevented": 0,
+        "before_motion_switches": 4,
+        "success": 14,
+        "collision": 2,
+        "preserved_success": 14,
+        "introduced_push": 1,
+        "wins": 0,
+        "losses": 2
+      }
+    },
+    "1850112": {
+      "online": {
+        "n": 24,
+        "switches": 0,
+        "prevented": 0,
+        "before_motion_switches": 0,
+        "success": 8,
+        "collision": 4,
+        "preserved_success": 8,
+        "introduced_push": 0,
+        "wins": 0,
+        "losses": 0
+      },
+      "after_3": {
+        "n": 24,
+        "switches": 24,
+        "prevented": 0,
+        "before_motion_switches": 24,
+        "success": 7,
+        "collision": 0,
+        "preserved_success": 7,
+        "introduced_push": 7,
+        "wins": 0,
+        "losses": 1
+      },
+      "after_6": {
+        "n": 24,
+        "switches": 24,
+        "prevented": 0,
+        "before_motion_switches": 24,
+        "success": 7,
+        "collision": 1,
+        "preserved_success": 7,
+        "introduced_push": 6,
+        "wins": 0,
+        "losses": 1
+      },
+      "utility_gate": {
+        "n": 24,
+        "switches": 0,
+        "prevented": 0,
+        "before_motion_switches": 0,
+        "success": 8,
+        "collision": 4,
+        "preserved_success": 8,
+        "introduced_push": 0,
+        "wins": 0,
+        "losses": 0
+      },
+      "prevention_gate": {
+        "n": 24,
+        "switches": 0,
+        "prevented": 0,
+        "before_motion_switches": 0,
+        "success": 8,
+        "collision": 4,
+        "preserved_success": 8,
+        "introduced_push": 0,
+        "wins": 0,
+        "losses": 0
+      }
+    },
+    "1850113": {
+      "online": {
+        "n": 24,
+        "switches": 0,
+        "prevented": 0,
+        "before_motion_switches": 0,
+        "success": 4,
+        "collision": 0,
+        "preserved_success": 4,
+        "introduced_push": 0,
+        "wins": 0,
+        "losses": 0
+      },
+      "after_3": {
+        "n": 24,
+        "switches": 24,
+        "prevented": 0,
+        "before_motion_switches": 24,
+        "success": 4,
+        "collision": 0,
+        "preserved_success": 4,
+        "introduced_push": 2,
+        "wins": 0,
+        "losses": 0
+      },
+      "after_6": {
+        "n": 24,
+        "switches": 24,
+        "prevented": 0,
+        "before_motion_switches": 24,
+        "success": 4,
+        "collision": 0,
+        "preserved_success": 4,
+        "introduced_push": 2,
+        "wins": 0,
+        "losses": 0
+      },
+      "utility_gate": {
+        "n": 24,
+        "switches": 0,
+        "prevented": 0,
+        "before_motion_switches": 0,
+        "success": 4,
+        "collision": 0,
+        "preserved_success": 4,
+        "introduced_push": 0,
+        "wins": 0,
+        "losses": 0
+      },
+      "prevention_gate": {
+        "n": 24,
+        "switches": 0,
+        "prevented": 0,
+        "before_motion_switches": 0,
+        "success": 4,
+        "collision": 0,
+        "preserved_success": 4,
+        "introduced_push": 0,
+        "wins": 0,
+        "losses": 0
+      }
+    },
+    "1850114": {
+      "online": {
+        "n": 24,
+        "switches": 0,
+        "prevented": 0,
+        "before_motion_switches": 0,
+        "success": 0,
+        "collision": 24,
+        "preserved_success": 0,
+        "introduced_push": 0,
+        "wins": 0,
+        "losses": 0
+      },
+      "after_3": {
+        "n": 24,
+        "switches": 24,
+        "prevented": 0,
+        "before_motion_switches": 24,
+        "success": 0,
+        "collision": 24,
+        "preserved_success": 0,
+        "introduced_push": 6,
+        "wins": 0,
+        "losses": 0
+      },
+      "after_6": {
+        "n": 24,
+        "switches": 24,
+        "prevented": 0,
+        "before_motion_switches": 24,
+        "success": 0,
+        "collision": 24,
+        "preserved_success": 0,
+        "introduced_push": 9,
+        "wins": 0,
+        "losses": 0
+      },
+      "utility_gate": {
+        "n": 24,
+        "switches": 0,
+        "prevented": 0,
+        "before_motion_switches": 0,
+        "success": 0,
+        "collision": 24,
+        "preserved_success": 0,
+        "introduced_push": 0,
+        "wins": 0,
+        "losses": 0
+      },
+      "prevention_gate": {
+        "n": 24,
+        "switches": 11,
+        "prevented": 0,
+        "before_motion_switches": 11,
+        "success": 0,
+        "collision": 24,
+        "preserved_success": 0,
+        "introduced_push": 1,
+        "wins": 0,
+        "losses": 0
+      }
+    },
+    "1850115": {
+      "online": {
+        "n": 24,
+        "switches": 0,
+        "prevented": 0,
+        "before_motion_switches": 0,
+        "success": 5,
+        "collision": 2,
+        "preserved_success": 4,
+        "introduced_push": 0,
+        "wins": 0,
+        "losses": 0
+      },
+      "after_3": {
+        "n": 24,
+        "switches": 24,
+        "prevented": 0,
+        "before_motion_switches": 24,
+        "success": 1,
+        "collision": 4,
+        "preserved_success": 1,
+        "introduced_push": 13,
+        "wins": 0,
+        "losses": 4
+      },
+      "after_6": {
+        "n": 24,
+        "switches": 24,
+        "prevented": 0,
+        "before_motion_switches": 24,
+        "success": 1,
+        "collision": 4,
+        "preserved_success": 1,
+        "introduced_push": 13,
+        "wins": 0,
+        "losses": 4
+      },
+      "utility_gate": {
+        "n": 24,
+        "switches": 3,
+        "prevented": 0,
+        "before_motion_switches": 3,
+        "success": 3,
+        "collision": 2,
+        "preserved_success": 2,
+        "introduced_push": 3,
+        "wins": 0,
+        "losses": 2
+      },
+      "prevention_gate": {
+        "n": 24,
+        "switches": 5,
+        "prevented": 0,
+        "before_motion_switches": 5,
+        "success": 5,
+        "collision": 3,
+        "preserved_success": 4,
+        "introduced_push": 1,
+        "wins": 0,
+        "losses": 0
+      }
+    }
+  },
+  "matched_switch_count_reference": {
+    "utility_gate": {
+      "mean": 0.0,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "observed": 0
+    },
+    "prevention_gate": {
+      "mean": 1.479,
+      "interval": [
+        0.0,
+        3.0
+      ],
+      "observed": 3
+    }
+  },
+  "within_baseline_push_ranking": [
+    {
+      "k": 3,
+      "n": 67,
+      "positive": 11,
+      "prevalence": 0.16417910447761194,
+      "auc": 0.4788961038961039,
+      "ap": 0.1605414493192951
+    },
+    {
+      "k": 6,
+      "n": 65,
+      "positive": 2,
+      "prevalence": 0.03076923076923077,
+      "auc": 0.49206349206349204,
+      "ap": 0.044563279857397504
+    }
+  ]
+}

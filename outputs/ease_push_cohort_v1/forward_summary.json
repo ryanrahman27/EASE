@@ -1,0 +1,25 @@
+{
+  "n": 128,
+  "opportunities": 5,
+  "online": {
+    "selected": 0,
+    "caught": 0,
+    "success": 70,
+    "collision": 18,
+    "preserved": 64
+  },
+  "utility": {
+    "selected": 3,
+    "caught": 0,
+    "success": 70,
+    "collision": 18,
+    "preserved": 64
+  },
+  "prevention": {
+    "selected": 15,
+    "caught": 0,
+    "success": 69,
+    "collision": 19,
+    "preserved": 63
+  }
+}

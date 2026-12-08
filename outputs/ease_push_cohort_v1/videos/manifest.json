@@ -1,0 +1,226 @@
+{
+  "selection": "Recorded online and analytical-switch branches on matched fitting placements. Branch examples include alternatives the evaluated gate declined.",
+  "playback": "Saved executed states, every second40ms control step at12.5fps (1x).",
+  "videos": [
+    {
+      "file": "22_online_frozen_bias_failure.mp4",
+      "case": 22,
+      "method": "online",
+      "mode": "frozen_bias",
+      "success": false,
+      "collision": false,
+      "frames": 356,
+      "all_saved_states_match_trace": true,
+      "sha256": "323b21d25767eb527347d85200a1c1a144e73651794a27e9e0f780ca7bca226a"
+    },
+    {
+      "file": "22_after_3_frozen_bias_failure.mp4",
+      "case": 22,
+      "method": "after_3",
+      "mode": "frozen_bias",
+      "success": false,
+      "collision": false,
+      "frames": 351,
+      "all_saved_states_match_trace": true,
+      "sha256": "922815ec1f64687e5c9f9885d30968ec0af08ea350279f88a5cc8400dd435320"
+    },
+    {
+      "file": "87_online_frozen_bias_success.mp4",
+      "case": 87,
+      "method": "online",
+      "mode": "frozen_bias",
+      "success": true,
+      "collision": false,
+      "frames": 175,
+      "all_saved_states_match_trace": true,
+      "sha256": "0a5cd71e7abdcd9fc03532207c121f35849b310891fbe90a04c355a59e61a987"
+    },
+    {
+      "file": "87_after_3_frozen_bias_success.mp4",
+      "case": 87,
+      "method": "after_3",
+      "mode": "frozen_bias",
+      "success": true,
+      "collision": false,
+      "frames": 165,
+      "all_saved_states_match_trace": true,
+      "sha256": "e259bb5084da954a342ddeefd8d38dc011593a817def9e304dff9f153b8a2e16"
+    },
+    {
+      "file": "0_online_frozen_bias_success.mp4",
+      "case": 0,
+      "method": "online",
+      "mode": "frozen_bias",
+      "success": true,
+      "collision": false,
+      "frames": 170,
+      "all_saved_states_match_trace": true,
+      "sha256": "a022460be77004fe4a45c2d98fa88bae79c23aaf7fb4c5e2ca9dee6235ecae2f"
+    },
+    {
+      "file": "0_after_3_frozen_bias_success.mp4",
+      "case": 0,
+      "method": "after_3",
+      "mode": "frozen_bias",
+      "success": true,
+      "collision": false,
+      "frames": 180,
+      "all_saved_states_match_trace": true,
+      "sha256": "3fcd40b70804780f291616c44c38971093984b579d1339b4be79977684259527"
+    },
+    {
+      "file": "9_online_frozen_bias_failure.mp4",
+      "case": 9,
+      "method": "online",
+      "mode": "frozen_bias",
+      "success": false,
+      "collision": true,
+      "frames": 356,
+      "all_saved_states_match_trace": true,
+      "sha256": "686d974da43753949145d0ef9c33f6777c5dc30ae4d6b4d574e4f27118f0f837"
+    },
+    {
+      "file": "9_after_3_frozen_bias_failure.mp4",
+      "case": 9,
+      "method": "after_3",
+      "mode": "frozen_bias",
+      "success": false,
+      "collision": true,
+      "frames": 352,
+      "all_saved_states_match_trace": true,
+      "sha256": "d05a3c2b68c51a2bae1b5b7916f734a71af31f33181b3176004e175b54ce5b5d"
+    },
+    {
+      "file": "15_online_frozen_bias_failure.mp4",
+      "case": 15,
+      "method": "online",
+      "mode": "frozen_bias",
+      "success": false,
+      "collision": false,
+      "frames": 144,
+      "all_saved_states_match_trace": true,
+      "sha256": "a96abaf2063b55490e26ea1f0e49e6fd52ec247461f46246ea03019df2b9d38a"
+    },
+    {
+      "file": "15_after_3_frozen_bias_success.mp4",
+      "case": 15,
+      "method": "after_3",
+      "mode": "frozen_bias",
+      "success": true,
+      "collision": false,
+      "frames": 124,
+      "all_saved_states_match_trace": true,
+      "sha256": "fe75f97965d8742d0c98fa97d6107a3d1be5a51619cfe0af3f0b1ddd893d082f"
+    },
+    {
+      "file": "25_online_frozen_bias_success.mp4",
+      "case": 25,
+      "method": "online",
+      "mode": "frozen_bias",
+      "success": true,
+      "collision": false,
+      "frames": 197,
+      "all_saved_states_match_trace": true,
+      "sha256": "d0f06328b6795e9e07fa53172560a44f1646433e6207f0df0609b9907635827f"
+    },
+    {
+      "file": "25_after_3_frozen_bias_failure.mp4",
+      "case": 25,
+      "method": "after_3",
+      "mode": "frozen_bias",
+      "success": false,
+      "collision": false,
+      "frames": 322,
+      "all_saved_states_match_trace": true,
+      "sha256": "f7a4985ec36fa49776e745f2bfceb72407dc0544abf740141a4b398a6ed58b8a"
+    },
+    {
+      "file": "28_online_frozen_bias_failure.mp4",
+      "case": 28,
+      "method": "online",
+      "mode": "frozen_bias",
+      "success": false,
+      "collision": false,
+      "frames": 192,
+      "all_saved_states_match_trace": true,
+      "sha256": "df296567f3f18e8cda5e937ff674343f110033b57d0039b40bd51691c707033b"
+    },
+    {
+      "file": "28_after_3_frozen_bias_failure.mp4",
+      "case": 28,
+      "method": "after_3",
+      "mode": "frozen_bias",
+      "success": false,
+      "collision": true,
+      "frames": 325,
+      "all_saved_states_match_trace": true,
+      "sha256": "0e501957c5c09240c726d66536b3ff1464eef161253ecf6075692ae76b4caa34"
+    },
+    {
+      "file": "98_online_frozen_bias_failure.mp4",
+      "case": 98,
+      "method": "online",
+      "mode": "frozen_bias",
+      "success": false,
+      "collision": false,
+      "frames": 356,
+      "all_saved_states_match_trace": true,
+      "sha256": "7d16135e9201ad0aece7514a3286059a8b854200612813b00a57ade5f014cf48"
+    },
+    {
+      "file": "98_after_3_frozen_bias_failure.mp4",
+      "case": 98,
+      "method": "after_3",
+      "mode": "frozen_bias",
+      "success": false,
+      "collision": false,
+      "frames": 356,
+      "all_saved_states_match_trace": true,
+      "sha256": "db6ffa8f4794f8d3afb87a0963356dce2e12f0d9e09fa107d4fc6b69ee6f7f58"
+    },
+    {
+      "file": "144_online_frozen_bias_failure.mp4",
+      "case": 144,
+      "method": "online",
+      "mode": "frozen_bias",
+      "success": false,
+      "collision": false,
+      "frames": 352,
+      "all_saved_states_match_trace": true,
+      "sha256": "72c4ced056d01961d950010d1f9980aaa1e659462b82eb7a47772ac798beeb6e"
+    },
+    {
+      "file": "144_after_3_frozen_bias_success.mp4",
+      "case": 144,
+      "method": "after_3",
+      "mode": "frozen_bias",
+      "success": true,
+      "collision": false,
+      "frames": 223,
+      "all_saved_states_match_trace": true,
+      "sha256": "fa3a18c831d4acb5cd924b7dbf4087e7051585424fd9a71487879c9d6274d161"
+    },
+    {
+      "file": "155_online_frozen_bias_success.mp4",
+      "case": 155,
+      "method": "online",
+      "mode": "frozen_bias",
+      "success": true,
+      "collision": false,
+      "frames": 240,
+      "all_saved_states_match_trace": true,
+      "sha256": "de6289c059793ecff7c340550bd8424c58a54013a2073b8c222a02112c3b8b87"
+    },
+    {
+      "file": "155_after_3_frozen_bias_success.mp4",
+      "case": 155,
+      "method": "after_3",
+      "mode": "frozen_bias",
+      "success": true,
+      "collision": false,
+      "frames": 219,
+      "all_saved_states_match_trace": true,
+      "sha256": "239294ca50e398b431fc504551f0a0ad388d633fedfaa87eaa2415be021ea104"
+    }
+  ]
+}

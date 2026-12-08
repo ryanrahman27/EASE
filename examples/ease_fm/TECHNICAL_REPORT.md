@@ -8829,3 +8829,9 @@ On 48 placements across two fitting bodies, leave-one-body-out evaluation select
 ## E184b wider fitting placements
 
 The initial E184 baseline preserved the cube and succeeded on all 48 fitting cases, leaving zero possible improvements. On 48 additional placements on the same two bodies, the online baseline completed 44 tasks, with 43 preserved successes. The cross-body history rule made 21 switches, completed 43 tasks, and had 41 preserved successes. Among its switches 2 helped and 4 hurt the prespecified score. Full paired outcomes and video gallery: `outputs/ease_descent_history_wide_v1`.
+
+## E185 expanded six-joint fitting cohort
+
+16 bodies; 384 placements. E120 241 successes. Baseline pushes 77 on 13 arms; paired useful preventions possible on 11 placements on 4 arms. Held-body prevention gate caught 3 and achieved 236 successes. Frozen recovery. Report: `outputs/ease_push_cohort_v1/report.md`.
+
+The model locked after round two found 0 of 5 opportunities in the final 128 placements. It completed 69 tasks compared with 70 for E120. Keep online E120 as the reference controller.

@@ -1,0 +1,12 @@
+{
+  "complete": true,
+  "placements": 384,
+  "switch_branches": 768,
+  "videos": 20,
+  "coverage": [
+    77,
+    13,
+    11,
+    4
+  ]
+}

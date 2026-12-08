@@ -1,0 +1,17 @@
+{
+  "new_arms": 16,
+  "sources": [
+    "outputs/ease_readiness_recovery_v1/cases.json",
+    "outputs/ease_fresh_recovery_v1/cases.json",
+    "outputs/ease_unseen_estimator_v1/cases.json",
+    "outputs/ease_direction_novelaxis_v1/cases.json"
+  ],
+  "unique_parameters": true,
+  "no_seed_or_parameter_overlap": true,
+  "axis_families": [
+    "axis_dev87_6_ZYXYXY",
+    "axis_dev87_6_ZYXYZY",
+    "six_amb_train_0",
+    "six_amb_train_1"
+  ]
+}

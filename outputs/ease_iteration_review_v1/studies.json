@@ -316,5 +316,11 @@
     "folder": "outputs/ease_descent_history_wide_v1",
     "report_exists": true,
     "videos": 20
+  },
+  {
+    "experiment": "E185",
+    "folder": "outputs/ease_push_cohort_v1",
+    "report_exists": true,
+    "videos": 20
   }
 ]
