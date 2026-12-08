@@ -1,0 +1,82 @@
+[
+  {
+    "held_body": 84000,
+    "checkpoint": 3,
+    "subset": "all",
+    "n": 24,
+    "useful": 1,
+    "push": 1,
+    "gain_auc": 1.0,
+    "risk_auc": 0.5
+  },
+  {
+    "held_body": 84000,
+    "checkpoint": 3,
+    "subset": "before_motion",
+    "n": 24,
+    "useful": 1,
+    "push": 1,
+    "gain_auc": 1.0,
+    "risk_auc": 0.5
+  },
+  {
+    "held_body": 84000,
+    "checkpoint": 6,
+    "subset": "all",
+    "n": 24,
+    "useful": 0,
+    "push": 1,
+    "gain_auc": null,
+    "risk_auc": 0.5
+  },
+  {
+    "held_body": 84000,
+    "checkpoint": 6,
+    "subset": "before_motion",
+    "n": 24,
+    "useful": 0,
+    "push": 1,
+    "gain_auc": null,
+    "risk_auc": 0.5
+  },
+  {
+    "held_body": 84001,
+    "checkpoint": 3,
+    "subset": "all",
+    "n": 24,
+    "useful": 3,
+    "push": 0,
+    "gain_auc": 0.6825396825396826,
+    "risk_auc": null
+  },
+  {
+    "held_body": 84001,
+    "checkpoint": 3,
+    "subset": "before_motion",
+    "n": 24,
+    "useful": 3,
+    "push": 0,
+    "gain_auc": 0.6825396825396826,
+    "risk_auc": null
+  },
+  {
+    "held_body": 84001,
+    "checkpoint": 6,
+    "subset": "all",
+    "n": 24,
+    "useful": 2,
+    "push": 0,
+    "gain_auc": 0.3409090909090909,
+    "risk_auc": null
+  },
+  {
+    "held_body": 84001,
+    "checkpoint": 6,
+    "subset": "before_motion",
+    "n": 24,
+    "useful": 2,
+    "push": 0,
+    "gain_auc": 0.3409090909090909,
+    "risk_auc": null
+  }
+]

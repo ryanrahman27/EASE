@@ -1,0 +1,122 @@
+[
+  {
+    "case": 0,
+    "method": "online",
+    "mode": "frozen_bias",
+    "gate_selected": false
+  },
+  {
+    "case": 0,
+    "method": "after_3",
+    "mode": "frozen_bias",
+    "gate_selected": true
+  },
+  {
+    "case": 0,
+    "method": "after_6",
+    "mode": "frozen_bias",
+    "gate_selected": false
+  },
+  {
+    "case": 1,
+    "method": "online",
+    "mode": "frozen_bias",
+    "gate_selected": false
+  },
+  {
+    "case": 1,
+    "method": "after_3",
+    "mode": "frozen_bias",
+    "gate_selected": true
+  },
+  {
+    "case": 1,
+    "method": "after_6",
+    "mode": "frozen_bias",
+    "gate_selected": false
+  },
+  {
+    "case": 10,
+    "method": "online",
+    "mode": "frozen_bias",
+    "gate_selected": false
+  },
+  {
+    "case": 10,
+    "method": "after_3",
+    "mode": "frozen_bias",
+    "gate_selected": true
+  },
+  {
+    "case": 10,
+    "method": "after_6",
+    "mode": "frozen_bias",
+    "gate_selected": false
+  },
+  {
+    "case": 11,
+    "method": "online",
+    "mode": "frozen_bias",
+    "gate_selected": true
+  },
+  {
+    "case": 11,
+    "method": "after_3",
+    "mode": "frozen_bias",
+    "gate_selected": false
+  },
+  {
+    "case": 15,
+    "method": "online",
+    "mode": "frozen_bias",
+    "gate_selected": false
+  },
+  {
+    "case": 15,
+    "method": "after_6",
+    "mode": "frozen_bias",
+    "gate_selected": false
+  },
+  {
+    "case": 19,
+    "method": "online",
+    "mode": "frozen_bias",
+    "gate_selected": false
+  },
+  {
+    "case": 19,
+    "method": "after_3",
+    "mode": "frozen_bias",
+    "gate_selected": true
+  },
+  {
+    "case": 24,
+    "method": "online",
+    "mode": "frozen_bias",
+    "gate_selected": true
+  },
+  {
+    "case": 24,
+    "method": "after_3",
+    "mode": "frozen_bias",
+    "gate_selected": false
+  },
+  {
+    "case": 21,
+    "method": "online",
+    "mode": "frozen_bias",
+    "gate_selected": false
+  },
+  {
+    "case": 21,
+    "method": "after_3",
+    "mode": "frozen_bias",
+    "gate_selected": true
+  },
+  {
+    "case": 21,
+    "method": "after_6",
+    "mode": "frozen_bias",
+    "gate_selected": false
+  }
+]

@@ -1,0 +1,486 @@
+[
+  {
+    "case": 0,
+    "selected": null,
+    "outcome": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 6.752755862356637e-10,
+      "steps": 316
+    }
+  },
+  {
+    "case": 1,
+    "selected": null,
+    "outcome": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 691
+    }
+  },
+  {
+    "case": 2,
+    "selected": null,
+    "outcome": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 6.734961907801329e-10,
+      "steps": 313
+    }
+  },
+  {
+    "case": 3,
+    "selected": null,
+    "outcome": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 318
+    }
+  },
+  {
+    "case": 4,
+    "selected": null,
+    "outcome": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 320
+    }
+  },
+  {
+    "case": 5,
+    "selected": null,
+    "outcome": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 2.7755575615628914e-13,
+      "steps": 312
+    }
+  },
+  {
+    "case": 6,
+    "selected": null,
+    "outcome": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 319
+    }
+  },
+  {
+    "case": 7,
+    "selected": null,
+    "outcome": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 2.7755575615628914e-13,
+      "steps": 303
+    }
+  },
+  {
+    "case": 8,
+    "selected": null,
+    "outcome": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 299
+    }
+  },
+  {
+    "case": 9,
+    "selected": null,
+    "outcome": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 302
+    }
+  },
+  {
+    "case": 10,
+    "selected": null,
+    "outcome": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 534
+    }
+  },
+  {
+    "case": 11,
+    "selected": null,
+    "outcome": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 2.7755575615628914e-13,
+      "steps": 570
+    }
+  },
+  {
+    "case": 12,
+    "selected": null,
+    "outcome": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 307
+    }
+  },
+  {
+    "case": 13,
+    "selected": null,
+    "outcome": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 294
+    }
+  },
+  {
+    "case": 14,
+    "selected": null,
+    "outcome": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 308
+    }
+  },
+  {
+    "case": 15,
+    "selected": null,
+    "outcome": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.996003610813204e-13,
+      "steps": 311
+    }
+  },
+  {
+    "case": 16,
+    "selected": null,
+    "outcome": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 293
+    }
+  },
+  {
+    "case": 17,
+    "selected": null,
+    "outcome": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 310
+    }
+  },
+  {
+    "case": 18,
+    "selected": null,
+    "outcome": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 310
+    }
+  },
+  {
+    "case": 19,
+    "selected": null,
+    "outcome": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 343
+    }
+  },
+  {
+    "case": 20,
+    "selected": null,
+    "outcome": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 332
+    }
+  },
+  {
+    "case": 21,
+    "selected": null,
+    "outcome": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 5.347464236564718,
+      "steps": 417
+    }
+  },
+  {
+    "case": 22,
+    "selected": null,
+    "outcome": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 347
+    }
+  },
+  {
+    "case": 23,
+    "selected": null,
+    "outcome": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 334
+    }
+  },
+  {
+    "case": 24,
+    "selected": null,
+    "outcome": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 587
+    }
+  },
+  {
+    "case": 25,
+    "selected": null,
+    "outcome": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 308
+    }
+  },
+  {
+    "case": 26,
+    "selected": null,
+    "outcome": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 7.999751144961166e-10,
+      "steps": 486
+    }
+  },
+  {
+    "case": 27,
+    "selected": null,
+    "outcome": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 8.109345083648053e-10,
+      "steps": 355
+    }
+  },
+  {
+    "case": 28,
+    "selected": null,
+    "outcome": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 288
+    }
+  },
+  {
+    "case": 29,
+    "selected": null,
+    "outcome": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 562
+    }
+  },
+  {
+    "case": 30,
+    "selected": null,
+    "outcome": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 323
+    }
+  },
+  {
+    "case": 31,
+    "selected": null,
+    "outcome": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 327
+    }
+  },
+  {
+    "case": 32,
+    "selected": 3,
+    "outcome": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 308
+    },
+    "before_motion": true
+  },
+  {
+    "case": 33,
+    "selected": 3,
+    "outcome": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 297
+    },
+    "before_motion": true
+  },
+  {
+    "case": 34,
+    "selected": 3,
+    "outcome": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 2.7755575615628914e-13,
+      "steps": 323
+    },
+    "before_motion": true
+  },
+  {
+    "case": 35,
+    "selected": null,
+    "outcome": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 305
+    }
+  },
+  {
+    "case": 36,
+    "selected": null,
+    "outcome": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 370
+    }
+  },
+  {
+    "case": 37,
+    "selected": null,
+    "outcome": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 8.0929687390094e-10,
+      "steps": 342
+    }
+  },
+  {
+    "case": 38,
+    "selected": 3,
+    "outcome": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 307
+    },
+    "before_motion": true
+  },
+  {
+    "case": 39,
+    "selected": null,
+    "outcome": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 466
+    }
+  },
+  {
+    "case": 40,
+    "selected": null,
+    "outcome": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 2.7755575615628914e-13,
+      "steps": 315
+    }
+  },
+  {
+    "case": 41,
+    "selected": null,
+    "outcome": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 370
+    }
+  },
+  {
+    "case": 42,
+    "selected": null,
+    "outcome": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 327
+    }
+  },
+  {
+    "case": 43,
+    "selected": null,
+    "outcome": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 326
+    }
+  },
+  {
+    "case": 44,
+    "selected": null,
+    "outcome": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 312
+    }
+  },
+  {
+    "case": 45,
+    "selected": null,
+    "outcome": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 329
+    }
+  },
+  {
+    "case": 46,
+    "selected": null,
+    "outcome": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 304
+    }
+  },
+  {
+    "case": 47,
+    "selected": null,
+    "outcome": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 324
+    }
+  }
+]

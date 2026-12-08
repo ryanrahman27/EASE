@@ -310,5 +310,11 @@
     "folder": "outputs/ease_descent_history_switch_v1",
     "report_exists": true,
     "videos": 8
+  },
+  {
+    "experiment": "E184b",
+    "folder": "outputs/ease_descent_history_wide_v1",
+    "report_exists": true,
+    "videos": 20
   }
 ]

@@ -8825,3 +8825,7 @@ Artifacts in `outputs/ease_case25_switch_v1`.
 ## E184 early descent history gate
 
 On 48 placements across two fitting bodies, leave-one-body-out evaluation selected 4 switches. Gate success 48/48, baseline 48/48. Successful placements with ≤1 mm peak drift: 48 versus 48. Full results: `outputs/ease_descent_history_switch_v1/report.md`.
+
+## E184b wider fitting placements
+
+The initial E184 baseline preserved the cube and succeeded on all 48 fitting cases, leaving zero possible improvements. On 48 additional placements on the same two bodies, the online baseline completed 44 tasks, with 43 preserved successes. The cross-body history rule made 21 switches, completed 43 tasks, and had 41 preserved successes. Among its switches 2 helped and 4 hurt the prespecified score. Full paired outcomes and video gallery: `outputs/ease_descent_history_wide_v1`.
