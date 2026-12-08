@@ -1,0 +1,482 @@
+[
+  {
+    "cohort": "E185",
+    "case": 154,
+    "body": 1850103,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 18.191033751327744,
+      "steps": 563,
+      "grasped": true,
+      "lifted": true
+    },
+    "switched": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 672,
+      "grasped": false,
+      "lifted": false
+    },
+    "grasp_loss": true,
+    "tags": [
+      "correct warning"
+    ],
+    "risk": 0.03999379431889066,
+    "threshold": 0.02245435103537662,
+    "file": "E185_154.mp4",
+    "sha256": "caed85bdd27e7b9479b4aefa04cfc574fcce41b5b8397857d2459e886b2a0400",
+    "frames": 117,
+    "prefix_steps_verified": 11,
+    "shown_states_verified": true,
+    "online": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 18.191033751327744,
+      "steps": 563,
+      "grasped": true,
+      "lifted": true
+    }
+  },
+  {
+    "cohort": "E185",
+    "case": 25,
+    "body": 1850103,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 426,
+      "grasped": true,
+      "lifted": true
+    },
+    "switched": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 675,
+      "grasped": false,
+      "lifted": false
+    },
+    "grasp_loss": true,
+    "tags": [
+      "missed grasp loss"
+    ],
+    "risk": 0.009420992249517965,
+    "threshold": 0.02245435103537662,
+    "file": "E185_25.mp4",
+    "sha256": "7a38339a183703c56e4846bd2fb51dbc5e0808ac74337162bcb4e3dceba63977",
+    "frames": 117,
+    "prefix_steps_verified": 14,
+    "shown_states_verified": true,
+    "online": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 426,
+      "grasped": true,
+      "lifted": true
+    }
+  },
+  {
+    "cohort": "E185",
+    "case": 11,
+    "body": 1850101,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 319,
+      "grasped": true,
+      "lifted": true
+    },
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 286,
+      "grasped": true,
+      "lifted": true
+    },
+    "grasp_loss": false,
+    "tags": [
+      "false alarm"
+    ],
+    "risk": 0.03587603897101168,
+    "threshold": 0.03229371450563108,
+    "file": "E185_11.mp4",
+    "sha256": "277a8165dd63795d8a2a1a8e7e861f4b41f3569e08df5b65cb3122c53720077a",
+    "frames": 72,
+    "prefix_steps_verified": 16,
+    "shown_states_verified": true,
+    "online": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 319,
+      "grasped": true,
+      "lifted": true
+    }
+  },
+  {
+    "cohort": "E185",
+    "case": 0,
+    "body": 1850100,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 0.3916150496318339,
+      "steps": 371,
+      "grasped": true,
+      "lifted": true
+    },
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 0.08883668554253582,
+      "steps": 391,
+      "grasped": true,
+      "lifted": true
+    },
+    "grasp_loss": false,
+    "tags": [
+      "correct low risk"
+    ],
+    "risk": 0.010234012195133146,
+    "threshold": 0.03783870400596,
+    "file": "E185_0.mp4",
+    "sha256": "0d3d89698c4a0f105145b1f4ac17de815c579abbe0e9693cb5cb560e0accc0a1",
+    "frames": 76,
+    "prefix_steps_verified": 58,
+    "shown_states_verified": true,
+    "online": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 0.3916150496318339,
+      "steps": 371,
+      "grasped": true,
+      "lifted": true
+    }
+  },
+  {
+    "cohort": "E185",
+    "case": 15,
+    "body": 1850101,
+    "baseline": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 320,
+      "grasped": true,
+      "lifted": true
+    },
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 280,
+      "grasped": true,
+      "lifted": true
+    },
+    "grasp_loss": false,
+    "tags": [
+      "switch rescues task"
+    ],
+    "risk": 0.0020952675845831207,
+    "threshold": 0.03229371450563108,
+    "file": "E185_15.mp4",
+    "sha256": "3f55f52c239287a5a53410683eb32175251a8c2eebb08300eec3f45791d610a9",
+    "frames": 72,
+    "prefix_steps_verified": 20,
+    "shown_states_verified": true,
+    "online": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 320,
+      "grasped": true,
+      "lifted": true
+    }
+  },
+  {
+    "cohort": "E185",
+    "case": 92,
+    "body": 1850111,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 2.7755575615628914e-13,
+      "steps": 744,
+      "grasped": true,
+      "lifted": true
+    },
+    "switched": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 2.7755575615628914e-13,
+      "steps": 744,
+      "grasped": true,
+      "lifted": true
+    },
+    "grasp_loss": false,
+    "tags": [
+      "loss after lift"
+    ],
+    "risk": 0.005199357310916808,
+    "threshold": 0.030235664823321105,
+    "file": "E185_92.mp4",
+    "sha256": "58053eddd71506b6b9dc4cadaccd154fea8dcd1b9461901547167eeac5c76121",
+    "frames": 117,
+    "prefix_steps_verified": 83,
+    "shown_states_verified": true,
+    "online": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 2.7755575615628914e-13,
+      "steps": 744,
+      "grasped": true,
+      "lifted": true
+    }
+  },
+  {
+    "cohort": "E187",
+    "case": 38,
+    "body": 1850103,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 2.7755575615628914e-13,
+      "steps": 391,
+      "grasped": true,
+      "lifted": true
+    },
+    "switched": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 5.986028015647314,
+      "steps": 674,
+      "grasped": false,
+      "lifted": false
+    },
+    "grasp_loss": true,
+    "tags": [
+      "correct warning"
+    ],
+    "risk": 0.06592787875963846,
+    "threshold": 0.02245435103537662,
+    "file": "E187_38.mp4",
+    "sha256": "27df2ccc4f517f98f160a0f942e5428d2830ecab88ef34289564213f7580ef55",
+    "frames": 117,
+    "prefix_steps_verified": 13,
+    "shown_states_verified": true,
+    "online": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 2.7755575615628914e-13,
+      "steps": 391,
+      "grasped": true,
+      "lifted": true
+    }
+  },
+  {
+    "cohort": "E187",
+    "case": 0,
+    "body": 1850102,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 3.2801644826139005,
+      "steps": 482,
+      "grasped": true,
+      "lifted": true
+    },
+    "switched": {
+      "success": false,
+      "collision": true,
+      "peak_mm": 70.52598354039893,
+      "steps": 722,
+      "grasped": false,
+      "lifted": false
+    },
+    "grasp_loss": true,
+    "tags": [
+      "missed grasp loss"
+    ],
+    "risk": 0.0016500759284015063,
+    "threshold": 0.03497458796795401,
+    "file": "E187_0.mp4",
+    "sha256": "c4929840f84ae39d410b3755ff5ee54f2b201c24eeee90166797082f815fe73d",
+    "frames": 114,
+    "prefix_steps_verified": 83,
+    "shown_states_verified": true,
+    "online": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 3.2801644826139005,
+      "steps": 482,
+      "grasped": true,
+      "lifted": true
+    }
+  },
+  {
+    "cohort": "E187",
+    "case": 7,
+    "body": 1850102,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 2.7755575615628914e-13,
+      "steps": 341,
+      "grasped": true,
+      "lifted": true
+    },
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 2.7755575615628914e-13,
+      "steps": 347,
+      "grasped": true,
+      "lifted": true
+    },
+    "grasp_loss": false,
+    "tags": [
+      "false alarm"
+    ],
+    "risk": 0.04318242048073167,
+    "threshold": 0.03497458796795401,
+    "file": "E187_7.mp4",
+    "sha256": "c9d1b027292adeca26a526ec36407cf5f89d1727d88c06807d163111acfef052",
+    "frames": 68,
+    "prefix_steps_verified": 74,
+    "shown_states_verified": true,
+    "online": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 2.7755575615628914e-13,
+      "steps": 341,
+      "grasped": true,
+      "lifted": true
+    }
+  },
+  {
+    "cohort": "E187",
+    "case": 2,
+    "body": 1850102,
+    "baseline": {
+      "success": false,
+      "collision": true,
+      "peak_mm": 8.82265136533217,
+      "steps": 744,
+      "grasped": false,
+      "lifted": false
+    },
+    "switched": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 744,
+      "grasped": false,
+      "lifted": false
+    },
+    "grasp_loss": false,
+    "tags": [
+      "correct low risk"
+    ],
+    "risk": 0.0033576977010889254,
+    "threshold": 0.03497458796795401,
+    "file": "E187_2.mp4",
+    "sha256": "f9ccd06693f42d26891cefd0ddc4d12b965e042919f4105bb499def2a5d556d7",
+    "frames": 117,
+    "prefix_steps_verified": 83,
+    "shown_states_verified": true,
+    "online": {
+      "success": false,
+      "collision": true,
+      "peak_mm": 8.82265136533217,
+      "steps": 744,
+      "grasped": false,
+      "lifted": false
+    }
+  },
+  {
+    "cohort": "E187",
+    "case": 11,
+    "body": 1850102,
+    "baseline": {
+      "success": false,
+      "collision": true,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 501,
+      "grasped": true,
+      "lifted": true
+    },
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 400,
+      "grasped": true,
+      "lifted": true
+    },
+    "grasp_loss": false,
+    "tags": [
+      "switch rescues task"
+    ],
+    "risk": 0.013909615196207408,
+    "threshold": 0.03497458796795401,
+    "file": "E187_11.mp4",
+    "sha256": "8eb4c4e3c5160fb7996c4b2517ae0fe25004ed65cdbd9539db88d650dc021c89",
+    "frames": 86,
+    "prefix_steps_verified": 83,
+    "shown_states_verified": true,
+    "online": {
+      "success": false,
+      "collision": true,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 501,
+      "grasped": true,
+      "lifted": true
+    }
+  },
+  {
+    "cohort": "E187",
+    "case": 98,
+    "body": 1850102,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 8.25386556643499e-10,
+      "steps": 375,
+      "grasped": true,
+      "lifted": true
+    },
+    "switched": {
+      "success": false,
+      "collision": true,
+      "peak_mm": 8.25386556643499e-10,
+      "steps": 479,
+      "grasped": true,
+      "lifted": true
+    },
+    "grasp_loss": false,
+    "tags": [
+      "loss after lift"
+    ],
+    "risk": 0.007312798933911033,
+    "threshold": 0.03497458796795401,
+    "file": "E187_98.mp4",
+    "sha256": "943eb3f2f79b759179b0f7325bdb9fdfae858deb8d1f9adb4ffb0877046fc664",
+    "frames": 84,
+    "prefix_steps_verified": 83,
+    "shown_states_verified": true,
+    "online": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 8.25386556643499e-10,
+      "steps": 375,
+      "grasped": true,
+      "lifted": true
+    }
+  }
+]

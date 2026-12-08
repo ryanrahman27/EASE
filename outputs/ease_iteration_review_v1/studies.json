@@ -364,5 +364,11 @@
     "folder": "outputs/ease_precontact_push_v1",
     "report_exists": true,
     "videos": 11
+  },
+  {
+    "experiment": "E193",
+    "folder": "outputs/ease_grasp_loss_prediction_v1",
+    "report_exists": true,
+    "videos": 12
   }
 ]

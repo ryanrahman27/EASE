@@ -1,0 +1,24 @@
+{
+  "case": 7,
+  "file": "E187_7.mp4",
+  "sha256": "c9d1b027292adeca26a526ec36407cf5f89d1727d88c06807d163111acfef052",
+  "frames": 68,
+  "prefix_steps_verified": 74,
+  "shown_states_verified": true,
+  "online": {
+    "success": true,
+    "collision": false,
+    "peak_mm": 2.7755575615628914e-13,
+    "steps": 341,
+    "grasped": true,
+    "lifted": true
+  },
+  "switched": {
+    "success": true,
+    "collision": false,
+    "peak_mm": 2.7755575615628914e-13,
+    "steps": 347,
+    "grasped": true,
+    "lifted": true
+  }
+}
