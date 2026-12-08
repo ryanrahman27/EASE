@@ -8877,3 +8877,7 @@ The combined gripper and candidate-action score reached AUROC 0.566 and 0.631 on
 ## E194 · Delayed gripper-only grasp-loss prediction
 
 E185 retained 5/11 original analytical rescues after waiting. The six-command warning caught 9/13 grasp losses and blocked 1/10 rescues still available. E187 retained 21/42 original analytical rescues after waiting. The six-command warning caught 19/38 grasp losses and blocked 17/34 rescues still available. [Report](../../outputs/ease_delayed_grasp_switch_v1/report.md) · [Videos](../../outputs/ease_delayed_grasp_switch_v1/videos/index.html)
+
+## E195 · Rescue timing from the first three commands
+
+The gripper model chose the early switch for 20/21 later early-only rescues and waited for 1/13 late-only rescues. Its ranking AUROC was 0.484. On 71 fresh eligible placements, the locked gap rule correctly chose early for 6/8 and waited for 1/1. [Report](../../outputs/ease_rescue_timing_v1/report.md) · [Videos](../../outputs/ease_rescue_timing_v1/videos/index.html)

@@ -1,0 +1,6572 @@
+[
+  {
+    "body": 1850100,
+    "case": 0,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.7728144560096231,
+      "gripper_and_executed": 0.9075654795976782
+    }
+  },
+  {
+    "body": 1850100,
+    "case": 1,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6329098203472352,
+      "gripper_and_executed": 0.8469891270199605
+    }
+  },
+  {
+    "body": 1850100,
+    "case": 2,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5806398479969608,
+      "gripper_and_executed": 0.7442679159345534
+    }
+  },
+  {
+    "body": 1850100,
+    "case": 3,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6058997674031088,
+      "gripper_and_executed": 0.8133698903256815
+    }
+  },
+  {
+    "body": 1850100,
+    "case": 4,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6548167749054807,
+      "gripper_and_executed": 0.7642474938680976
+    }
+  },
+  {
+    "body": 1850100,
+    "case": 5,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5551813935444196,
+      "gripper_and_executed": 0.7562075042282862
+    }
+  },
+  {
+    "body": 1850100,
+    "case": 6,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6378520861125726,
+      "gripper_and_executed": 0.8274033976776978
+    }
+  },
+  {
+    "body": 1850100,
+    "case": 7,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6155393000013656,
+      "gripper_and_executed": 0.8335415933516893
+    }
+  },
+  {
+    "body": 1850101,
+    "case": 8,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.7234305381625009,
+      "gripper_and_executed": 0.7580873235844108
+    }
+  },
+  {
+    "body": 1850101,
+    "case": 10,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6410524825793473,
+      "gripper_and_executed": 0.3926329313314461
+    }
+  },
+  {
+    "body": 1850101,
+    "case": 11,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5811614138184887,
+      "gripper_and_executed": 0.7141014967268999
+    }
+  },
+  {
+    "body": 1850101,
+    "case": 12,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6824990525966043,
+      "gripper_and_executed": 0.7439894068012447
+    }
+  },
+  {
+    "body": 1850101,
+    "case": 13,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6550461789763173,
+      "gripper_and_executed": 0.788818428720256
+    }
+  },
+  {
+    "body": 1850101,
+    "case": 14,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6830813610542052,
+      "gripper_and_executed": 0.6795528460781677
+    }
+  },
+  {
+    "body": 1850101,
+    "case": 15,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.7711382562875193,
+      "gripper_and_executed": 0.8115847541703183
+    }
+  },
+  {
+    "body": 1850102,
+    "case": 16,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5544810889761044,
+      "gripper_and_executed": 0.32591665033297296
+    }
+  },
+  {
+    "body": 1850102,
+    "case": 17,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.45566447392558135,
+      "gripper_and_executed": 0.28383987187018295
+    }
+  },
+  {
+    "body": 1850102,
+    "case": 18,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.4597540160598708,
+      "gripper_and_executed": 0.2644093280144532
+    }
+  },
+  {
+    "body": 1850102,
+    "case": 19,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6841304634352353,
+      "gripper_and_executed": 0.54426997017835
+    }
+  },
+  {
+    "body": 1850102,
+    "case": 20,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.47807079336894187,
+      "gripper_and_executed": 0.4625834284917699
+    }
+  },
+  {
+    "body": 1850102,
+    "case": 21,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6425829889824184,
+      "gripper_and_executed": 0.38286048455449156
+    }
+  },
+  {
+    "body": 1850102,
+    "case": 23,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5440856108130822,
+      "gripper_and_executed": 0.3314440611182355
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 24,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6841384881372937,
+      "gripper_and_executed": 0.6968380439578991
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 25,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.7112594080477329,
+      "gripper_and_executed": 0.8060023073455344
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 26,
+    "cohort": "E185",
+    "timing": "late_only",
+    "scores": {
+      "gripper": 0.6170471690097092,
+      "gripper_and_executed": 0.7112576683396397
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 27,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.696143178433844,
+      "gripper_and_executed": 0.6197415550923123
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 28,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6681653048463106,
+      "gripper_and_executed": 0.7381152568298186
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 29,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.7053014156733544,
+      "gripper_and_executed": 0.7742900928373487
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 30,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6119495930454737,
+      "gripper_and_executed": 0.6529054069490936
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 31,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5749919416727659,
+      "gripper_and_executed": 0.518864656513509
+    }
+  },
+  {
+    "body": 1850104,
+    "case": 32,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6842318311869623,
+      "gripper_and_executed": 0.7265081794958426
+    }
+  },
+  {
+    "body": 1850104,
+    "case": 33,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5712889087876603,
+      "gripper_and_executed": 0.5994232166467031
+    }
+  },
+  {
+    "body": 1850104,
+    "case": 34,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5132724901467115,
+      "gripper_and_executed": 0.531502207928676
+    }
+  },
+  {
+    "body": 1850104,
+    "case": 35,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5909519272606313,
+      "gripper_and_executed": 0.6210512986419372
+    }
+  },
+  {
+    "body": 1850104,
+    "case": 36,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.659557610985793,
+      "gripper_and_executed": 0.7151425024701754
+    }
+  },
+  {
+    "body": 1850104,
+    "case": 37,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.3940092285779034,
+      "gripper_and_executed": 0.42427487657472696
+    }
+  },
+  {
+    "body": 1850104,
+    "case": 38,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.47574902850573636,
+      "gripper_and_executed": 0.5530005873347004
+    }
+  },
+  {
+    "body": 1850104,
+    "case": 39,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6260322925673266,
+      "gripper_and_executed": 0.6002383283040769
+    }
+  },
+  {
+    "body": 1850105,
+    "case": 40,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5413705797270429,
+      "gripper_and_executed": 0.5783555653021818
+    }
+  },
+  {
+    "body": 1850105,
+    "case": 41,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5678262941934773,
+      "gripper_and_executed": 0.5805847374481037
+    }
+  },
+  {
+    "body": 1850105,
+    "case": 42,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6199582938783108,
+      "gripper_and_executed": 0.5416856513787743
+    }
+  },
+  {
+    "body": 1850105,
+    "case": 43,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.49974452476337694,
+      "gripper_and_executed": 0.5596324054578268
+    }
+  },
+  {
+    "body": 1850105,
+    "case": 44,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5508954821396849,
+      "gripper_and_executed": 0.591232471348655
+    }
+  },
+  {
+    "body": 1850105,
+    "case": 45,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5764600793487783,
+      "gripper_and_executed": 0.588839944108579
+    }
+  },
+  {
+    "body": 1850105,
+    "case": 46,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6173063236334381,
+      "gripper_and_executed": 0.5993631680659961
+    }
+  },
+  {
+    "body": 1850105,
+    "case": 47,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6263724383277879,
+      "gripper_and_executed": 0.6669855324307068
+    }
+  },
+  {
+    "body": 1850106,
+    "case": 48,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5931446716982887,
+      "gripper_and_executed": 0.6303217061316662
+    }
+  },
+  {
+    "body": 1850106,
+    "case": 49,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5630481541139878,
+      "gripper_and_executed": 0.5523258532616395
+    }
+  },
+  {
+    "body": 1850106,
+    "case": 50,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.563487860811005,
+      "gripper_and_executed": 0.5867313832235463
+    }
+  },
+  {
+    "body": 1850106,
+    "case": 51,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5913530520694148,
+      "gripper_and_executed": 0.6285517087044749
+    }
+  },
+  {
+    "body": 1850106,
+    "case": 52,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5803431662433254,
+      "gripper_and_executed": 0.6231136017746948
+    }
+  },
+  {
+    "body": 1850106,
+    "case": 53,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.47143028870197157,
+      "gripper_and_executed": 0.4502328497038578
+    }
+  },
+  {
+    "body": 1850106,
+    "case": 54,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6152677738617235,
+      "gripper_and_executed": 0.692128965995058
+    }
+  },
+  {
+    "body": 1850106,
+    "case": 55,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6127061659977914,
+      "gripper_and_executed": 0.5745105480349434
+    }
+  },
+  {
+    "body": 1850107,
+    "case": 56,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.27957022348569777,
+      "gripper_and_executed": 0.34171134242972356
+    }
+  },
+  {
+    "body": 1850107,
+    "case": 57,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6200520292802146,
+      "gripper_and_executed": 0.6483025417873053
+    }
+  },
+  {
+    "body": 1850107,
+    "case": 58,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5996846907586236,
+      "gripper_and_executed": 0.5859150089939196
+    }
+  },
+  {
+    "body": 1850107,
+    "case": 59,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5375996315453829,
+      "gripper_and_executed": 0.5534280649324121
+    }
+  },
+  {
+    "body": 1850107,
+    "case": 60,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5877252491823362,
+      "gripper_and_executed": 0.6295825119624282
+    }
+  },
+  {
+    "body": 1850107,
+    "case": 61,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.8972619458363326,
+      "gripper_and_executed": 0.7782221493087278
+    }
+  },
+  {
+    "body": 1850107,
+    "case": 62,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5096131519113387,
+      "gripper_and_executed": 0.5262429528838822
+    }
+  },
+  {
+    "body": 1850107,
+    "case": 63,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5616414182644667,
+      "gripper_and_executed": 0.518614654902414
+    }
+  },
+  {
+    "body": 1850108,
+    "case": 64,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6887282927269094,
+      "gripper_and_executed": 0.7476616861534068
+    }
+  },
+  {
+    "body": 1850108,
+    "case": 65,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5661771508499819,
+      "gripper_and_executed": 0.7136123366407721
+    }
+  },
+  {
+    "body": 1850108,
+    "case": 66,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5216176065069654,
+      "gripper_and_executed": 0.6907313222279717
+    }
+  },
+  {
+    "body": 1850108,
+    "case": 67,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5561725779147962,
+      "gripper_and_executed": 0.7017880177033636
+    }
+  },
+  {
+    "body": 1850108,
+    "case": 68,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.7034521251233242,
+      "gripper_and_executed": 0.8605228832556718
+    }
+  },
+  {
+    "body": 1850108,
+    "case": 69,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5854183525236928,
+      "gripper_and_executed": 0.7786827131508166
+    }
+  },
+  {
+    "body": 1850108,
+    "case": 70,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.578690322163011,
+      "gripper_and_executed": 0.6786647675853831
+    }
+  },
+  {
+    "body": 1850108,
+    "case": 71,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5957416217928523,
+      "gripper_and_executed": 0.7424952272369449
+    }
+  },
+  {
+    "body": 1850109,
+    "case": 72,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.37344938208797196,
+      "gripper_and_executed": 0.5266665260595034
+    }
+  },
+  {
+    "body": 1850109,
+    "case": 73,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5027931088918532,
+      "gripper_and_executed": 0.42595105247478476
+    }
+  },
+  {
+    "body": 1850109,
+    "case": 74,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5255794262699449,
+      "gripper_and_executed": 0.6852278097377695
+    }
+  },
+  {
+    "body": 1850109,
+    "case": 75,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6527306132250994,
+      "gripper_and_executed": 0.7282303076711409
+    }
+  },
+  {
+    "body": 1850109,
+    "case": 76,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6944928564707348,
+      "gripper_and_executed": 0.7388800594856241
+    }
+  },
+  {
+    "body": 1850109,
+    "case": 77,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5696607325620452,
+      "gripper_and_executed": 0.5561441783612314
+    }
+  },
+  {
+    "body": 1850109,
+    "case": 78,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5246898868544854,
+      "gripper_and_executed": 0.48094564056885303
+    }
+  },
+  {
+    "body": 1850109,
+    "case": 79,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.4805914983680109,
+      "gripper_and_executed": 0.4079122221572371
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 80,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.41441248230466604,
+      "gripper_and_executed": 0.4209809226726626
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 81,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6762120393128521,
+      "gripper_and_executed": 0.6907182384736005
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 82,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.4366890772768882,
+      "gripper_and_executed": 0.4049693132621517
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 83,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.4465842989009452,
+      "gripper_and_executed": 0.5568280259085295
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 84,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.4934023971074223,
+      "gripper_and_executed": 0.5370173603940599
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 85,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.415776381124808,
+      "gripper_and_executed": 0.3542487374300057
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 86,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.4313532267950789,
+      "gripper_and_executed": 0.477229854673629
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 87,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5214570051042724,
+      "gripper_and_executed": 0.6035872130376627
+    }
+  },
+  {
+    "body": 1850111,
+    "case": 88,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5944773226679316,
+      "gripper_and_executed": 0.46097338049935527
+    }
+  },
+  {
+    "body": 1850111,
+    "case": 89,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6294976343438664,
+      "gripper_and_executed": 0.5588066260565338
+    }
+  },
+  {
+    "body": 1850111,
+    "case": 90,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.7610578092086125,
+      "gripper_and_executed": 0.7646755523108553
+    }
+  },
+  {
+    "body": 1850111,
+    "case": 91,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6297564450968614,
+      "gripper_and_executed": 0.5297016114345616
+    }
+  },
+  {
+    "body": 1850111,
+    "case": 92,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6385614243494686,
+      "gripper_and_executed": 0.8202178472922551
+    }
+  },
+  {
+    "body": 1850111,
+    "case": 93,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6457379049807832,
+      "gripper_and_executed": 0.6561827010574741
+    }
+  },
+  {
+    "body": 1850111,
+    "case": 94,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.3787940536201751,
+      "gripper_and_executed": 0.21073301018809276
+    }
+  },
+  {
+    "body": 1850111,
+    "case": 95,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5721324536893352,
+      "gripper_and_executed": 0.4702769623397037
+    }
+  },
+  {
+    "body": 1850112,
+    "case": 96,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.614352272816964,
+      "gripper_and_executed": 0.8156325282509304
+    }
+  },
+  {
+    "body": 1850112,
+    "case": 97,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.57484696275643,
+      "gripper_and_executed": 0.6290944141802425
+    }
+  },
+  {
+    "body": 1850112,
+    "case": 98,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.42373162064215303,
+      "gripper_and_executed": 0.4248009424185322
+    }
+  },
+  {
+    "body": 1850112,
+    "case": 99,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6009543965861289,
+      "gripper_and_executed": 0.6582378414167125
+    }
+  },
+  {
+    "body": 1850112,
+    "case": 100,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5664584789926,
+      "gripper_and_executed": 0.7665053044767374
+    }
+  },
+  {
+    "body": 1850112,
+    "case": 101,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.43620725673003274,
+      "gripper_and_executed": 0.6104235887213917
+    }
+  },
+  {
+    "body": 1850112,
+    "case": 102,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6631498820027084,
+      "gripper_and_executed": 0.7719951254444889
+    }
+  },
+  {
+    "body": 1850112,
+    "case": 103,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.7103419856247822,
+      "gripper_and_executed": 0.8787392708947707
+    }
+  },
+  {
+    "body": 1850113,
+    "case": 104,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.7012591660744685,
+      "gripper_and_executed": 0.7786306699900829
+    }
+  },
+  {
+    "body": 1850113,
+    "case": 105,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.558233890520912,
+      "gripper_and_executed": 0.7781465521966194
+    }
+  },
+  {
+    "body": 1850113,
+    "case": 106,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.7274098279547648,
+      "gripper_and_executed": 0.8692431248321533
+    }
+  },
+  {
+    "body": 1850113,
+    "case": 107,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.46183663288511173,
+      "gripper_and_executed": 0.6388005609946508
+    }
+  },
+  {
+    "body": 1850113,
+    "case": 108,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6183654645098429,
+      "gripper_and_executed": 0.7509179893683035
+    }
+  },
+  {
+    "body": 1850113,
+    "case": 109,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6554130730655794,
+      "gripper_and_executed": 0.8185017476958849
+    }
+  },
+  {
+    "body": 1850113,
+    "case": 110,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6516838014984588,
+      "gripper_and_executed": 0.8016847967511229
+    }
+  },
+  {
+    "body": 1850113,
+    "case": 111,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6367528199433026,
+      "gripper_and_executed": 0.8228711452430008
+    }
+  },
+  {
+    "body": 1850114,
+    "case": 112,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.4637422358261456,
+      "gripper_and_executed": 0.5811094257681152
+    }
+  },
+  {
+    "body": 1850114,
+    "case": 113,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.4772458832894294,
+      "gripper_and_executed": 0.5934949157043756
+    }
+  },
+  {
+    "body": 1850114,
+    "case": 114,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.22883252354871722,
+      "gripper_and_executed": 0.3653013571353407
+    }
+  },
+  {
+    "body": 1850114,
+    "case": 115,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.49038856251760815,
+      "gripper_and_executed": 0.39826080429228766
+    }
+  },
+  {
+    "body": 1850114,
+    "case": 116,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.37633949410881884,
+      "gripper_and_executed": 0.4561115798886893
+    }
+  },
+  {
+    "body": 1850114,
+    "case": 117,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.2754915825828361,
+      "gripper_and_executed": 0.44442866954204013
+    }
+  },
+  {
+    "body": 1850114,
+    "case": 118,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5376026009176611,
+      "gripper_and_executed": 0.5532421560280459
+    }
+  },
+  {
+    "body": 1850114,
+    "case": 119,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6036355681059121,
+      "gripper_and_executed": 0.7976907024978113
+    }
+  },
+  {
+    "body": 1850115,
+    "case": 120,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6005664624073991,
+      "gripper_and_executed": 0.7245014241167417
+    }
+  },
+  {
+    "body": 1850115,
+    "case": 121,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6317919833520385,
+      "gripper_and_executed": 0.6403972464135491
+    }
+  },
+  {
+    "body": 1850115,
+    "case": 122,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.4531285335785724,
+      "gripper_and_executed": 0.5928829275495449
+    }
+  },
+  {
+    "body": 1850115,
+    "case": 123,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5584940926175948,
+      "gripper_and_executed": 0.5377145712223614
+    }
+  },
+  {
+    "body": 1850115,
+    "case": 124,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6262267145895473,
+      "gripper_and_executed": 0.6502609444660942
+    }
+  },
+  {
+    "body": 1850115,
+    "case": 125,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.7584300450647694,
+      "gripper_and_executed": 0.75862356307683
+    }
+  },
+  {
+    "body": 1850115,
+    "case": 126,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5448148982297951,
+      "gripper_and_executed": 0.7221345218102205
+    }
+  },
+  {
+    "body": 1850115,
+    "case": 127,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.46275633502133545,
+      "gripper_and_executed": 0.5991165388085643
+    }
+  },
+  {
+    "body": 1850100,
+    "case": 128,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6017955153068864,
+      "gripper_and_executed": 0.7724818026630864
+    }
+  },
+  {
+    "body": 1850100,
+    "case": 129,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6611381167021328,
+      "gripper_and_executed": 0.7842533073501992
+    }
+  },
+  {
+    "body": 1850100,
+    "case": 130,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.61793610226167,
+      "gripper_and_executed": 0.7896887939354038
+    }
+  },
+  {
+    "body": 1850100,
+    "case": 131,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5898634669215266,
+      "gripper_and_executed": 0.6997402954475199
+    }
+  },
+  {
+    "body": 1850100,
+    "case": 132,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.605265090525715,
+      "gripper_and_executed": 0.7762933202654815
+    }
+  },
+  {
+    "body": 1850100,
+    "case": 133,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6619765546425904,
+      "gripper_and_executed": 0.9135358621656757
+    }
+  },
+  {
+    "body": 1850100,
+    "case": 134,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6158414087008265,
+      "gripper_and_executed": 0.8335213985260002
+    }
+  },
+  {
+    "body": 1850100,
+    "case": 135,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5947101171739343,
+      "gripper_and_executed": 0.7824286486516175
+    }
+  },
+  {
+    "body": 1850101,
+    "case": 139,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5644026912211147,
+      "gripper_and_executed": 0.5533265060595907
+    }
+  },
+  {
+    "body": 1850101,
+    "case": 142,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5492898442267915,
+      "gripper_and_executed": 0.49400342309523854
+    }
+  },
+  {
+    "body": 1850101,
+    "case": 143,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5672981156515093,
+      "gripper_and_executed": 0.4976844878330499
+    }
+  },
+  {
+    "body": 1850102,
+    "case": 144,
+    "cohort": "E185",
+    "timing": "early_only",
+    "scores": {
+      "gripper": 0.7747687289454366,
+      "gripper_and_executed": 0.6589779274007638
+    }
+  },
+  {
+    "body": 1850102,
+    "case": 145,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.37636215043414806,
+      "gripper_and_executed": 0.35842657000376466
+    }
+  },
+  {
+    "body": 1850102,
+    "case": 146,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5476554416272751,
+      "gripper_and_executed": 0.2186803832613921
+    }
+  },
+  {
+    "body": 1850102,
+    "case": 147,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.547173623234393,
+      "gripper_and_executed": 0.3464539562878716
+    }
+  },
+  {
+    "body": 1850102,
+    "case": 148,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.8895185451157815,
+      "gripper_and_executed": 0.7929961073052635
+    }
+  },
+  {
+    "body": 1850102,
+    "case": 149,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5897035926407703,
+      "gripper_and_executed": 0.4991551914429511
+    }
+  },
+  {
+    "body": 1850102,
+    "case": 150,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.4275152391485499,
+      "gripper_and_executed": 0.4270060667004142
+    }
+  },
+  {
+    "body": 1850102,
+    "case": 151,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5544421069425135,
+      "gripper_and_executed": 0.3889926749533055
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 152,
+    "cohort": "E185",
+    "timing": "late_only",
+    "scores": {
+      "gripper": 0.6025387996710599,
+      "gripper_and_executed": 0.6612958088429414
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 153,
+    "cohort": "E185",
+    "timing": "early_only",
+    "scores": {
+      "gripper": 0.717416876454959,
+      "gripper_and_executed": 0.8380631479523255
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 154,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6260453950895428,
+      "gripper_and_executed": 0.7165208782139344
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 155,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6428821566845587,
+      "gripper_and_executed": 0.7422475527369332
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 156,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5208644929397519,
+      "gripper_and_executed": 0.5421996135267924
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 157,
+    "cohort": "E185",
+    "timing": "early_only",
+    "scores": {
+      "gripper": 0.633240791260433,
+      "gripper_and_executed": 0.7351122716440225
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 158,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6755901990560474,
+      "gripper_and_executed": 0.7020523904725356
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 159,
+    "cohort": "E185",
+    "timing": "late_only",
+    "scores": {
+      "gripper": 0.6400048890017158,
+      "gripper_and_executed": 0.7290623313655256
+    }
+  },
+  {
+    "body": 1850104,
+    "case": 160,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.535371248565151,
+      "gripper_and_executed": 0.5703477932849753
+    }
+  },
+  {
+    "body": 1850104,
+    "case": 161,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6136063220638175,
+      "gripper_and_executed": 0.6372847880432189
+    }
+  },
+  {
+    "body": 1850104,
+    "case": 162,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.3136508414393302,
+      "gripper_and_executed": 0.3791930959105502
+    }
+  },
+  {
+    "body": 1850104,
+    "case": 163,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.7195858203720458,
+      "gripper_and_executed": 0.749485519463119
+    }
+  },
+  {
+    "body": 1850104,
+    "case": 164,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.43290994611610895,
+      "gripper_and_executed": 0.5075673924137514
+    }
+  },
+  {
+    "body": 1850104,
+    "case": 165,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5813566513303368,
+      "gripper_and_executed": 0.5760929735511826
+    }
+  },
+  {
+    "body": 1850104,
+    "case": 166,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5726080114265183,
+      "gripper_and_executed": 0.5906934908851535
+    }
+  },
+  {
+    "body": 1850104,
+    "case": 167,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6344882213487303,
+      "gripper_and_executed": 0.6855365451200179
+    }
+  },
+  {
+    "body": 1850105,
+    "case": 168,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5701855007557062,
+      "gripper_and_executed": 0.5685170349650824
+    }
+  },
+  {
+    "body": 1850105,
+    "case": 169,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6866833372174991,
+      "gripper_and_executed": 0.6419105868614355
+    }
+  },
+  {
+    "body": 1850105,
+    "case": 170,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6330890920844482,
+      "gripper_and_executed": 0.6838079804873828
+    }
+  },
+  {
+    "body": 1850105,
+    "case": 171,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6634455761789188,
+      "gripper_and_executed": 0.5734790417132551
+    }
+  },
+  {
+    "body": 1850105,
+    "case": 172,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5286446079699096,
+      "gripper_and_executed": 0.47205076955434433
+    }
+  },
+  {
+    "body": 1850105,
+    "case": 173,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6014293982588679,
+      "gripper_and_executed": 0.6681957956790975
+    }
+  },
+  {
+    "body": 1850105,
+    "case": 174,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5917968646701981,
+      "gripper_and_executed": 0.6028139296337696
+    }
+  },
+  {
+    "body": 1850105,
+    "case": 175,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6048264381010023,
+      "gripper_and_executed": 0.6442503463489067
+    }
+  },
+  {
+    "body": 1850106,
+    "case": 176,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.4938804503977177,
+      "gripper_and_executed": 0.5947375888210561
+    }
+  },
+  {
+    "body": 1850106,
+    "case": 177,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5748032684913306,
+      "gripper_and_executed": 0.5878042350264909
+    }
+  },
+  {
+    "body": 1850106,
+    "case": 178,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5630797365452286,
+      "gripper_and_executed": 0.608512409432022
+    }
+  },
+  {
+    "body": 1850106,
+    "case": 179,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5564274537173026,
+      "gripper_and_executed": 0.6826530651882423
+    }
+  },
+  {
+    "body": 1850106,
+    "case": 180,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6245774065737518,
+      "gripper_and_executed": 0.7007889537352733
+    }
+  },
+  {
+    "body": 1850106,
+    "case": 181,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6609368493126748,
+      "gripper_and_executed": 0.6704078230977853
+    }
+  },
+  {
+    "body": 1850106,
+    "case": 182,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5902705460509072,
+      "gripper_and_executed": 0.649308857819037
+    }
+  },
+  {
+    "body": 1850106,
+    "case": 183,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5915784271798785,
+      "gripper_and_executed": 0.629048477071976
+    }
+  },
+  {
+    "body": 1850107,
+    "case": 184,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6247705476003363,
+      "gripper_and_executed": 0.4677869865878394
+    }
+  },
+  {
+    "body": 1850107,
+    "case": 185,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6021199813290823,
+      "gripper_and_executed": 0.5947047192038978
+    }
+  },
+  {
+    "body": 1850107,
+    "case": 186,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.600680441085583,
+      "gripper_and_executed": 0.5633892224342172
+    }
+  },
+  {
+    "body": 1850107,
+    "case": 187,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5802054561138701,
+      "gripper_and_executed": 0.5664095269440114
+    }
+  },
+  {
+    "body": 1850107,
+    "case": 188,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6104540537119684,
+      "gripper_and_executed": 0.6434226713861192
+    }
+  },
+  {
+    "body": 1850107,
+    "case": 189,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5913999240155456,
+      "gripper_and_executed": 0.6068290216456724
+    }
+  },
+  {
+    "body": 1850107,
+    "case": 190,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.44145125251824,
+      "gripper_and_executed": 0.444041857860658
+    }
+  },
+  {
+    "body": 1850107,
+    "case": 191,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.43267675319900445,
+      "gripper_and_executed": 0.40341945177924915
+    }
+  },
+  {
+    "body": 1850108,
+    "case": 192,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.60004114156594,
+      "gripper_and_executed": 0.6944351018729819
+    }
+  },
+  {
+    "body": 1850108,
+    "case": 193,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6099662640706599,
+      "gripper_and_executed": 0.7346601189111683
+    }
+  },
+  {
+    "body": 1850108,
+    "case": 194,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6082808104989378,
+      "gripper_and_executed": 0.8133808474158358
+    }
+  },
+  {
+    "body": 1850108,
+    "case": 195,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6078244426641631,
+      "gripper_and_executed": 0.7633037832930694
+    }
+  },
+  {
+    "body": 1850108,
+    "case": 196,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.8084755072162014,
+      "gripper_and_executed": 0.915384008398239
+    }
+  },
+  {
+    "body": 1850108,
+    "case": 197,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5985657045529061,
+      "gripper_and_executed": 0.7301551209870702
+    }
+  },
+  {
+    "body": 1850108,
+    "case": 198,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.7571287435181328,
+      "gripper_and_executed": 0.8403548660205303
+    }
+  },
+  {
+    "body": 1850108,
+    "case": 199,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6727291779827997,
+      "gripper_and_executed": 0.7723318511363841
+    }
+  },
+  {
+    "body": 1850109,
+    "case": 200,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.45151794028399733,
+      "gripper_and_executed": 0.4762996084625001
+    }
+  },
+  {
+    "body": 1850109,
+    "case": 201,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5918717174261799,
+      "gripper_and_executed": 0.6408528241625584
+    }
+  },
+  {
+    "body": 1850109,
+    "case": 202,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.58915904839505,
+      "gripper_and_executed": 0.49849527695423407
+    }
+  },
+  {
+    "body": 1850109,
+    "case": 203,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5581074152664168,
+      "gripper_and_executed": 0.5747463958154004
+    }
+  },
+  {
+    "body": 1850109,
+    "case": 204,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.7069095175464852,
+      "gripper_and_executed": 0.6309481459760978
+    }
+  },
+  {
+    "body": 1850109,
+    "case": 205,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.7916393537818217,
+      "gripper_and_executed": 0.7826171609655483
+    }
+  },
+  {
+    "body": 1850109,
+    "case": 206,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6409182803003654,
+      "gripper_and_executed": 0.6606052816745559
+    }
+  },
+  {
+    "body": 1850109,
+    "case": 207,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6257597083433503,
+      "gripper_and_executed": 0.5635236384473852
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 208,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5080421139962855,
+      "gripper_and_executed": 0.5091305227769983
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 209,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5764825180374692,
+      "gripper_and_executed": 0.570396293228291
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 210,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.46681621833142933,
+      "gripper_and_executed": 0.4386565332292869
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 211,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.599239850413866,
+      "gripper_and_executed": 0.626217346581733
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 212,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.4706438814500312,
+      "gripper_and_executed": 0.5906561620030106
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 213,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6939736825232312,
+      "gripper_and_executed": 0.761206623338503
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 214,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.4846240612353595,
+      "gripper_and_executed": 0.4145438781731766
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 215,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.4377023731308233,
+      "gripper_and_executed": 0.45374634071802167
+    }
+  },
+  {
+    "body": 1850111,
+    "case": 216,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5589389099731219,
+      "gripper_and_executed": 0.40473100986541916
+    }
+  },
+  {
+    "body": 1850111,
+    "case": 217,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6346131983246447,
+      "gripper_and_executed": 0.701515269696416
+    }
+  },
+  {
+    "body": 1850111,
+    "case": 218,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6119257335946673,
+      "gripper_and_executed": 0.7521372760722408
+    }
+  },
+  {
+    "body": 1850111,
+    "case": 219,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5069251349120921,
+      "gripper_and_executed": 0.34171567661527547
+    }
+  },
+  {
+    "body": 1850111,
+    "case": 220,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.640888521387412,
+      "gripper_and_executed": 0.56365430321945
+    }
+  },
+  {
+    "body": 1850111,
+    "case": 221,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5274595798481287,
+      "gripper_and_executed": 0.6205491039551505
+    }
+  },
+  {
+    "body": 1850111,
+    "case": 222,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6035815838885199,
+      "gripper_and_executed": 0.5325345181250678
+    }
+  },
+  {
+    "body": 1850111,
+    "case": 223,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6333060415778399,
+      "gripper_and_executed": 0.6719456738517974
+    }
+  },
+  {
+    "body": 1850112,
+    "case": 224,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5852153658495335,
+      "gripper_and_executed": 0.833077369577147
+    }
+  },
+  {
+    "body": 1850112,
+    "case": 225,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5172001907921722,
+      "gripper_and_executed": 0.6124383036085531
+    }
+  },
+  {
+    "body": 1850112,
+    "case": 226,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.41515090007898503,
+      "gripper_and_executed": 0.5742011193773491
+    }
+  },
+  {
+    "body": 1850112,
+    "case": 227,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.4888039757262853,
+      "gripper_and_executed": 0.6389892920763458
+    }
+  },
+  {
+    "body": 1850112,
+    "case": 228,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6317182410986203,
+      "gripper_and_executed": 0.7444887964595489
+    }
+  },
+  {
+    "body": 1850112,
+    "case": 229,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5426462100768374,
+      "gripper_and_executed": 0.6257149414864188
+    }
+  },
+  {
+    "body": 1850112,
+    "case": 230,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5432478394584034,
+      "gripper_and_executed": 0.5488167952887774
+    }
+  },
+  {
+    "body": 1850112,
+    "case": 231,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6153223503206451,
+      "gripper_and_executed": 0.8246500869378376
+    }
+  },
+  {
+    "body": 1850113,
+    "case": 232,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6988891410172947,
+      "gripper_and_executed": 0.8335668744417742
+    }
+  },
+  {
+    "body": 1850113,
+    "case": 233,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6728235682393798,
+      "gripper_and_executed": 0.8886352855219517
+    }
+  },
+  {
+    "body": 1850113,
+    "case": 234,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6476237517102893,
+      "gripper_and_executed": 0.8453338751261203
+    }
+  },
+  {
+    "body": 1850113,
+    "case": 235,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6089660356975523,
+      "gripper_and_executed": 0.8198717875670883
+    }
+  },
+  {
+    "body": 1850113,
+    "case": 236,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.768629961440168,
+      "gripper_and_executed": 0.8986613855714248
+    }
+  },
+  {
+    "body": 1850113,
+    "case": 237,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.4995372234798274,
+      "gripper_and_executed": 0.5938863151612767
+    }
+  },
+  {
+    "body": 1850113,
+    "case": 238,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.781136352364429,
+      "gripper_and_executed": 0.9144607095738277
+    }
+  },
+  {
+    "body": 1850113,
+    "case": 239,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5426739380727522,
+      "gripper_and_executed": 0.7793559399431909
+    }
+  },
+  {
+    "body": 1850114,
+    "case": 240,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.604578425326148,
+      "gripper_and_executed": 0.5268290788139703
+    }
+  },
+  {
+    "body": 1850114,
+    "case": 241,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6533167144579967,
+      "gripper_and_executed": 0.6715711821625026
+    }
+  },
+  {
+    "body": 1850114,
+    "case": 242,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.4249966586518224,
+      "gripper_and_executed": 0.4840490348591706
+    }
+  },
+  {
+    "body": 1850114,
+    "case": 243,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.528510088123069,
+      "gripper_and_executed": 0.5747768157571258
+    }
+  },
+  {
+    "body": 1850114,
+    "case": 244,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5298789440767615,
+      "gripper_and_executed": 0.6135592292430696
+    }
+  },
+  {
+    "body": 1850114,
+    "case": 245,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.47857099851562795,
+      "gripper_and_executed": 0.5936469544027841
+    }
+  },
+  {
+    "body": 1850114,
+    "case": 246,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.39461176847874785,
+      "gripper_and_executed": 0.5579344386550473
+    }
+  },
+  {
+    "body": 1850114,
+    "case": 247,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.38279529036903864,
+      "gripper_and_executed": 0.5432616778036861
+    }
+  },
+  {
+    "body": 1850115,
+    "case": 248,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5813599065240884,
+      "gripper_and_executed": 0.6517318856794238
+    }
+  },
+  {
+    "body": 1850115,
+    "case": 249,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5891199820012036,
+      "gripper_and_executed": 0.5278527890710767
+    }
+  },
+  {
+    "body": 1850115,
+    "case": 250,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.520210393497729,
+      "gripper_and_executed": 0.6316660583549268
+    }
+  },
+  {
+    "body": 1850115,
+    "case": 251,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5730443597011784,
+      "gripper_and_executed": 0.6844754842601507
+    }
+  },
+  {
+    "body": 1850115,
+    "case": 252,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5207712060263556,
+      "gripper_and_executed": 0.6264248103933572
+    }
+  },
+  {
+    "body": 1850115,
+    "case": 253,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.49661927840601783,
+      "gripper_and_executed": 0.7435152144333721
+    }
+  },
+  {
+    "body": 1850115,
+    "case": 254,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6912589624766409,
+      "gripper_and_executed": 0.6810755865168141
+    }
+  },
+  {
+    "body": 1850115,
+    "case": 255,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5729910870404942,
+      "gripper_and_executed": 0.7384105856693334
+    }
+  },
+  {
+    "body": 1850100,
+    "case": 256,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6197532326355041,
+      "gripper_and_executed": 0.7301822686376903
+    }
+  },
+  {
+    "body": 1850100,
+    "case": 257,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.686080442763035,
+      "gripper_and_executed": 0.88072203925249
+    }
+  },
+  {
+    "body": 1850100,
+    "case": 258,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.62606330016814,
+      "gripper_and_executed": 0.8480486316072918
+    }
+  },
+  {
+    "body": 1850100,
+    "case": 259,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6206675362439372,
+      "gripper_and_executed": 0.8326460316502873
+    }
+  },
+  {
+    "body": 1850100,
+    "case": 260,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6973933862266122,
+      "gripper_and_executed": 0.8807558430169606
+    }
+  },
+  {
+    "body": 1850100,
+    "case": 261,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6759757381471667,
+      "gripper_and_executed": 0.8549147834360283
+    }
+  },
+  {
+    "body": 1850100,
+    "case": 262,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6316785723605789,
+      "gripper_and_executed": 0.7965433231004864
+    }
+  },
+  {
+    "body": 1850100,
+    "case": 263,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.529182277537693,
+      "gripper_and_executed": 0.7500965326193977
+    }
+  },
+  {
+    "body": 1850101,
+    "case": 264,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5758599824974822,
+      "gripper_and_executed": 0.5271033691675622
+    }
+  },
+  {
+    "body": 1850101,
+    "case": 265,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.7255411897003355,
+      "gripper_and_executed": 0.6355132860229883
+    }
+  },
+  {
+    "body": 1850101,
+    "case": 266,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.545327067143963,
+      "gripper_and_executed": 0.4641690947051387
+    }
+  },
+  {
+    "body": 1850101,
+    "case": 270,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.682828648415778,
+      "gripper_and_executed": 0.6175498570400482
+    }
+  },
+  {
+    "body": 1850101,
+    "case": 271,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6420597487980012,
+      "gripper_and_executed": 0.6760505942954355
+    }
+  },
+  {
+    "body": 1850102,
+    "case": 272,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.3791038853838741,
+      "gripper_and_executed": 0.29394066246277517
+    }
+  },
+  {
+    "body": 1850102,
+    "case": 273,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.42549566692778923,
+      "gripper_and_executed": 0.4821837186232745
+    }
+  },
+  {
+    "body": 1850102,
+    "case": 274,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.4834602761006928,
+      "gripper_and_executed": 0.5740538612322448
+    }
+  },
+  {
+    "body": 1850102,
+    "case": 275,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.3771854648797804,
+      "gripper_and_executed": 0.36152452321706047
+    }
+  },
+  {
+    "body": 1850102,
+    "case": 276,
+    "cohort": "E185",
+    "timing": "early_only",
+    "scores": {
+      "gripper": 0.939128843281662,
+      "gripper_and_executed": 0.8440491105701482
+    }
+  },
+  {
+    "body": 1850102,
+    "case": 277,
+    "cohort": "E185",
+    "timing": "late_only",
+    "scores": {
+      "gripper": 0.7862631466007257,
+      "gripper_and_executed": 0.6625407065639167
+    }
+  },
+  {
+    "body": 1850102,
+    "case": 278,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5224811696054719,
+      "gripper_and_executed": 0.2840066856720967
+    }
+  },
+  {
+    "body": 1850102,
+    "case": 279,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6131366359439112,
+      "gripper_and_executed": 0.3398486831636587
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 280,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6050821821798318,
+      "gripper_and_executed": 0.6585492855302216
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 281,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.58109531337673,
+      "gripper_and_executed": 0.6484256143949271
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 282,
+    "cohort": "E185",
+    "timing": "early_only",
+    "scores": {
+      "gripper": 0.5890931578057924,
+      "gripper_and_executed": 0.7024293075226491
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 283,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6634396715674145,
+      "gripper_and_executed": 0.7390456212495374
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 284,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5894519981381507,
+      "gripper_and_executed": 0.67121971092356
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 285,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6890707680167353,
+      "gripper_and_executed": 0.7441993055776761
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 286,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5603204407261485,
+      "gripper_and_executed": 0.6071393311969366
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 287,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5810617025921999,
+      "gripper_and_executed": 0.6974383539649246
+    }
+  },
+  {
+    "body": 1850104,
+    "case": 288,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5293802575013321,
+      "gripper_and_executed": 0.5565436423172523
+    }
+  },
+  {
+    "body": 1850104,
+    "case": 289,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5992825741575515,
+      "gripper_and_executed": 0.6329726449993227
+    }
+  },
+  {
+    "body": 1850104,
+    "case": 290,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6380627447686915,
+      "gripper_and_executed": 0.6471922564082478
+    }
+  },
+  {
+    "body": 1850104,
+    "case": 291,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5809320548239374,
+      "gripper_and_executed": 0.6822940012376373
+    }
+  },
+  {
+    "body": 1850104,
+    "case": 292,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5781034134425236,
+      "gripper_and_executed": 0.5852550929704211
+    }
+  },
+  {
+    "body": 1850104,
+    "case": 293,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5289199777850527,
+      "gripper_and_executed": 0.5116586084789652
+    }
+  },
+  {
+    "body": 1850104,
+    "case": 294,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.32885710895424397,
+      "gripper_and_executed": 0.37999684750483864
+    }
+  },
+  {
+    "body": 1850104,
+    "case": 295,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.3039791399257018,
+      "gripper_and_executed": 0.35536245891586243
+    }
+  },
+  {
+    "body": 1850105,
+    "case": 296,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6129241372513967,
+      "gripper_and_executed": 0.5766914066159733
+    }
+  },
+  {
+    "body": 1850105,
+    "case": 297,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5274928660345544,
+      "gripper_and_executed": 0.5189218097198465
+    }
+  },
+  {
+    "body": 1850105,
+    "case": 298,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6402786186983807,
+      "gripper_and_executed": 0.5461459893924023
+    }
+  },
+  {
+    "body": 1850105,
+    "case": 299,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5872313436431204,
+      "gripper_and_executed": 0.6952443394655987
+    }
+  },
+  {
+    "body": 1850105,
+    "case": 300,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.58135601269531,
+      "gripper_and_executed": 0.5758204247582136
+    }
+  },
+  {
+    "body": 1850105,
+    "case": 301,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5509668033036369,
+      "gripper_and_executed": 0.5308778641686338
+    }
+  },
+  {
+    "body": 1850105,
+    "case": 302,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5309676177404803,
+      "gripper_and_executed": 0.4983071562616596
+    }
+  },
+  {
+    "body": 1850105,
+    "case": 303,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6332510597035024,
+      "gripper_and_executed": 0.5388887502046247
+    }
+  },
+  {
+    "body": 1850106,
+    "case": 304,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6612374841868356,
+      "gripper_and_executed": 0.677376275069565
+    }
+  },
+  {
+    "body": 1850106,
+    "case": 305,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.4653539572339958,
+      "gripper_and_executed": 0.509609023450534
+    }
+  },
+  {
+    "body": 1850106,
+    "case": 306,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.4908811216900502,
+      "gripper_and_executed": 0.5014538273037955
+    }
+  },
+  {
+    "body": 1850106,
+    "case": 307,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6997957712171016,
+      "gripper_and_executed": 0.7263656175621239
+    }
+  },
+  {
+    "body": 1850106,
+    "case": 308,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6246606416657403,
+      "gripper_and_executed": 0.623991403834127
+    }
+  },
+  {
+    "body": 1850106,
+    "case": 309,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.48711898001682585,
+      "gripper_and_executed": 0.490029212617914
+    }
+  },
+  {
+    "body": 1850106,
+    "case": 310,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5863092408924995,
+      "gripper_and_executed": 0.5807729955425704
+    }
+  },
+  {
+    "body": 1850106,
+    "case": 311,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6036433546994581,
+      "gripper_and_executed": 0.656712065303132
+    }
+  },
+  {
+    "body": 1850107,
+    "case": 312,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5599870959197921,
+      "gripper_and_executed": 0.5661598502288812
+    }
+  },
+  {
+    "body": 1850107,
+    "case": 313,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6038901811382125,
+      "gripper_and_executed": 0.6554457109681969
+    }
+  },
+  {
+    "body": 1850107,
+    "case": 314,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6333833909805938,
+      "gripper_and_executed": 0.6355193586303478
+    }
+  },
+  {
+    "body": 1850107,
+    "case": 315,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6342935695983488,
+      "gripper_and_executed": 0.5837165689763482
+    }
+  },
+  {
+    "body": 1850107,
+    "case": 316,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.4205858642489564,
+      "gripper_and_executed": 0.44915595180244927
+    }
+  },
+  {
+    "body": 1850107,
+    "case": 317,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6483968662606567,
+      "gripper_and_executed": 0.6123400924694876
+    }
+  },
+  {
+    "body": 1850107,
+    "case": 318,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6178571562232085,
+      "gripper_and_executed": 0.6922173932889615
+    }
+  },
+  {
+    "body": 1850107,
+    "case": 319,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5656076647705112,
+      "gripper_and_executed": 0.5455334930312168
+    }
+  },
+  {
+    "body": 1850108,
+    "case": 320,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.7952202013361126,
+      "gripper_and_executed": 0.881004388640363
+    }
+  },
+  {
+    "body": 1850108,
+    "case": 321,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.586572261797895,
+      "gripper_and_executed": 0.7967360690984291
+    }
+  },
+  {
+    "body": 1850108,
+    "case": 322,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.7351435980552535,
+      "gripper_and_executed": 0.7465234415419897
+    }
+  },
+  {
+    "body": 1850108,
+    "case": 323,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.7562521492611716,
+      "gripper_and_executed": 0.8494786184803573
+    }
+  },
+  {
+    "body": 1850108,
+    "case": 324,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.7916458439185501,
+      "gripper_and_executed": 0.8456205169125085
+    }
+  },
+  {
+    "body": 1850108,
+    "case": 325,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.7946451232659758,
+      "gripper_and_executed": 0.8297925944805454
+    }
+  },
+  {
+    "body": 1850108,
+    "case": 326,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6295947982813836,
+      "gripper_and_executed": 0.7269839023268992
+    }
+  },
+  {
+    "body": 1850108,
+    "case": 327,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.7560884666309948,
+      "gripper_and_executed": 0.8341943849673763
+    }
+  },
+  {
+    "body": 1850109,
+    "case": 328,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5295142443581345,
+      "gripper_and_executed": 0.640468594433303
+    }
+  },
+  {
+    "body": 1850109,
+    "case": 329,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5826514434820979,
+      "gripper_and_executed": 0.6253646342546324
+    }
+  },
+  {
+    "body": 1850109,
+    "case": 330,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.697721869589429,
+      "gripper_and_executed": 0.7221914161635287
+    }
+  },
+  {
+    "body": 1850109,
+    "case": 331,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6295722861504593,
+      "gripper_and_executed": 0.5447192761429782
+    }
+  },
+  {
+    "body": 1850109,
+    "case": 332,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6494496185125317,
+      "gripper_and_executed": 0.676234099421786
+    }
+  },
+  {
+    "body": 1850109,
+    "case": 333,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.617141573215119,
+      "gripper_and_executed": 0.7077737743368161
+    }
+  },
+  {
+    "body": 1850109,
+    "case": 334,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6263721793523888,
+      "gripper_and_executed": 0.6006074390026019
+    }
+  },
+  {
+    "body": 1850109,
+    "case": 335,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6557236882771357,
+      "gripper_and_executed": 0.802566147919212
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 336,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.3576776867856777,
+      "gripper_and_executed": 0.3726422218123068
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 337,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.4661068558858627,
+      "gripper_and_executed": 0.48472238589672084
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 338,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5134338615868822,
+      "gripper_and_executed": 0.6291177135352587
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 339,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5700788947260521,
+      "gripper_and_executed": 0.5987775025404257
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 340,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5716319815021451,
+      "gripper_and_executed": 0.44263956058924864
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 341,
+    "cohort": "E185",
+    "timing": "early_only",
+    "scores": {
+      "gripper": 0.570988612880699,
+      "gripper_and_executed": 0.5444050618294288
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 342,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.486814823806558,
+      "gripper_and_executed": 0.4994073473812006
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 343,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.4840993907508678,
+      "gripper_and_executed": 0.6216834863916554
+    }
+  },
+  {
+    "body": 1850111,
+    "case": 344,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5797296679429933,
+      "gripper_and_executed": 0.638833643447157
+    }
+  },
+  {
+    "body": 1850111,
+    "case": 345,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.4811843562941658,
+      "gripper_and_executed": 0.643643038173109
+    }
+  },
+  {
+    "body": 1850111,
+    "case": 346,
+    "cohort": "E185",
+    "timing": "late_only",
+    "scores": {
+      "gripper": 0.4862670417664436,
+      "gripper_and_executed": 0.5702433119998596
+    }
+  },
+  {
+    "body": 1850111,
+    "case": 347,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5347144898688684,
+      "gripper_and_executed": 0.679768628997759
+    }
+  },
+  {
+    "body": 1850111,
+    "case": 348,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5334584211295326,
+      "gripper_and_executed": 0.5520328625025689
+    }
+  },
+  {
+    "body": 1850111,
+    "case": 349,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5499534007763501,
+      "gripper_and_executed": 0.5348773989200439
+    }
+  },
+  {
+    "body": 1850111,
+    "case": 350,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5395715528377757,
+      "gripper_and_executed": 0.3532919225625268
+    }
+  },
+  {
+    "body": 1850111,
+    "case": 351,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6713713042852517,
+      "gripper_and_executed": 0.7723980370553991
+    }
+  },
+  {
+    "body": 1850112,
+    "case": 352,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6968296074120539,
+      "gripper_and_executed": 0.8300088962857529
+    }
+  },
+  {
+    "body": 1850112,
+    "case": 353,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.41207444031152396,
+      "gripper_and_executed": 0.6208616294724517
+    }
+  },
+  {
+    "body": 1850112,
+    "case": 354,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5697978864701684,
+      "gripper_and_executed": 0.7148685396137304
+    }
+  },
+  {
+    "body": 1850112,
+    "case": 355,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5181661274206081,
+      "gripper_and_executed": 0.6176500375612767
+    }
+  },
+  {
+    "body": 1850112,
+    "case": 356,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5769566488130125,
+      "gripper_and_executed": 0.6855863694599396
+    }
+  },
+  {
+    "body": 1850112,
+    "case": 357,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.37962773964334917,
+      "gripper_and_executed": 0.3992700108642616
+    }
+  },
+  {
+    "body": 1850112,
+    "case": 358,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.609560123281225,
+      "gripper_and_executed": 0.8060043562179378
+    }
+  },
+  {
+    "body": 1850112,
+    "case": 359,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.7291708469942549,
+      "gripper_and_executed": 0.8566777920785584
+    }
+  },
+  {
+    "body": 1850113,
+    "case": 360,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5538643848299635,
+      "gripper_and_executed": 0.7764814143520603
+    }
+  },
+  {
+    "body": 1850113,
+    "case": 361,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.75326516287097,
+      "gripper_and_executed": 0.8911841982613686
+    }
+  },
+  {
+    "body": 1850113,
+    "case": 362,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6631317726234892,
+      "gripper_and_executed": 0.8610098431548427
+    }
+  },
+  {
+    "body": 1850113,
+    "case": 363,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.706176907456374,
+      "gripper_and_executed": 0.8512996445008625
+    }
+  },
+  {
+    "body": 1850113,
+    "case": 364,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6420795951684062,
+      "gripper_and_executed": 0.8515426942504871
+    }
+  },
+  {
+    "body": 1850113,
+    "case": 365,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.670207123711875,
+      "gripper_and_executed": 0.7622157180963793
+    }
+  },
+  {
+    "body": 1850113,
+    "case": 366,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.47981633132188556,
+      "gripper_and_executed": 0.6763853842375093
+    }
+  },
+  {
+    "body": 1850113,
+    "case": 367,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.7157824797299474,
+      "gripper_and_executed": 0.8926261910792727
+    }
+  },
+  {
+    "body": 1850114,
+    "case": 368,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.42706615492623917,
+      "gripper_and_executed": 0.4547063615067873
+    }
+  },
+  {
+    "body": 1850114,
+    "case": 369,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.4318797358152112,
+      "gripper_and_executed": 0.6437013327689445
+    }
+  },
+  {
+    "body": 1850114,
+    "case": 370,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.47989847038743766,
+      "gripper_and_executed": 0.5080864225620797
+    }
+  },
+  {
+    "body": 1850114,
+    "case": 371,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5008341205579036,
+      "gripper_and_executed": 0.5478191397870594
+    }
+  },
+  {
+    "body": 1850114,
+    "case": 372,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.4439770125940681,
+      "gripper_and_executed": 0.6043682396323877
+    }
+  },
+  {
+    "body": 1850114,
+    "case": 373,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6430022260586092,
+      "gripper_and_executed": 0.6405647363746182
+    }
+  },
+  {
+    "body": 1850114,
+    "case": 374,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.4397255325822483,
+      "gripper_and_executed": 0.4469182065581428
+    }
+  },
+  {
+    "body": 1850114,
+    "case": 375,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.45085010006195164,
+      "gripper_and_executed": 0.4999107101071246
+    }
+  },
+  {
+    "body": 1850115,
+    "case": 376,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6304739902209594,
+      "gripper_and_executed": 0.6721688132257686
+    }
+  },
+  {
+    "body": 1850115,
+    "case": 377,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5074953130775735,
+      "gripper_and_executed": 0.57027773750081
+    }
+  },
+  {
+    "body": 1850115,
+    "case": 378,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5187747927743599,
+      "gripper_and_executed": 0.6334390091861508
+    }
+  },
+  {
+    "body": 1850115,
+    "case": 379,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.49772980760816476,
+      "gripper_and_executed": 0.6259062084184237
+    }
+  },
+  {
+    "body": 1850115,
+    "case": 380,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5354284318870527,
+      "gripper_and_executed": 0.48609838670856104
+    }
+  },
+  {
+    "body": 1850115,
+    "case": 381,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.4944336080083148,
+      "gripper_and_executed": 0.6125588384939987
+    }
+  },
+  {
+    "body": 1850115,
+    "case": 382,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.581215726532315,
+      "gripper_and_executed": 0.6553418590857434
+    }
+  },
+  {
+    "body": 1850115,
+    "case": 383,
+    "cohort": "E185",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5186369033838635,
+      "gripper_and_executed": 0.6403871370446019
+    }
+  },
+  {
+    "body": 1850102,
+    "case": 0,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.8442036960283152,
+      "gripper_and_executed": 0.7112635861642871
+    }
+  },
+  {
+    "body": 1850102,
+    "case": 1,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.4699220347008933,
+      "gripper_and_executed": 0.4980090091805329
+    }
+  },
+  {
+    "body": 1850102,
+    "case": 2,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6888267212036173,
+      "gripper_and_executed": 0.5693075304552565
+    }
+  },
+  {
+    "body": 1850102,
+    "case": 3,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5149251802893964,
+      "gripper_and_executed": 0.3169071347777304
+    }
+  },
+  {
+    "body": 1850102,
+    "case": 4,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.39928931917877825,
+      "gripper_and_executed": 0.3338581922989908
+    }
+  },
+  {
+    "body": 1850102,
+    "case": 5,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6357987463007087,
+      "gripper_and_executed": 0.7289720109214679
+    }
+  },
+  {
+    "body": 1850102,
+    "case": 6,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.4798797830851612,
+      "gripper_and_executed": 0.4264487982605789
+    }
+  },
+  {
+    "body": 1850102,
+    "case": 7,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.4247458296132038,
+      "gripper_and_executed": 0.4370998981821285
+    }
+  },
+  {
+    "body": 1850102,
+    "case": 8,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.607912976991775,
+      "gripper_and_executed": 0.4071311431678709
+    }
+  },
+  {
+    "body": 1850102,
+    "case": 9,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.8260640857869155,
+      "gripper_and_executed": 0.7126287496454251
+    }
+  },
+  {
+    "body": 1850102,
+    "case": 10,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.26526890430747,
+      "gripper_and_executed": 0.3686065096335247
+    }
+  },
+  {
+    "body": 1850102,
+    "case": 11,
+    "cohort": "E187",
+    "timing": "early_only",
+    "scores": {
+      "gripper": 0.5903374881939703,
+      "gripper_and_executed": 0.5182374755980094
+    }
+  },
+  {
+    "body": 1850102,
+    "case": 12,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.906659675243196,
+      "gripper_and_executed": 0.7937957246115757
+    }
+  },
+  {
+    "body": 1850102,
+    "case": 13,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.944119740529454,
+      "gripper_and_executed": 0.8812962278182905
+    }
+  },
+  {
+    "body": 1850102,
+    "case": 15,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.41393187656468616,
+      "gripper_and_executed": 0.2643333080331164
+    }
+  },
+  {
+    "body": 1850102,
+    "case": 16,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6976443500009816,
+      "gripper_and_executed": 0.6082702115666624
+    }
+  },
+  {
+    "body": 1850102,
+    "case": 17,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.32676906338425893,
+      "gripper_and_executed": 0.3765997725560856
+    }
+  },
+  {
+    "body": 1850102,
+    "case": 18,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.8379939245013596,
+      "gripper_and_executed": 0.7043573118813244
+    }
+  },
+  {
+    "body": 1850102,
+    "case": 19,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5203067432817748,
+      "gripper_and_executed": 0.3615621975964408
+    }
+  },
+  {
+    "body": 1850102,
+    "case": 20,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.3022675522637435,
+      "gripper_and_executed": 0.3051999146805216
+    }
+  },
+  {
+    "body": 1850102,
+    "case": 21,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6741716786054031,
+      "gripper_and_executed": 0.5210812412846259
+    }
+  },
+  {
+    "body": 1850102,
+    "case": 22,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.909467613729123,
+      "gripper_and_executed": 0.8054296310539153
+    }
+  },
+  {
+    "body": 1850102,
+    "case": 23,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.7242862772459782,
+      "gripper_and_executed": 0.5385436255284362
+    }
+  },
+  {
+    "body": 1850102,
+    "case": 24,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.8630537993635203,
+      "gripper_and_executed": 0.7493185317613916
+    }
+  },
+  {
+    "body": 1850102,
+    "case": 25,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5401362540919936,
+      "gripper_and_executed": 0.5639758176944764
+    }
+  },
+  {
+    "body": 1850102,
+    "case": 26,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.7256193738937813,
+      "gripper_and_executed": 0.6237228504540221
+    }
+  },
+  {
+    "body": 1850102,
+    "case": 27,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.4626456664755751,
+      "gripper_and_executed": 0.6982769596845989
+    }
+  },
+  {
+    "body": 1850102,
+    "case": 29,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6067645017521505,
+      "gripper_and_executed": 0.28583008471374083
+    }
+  },
+  {
+    "body": 1850102,
+    "case": 30,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5970395450929967,
+      "gripper_and_executed": 0.40335756209960233
+    }
+  },
+  {
+    "body": 1850102,
+    "case": 31,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.608887151771943,
+      "gripper_and_executed": 0.30210870757483804
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 32,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6453211319593345,
+      "gripper_and_executed": 0.7204399597758122
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 33,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.7148002638439864,
+      "gripper_and_executed": 0.8059328265017609
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 34,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.49753289996753974,
+      "gripper_and_executed": 0.40346362659675605
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 35,
+    "cohort": "E187",
+    "timing": "late_only",
+    "scores": {
+      "gripper": 0.5638808863114646,
+      "gripper_and_executed": 0.6228581155116609
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 36,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6516002887158071,
+      "gripper_and_executed": 0.7624559404241014
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 37,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6040474136001733,
+      "gripper_and_executed": 0.6588644877616618
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 38,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5866863287300141,
+      "gripper_and_executed": 0.6404613993019219
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 39,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6596036754097905,
+      "gripper_and_executed": 0.7318708967316006
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 40,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.7111531446223285,
+      "gripper_and_executed": 0.8343383984426199
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 41,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.616625250640297,
+      "gripper_and_executed": 0.6429126005345708
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 42,
+    "cohort": "E187",
+    "timing": "late_only",
+    "scores": {
+      "gripper": 0.6620484134765968,
+      "gripper_and_executed": 0.7356412910890655
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 43,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.589884720254446,
+      "gripper_and_executed": 0.6601781458745786
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 44,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5283271450326155,
+      "gripper_and_executed": 0.5571445891285922
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 45,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6615836551153297,
+      "gripper_and_executed": 0.7257517190559527
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 46,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6297287616041435,
+      "gripper_and_executed": 0.7095335180059624
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 47,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6426451296001938,
+      "gripper_and_executed": 0.7228315348456992
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 48,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5879716239951679,
+      "gripper_and_executed": 0.6883679396591549
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 49,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6063088088602873,
+      "gripper_and_executed": 0.6883830032382628
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 50,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5766190490819629,
+      "gripper_and_executed": 0.6376384541917595
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 51,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6634515871487195,
+      "gripper_and_executed": 0.7307913521452635
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 52,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6070234161347597,
+      "gripper_and_executed": 0.661125321298276
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 53,
+    "cohort": "E187",
+    "timing": "early_only",
+    "scores": {
+      "gripper": 0.6928721291644188,
+      "gripper_and_executed": 0.8077896964541444
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 54,
+    "cohort": "E187",
+    "timing": "early_only",
+    "scores": {
+      "gripper": 0.6324777873883459,
+      "gripper_and_executed": 0.7446497279413709
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 55,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6145716163702011,
+      "gripper_and_executed": 0.6889830360783333
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 56,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6567790359499345,
+      "gripper_and_executed": 0.7650362168030342
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 57,
+    "cohort": "E187",
+    "timing": "late_only",
+    "scores": {
+      "gripper": 0.6029831432315869,
+      "gripper_and_executed": 0.5973572411226198
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 58,
+    "cohort": "E187",
+    "timing": "late_only",
+    "scores": {
+      "gripper": 0.6457076569222513,
+      "gripper_and_executed": 0.7592600167535369
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 59,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.712757253822939,
+      "gripper_and_executed": 0.773020631081916
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 60,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5589839584525153,
+      "gripper_and_executed": 0.5711326307845187
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 61,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6426651526957583,
+      "gripper_and_executed": 0.74877402535572
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 62,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.59646040395601,
+      "gripper_and_executed": 0.6986829337815792
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 63,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.7318765238371553,
+      "gripper_and_executed": 0.7596159401990203
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 64,
+    "cohort": "E187",
+    "timing": "late_only",
+    "scores": {
+      "gripper": 0.5835973672847506,
+      "gripper_and_executed": 0.581995737607566
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 65,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.4317947141862053,
+      "gripper_and_executed": 0.4597482404879075
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 66,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5032331050366718,
+      "gripper_and_executed": 0.600379942599436
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 67,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.37825890687868274,
+      "gripper_and_executed": 0.2668118332456462
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 68,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5647593548746004,
+      "gripper_and_executed": 0.44300119293384693
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 69,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5043882260994601,
+      "gripper_and_executed": 0.69907017038395
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 70,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.40581053250393523,
+      "gripper_and_executed": 0.461019111319597
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 71,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.587499714323996,
+      "gripper_and_executed": 0.6338370055256912
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 72,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6178884529399974,
+      "gripper_and_executed": 0.5580436814205407
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 73,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.37569453423355276,
+      "gripper_and_executed": 0.2532880522197993
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 74,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.4639422905146764,
+      "gripper_and_executed": 0.6261580622131008
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 75,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.4126027463995073,
+      "gripper_and_executed": 0.4153330041723382
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 76,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5637440567167229,
+      "gripper_and_executed": 0.53618958691444
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 77,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.4578113234693213,
+      "gripper_and_executed": 0.5779649478722768
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 78,
+    "cohort": "E187",
+    "timing": "early_only",
+    "scores": {
+      "gripper": 0.5916053857680763,
+      "gripper_and_executed": 0.6150490908795633
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 79,
+    "cohort": "E187",
+    "timing": "early_only",
+    "scores": {
+      "gripper": 0.5413294561568068,
+      "gripper_and_executed": 0.570498204259418
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 80,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5923311690110127,
+      "gripper_and_executed": 0.6305763125400015
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 81,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.39835230155551904,
+      "gripper_and_executed": 0.24167045709135507
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 82,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6071827491989878,
+      "gripper_and_executed": 0.6083042510343296
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 83,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.40604226771203145,
+      "gripper_and_executed": 0.3718464476718995
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 84,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6026872207236313,
+      "gripper_and_executed": 0.5792504522143122
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 85,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.4450077762039721,
+      "gripper_and_executed": 0.5250202958244296
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 86,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.668263932257684,
+      "gripper_and_executed": 0.7257841173302695
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 87,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.46261254220887754,
+      "gripper_and_executed": 0.5567026967487103
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 88,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5121859737002923,
+      "gripper_and_executed": 0.44810143034085514
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 89,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5813248550041625,
+      "gripper_and_executed": 0.5639877976464989
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 90,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5932237730993837,
+      "gripper_and_executed": 0.58476084181381
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 91,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6071333882511766,
+      "gripper_and_executed": 0.6144048109664149
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 92,
+    "cohort": "E187",
+    "timing": "early_only",
+    "scores": {
+      "gripper": 0.6040832322254382,
+      "gripper_and_executed": 0.6072077614730165
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 93,
+    "cohort": "E187",
+    "timing": "early_only",
+    "scores": {
+      "gripper": 0.5758153957484891,
+      "gripper_and_executed": 0.5814403086846959
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 94,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5058459613921596,
+      "gripper_and_executed": 0.5124470335057155
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 95,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.40616500186556764,
+      "gripper_and_executed": 0.3819813706102648
+    }
+  },
+  {
+    "body": 1850102,
+    "case": 96,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5313701364652423,
+      "gripper_and_executed": 0.6523899768445007
+    }
+  },
+  {
+    "body": 1850102,
+    "case": 97,
+    "cohort": "E187",
+    "timing": "late_only",
+    "scores": {
+      "gripper": 0.5364425800942093,
+      "gripper_and_executed": 0.4831774910221673
+    }
+  },
+  {
+    "body": 1850102,
+    "case": 98,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.532175858478172,
+      "gripper_and_executed": 0.6488935759222675
+    }
+  },
+  {
+    "body": 1850102,
+    "case": 99,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5282855991857627,
+      "gripper_and_executed": 0.5627367461231368
+    }
+  },
+  {
+    "body": 1850102,
+    "case": 100,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5185907132305585,
+      "gripper_and_executed": 0.6571982504402256
+    }
+  },
+  {
+    "body": 1850102,
+    "case": 101,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.7066757758478545,
+      "gripper_and_executed": 0.4112255841850021
+    }
+  },
+  {
+    "body": 1850102,
+    "case": 103,
+    "cohort": "E187",
+    "timing": "early_only",
+    "scores": {
+      "gripper": 0.657600268289807,
+      "gripper_and_executed": 0.5244605172005136
+    }
+  },
+  {
+    "body": 1850102,
+    "case": 104,
+    "cohort": "E187",
+    "timing": "late_only",
+    "scores": {
+      "gripper": 0.5717684991770265,
+      "gripper_and_executed": 0.747309893435288
+    }
+  },
+  {
+    "body": 1850102,
+    "case": 105,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5084909289506949,
+      "gripper_and_executed": 0.5640249168619077
+    }
+  },
+  {
+    "body": 1850102,
+    "case": 106,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5965523474465406,
+      "gripper_and_executed": 0.5881907604285432
+    }
+  },
+  {
+    "body": 1850102,
+    "case": 107,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.9205072014031859,
+      "gripper_and_executed": 0.7817863043153461
+    }
+  },
+  {
+    "body": 1850102,
+    "case": 108,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.3966297041277699,
+      "gripper_and_executed": 0.24208632437780295
+    }
+  },
+  {
+    "body": 1850102,
+    "case": 109,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5410408557346837,
+      "gripper_and_executed": 0.3208046244329068
+    }
+  },
+  {
+    "body": 1850102,
+    "case": 110,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6886342375823954,
+      "gripper_and_executed": 0.4619911921259616
+    }
+  },
+  {
+    "body": 1850102,
+    "case": 111,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5732400496914724,
+      "gripper_and_executed": 0.36366652283605383
+    }
+  },
+  {
+    "body": 1850102,
+    "case": 112,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.9175864571342199,
+      "gripper_and_executed": 0.7508241913807205
+    }
+  },
+  {
+    "body": 1850102,
+    "case": 113,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6964837595585053,
+      "gripper_and_executed": 0.5241779789644689
+    }
+  },
+  {
+    "body": 1850102,
+    "case": 114,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.950437326543297,
+      "gripper_and_executed": 0.8621899868635748
+    }
+  },
+  {
+    "body": 1850102,
+    "case": 115,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.4519355874100525,
+      "gripper_and_executed": 0.6373013973191701
+    }
+  },
+  {
+    "body": 1850102,
+    "case": 116,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.41042095599489364,
+      "gripper_and_executed": 0.3652489442914151
+    }
+  },
+  {
+    "body": 1850102,
+    "case": 117,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.4789245340382588,
+      "gripper_and_executed": 0.6768083144659631
+    }
+  },
+  {
+    "body": 1850102,
+    "case": 118,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.3453596060357771,
+      "gripper_and_executed": 0.4788809124321446
+    }
+  },
+  {
+    "body": 1850102,
+    "case": 119,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.38087574006661384,
+      "gripper_and_executed": 0.27562771087099863
+    }
+  },
+  {
+    "body": 1850102,
+    "case": 120,
+    "cohort": "E187",
+    "timing": "early_only",
+    "scores": {
+      "gripper": 0.7734323178882812,
+      "gripper_and_executed": 0.6617845319564357
+    }
+  },
+  {
+    "body": 1850102,
+    "case": 121,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.9917841295890698,
+      "gripper_and_executed": 0.9653024672080331
+    }
+  },
+  {
+    "body": 1850102,
+    "case": 122,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.4897436446164679,
+      "gripper_and_executed": 0.3747145917872059
+    }
+  },
+  {
+    "body": 1850102,
+    "case": 123,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5978844647730883,
+      "gripper_and_executed": 0.3992993264743338
+    }
+  },
+  {
+    "body": 1850102,
+    "case": 124,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.422605150344707,
+      "gripper_and_executed": 0.3942397295021018
+    }
+  },
+  {
+    "body": 1850102,
+    "case": 125,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5053298616368688,
+      "gripper_and_executed": 0.29310703303043034
+    }
+  },
+  {
+    "body": 1850102,
+    "case": 126,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5177916953394006,
+      "gripper_and_executed": 0.3522968929537137
+    }
+  },
+  {
+    "body": 1850102,
+    "case": 127,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5050962784298153,
+      "gripper_and_executed": 0.3151078229350306
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 128,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6114967517479134,
+      "gripper_and_executed": 0.6942036000996945
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 129,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.676058572062419,
+      "gripper_and_executed": 0.793554521164841
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 130,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5888872519339904,
+      "gripper_and_executed": 0.6691765287222329
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 131,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6481130214986234,
+      "gripper_and_executed": 0.7403895998893856
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 132,
+    "cohort": "E187",
+    "timing": "late_only",
+    "scores": {
+      "gripper": 0.6549933319474014,
+      "gripper_and_executed": 0.7818974031205314
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 133,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6533476758916741,
+      "gripper_and_executed": 0.7433888125771725
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 134,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5620965292218673,
+      "gripper_and_executed": 0.5577431494553455
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 135,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6176033896850925,
+      "gripper_and_executed": 0.5949295241923023
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 136,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6176004039088667,
+      "gripper_and_executed": 0.7402618029496719
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 137,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5651302329963921,
+      "gripper_and_executed": 0.6245707861110263
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 138,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6236008529604111,
+      "gripper_and_executed": 0.7026497357750638
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 139,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6461609713984716,
+      "gripper_and_executed": 0.7438951875130149
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 140,
+    "cohort": "E187",
+    "timing": "late_only",
+    "scores": {
+      "gripper": 0.5821534055471211,
+      "gripper_and_executed": 0.6591919845776517
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 141,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6318167062084308,
+      "gripper_and_executed": 0.7571806981438192
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 142,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.667427496297548,
+      "gripper_and_executed": 0.8018998615529808
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 143,
+    "cohort": "E187",
+    "timing": "early_only",
+    "scores": {
+      "gripper": 0.6538743064395359,
+      "gripper_and_executed": 0.6438733277349887
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 144,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6265052921491557,
+      "gripper_and_executed": 0.708981598604153
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 145,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6247237923976297,
+      "gripper_and_executed": 0.6547691518005048
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 146,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6169477794395443,
+      "gripper_and_executed": 0.6801310561865277
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 147,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6332722199514372,
+      "gripper_and_executed": 0.7353437105853967
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 148,
+    "cohort": "E187",
+    "timing": "early_only",
+    "scores": {
+      "gripper": 0.6394449580245871,
+      "gripper_and_executed": 0.7516658734877926
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 149,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.668420088400436,
+      "gripper_and_executed": 0.704959970893928
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 150,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6499866719946248,
+      "gripper_and_executed": 0.7786337060459237
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 151,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6794575580668567,
+      "gripper_and_executed": 0.8122411547433032
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 152,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.625562696874679,
+      "gripper_and_executed": 0.6875888995559917
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 153,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6444416876781182,
+      "gripper_and_executed": 0.7074882044996745
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 154,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6379581357213052,
+      "gripper_and_executed": 0.735692164026034
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 155,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6112879877189418,
+      "gripper_and_executed": 0.6533686627342735
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 156,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6466340524022347,
+      "gripper_and_executed": 0.7487316718626451
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 157,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6313210712365315,
+      "gripper_and_executed": 0.7159903828928972
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 158,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.7995608563679484,
+      "gripper_and_executed": 0.859672562827337
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 159,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.7391349734339678,
+      "gripper_and_executed": 0.758984443162572
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 160,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5961537261872814,
+      "gripper_and_executed": 0.5747734835436616
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 161,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.422976623967537,
+      "gripper_and_executed": 0.4140203894250981
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 162,
+    "cohort": "E187",
+    "timing": "early_only",
+    "scores": {
+      "gripper": 0.5916114890719225,
+      "gripper_and_executed": 0.607856380219143
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 163,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.39594440835535244,
+      "gripper_and_executed": 0.2717601214109929
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 164,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.4504672782054519,
+      "gripper_and_executed": 0.5227270634105392
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 165,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.44376276460903125,
+      "gripper_and_executed": 0.4844026490998975
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 166,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.665618392757255,
+      "gripper_and_executed": 0.6813706743745949
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 167,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.4224242399603114,
+      "gripper_and_executed": 0.4468995482269241
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 168,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.38510155024910175,
+      "gripper_and_executed": 0.25260159102802865
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 169,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.43332093488995327,
+      "gripper_and_executed": 0.5322189471883542
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 170,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6032386153791237,
+      "gripper_and_executed": 0.5901930002948296
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 171,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.4621460805263268,
+      "gripper_and_executed": 0.5519149748880263
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 172,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5757574853816103,
+      "gripper_and_executed": 0.4074131767206519
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 173,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.4311556252662638,
+      "gripper_and_executed": 0.4944625777217724
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 174,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.4453628129157806,
+      "gripper_and_executed": 0.5185836158853129
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 175,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.3799709542088262,
+      "gripper_and_executed": 0.315389620835281
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 176,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.49077439197844974,
+      "gripper_and_executed": 0.6133103430527624
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 177,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.4371619644680573,
+      "gripper_and_executed": 0.50810939216968
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 178,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.552943230143414,
+      "gripper_and_executed": 0.5680309251486936
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 179,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.4384323441961191,
+      "gripper_and_executed": 0.4453934378474761
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 180,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5683309635396705,
+      "gripper_and_executed": 0.6247735565488252
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 181,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.42960588712291076,
+      "gripper_and_executed": 0.4989956230473883
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 182,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.4429855851353705,
+      "gripper_and_executed": 0.43682296013231076
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 183,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.37794762931488063,
+      "gripper_and_executed": 0.24894039940701665
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 184,
+    "cohort": "E187",
+    "timing": "early_only",
+    "scores": {
+      "gripper": 0.5449138150402626,
+      "gripper_and_executed": 0.5409917621924649
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 185,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5737585338658641,
+      "gripper_and_executed": 0.4510391201831761
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 186,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.48491637652327885,
+      "gripper_and_executed": 0.6721335664230925
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 187,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.657681883358845,
+      "gripper_and_executed": 0.6792689843993677
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 188,
+    "cohort": "E187",
+    "timing": "early_only",
+    "scores": {
+      "gripper": 0.5983446341960186,
+      "gripper_and_executed": 0.6332940601552751
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 189,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5918703079210993,
+      "gripper_and_executed": 0.6599842734901568
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 190,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.4556345142585454,
+      "gripper_and_executed": 0.5145177205795163
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 191,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5230543325631941,
+      "gripper_and_executed": 0.5649447874823224
+    }
+  },
+  {
+    "body": 1850102,
+    "case": 192,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.3654403160883434,
+      "gripper_and_executed": 0.31786796161048814
+    }
+  },
+  {
+    "body": 1850102,
+    "case": 193,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.37899807949311354,
+      "gripper_and_executed": 0.5655603731096014
+    }
+  },
+  {
+    "body": 1850102,
+    "case": 194,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5063337875576315,
+      "gripper_and_executed": 0.38079579367360716
+    }
+  },
+  {
+    "body": 1850102,
+    "case": 195,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6108885053357743,
+      "gripper_and_executed": 0.3721913256659373
+    }
+  },
+  {
+    "body": 1850102,
+    "case": 196,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.43724162990340404,
+      "gripper_and_executed": 0.6152354339945674
+    }
+  },
+  {
+    "body": 1850102,
+    "case": 197,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.8782841128289798,
+      "gripper_and_executed": 0.8159526241528772
+    }
+  },
+  {
+    "body": 1850102,
+    "case": 198,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.3978806278538665,
+      "gripper_and_executed": 0.431814878012228
+    }
+  },
+  {
+    "body": 1850102,
+    "case": 199,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.9617981933819209,
+      "gripper_and_executed": 0.878532490234191
+    }
+  },
+  {
+    "body": 1850102,
+    "case": 200,
+    "cohort": "E187",
+    "timing": "late_only",
+    "scores": {
+      "gripper": 0.3563069613541853,
+      "gripper_and_executed": 0.3208262475253646
+    }
+  },
+  {
+    "body": 1850102,
+    "case": 201,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5599003842219189,
+      "gripper_and_executed": 0.6130341185521124
+    }
+  },
+  {
+    "body": 1850102,
+    "case": 202,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.9063021974172217,
+      "gripper_and_executed": 0.8091320881068186
+    }
+  },
+  {
+    "body": 1850102,
+    "case": 203,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5170004386601247,
+      "gripper_and_executed": 0.5174464942909389
+    }
+  },
+  {
+    "body": 1850102,
+    "case": 204,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.3419000669738428,
+      "gripper_and_executed": 0.5449444317310599
+    }
+  },
+  {
+    "body": 1850102,
+    "case": 205,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.9352502420260169,
+      "gripper_and_executed": 0.7478726060539629
+    }
+  },
+  {
+    "body": 1850102,
+    "case": 206,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6555575667455803,
+      "gripper_and_executed": 0.6060614382034364
+    }
+  },
+  {
+    "body": 1850102,
+    "case": 207,
+    "cohort": "E187",
+    "timing": "late_only",
+    "scores": {
+      "gripper": 0.9176228983265386,
+      "gripper_and_executed": 0.7753899541673797
+    }
+  },
+  {
+    "body": 1850102,
+    "case": 208,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.9669023957407605,
+      "gripper_and_executed": 0.8983673381045555
+    }
+  },
+  {
+    "body": 1850102,
+    "case": 209,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.4704796587237693,
+      "gripper_and_executed": 0.283243114480712
+    }
+  },
+  {
+    "body": 1850102,
+    "case": 210,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.3652752997444765,
+      "gripper_and_executed": 0.4404864839295028
+    }
+  },
+  {
+    "body": 1850102,
+    "case": 212,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5427065592236241,
+      "gripper_and_executed": 0.3936307238432026
+    }
+  },
+  {
+    "body": 1850102,
+    "case": 213,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.10632738608423135,
+      "gripper_and_executed": 0.25669621775355006
+    }
+  },
+  {
+    "body": 1850102,
+    "case": 215,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6692535306329536,
+      "gripper_and_executed": 0.5899946124492274
+    }
+  },
+  {
+    "body": 1850102,
+    "case": 216,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.2514014000810118,
+      "gripper_and_executed": 0.25163460443939384
+    }
+  },
+  {
+    "body": 1850102,
+    "case": 217,
+    "cohort": "E187",
+    "timing": "late_only",
+    "scores": {
+      "gripper": 0.9651489514578403,
+      "gripper_and_executed": 0.8529737293198875
+    }
+  },
+  {
+    "body": 1850102,
+    "case": 218,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.45270876685715067,
+      "gripper_and_executed": 0.35705955565204334
+    }
+  },
+  {
+    "body": 1850102,
+    "case": 219,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.47945378070825434,
+      "gripper_and_executed": 0.2824035691571282
+    }
+  },
+  {
+    "body": 1850102,
+    "case": 220,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.9981309795815145,
+      "gripper_and_executed": 0.9878799561587656
+    }
+  },
+  {
+    "body": 1850102,
+    "case": 221,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5984054289739135,
+      "gripper_and_executed": 0.585983244994821
+    }
+  },
+  {
+    "body": 1850102,
+    "case": 222,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.9842159191581378,
+      "gripper_and_executed": 0.9383646064897735
+    }
+  },
+  {
+    "body": 1850102,
+    "case": 223,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.46721547170455113,
+      "gripper_and_executed": 0.2458910437435001
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 224,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6421065037507632,
+      "gripper_and_executed": 0.7787352266268731
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 225,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.7071430380925613,
+      "gripper_and_executed": 0.8282034376406556
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 226,
+    "cohort": "E187",
+    "timing": "early_only",
+    "scores": {
+      "gripper": 0.6725563299075333,
+      "gripper_and_executed": 0.7803122965295907
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 227,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6672315947983097,
+      "gripper_and_executed": 0.7318790508651514
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 228,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.7022154453829371,
+      "gripper_and_executed": 0.8337998621897186
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 229,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6505262368016339,
+      "gripper_and_executed": 0.7368713489315875
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 230,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5869885144944632,
+      "gripper_and_executed": 0.6434455925713586
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 231,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6700129040988817,
+      "gripper_and_executed": 0.8161202849401249
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 232,
+    "cohort": "E187",
+    "timing": "late_only",
+    "scores": {
+      "gripper": 0.6385656395641159,
+      "gripper_and_executed": 0.696102664751995
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 233,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6407707069080977,
+      "gripper_and_executed": 0.6755684885530363
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 234,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6688075560691172,
+      "gripper_and_executed": 0.7794389816539931
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 235,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6316005920265203,
+      "gripper_and_executed": 0.7529017246905731
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 236,
+    "cohort": "E187",
+    "timing": "early_only",
+    "scores": {
+      "gripper": 0.6489030342102076,
+      "gripper_and_executed": 0.7483088334122956
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 237,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.7008898882573754,
+      "gripper_and_executed": 0.7373630465172815
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 238,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6437188518106264,
+      "gripper_and_executed": 0.7150910076676155
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 239,
+    "cohort": "E187",
+    "timing": "early_only",
+    "scores": {
+      "gripper": 0.5644878024961568,
+      "gripper_and_executed": 0.6214205742051001
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 240,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6008085403639809,
+      "gripper_and_executed": 0.699419300993655
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 241,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6039211477160865,
+      "gripper_and_executed": 0.7035011559314186
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 242,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.7410369435041965,
+      "gripper_and_executed": 0.8791389178710284
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 243,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.594541738055366,
+      "gripper_and_executed": 0.634352033969146
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 244,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6742864083568499,
+      "gripper_and_executed": 0.7822036651366486
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 245,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6682603166000679,
+      "gripper_and_executed": 0.7449590054669338
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 246,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6705942663693487,
+      "gripper_and_executed": 0.7773337791100597
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 247,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6261036625376674,
+      "gripper_and_executed": 0.7368056443938205
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 248,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6497894674596286,
+      "gripper_and_executed": 0.7495104075451171
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 249,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6259635238895971,
+      "gripper_and_executed": 0.7267347291863695
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 250,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6737462202048801,
+      "gripper_and_executed": 0.8177286739277678
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 251,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.610929717273965,
+      "gripper_and_executed": 0.697379208734606
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 252,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6121551850968134,
+      "gripper_and_executed": 0.7165771563823605
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 253,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.590337296137257,
+      "gripper_and_executed": 0.6662344704437609
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 254,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.3837543560815778,
+      "gripper_and_executed": 0.18948031474886112
+    }
+  },
+  {
+    "body": 1850103,
+    "case": 255,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.7083202455881737,
+      "gripper_and_executed": 0.7680174449411518
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 256,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.47248045814670164,
+      "gripper_and_executed": 0.6325022821220588
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 257,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.581356962580386,
+      "gripper_and_executed": 0.596540206419113
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 258,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6008795654911617,
+      "gripper_and_executed": 0.5938234593131287
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 259,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6350339593837898,
+      "gripper_and_executed": 0.6559373472637855
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 260,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5522261114757373,
+      "gripper_and_executed": 0.7166104553691092
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 261,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.4486265724340463,
+      "gripper_and_executed": 0.3533557298372514
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 262,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.47267006043296805,
+      "gripper_and_executed": 0.32337738416007034
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 263,
+    "cohort": "E187",
+    "timing": "early_only",
+    "scores": {
+      "gripper": 0.5830742240630586,
+      "gripper_and_executed": 0.6175411769685427
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 264,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.49415808992710397,
+      "gripper_and_executed": 0.4706784850970872
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 265,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5327355672117939,
+      "gripper_and_executed": 0.5674135582532576
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 266,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.4300286066348826,
+      "gripper_and_executed": 0.40105696948498565
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 267,
+    "cohort": "E187",
+    "timing": "early_only",
+    "scores": {
+      "gripper": 0.3935911892569183,
+      "gripper_and_executed": 0.30859059743177997
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 268,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5253823272359117,
+      "gripper_and_executed": 0.6507072529263248
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 269,
+    "cohort": "E187",
+    "timing": "early_only",
+    "scores": {
+      "gripper": 0.50033241259894,
+      "gripper_and_executed": 0.42772491130217405
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 270,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.41224152824802857,
+      "gripper_and_executed": 0.36243630804338367
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 271,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.3615075075303816,
+      "gripper_and_executed": 0.4335505001619798
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 272,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.3329926944183204,
+      "gripper_and_executed": 0.2230562012020259
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 273,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5855458523866949,
+      "gripper_and_executed": 0.6052862404743125
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 274,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.4644416535009238,
+      "gripper_and_executed": 0.5381882618141242
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 275,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.6283199021927831,
+      "gripper_and_executed": 0.6572865984221398
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 276,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.4606187084404651,
+      "gripper_and_executed": 0.2731813136396631
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 277,
+    "cohort": "E187",
+    "timing": "early_only",
+    "scores": {
+      "gripper": 0.6030583447362785,
+      "gripper_and_executed": 0.611176061353582
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 278,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.40505143117635084,
+      "gripper_and_executed": 0.3096057404960337
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 279,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5911694656028,
+      "gripper_and_executed": 0.5909035112352075
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 280,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5002708459874222,
+      "gripper_and_executed": 0.5830120309484983
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 281,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.588571460968794,
+      "gripper_and_executed": 0.661201876019555
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 282,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.4104839466136553,
+      "gripper_and_executed": 0.35873697567559104
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 283,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5509492237638941,
+      "gripper_and_executed": 0.6304392131130923
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 284,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5755921169508956,
+      "gripper_and_executed": 0.6427917761334959
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 285,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.4272248885712727,
+      "gripper_and_executed": 0.431442653006882
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 286,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.45299291365307454,
+      "gripper_and_executed": 0.5236202869868656
+    }
+  },
+  {
+    "body": 1850110,
+    "case": 287,
+    "cohort": "E187",
+    "timing": "other",
+    "scores": {
+      "gripper": 0.5456969372606167,
+      "gripper_and_executed": 0.6209259553789923
+    }
+  }
+]

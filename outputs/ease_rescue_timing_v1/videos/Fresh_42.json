@@ -1,0 +1,72 @@
+{
+  "cohort": "Fresh",
+  "case": 42,
+  "body": 1850103,
+  "baseline": {
+    "success": false,
+    "collision": true,
+    "peak_mm": 68.9252843862816,
+    "steps": 670,
+    "grasped": false,
+    "lifted": false
+  },
+  "a3": {
+    "success": false,
+    "collision": true,
+    "peak_mm": 7.360407023325476,
+    "steps": 670,
+    "grasped": false,
+    "lifted": false
+  },
+  "a6": {
+    "success": true,
+    "collision": false,
+    "peak_mm": 27.217482853859625,
+    "steps": 466,
+    "grasped": true,
+    "lifted": true
+  },
+  "eligible_six": true,
+  "timing": "late_only",
+  "k3": 9,
+  "k6": 12,
+  "features": {
+    "offset_x": 1.6596396103278899,
+    "offset_y": -6.325660694097401,
+    "offset_z": 77.8316918512213,
+    "gap_xy": 6.539754341947266,
+    "gap_across": 1.1895450838281598,
+    "gap_along": -6.430658546879812,
+    "tilt": 0.027720282057204983,
+    "velocity_x": 5.052226265403933,
+    "velocity_y": -39.418753476032045,
+    "velocity_z": -85.12960731314004,
+    "last_velocity_x": -28.80713461868717,
+    "last_velocity_y": -80.81868943390648,
+    "last_velocity_z": -57.73484272789536,
+    "speed_xy": 39.74120174127886,
+    "closing_speed_xy": -39.41043054949247,
+    "velocity_across": 12.19992677494128,
+    "velocity_along": -37.82228050405074,
+    "projected_gap_xy": 12.871485290977335,
+    "projected_across": 3.1415333678187656,
+    "projected_along": -12.48222342752793
+  },
+  "scores": {
+    "gripper": 0.6611067908489848
+  },
+  "gap_cut_mm": 110.80153906605358,
+  "picked": "late",
+  "correct": true,
+  "tags": [
+    "Only late rescues  |  Gap rule picked late"
+  ],
+  "file": "Fresh_42.mp4",
+  "sha256": "6655e5a81af731efed798c65762a62dae5306403f7e6a8a28c808b3f5da485b6",
+  "frames": 136,
+  "prefix_verified": [
+    9,
+    12
+  ],
+  "displayed_states_verified": true
+}

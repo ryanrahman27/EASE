@@ -1,0 +1,49 @@
+{
+  "case": 341,
+  "cohort": "E185",
+  "body": 1850110,
+  "k3": 83,
+  "k6": 86,
+  "baseline": {
+    "success": false,
+    "collision": false,
+    "peak_mm": 26.515421930951707,
+    "steps": 671,
+    "grasped": false,
+    "lifted": false
+  },
+  "a3": {
+    "success": true,
+    "collision": false,
+    "peak_mm": 0.29578280077901636,
+    "steps": 377,
+    "grasped": true,
+    "lifted": true
+  },
+  "a6": {
+    "success": false,
+    "collision": false,
+    "peak_mm": 25.142105497351345,
+    "steps": 669,
+    "grasped": false,
+    "lifted": false
+  },
+  "timing": "early_only",
+  "scores": {
+    "gripper": 0.570988612880699,
+    "gripper_and_executed": 0.5444050618294288
+  },
+  "picked": "early",
+  "correct": true,
+  "tags": [
+    "Only early rescues  |  Predicted early"
+  ],
+  "file": "E185_341.mp4",
+  "sha256": "fc7c7b609c11af09162126fcb8d9e6234178b44644ed6667ee3b9c5d58459856",
+  "frames": 125,
+  "prefix_verified": [
+    83,
+    86
+  ],
+  "displayed_states_verified": true
+}

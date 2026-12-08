@@ -1,0 +1,271 @@
+{
+  "E185": {
+    "gap": {
+      "n": 374,
+      "exclusive": 11,
+      "early_only": 6,
+      "late_only": 5,
+      "per_arm": {
+        "1850100": {
+          "early": 0,
+          "late": 0,
+          "correct_early": 0,
+          "correct_late": 0,
+          "auc": null
+        },
+        "1850101": {
+          "early": 0,
+          "late": 0,
+          "correct_early": 0,
+          "correct_late": 0,
+          "auc": null
+        },
+        "1850102": {
+          "early": 2,
+          "late": 1,
+          "correct_early": 2,
+          "correct_late": 0,
+          "auc": 0.0
+        },
+        "1850103": {
+          "early": 3,
+          "late": 3,
+          "correct_early": 0,
+          "correct_late": 3,
+          "auc": 0.5555555555555556
+        },
+        "1850104": {
+          "early": 0,
+          "late": 0,
+          "correct_early": 0,
+          "correct_late": 0,
+          "auc": null
+        },
+        "1850105": {
+          "early": 0,
+          "late": 0,
+          "correct_early": 0,
+          "correct_late": 0,
+          "auc": null
+        },
+        "1850106": {
+          "early": 0,
+          "late": 0,
+          "correct_early": 0,
+          "correct_late": 0,
+          "auc": null
+        },
+        "1850107": {
+          "early": 0,
+          "late": 0,
+          "correct_early": 0,
+          "correct_late": 0,
+          "auc": null
+        },
+        "1850108": {
+          "early": 0,
+          "late": 0,
+          "correct_early": 0,
+          "correct_late": 0,
+          "auc": null
+        },
+        "1850109": {
+          "early": 0,
+          "late": 0,
+          "correct_early": 0,
+          "correct_late": 0,
+          "auc": null
+        },
+        "1850110": {
+          "early": 1,
+          "late": 0,
+          "correct_early": 1,
+          "correct_late": 0,
+          "auc": null
+        },
+        "1850111": {
+          "early": 0,
+          "late": 1,
+          "correct_early": 0,
+          "correct_late": 0,
+          "auc": null
+        },
+        "1850112": {
+          "early": 0,
+          "late": 0,
+          "correct_early": 0,
+          "correct_late": 0,
+          "auc": null
+        },
+        "1850113": {
+          "early": 0,
+          "late": 0,
+          "correct_early": 0,
+          "correct_late": 0,
+          "auc": null
+        },
+        "1850114": {
+          "early": 0,
+          "late": 0,
+          "correct_early": 0,
+          "correct_late": 0,
+          "auc": null
+        },
+        "1850115": {
+          "early": 0,
+          "late": 0,
+          "correct_early": 0,
+          "correct_late": 0,
+          "auc": null
+        }
+      },
+      "auc": 0.5333333333333333,
+      "within_arm_auc": 0.2777777777777778,
+      "correct_early": 3,
+      "correct_late": 3,
+      "chose_early": 131,
+      "completions": 233,
+      "E120": 239,
+      "fixed_early": 232,
+      "fixed_late": 230,
+      "task_gains": 11,
+      "task_losses": 17
+    },
+    "gap_medians": {
+      "early_only": 15.13380736698985,
+      "late_only": 7.323000820973931
+    }
+  },
+  "E187": {
+    "gap": {
+      "n": 283,
+      "exclusive": 34,
+      "early_only": 21,
+      "late_only": 13,
+      "per_arm": {
+        "1850102": {
+          "early": 3,
+          "late": 5,
+          "correct_early": 3,
+          "correct_late": 0,
+          "auc": 0.3333333333333333
+        },
+        "1850103": {
+          "early": 7,
+          "late": 7,
+          "correct_early": 0,
+          "correct_late": 7,
+          "auc": 0.3673469387755102
+        },
+        "1850110": {
+          "early": 11,
+          "late": 1,
+          "correct_early": 11,
+          "correct_late": 0,
+          "auc": 0.09090909090909091
+        }
+      },
+      "auc": 0.45787545787545786,
+      "within_arm_auc": 0.26386312100597814,
+      "correct_early": 14,
+      "correct_late": 7,
+      "chose_early": 160,
+      "completions": 157,
+      "E120": 159,
+      "fixed_early": 160,
+      "fixed_late": 150,
+      "task_gains": 42,
+      "task_losses": 44
+    },
+    "gap_medians": {
+      "early_only": 15.642774687084936,
+      "late_only": 6.287439731882721
+    }
+  },
+  "Fresh": {
+    "gap": {
+      "n": 71,
+      "exclusive": 9,
+      "early_only": 8,
+      "late_only": 1,
+      "per_arm": {
+        "1850102": {
+          "early": 1,
+          "late": 0,
+          "correct_early": 1,
+          "correct_late": 0,
+          "auc": null
+        },
+        "1850103": {
+          "early": 2,
+          "late": 1,
+          "correct_early": 0,
+          "correct_late": 1,
+          "auc": 0.0
+        },
+        "1850110": {
+          "early": 5,
+          "late": 0,
+          "correct_early": 5,
+          "correct_late": 0,
+          "auc": null
+        }
+      },
+      "auc": 0.75,
+      "within_arm_auc": 0.0,
+      "correct_early": 6,
+      "correct_late": 1,
+      "chose_early": 37,
+      "completions": 31,
+      "E120": 36,
+      "fixed_early": 34,
+      "fixed_late": 24,
+      "task_gains": 12,
+      "task_losses": 17
+    },
+    "gripper": {
+      "n": 71,
+      "exclusive": 9,
+      "early_only": 8,
+      "late_only": 1,
+      "per_arm": {
+        "1850102": {
+          "early": 1,
+          "late": 0,
+          "correct_early": 1,
+          "correct_late": 0,
+          "auc": null
+        },
+        "1850103": {
+          "early": 2,
+          "late": 1,
+          "correct_early": 2,
+          "correct_late": 0,
+          "auc": 0.0
+        },
+        "1850110": {
+          "early": 5,
+          "late": 0,
+          "correct_early": 4,
+          "correct_late": 0,
+          "auc": null
+        }
+      },
+      "auc": 0.125,
+      "within_arm_auc": 0.0,
+      "correct_early": 7,
+      "correct_late": 0,
+      "chose_early": 51,
+      "completions": 33,
+      "E120": 36,
+      "fixed_early": 34,
+      "fixed_late": 24,
+      "task_gains": 12,
+      "task_losses": 15
+    },
+    "gap_medians": {
+      "early_only": 13.722051615922481,
+      "late_only": 6.539754341947266
+    }
+  }
+}

@@ -1,0 +1,13 @@
+[
+  {
+    "case": 0,
+    "body": 1850102,
+    "reason": "outside initial contact-free decision population",
+    "baseline": {
+      "success": false,
+      "collision": true,
+      "peak_mm": 10.134353357339076,
+      "steps": 371
+    }
+  }
+]

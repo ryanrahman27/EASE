@@ -1,0 +1,300 @@
+{
+  "E185": {
+    "gripper": {
+      "n": 374,
+      "arms": 16,
+      "early_only": 6,
+      "late_only": 5,
+      "both_rescue": 5,
+      "conditional": {
+        "n": 11,
+        "events": 6,
+        "auc": 0.6,
+        "ap": 0.7064814814814815,
+        "brier": 0.23906972807069723
+      },
+      "bootstrap": {
+        "valid": 3969,
+        "interval": [
+          0.2777777777777778,
+          1.0
+        ]
+      },
+      "within_arm_auc": 0.5277777777777778,
+      "per_arm": {
+        "1850102": {
+          "n": 3,
+          "events": 2,
+          "auc": 0.5,
+          "ap": 0.8333333333333333,
+          "brier": 0.22421471962785233,
+          "correct_early": 2,
+          "correct_late": 0
+        },
+        "1850103": {
+          "n": 6,
+          "events": 3,
+          "auc": 0.5555555555555556,
+          "ap": 0.7222222222222222,
+          "brier": 0.2561027406179663,
+          "correct_early": 3,
+          "correct_late": 0
+        },
+        "1850110": {
+          "n": 1,
+          "events": 1,
+          "auc": null,
+          "ap": 1.0,
+          "brier": 0.18405077027802672,
+          "correct_early": 1,
+          "correct_late": 0
+        },
+        "1850111": {
+          "n": 1,
+          "events": 0,
+          "auc": null,
+          "ap": null,
+          "brier": 0.2364556359082882,
+          "correct_early": 0,
+          "correct_late": 1
+        }
+      },
+      "correct_early": 6,
+      "correct_late": 1,
+      "chose_early": 299,
+      "early_only_vs_all": {
+        "n": 374,
+        "events": 6,
+        "auc": 0.7590579710144928,
+        "ap": 0.2308776364438112,
+        "brier": 0.3417904446368931
+      },
+      "fixed_early": 232,
+      "fixed_late": 230,
+      "E120": 239,
+      "timed_success": 233,
+      "task_gains": 12,
+      "task_losses": 18,
+      "sacrificed_vs_always_early": 0,
+      "gained_vs_always_early": 1
+    },
+    "gripper_and_executed": {
+      "n": 374,
+      "arms": 16,
+      "early_only": 6,
+      "late_only": 5,
+      "both_rescue": 5,
+      "conditional": {
+        "n": 11,
+        "events": 6,
+        "auc": 0.6333333333333333,
+        "ap": 0.7946127946127947,
+        "brier": 0.25199908860206705
+      },
+      "bootstrap": {
+        "valid": 3969,
+        "interval": [
+          0.0,
+          0.875
+        ]
+      },
+      "within_arm_auc": 0.6388888888888888,
+      "per_arm": {
+        "1850102": {
+          "n": 3,
+          "events": 2,
+          "auc": 0.5,
+          "ap": 0.8333333333333333,
+          "brier": 0.19319230725601821,
+          "correct_early": 2,
+          "correct_late": 0
+        },
+        "1850103": {
+          "n": 6,
+          "events": 3,
+          "auc": 0.7777777777777778,
+          "ap": 0.8666666666666667,
+          "brier": 0.27661147838124445,
+          "correct_early": 3,
+          "correct_late": 0
+        },
+        "1850110": {
+          "n": 1,
+          "events": 1,
+          "auc": null,
+          "ap": 1.0,
+          "brier": 0.20756674768664657,
+          "correct_early": 1,
+          "correct_late": 0
+        },
+        "1850111": {
+          "n": 1,
+          "events": 0,
+          "auc": null,
+          "ap": null,
+          "brier": 0.32517743488056916,
+          "correct_early": 0,
+          "correct_late": 0
+        }
+      },
+      "correct_early": 6,
+      "correct_late": 0,
+      "chose_early": 307,
+      "early_only_vs_all": {
+        "n": 374,
+        "events": 6,
+        "auc": 0.6920289855072463,
+        "ap": 0.03884917423828316,
+        "brier": 0.41077860487829115
+      },
+      "fixed_early": 232,
+      "fixed_late": 230,
+      "E120": 239,
+      "timed_success": 233,
+      "task_gains": 11,
+      "task_losses": 17,
+      "sacrificed_vs_always_early": 0,
+      "gained_vs_always_early": 1
+    }
+  },
+  "E187": {
+    "gripper": {
+      "n": 283,
+      "arms": 3,
+      "early_only": 21,
+      "late_only": 13,
+      "both_rescue": 21,
+      "conditional": {
+        "n": 34,
+        "events": 21,
+        "auc": 0.4835164835164835,
+        "ap": 0.5969822027508598,
+        "brier": 0.26476061439106885
+      },
+      "bootstrap": {
+        "valid": 4000,
+        "interval": [
+          0.36015325670498083,
+          0.6530612244897959
+        ]
+      },
+      "within_arm_auc": 0.5692022263450834,
+      "per_arm": {
+        "1850102": {
+          "n": 8,
+          "events": 3,
+          "auc": 0.6,
+          "ap": 0.4777777777777778,
+          "brier": 0.35644783194550184,
+          "correct_early": 3,
+          "correct_late": 1
+        },
+        "1850103": {
+          "n": 14,
+          "events": 7,
+          "auc": 0.6530612244897959,
+          "ap": 0.7185897435897436,
+          "brier": 0.25798886314071173,
+          "correct_early": 7,
+          "correct_late": 0
+        },
+        "1850110": {
+          "n": 12,
+          "events": 11,
+          "auc": 0.45454545454545453,
+          "ap": 0.9406172110717563,
+          "brier": 0.2115361791468634,
+          "correct_early": 10,
+          "correct_late": 0
+        }
+      },
+      "correct_early": 20,
+      "correct_late": 1,
+      "chose_early": 205,
+      "early_only_vs_all": {
+        "n": 283,
+        "events": 21,
+        "auc": 0.5723373318793166,
+        "ap": 0.08376174128749543,
+        "brier": 0.34169559414293266
+      },
+      "fixed_early": 160,
+      "fixed_late": 150,
+      "E120": 159,
+      "timed_success": 162,
+      "task_gains": 42,
+      "task_losses": 39,
+      "sacrificed_vs_always_early": 2,
+      "gained_vs_always_early": 4
+    },
+    "gripper_and_executed": {
+      "n": 283,
+      "arms": 3,
+      "early_only": 21,
+      "late_only": 13,
+      "both_rescue": 21,
+      "conditional": {
+        "n": 34,
+        "events": 21,
+        "auc": 0.3663003663003663,
+        "ap": 0.5465454397499819,
+        "brier": 0.27463364279393965
+      },
+      "bootstrap": {
+        "valid": 4000,
+        "interval": [
+          0.31800766283524906,
+          0.6326530612244898
+        ]
+      },
+      "within_arm_auc": 0.5260358688930117,
+      "per_arm": {
+        "1850102": {
+          "n": 8,
+          "events": 3,
+          "auc": 0.4,
+          "ap": 0.3833333333333333,
+          "brier": 0.34953480526685266,
+          "correct_early": 3,
+          "correct_late": 2
+        },
+        "1850103": {
+          "n": 14,
+          "events": 7,
+          "auc": 0.6326530612244898,
+          "ap": 0.6759335902193044,
+          "brier": 0.2813190320383808,
+          "correct_early": 7,
+          "correct_late": 0
+        },
+        "1850110": {
+          "n": 12,
+          "events": 11,
+          "auc": 0.5454545454545454,
+          "ap": 0.9536042240587694,
+          "brier": 0.2168999136934829,
+          "correct_early": 9,
+          "correct_late": 0
+        }
+      },
+      "correct_early": 19,
+      "correct_late": 2,
+      "chose_early": 203,
+      "early_only_vs_all": {
+        "n": 283,
+        "events": 21,
+        "auc": 0.5305343511450382,
+        "ap": 0.07889508259512745,
+        "brier": 0.3584275681293737
+      },
+      "fixed_early": 160,
+      "fixed_late": 150,
+      "E120": 159,
+      "timed_success": 161,
+      "task_gains": 42,
+      "task_losses": 40,
+      "sacrificed_vs_always_early": 3,
+      "gained_vs_always_early": 4
+    }
+  }
+}

@@ -1,0 +1,578 @@
+[
+  {
+    "cohort": "Fresh",
+    "case": 13,
+    "body": 1850102,
+    "baseline": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 14.678194372922713,
+      "steps": 724,
+      "grasped": false,
+      "lifted": false
+    },
+    "a3": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 473,
+      "grasped": true,
+      "lifted": true
+    },
+    "a6": {
+      "success": false,
+      "collision": true,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 571,
+      "grasped": true,
+      "lifted": true
+    },
+    "eligible_six": true,
+    "timing": "early_only",
+    "k3": 83,
+    "k6": 86,
+    "features": {
+      "offset_x": -57.97191708208532,
+      "offset_y": -94.57831625581295,
+      "offset_z": 27.944014494422465,
+      "gap_xy": 110.9315152513331,
+      "gap_across": 89.0603287415988,
+      "gap_along": -66.13666850087854,
+      "tilt": 0.06494538527410942,
+      "velocity_x": -34.0677747064889,
+      "velocity_y": -43.39754060883842,
+      "velocity_z": -104.4508932002498,
+      "last_velocity_x": -35.24901415557918,
+      "last_velocity_y": -39.436443243388766,
+      "last_velocity_z": -103.68012559524438,
+      "speed_xy": 55.17209262251944,
+      "closing_speed_xy": -54.803547189534,
+      "velocity_across": 47.79412101002146,
+      "velocity_along": -27.56232575867445,
+      "projected_gap_xy": 119.70441686433544,
+      "projected_across": 96.70738810320222,
+      "projected_along": -70.54664062226645
+    },
+    "scores": {
+      "gripper": 0.8208166686832077
+    },
+    "gap_cut_mm": 6.167672609998509,
+    "picked": "early",
+    "correct": true,
+    "tags": [
+      "Only early rescues  |  Gap rule picked early"
+    ]
+  },
+  {
+    "cohort": "Fresh",
+    "case": 38,
+    "body": 1850103,
+    "baseline": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 674,
+      "grasped": false,
+      "lifted": false
+    },
+    "a3": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 479,
+      "grasped": true,
+      "lifted": true
+    },
+    "a6": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 24.038940665746992,
+      "steps": 674,
+      "grasped": false,
+      "lifted": false
+    },
+    "eligible_six": true,
+    "timing": "early_only",
+    "k3": 13,
+    "k6": 16,
+    "features": {
+      "offset_x": 4.372712880184593,
+      "offset_y": 0.004098871362379075,
+      "offset_z": 80.44809396609188,
+      "gap_xy": 4.3727148012737675,
+      "gap_across": -3.8396644823978825,
+      "gap_along": -2.092274216227616,
+      "tilt": 0.043920493969429195,
+      "velocity_x": 32.47409626886041,
+      "velocity_y": 26.34519836117848,
+      "velocity_z": -70.87141833979163,
+      "last_velocity_x": 18.274446186224147,
+      "last_velocity_y": -10.276998940886815,
+      "last_velocity_z": -83.03774404409408,
+      "speed_xy": 41.816700075078316,
+      "closing_speed_xy": -32.498777319047484,
+      "velocity_across": -41.12824059182473,
+      "velocity_along": 7.556734148429175,
+      "projected_gap_xy": 10.457545112483244,
+      "projected_across": -10.420182977089837,
+      "projected_along": -0.8831967524789475
+    },
+    "scores": {
+      "gripper": 0.6441190348171092
+    },
+    "gap_cut_mm": 110.80153906605358,
+    "picked": "late",
+    "correct": false,
+    "tags": [
+      "Only early rescues  |  Gap rule picked late"
+    ]
+  },
+  {
+    "cohort": "Fresh",
+    "case": 42,
+    "body": 1850103,
+    "baseline": {
+      "success": false,
+      "collision": true,
+      "peak_mm": 68.9252843862816,
+      "steps": 670,
+      "grasped": false,
+      "lifted": false
+    },
+    "a3": {
+      "success": false,
+      "collision": true,
+      "peak_mm": 7.360407023325476,
+      "steps": 670,
+      "grasped": false,
+      "lifted": false
+    },
+    "a6": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 27.217482853859625,
+      "steps": 466,
+      "grasped": true,
+      "lifted": true
+    },
+    "eligible_six": true,
+    "timing": "late_only",
+    "k3": 9,
+    "k6": 12,
+    "features": {
+      "offset_x": 1.6596396103278899,
+      "offset_y": -6.325660694097401,
+      "offset_z": 77.8316918512213,
+      "gap_xy": 6.539754341947266,
+      "gap_across": 1.1895450838281598,
+      "gap_along": -6.430658546879812,
+      "tilt": 0.027720282057204983,
+      "velocity_x": 5.052226265403933,
+      "velocity_y": -39.418753476032045,
+      "velocity_z": -85.12960731314004,
+      "last_velocity_x": -28.80713461868717,
+      "last_velocity_y": -80.81868943390648,
+      "last_velocity_z": -57.73484272789536,
+      "speed_xy": 39.74120174127886,
+      "closing_speed_xy": -39.41043054949247,
+      "velocity_across": 12.19992677494128,
+      "velocity_along": -37.82228050405074,
+      "projected_gap_xy": 12.871485290977335,
+      "projected_across": 3.1415333678187656,
+      "projected_along": -12.48222342752793
+    },
+    "scores": {
+      "gripper": 0.6611067908489848
+    },
+    "gap_cut_mm": 110.80153906605358,
+    "picked": "late",
+    "correct": true,
+    "tags": [
+      "Only late rescues  |  Gap rule picked late"
+    ]
+  },
+  {
+    "cohort": "Fresh",
+    "case": 43,
+    "body": 1850103,
+    "baseline": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 15.94835169621224,
+      "steps": 675,
+      "grasped": false,
+      "lifted": false
+    },
+    "a3": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 500,
+      "grasped": true,
+      "lifted": true
+    },
+    "a6": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 6.162626671314775,
+      "steps": 675,
+      "grasped": false,
+      "lifted": false
+    },
+    "eligible_six": true,
+    "timing": "early_only",
+    "k3": 14,
+    "k6": 17,
+    "features": {
+      "offset_x": 5.2119971620559475,
+      "offset_y": -0.10971802343310438,
+      "offset_z": 80.13043710740276,
+      "gap_xy": 5.213151874053289,
+      "gap_across": -4.303830134712747,
+      "gap_along": -2.9417679435135216,
+      "tilt": 0.03714255063652934,
+      "velocity_x": 30.96864356420444,
+      "velocity_y": 18.129132822332014,
+      "velocity_z": -92.55122080446219,
+      "last_velocity_x": 13.156319821477913,
+      "last_velocity_y": -40.727432884815094,
+      "last_velocity_z": -59.61785541424569,
+      "speed_xy": 35.88484834991639,
+      "closing_speed_xy": -30.580231230743472,
+      "velocity_across": -35.841923279767045,
+      "velocity_along": -1.7546728195849486,
+      "projected_gap_xy": 10.54309485463667,
+      "projected_across": -10.038537859475474,
+      "projected_along": -3.222515594647113
+    },
+    "scores": {
+      "gripper": 0.6521399199985278
+    },
+    "gap_cut_mm": 110.80153906605358,
+    "picked": "late",
+    "correct": false,
+    "tags": [
+      "Only early rescues  |  Gap rule picked late"
+    ]
+  },
+  {
+    "cohort": "Fresh",
+    "case": 53,
+    "body": 1850110,
+    "baseline": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 23.379335013671685,
+      "steps": 664,
+      "grasped": false,
+      "lifted": false
+    },
+    "a3": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 370,
+      "grasped": true,
+      "lifted": true
+    },
+    "a6": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 20.965809904919357,
+      "steps": 663,
+      "grasped": false,
+      "lifted": false
+    },
+    "eligible_six": true,
+    "timing": "early_only",
+    "k3": 79,
+    "k6": 82,
+    "features": {
+      "offset_x": 0.3357768024391805,
+      "offset_y": -10.200748549837934,
+      "offset_z": 65.22062170314113,
+      "gap_xy": 10.206273415800549,
+      "gap_across": -8.390465886386064,
+      "gap_along": -5.811032545724444,
+      "tilt": 0.04042684732902338,
+      "velocity_x": -1.848211141574722,
+      "velocity_y": -33.634463999694084,
+      "velocity_z": -197.70303741260818,
+      "last_velocity_x": 88.21279750843014,
+      "last_velocity_y": 44.72893527897488,
+      "last_velocity_z": -129.07506429671034,
+      "speed_xy": 33.68520525350199,
+      "closing_speed_xy": -33.55545256233393,
+      "velocity_across": -25.903825511070337,
+      "velocity_along": -21.533343373999777,
+      "projected_gap_xy": 15.582314292029826,
+      "projected_across": -12.535077968157319,
+      "projected_along": -9.256367485564407
+    },
+    "scores": {
+      "gripper": 0.41414666163101194
+    },
+    "gap_cut_mm": 7.5602142787676945,
+    "picked": "early",
+    "correct": true,
+    "tags": [
+      "Only early rescues  |  Gap rule picked early"
+    ]
+  },
+  {
+    "cohort": "Fresh",
+    "case": 54,
+    "body": 1850110,
+    "baseline": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 21.31833450030414,
+      "steps": 652,
+      "grasped": false,
+      "lifted": false
+    },
+    "a3": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 3.5535198910010917,
+      "steps": 352,
+      "grasped": true,
+      "lifted": true
+    },
+    "a6": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 20.608080271194417,
+      "steps": 649,
+      "grasped": false,
+      "lifted": false
+    },
+    "eligible_six": true,
+    "timing": "early_only",
+    "k3": 64,
+    "k6": 67,
+    "features": {
+      "offset_x": 1.7296239392752821,
+      "offset_y": -18.01194724311478,
+      "offset_z": 65.16596366411665,
+      "gap_xy": 18.09480153138089,
+      "gap_across": -16.022839685418386,
+      "gap_along": -8.407761347436416,
+      "tilt": 0.02143133439732887,
+      "velocity_x": 7.34891927169079,
+      "velocity_y": -99.94404858950737,
+      "velocity_z": -213.26699418066875,
+      "last_velocity_x": 23.590242087977163,
+      "last_velocity_y": -98.60000744309691,
+      "last_velocity_z": -185.20492603465442,
+      "speed_xy": 100.21386861569431,
+      "closing_speed_xy": -100.18887435784296,
+      "velocity_across": -87.67673881858786,
+      "velocity_along": -48.53461582273796,
+      "projected_gap_xy": 34.12690017861788,
+      "projected_across": -30.051117896392444,
+      "projected_along": -16.173299879074488
+    },
+    "scores": {
+      "gripper": 0.5939177742956637
+    },
+    "gap_cut_mm": 7.5602142787676945,
+    "picked": "early",
+    "correct": true,
+    "tags": [
+      "Only early rescues  |  Gap rule picked early"
+    ]
+  },
+  {
+    "cohort": "Fresh",
+    "case": 57,
+    "body": 1850110,
+    "baseline": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 20.45197719676378,
+      "steps": 628,
+      "grasped": false,
+      "lifted": false
+    },
+    "a3": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 336,
+      "grasped": true,
+      "lifted": true
+    },
+    "a6": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 20.092189588741064,
+      "steps": 625,
+      "grasped": false,
+      "lifted": false
+    },
+    "eligible_six": true,
+    "timing": "early_only",
+    "k3": 40,
+    "k6": 43,
+    "features": {
+      "offset_x": 3.7265394622581494,
+      "offset_y": -12.813875749223874,
+      "offset_z": 69.5321387457331,
+      "gap_xy": 13.34475582692748,
+      "gap_across": -13.082923760931527,
+      "gap_along": -2.630515908708443,
+      "tilt": 0.01534433596523258,
+      "velocity_x": 13.383483550947577,
+      "velocity_y": -58.013582051184265,
+      "velocity_z": -185.10414599697498,
+      "last_velocity_x": 45.64513890070593,
+      "last_velocity_y": -57.19082205007994,
+      "last_velocity_z": -139.71607112042983,
+      "speed_xy": 59.53732723567605,
+      "closing_speed_xy": -59.443044298024326,
+      "velocity_across": -57.61652265390899,
+      "velocity_along": -15.000988355423974,
+      "projected_gap_xy": 22.861924442298662,
+      "projected_across": -22.301567385556964,
+      "projected_along": -5.030674045576278
+    },
+    "scores": {
+      "gripper": 0.5157058191469523
+    },
+    "gap_cut_mm": 7.5602142787676945,
+    "picked": "early",
+    "correct": true,
+    "tags": [
+      "Only early rescues  |  Gap rule picked early"
+    ]
+  },
+  {
+    "cohort": "Fresh",
+    "case": 60,
+    "body": 1850110,
+    "baseline": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 23.953277381877808,
+      "steps": 639,
+      "grasped": false,
+      "lifted": false
+    },
+    "a3": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 344,
+      "grasped": true,
+      "lifted": true
+    },
+    "a6": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 23.25664861440721,
+      "steps": 639,
+      "grasped": false,
+      "lifted": false
+    },
+    "eligible_six": true,
+    "timing": "early_only",
+    "k3": 54,
+    "k6": 57,
+    "features": {
+      "offset_x": -1.860576222611543,
+      "offset_y": -13.976045698422922,
+      "offset_z": 65.95748795958639,
+      "gap_xy": 14.09934740491748,
+      "gap_across": -10.242287866353022,
+      "gap_along": -9.689537476438744,
+      "tilt": 0.02625119447435757,
+      "velocity_x": -17.07054874189873,
+      "velocity_y": -70.41954117948205,
+      "velocity_z": -217.74672580513004,
+      "last_velocity_x": 58.83906301472758,
+      "last_velocity_y": -79.30736027453797,
+      "last_velocity_z": -189.51847074264032,
+      "speed_xy": 72.45906026356062,
+      "closing_speed_xy": -72.05636924218126,
+      "velocity_across": -47.101809148023776,
+      "velocity_along": -55.061193133289905,
+      "projected_gap_xy": 25.657415347390035,
+      "projected_across": -17.77857733003683,
+      "projected_along": -18.499328377765128
+    },
+    "scores": {
+      "gripper": 0.5384771547199252
+    },
+    "gap_cut_mm": 7.5602142787676945,
+    "picked": "early",
+    "correct": true,
+    "tags": [
+      "Only early rescues  |  Gap rule picked early"
+    ]
+  },
+  {
+    "cohort": "Fresh",
+    "case": 61,
+    "body": 1850110,
+    "baseline": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 22.186201522622284,
+      "steps": 655,
+      "grasped": false,
+      "lifted": false
+    },
+    "a3": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 8.47564145329614,
+      "steps": 359,
+      "grasped": true,
+      "lifted": true
+    },
+    "a6": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 20.611849001919236,
+      "steps": 654,
+      "grasped": false,
+      "lifted": false
+    },
+    "eligible_six": true,
+    "timing": "early_only",
+    "k3": 69,
+    "k6": 72,
+    "features": {
+      "offset_x": 0.5598060519578785,
+      "offset_y": -18.64473691728638,
+      "offset_z": 66.06054278631419,
+      "gap_xy": 18.653139079807193,
+      "gap_across": -15.808099195572494,
+      "gap_along": -9.901696690647041,
+      "tilt": 0.032849995522242985,
+      "velocity_x": 0.6898857130825202,
+      "velocity_y": -100.42673719359968,
+      "velocity_z": -198.97799895510448,
+      "last_velocity_x": 50.41786704046008,
+      "last_velocity_y": -104.67713911007057,
+      "last_velocity_z": -148.60026689603734,
+      "speed_xy": 100.42910676516769,
+      "closing_speed_xy": -100.40220515274399,
+      "velocity_across": -83.85467056849457,
+      "velocity_along": -55.26662382938463,
+      "projected_gap_xy": 34.719483764681264,
+      "projected_across": -29.224846486531625,
+      "projected_along": -18.74435650334858
+    },
+    "scores": {
+      "gripper": 0.5755961002667653
+    },
+    "gap_cut_mm": 7.5602142787676945,
+    "picked": "early",
+    "correct": true,
+    "tags": [
+      "Only early rescues  |  Gap rule picked early"
+    ]
+  }
+]
