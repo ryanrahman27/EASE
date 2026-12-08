@@ -1,0 +1,20 @@
+{
+  "case": 0,
+  "file": "E185_0.mp4",
+  "sha256": "325432e4be70ccd811d97d3efc8fe9f5de903443a3c6ced2925e8d3076d064cc",
+  "frames": 76,
+  "prefix_steps_verified": 58,
+  "shown_states_verified": true,
+  "online": {
+    "success": true,
+    "collision": false,
+    "peak_mm": 0.3916150496318339,
+    "steps": 371
+  },
+  "switched": {
+    "success": true,
+    "collision": false,
+    "peak_mm": 0.08883668554253582,
+    "steps": 391
+  }
+}

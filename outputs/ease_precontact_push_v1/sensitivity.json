@@ -1,0 +1,190 @@
+{
+  "E185_cluster_bootstrap": {
+    "auc": [
+      0.4911748700454841,
+      0.7831973874292869
+    ],
+    "vs_position": [
+      -0.006467309828510514,
+      0.1136433467087954
+    ],
+    "vs_prior_actions": [
+      -0.10926594574780059,
+      0.0883879887871022
+    ],
+    "vs_prior_history": [
+      -0.019342475227032984,
+      0.17920671062987134
+    ]
+  },
+  "severe_push": {
+    "E185": {
+      "n": 374,
+      "events": 67,
+      "auc": 0.6145169915892849,
+      "ap": 0.24839967664161447,
+      "brier": 0.1594039656160683
+    },
+    "E187": {
+      "n": 283,
+      "events": 92,
+      "auc": 0.6082972911450034,
+      "ap": 0.39332393501905843,
+      "brier": 0.22879345460941933
+    }
+  },
+  "placement208": [
+    {
+      "start": 1902,
+      "swap": "bias",
+      "score": 0.2934541118886034,
+      "threshold": 0.2956878258218256,
+      "warning": false,
+      "switched": {
+        "success": true,
+        "collision": false,
+        "peak_mm": 4.440892098500626e-13,
+        "steps": 337
+      },
+      "baseline": {
+        "success": false,
+        "collision": false,
+        "peak_mm": 21.97916643160185,
+        "steps": 638
+      }
+    },
+    {
+      "start": 1902,
+      "swap": "both",
+      "score": 0.31709409788537135,
+      "threshold": 0.2956878258218256,
+      "warning": true,
+      "switched": {
+        "success": false,
+        "collision": false,
+        "peak_mm": 22.58222454884241,
+        "steps": 668
+      },
+      "baseline": {
+        "success": true,
+        "collision": false,
+        "peak_mm": 4.643508718240034,
+        "steps": 390
+      }
+    },
+    {
+      "start": 1902,
+      "swap": "motion",
+      "score": 0.28209694047598993,
+      "threshold": 0.2956878258218256,
+      "warning": false,
+      "switched": {
+        "success": true,
+        "collision": false,
+        "peak_mm": 4.0126013908704525,
+        "steps": 373
+      },
+      "baseline": {
+        "success": true,
+        "collision": false,
+        "peak_mm": 7.375621730343565,
+        "steps": 386
+      }
+    },
+    {
+      "start": 1902,
+      "swap": "native",
+      "score": 0.28154359232823417,
+      "threshold": 0.2956878258218256,
+      "warning": false,
+      "switched": {
+        "success": true,
+        "collision": false,
+        "peak_mm": 4.440892098500626e-13,
+        "steps": 334
+      },
+      "baseline": {
+        "success": false,
+        "collision": false,
+        "peak_mm": 23.57147839368828,
+        "steps": 632
+      }
+    },
+    {
+      "start": 208,
+      "swap": "bias",
+      "score": 0.24985264645038063,
+      "threshold": 0.2956878258218256,
+      "warning": false,
+      "switched": {
+        "success": true,
+        "collision": false,
+        "peak_mm": 4.440892098500626e-13,
+        "steps": 365
+      },
+      "baseline": {
+        "success": false,
+        "collision": false,
+        "peak_mm": 24.711304867465167,
+        "steps": 664
+      }
+    },
+    {
+      "start": 208,
+      "swap": "both",
+      "score": 0.22003366664360516,
+      "threshold": 0.2956878258218256,
+      "warning": false,
+      "switched": {
+        "success": true,
+        "collision": false,
+        "peak_mm": 4.440892098500626e-13,
+        "steps": 338
+      },
+      "baseline": {
+        "success": false,
+        "collision": false,
+        "peak_mm": 22.973467958293053,
+        "steps": 640
+      }
+    },
+    {
+      "start": 208,
+      "swap": "motion",
+      "score": 0.22833703356921478,
+      "threshold": 0.2956878258218256,
+      "warning": false,
+      "switched": {
+        "success": true,
+        "collision": false,
+        "peak_mm": 4.440892098500626e-13,
+        "steps": 341
+      },
+      "baseline": {
+        "success": false,
+        "collision": false,
+        "peak_mm": 21.67071251660015,
+        "steps": 646
+      }
+    },
+    {
+      "start": 208,
+      "swap": "native",
+      "score": 0.249899707707494,
+      "threshold": 0.2956878258218256,
+      "warning": false,
+      "switched": {
+        "success": true,
+        "collision": false,
+        "peak_mm": 0.05775741930991439,
+        "steps": 370
+      },
+      "baseline": {
+        "success": false,
+        "collision": false,
+        "peak_mm": 23.473889850194706,
+        "steps": 671
+      }
+    }
+  ]
+}

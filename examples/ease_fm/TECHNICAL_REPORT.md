@@ -8865,3 +8865,7 @@ The exact E189 winner reversal appeared in 0/32 fixed physical starts (0/2 with 
 ## E191 · Placement 208 contact divergence
 
 On start 1902 the motion swap rescued E120. Adding bias increased the analytical branch’s pre-close pad loading from 102 to 710 ms and peak cube drift from 4.41 to 22.60 mm. All four conditions on start 208 retained the analytical win. All 16 trajectories reproduced E190 exactly with recovery frozen. [Report](../../outputs/ease_placement208_divergence_v1/report.md) · [Eight paired videos](../../outputs/ease_placement208_divergence_v1/videos/index.html)
+
+## E192 · Pre-contact gripper prediction of cube pushes
+
+The arm-excluded gripper score reached AUROC 0.649 on 374 fitting placements and 0.650 on 283 later placements. For pushes added by switching, AUROC was 0.747 and 0.587. The warning rule completed 233 versus E120’s 239 tasks in the first cohort and 165 versus 159 in the later cohort. Recovery stayed frozen. [Report](../../outputs/ease_precontact_push_v1/report.md) · [Videos](../../outputs/ease_precontact_push_v1/videos/index.html)

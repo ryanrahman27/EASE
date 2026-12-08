@@ -1,0 +1,107 @@
+[
+  {
+    "cohort": "E185",
+    "case": 9,
+    "body": 1850101,
+    "family": "six_amb_train_0",
+    "exclude": "prior contact or drift"
+  },
+  {
+    "cohort": "E185",
+    "case": 22,
+    "body": 1850102,
+    "family": "six_amb_train_0",
+    "exclude": "prior contact or drift"
+  },
+  {
+    "cohort": "E185",
+    "case": 136,
+    "body": 1850101,
+    "family": "six_amb_train_0",
+    "exclude": "prior contact or drift"
+  },
+  {
+    "cohort": "E185",
+    "case": 137,
+    "body": 1850101,
+    "family": "six_amb_train_0",
+    "exclude": "prior contact or drift"
+  },
+  {
+    "cohort": "E185",
+    "case": 138,
+    "body": 1850101,
+    "family": "six_amb_train_0",
+    "exclude": "prior contact or drift"
+  },
+  {
+    "cohort": "E185",
+    "case": 140,
+    "body": 1850101,
+    "family": "six_amb_train_0",
+    "exclude": "prior contact or drift"
+  },
+  {
+    "cohort": "E185",
+    "case": 141,
+    "body": 1850101,
+    "family": "six_amb_train_0",
+    "exclude": "prior contact or drift"
+  },
+  {
+    "cohort": "E185",
+    "case": 267,
+    "body": 1850101,
+    "family": "six_amb_train_0",
+    "exclude": "prior contact or drift"
+  },
+  {
+    "cohort": "E185",
+    "case": 268,
+    "body": 1850101,
+    "family": "six_amb_train_0",
+    "exclude": "prior contact or drift"
+  },
+  {
+    "cohort": "E185",
+    "case": 269,
+    "body": 1850101,
+    "family": "six_amb_train_0",
+    "exclude": "prior contact or drift"
+  },
+  {
+    "cohort": "E187",
+    "case": 14,
+    "body": 1850102,
+    "family": "six_amb_train_0",
+    "exclude": "prior contact or drift"
+  },
+  {
+    "cohort": "E187",
+    "case": 28,
+    "body": 1850102,
+    "family": "six_amb_train_0",
+    "exclude": "prior contact or drift"
+  },
+  {
+    "cohort": "E187",
+    "case": 102,
+    "body": 1850102,
+    "family": "six_amb_train_0",
+    "exclude": "prior contact or drift"
+  },
+  {
+    "cohort": "E187",
+    "case": 211,
+    "body": 1850102,
+    "family": "six_amb_train_0",
+    "exclude": "prior contact or drift"
+  },
+  {
+    "cohort": "E187",
+    "case": 214,
+    "body": 1850102,
+    "family": "six_amb_train_0",
+    "exclude": "prior contact or drift"
+  }
+]

@@ -1,0 +1,377 @@
+[
+  {
+    "cohort": "E185",
+    "case": 26,
+    "body": 1850103,
+    "tags": [
+      "correct warning"
+    ],
+    "risk": 0.3027027555229678,
+    "threshold": 0.29201044292207445,
+    "actual_push": true,
+    "baseline": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 16.10020698584994,
+      "steps": 674
+    },
+    "switched": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 6.698142773133176,
+      "steps": 674
+    },
+    "file": "E185_26.mp4",
+    "sha256": "605ee09732ed963266b134cf9be20e867e2b1b67ffe1c2d3e40630c6ea6a9efe",
+    "frames": 117,
+    "prefix_steps_verified": 13,
+    "shown_states_verified": true,
+    "online": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 16.10020698584994,
+      "steps": 674
+    }
+  },
+  {
+    "cohort": "E185",
+    "case": 106,
+    "body": 1850113,
+    "tags": [
+      "missed push"
+    ],
+    "risk": 0.07550814439017958,
+    "threshold": 0.2729098326405297,
+    "actual_push": true,
+    "baseline": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 28.743267644872958,
+      "steps": 686
+    },
+    "switched": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 17.278885904467185,
+      "steps": 686
+    },
+    "file": "E185_106.mp4",
+    "sha256": "80b70fc1a490ce3d0da410048f771da55952ebbb855695ddaef585864ad634fe",
+    "frames": 117,
+    "prefix_steps_verified": 25,
+    "shown_states_verified": true,
+    "online": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 28.743267644872958,
+      "steps": 686
+    }
+  },
+  {
+    "cohort": "E185",
+    "case": 6,
+    "body": 1850100,
+    "tags": [
+      "false alarm"
+    ],
+    "risk": 0.3362072993208366,
+    "threshold": 0.33618977626819035,
+    "actual_push": false,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 334
+    },
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 308
+    },
+    "file": "E185_6.mp4",
+    "sha256": "5074237ce89703200eded8717392be63b2de5134304379ea6c1edd6b62e73f06",
+    "frames": 73,
+    "prefix_steps_verified": 20,
+    "shown_states_verified": true,
+    "online": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 334
+    }
+  },
+  {
+    "cohort": "E185",
+    "case": 0,
+    "body": 1850100,
+    "tags": [
+      "correct low risk"
+    ],
+    "risk": 0.018798108645798114,
+    "threshold": 0.33618977626819035,
+    "actual_push": false,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 0.3916150496318339,
+      "steps": 371
+    },
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 0.08883668554253582,
+      "steps": 391
+    },
+    "file": "E185_0.mp4",
+    "sha256": "325432e4be70ccd811d97d3efc8fe9f5de903443a3c6ced2925e8d3076d064cc",
+    "frames": 76,
+    "prefix_steps_verified": 58,
+    "shown_states_verified": true,
+    "online": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 0.3916150496318339,
+      "steps": 371
+    }
+  },
+  {
+    "cohort": "E185",
+    "case": 15,
+    "body": 1850101,
+    "tags": [
+      "switch rescues task"
+    ],
+    "risk": 0.07395911417663811,
+    "threshold": 0.3222077187647557,
+    "actual_push": false,
+    "baseline": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 320
+    },
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 280
+    },
+    "file": "E185_15.mp4",
+    "sha256": "0d379c536e2ebc2aa92e65b09041bfc55f331ce090499bfce4c1c768b3ba4199",
+    "frames": 72,
+    "prefix_steps_verified": 20,
+    "shown_states_verified": true,
+    "online": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 320
+    }
+  },
+  {
+    "cohort": "E185",
+    "case": 25,
+    "body": 1850103,
+    "tags": [
+      "switch loses task"
+    ],
+    "risk": 0.18317725658992223,
+    "threshold": 0.29201044292207445,
+    "actual_push": false,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 426
+    },
+    "switched": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 675
+    },
+    "file": "E185_25.mp4",
+    "sha256": "9af551b1bcf15ccc0a5ef480701e77335c70e04bd0b120ef95332ce02f7967c6",
+    "frames": 117,
+    "prefix_steps_verified": 14,
+    "shown_states_verified": true,
+    "online": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 426
+    }
+  },
+  {
+    "cohort": "E187",
+    "case": 21,
+    "body": 1850102,
+    "tags": [
+      "correct warning"
+    ],
+    "risk": 0.5261056673672668,
+    "threshold": 0.2953681533192391,
+    "actual_push": true,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 408
+    },
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 1.3695820834356482,
+      "steps": 425
+    },
+    "file": "E187_21.mp4",
+    "sha256": "a3f58d33574c582e29b015763115f626a242cadd5ad8dfabff0d1906decb628d",
+    "frames": 77,
+    "prefix_steps_verified": 83,
+    "shown_states_verified": true,
+    "online": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 408
+    }
+  },
+  {
+    "cohort": "E187",
+    "case": 0,
+    "body": 1850102,
+    "tags": [
+      "missed push",
+      "switch loses task"
+    ],
+    "risk": 0.13235852262493938,
+    "threshold": 0.2953681533192391,
+    "actual_push": true,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 3.2801644826139005,
+      "steps": 482
+    },
+    "switched": {
+      "success": false,
+      "collision": true,
+      "peak_mm": 70.52598354039893,
+      "steps": 722
+    },
+    "file": "E187_0.mp4",
+    "sha256": "3b0e5130f469b497fee8cb0d11b1afd7f45e12203620dcc1e32a4b08753f194e",
+    "frames": 114,
+    "prefix_steps_verified": 83,
+    "shown_states_verified": true,
+    "online": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 3.2801644826139005,
+      "steps": 482
+    }
+  },
+  {
+    "cohort": "E187",
+    "case": 2,
+    "body": 1850102,
+    "tags": [
+      "false alarm"
+    ],
+    "risk": 0.5077330131358264,
+    "threshold": 0.2953681533192391,
+    "actual_push": false,
+    "baseline": {
+      "success": false,
+      "collision": true,
+      "peak_mm": 8.82265136533217,
+      "steps": 744
+    },
+    "switched": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 744
+    },
+    "file": "E187_2.mp4",
+    "sha256": "1877804fa88db5ca08249d6ad146b1cb2998188baffe14a414071517eeef0311",
+    "frames": 117,
+    "prefix_steps_verified": 83,
+    "shown_states_verified": true,
+    "online": {
+      "success": false,
+      "collision": true,
+      "peak_mm": 8.82265136533217,
+      "steps": 744
+    }
+  },
+  {
+    "cohort": "E187",
+    "case": 3,
+    "body": 1850102,
+    "tags": [
+      "correct low risk"
+    ],
+    "risk": 0.0646486389275282,
+    "threshold": 0.2953681533192391,
+    "actual_push": false,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 2.7755575615628914e-13,
+      "steps": 334
+    },
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 2.7755575615628914e-13,
+      "steps": 329
+    },
+    "file": "E187_3.mp4",
+    "sha256": "8466bb8e512692b3d255e0246f36c28eb768e9fd89c8af2936657b8cbea5f102",
+    "frames": 69,
+    "prefix_steps_verified": 57,
+    "shown_states_verified": true,
+    "online": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 2.7755575615628914e-13,
+      "steps": 334
+    }
+  },
+  {
+    "cohort": "E187",
+    "case": 11,
+    "body": 1850102,
+    "tags": [
+      "switch rescues task"
+    ],
+    "risk": 0.1514775901380832,
+    "threshold": 0.2953681533192391,
+    "actual_push": false,
+    "baseline": {
+      "success": false,
+      "collision": true,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 501
+    },
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 400
+    },
+    "file": "E187_11.mp4",
+    "sha256": "743dd5eef6ec242fd8a49f589e08de1bff97c8fbc4179124e835152a05033ae0",
+    "frames": 86,
+    "prefix_steps_verified": 83,
+    "shown_states_verified": true,
+    "online": {
+      "success": false,
+      "collision": true,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 501
+    }
+  }
+]

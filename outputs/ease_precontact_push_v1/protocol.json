@@ -1,0 +1,77 @@
+{
+  "experiment": "E192",
+  "hypothesis": "Signed gripper displacement from the commanded pick pose and measured descent velocity predict a future pre-close cube push after switching.",
+  "cohorts": {
+    "E185": "leave one fitting arm out of all fitting and scaling",
+    "E187": "later enriched placements on three fitting arms, scored by their same E185 arm-excluded models; no E187 row enters fitting"
+  },
+  "decision": "After three executed descent commands, before the fourth. Require no earlier observed pad/cube contact or other robot/cube contact and pre-switch sampled drift <=1e-6 mm. Contact is accumulated over all 20 physics ticks per command. Exclusion is for evaluation only.",
+  "endpoints": [
+    "analytical pre-close XY drift >1 mm",
+    "analytical drift >1 mm with paired E120 drift <=1 mm"
+  ],
+  "units": "Reported outcome peak uses archived 40 ms command endpoints before close. Position in mm, velocity in mm/s from the last three completed commands over 120 ms; final velocity over 40 ms. Goal is the original commanded grasp center. Gripper yaw frame recovered from pre-switch tool pose. Project constant mean velocity toward goal height for at most 160 ms.",
+  "models": {
+    "prior_history": [
+      "online_rmse_mm",
+      "analytical_rmse_mm",
+      "model_disagreement_mm",
+      "lateral_travel_mm",
+      "downward_travel_mm",
+      "rms_joint_travel_rad"
+    ],
+    "prior_actions": [
+      "online_rmse_mm",
+      "analytical_rmse_mm",
+      "model_disagreement_mm",
+      "lateral_travel_mm",
+      "downward_travel_mm",
+      "rms_joint_travel_rad",
+      "lateral_goal_error_mm",
+      "vertical_goal_error_mm",
+      "joint_gap_rad",
+      "cosine_distance",
+      "norm_difference_rad",
+      "projection_difference_rad",
+      "xy_advantage_online_mm",
+      "xy_advantage_analytical_mm",
+      "z_advantage_online_mm",
+      "z_advantage_analytical_mm"
+    ],
+    "position": [
+      "offset_x",
+      "offset_y",
+      "offset_z",
+      "gap_xy",
+      "gap_across",
+      "gap_along",
+      "tilt"
+    ],
+    "position_motion": [
+      "offset_x",
+      "offset_y",
+      "offset_z",
+      "gap_xy",
+      "gap_across",
+      "gap_along",
+      "tilt",
+      "velocity_x",
+      "velocity_y",
+      "velocity_z",
+      "last_velocity_x",
+      "last_velocity_y",
+      "last_velocity_z",
+      "speed_xy",
+      "closing_speed_xy",
+      "velocity_across",
+      "velocity_along",
+      "projected_gap_xy",
+      "projected_across",
+      "projected_along"
+    ]
+  },
+  "fit": "Train each feature set independently for each endpoint with unweighted logistic regression, C=0.1, standardized on the other E185 bodies. Include training event-rate comparator. No hyperparameter search.",
+  "gate": "Illustrative operating point for primary position-motion model: flag scores at or above the 75th percentile of training scores. Stay with E120 on flagged cases, otherwise switch. Count actual paired outcomes.",
+  "uncertainty": "Within-body AUROC averages eligible arms equally. Paired 95% bootstrap intervals for primary AUROC differences on E185 resample whole test bodies with replacement, condition on fitted out-of-fold predictions. E187 reports individual arms.",
+  "videos": "Per cohort, select the lowest-ID available case in each risk classification cell for the primary endpoint and additional cases if needed to show a rescue and a lost success. Video examples are outcome-selected."
+}

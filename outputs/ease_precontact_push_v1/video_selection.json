@@ -1,0 +1,256 @@
+[
+  {
+    "cohort": "E185",
+    "case": 26,
+    "body": 1850103,
+    "tags": [
+      "correct warning"
+    ],
+    "risk": 0.3027027555229678,
+    "threshold": 0.29201044292207445,
+    "actual_push": true,
+    "baseline": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 16.10020698584994,
+      "steps": 674
+    },
+    "switched": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 6.698142773133176,
+      "steps": 674
+    }
+  },
+  {
+    "cohort": "E185",
+    "case": 106,
+    "body": 1850113,
+    "tags": [
+      "missed push"
+    ],
+    "risk": 0.07550814439017958,
+    "threshold": 0.2729098326405297,
+    "actual_push": true,
+    "baseline": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 28.743267644872958,
+      "steps": 686
+    },
+    "switched": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 17.278885904467185,
+      "steps": 686
+    }
+  },
+  {
+    "cohort": "E185",
+    "case": 6,
+    "body": 1850100,
+    "tags": [
+      "false alarm"
+    ],
+    "risk": 0.3362072993208366,
+    "threshold": 0.33618977626819035,
+    "actual_push": false,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 334
+    },
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 308
+    }
+  },
+  {
+    "cohort": "E185",
+    "case": 0,
+    "body": 1850100,
+    "tags": [
+      "correct low risk"
+    ],
+    "risk": 0.018798108645798114,
+    "threshold": 0.33618977626819035,
+    "actual_push": false,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 0.3916150496318339,
+      "steps": 371
+    },
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 0.08883668554253582,
+      "steps": 391
+    }
+  },
+  {
+    "cohort": "E185",
+    "case": 15,
+    "body": 1850101,
+    "tags": [
+      "switch rescues task"
+    ],
+    "risk": 0.07395911417663811,
+    "threshold": 0.3222077187647557,
+    "actual_push": false,
+    "baseline": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 320
+    },
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 280
+    }
+  },
+  {
+    "cohort": "E185",
+    "case": 25,
+    "body": 1850103,
+    "tags": [
+      "switch loses task"
+    ],
+    "risk": 0.18317725658992223,
+    "threshold": 0.29201044292207445,
+    "actual_push": false,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 426
+    },
+    "switched": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 675
+    }
+  },
+  {
+    "cohort": "E187",
+    "case": 21,
+    "body": 1850102,
+    "tags": [
+      "correct warning"
+    ],
+    "risk": 0.5261056673672668,
+    "threshold": 0.2953681533192391,
+    "actual_push": true,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 408
+    },
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 1.3695820834356482,
+      "steps": 425
+    }
+  },
+  {
+    "cohort": "E187",
+    "case": 0,
+    "body": 1850102,
+    "tags": [
+      "missed push",
+      "switch loses task"
+    ],
+    "risk": 0.13235852262493938,
+    "threshold": 0.2953681533192391,
+    "actual_push": true,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 3.2801644826139005,
+      "steps": 482
+    },
+    "switched": {
+      "success": false,
+      "collision": true,
+      "peak_mm": 70.52598354039893,
+      "steps": 722
+    }
+  },
+  {
+    "cohort": "E187",
+    "case": 2,
+    "body": 1850102,
+    "tags": [
+      "false alarm"
+    ],
+    "risk": 0.5077330131358264,
+    "threshold": 0.2953681533192391,
+    "actual_push": false,
+    "baseline": {
+      "success": false,
+      "collision": true,
+      "peak_mm": 8.82265136533217,
+      "steps": 744
+    },
+    "switched": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 744
+    }
+  },
+  {
+    "cohort": "E187",
+    "case": 3,
+    "body": 1850102,
+    "tags": [
+      "correct low risk"
+    ],
+    "risk": 0.0646486389275282,
+    "threshold": 0.2953681533192391,
+    "actual_push": false,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 2.7755575615628914e-13,
+      "steps": 334
+    },
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 2.7755575615628914e-13,
+      "steps": 329
+    }
+  },
+  {
+    "cohort": "E187",
+    "case": 11,
+    "body": 1850102,
+    "tags": [
+      "switch rescues task"
+    ],
+    "risk": 0.1514775901380832,
+    "threshold": 0.2953681533192391,
+    "actual_push": false,
+    "baseline": {
+      "success": false,
+      "collision": true,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 501
+    },
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 400
+    }
+  }
+]
