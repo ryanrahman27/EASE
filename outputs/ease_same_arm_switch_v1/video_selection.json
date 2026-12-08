@@ -1,0 +1,334 @@
+[
+  {
+    "case": 0,
+    "reason": "Harmful switch"
+  },
+  {
+    "case": 1,
+    "reason": "Harmful switch"
+  },
+  {
+    "case": 9,
+    "reason": "Harmful switch"
+  },
+  {
+    "case": 11,
+    "reason": "Task gained"
+  },
+  {
+    "case": 12,
+    "reason": "Clean rescue"
+  },
+  {
+    "case": 15,
+    "reason": "Harmful switch"
+  },
+  {
+    "case": 16,
+    "reason": "Harmful switch"
+  },
+  {
+    "case": 24,
+    "reason": "Harmful switch"
+  },
+  {
+    "case": 25,
+    "reason": "Closest opposite-outcome pair on this arm"
+  },
+  {
+    "case": 37,
+    "reason": "Task gained"
+  },
+  {
+    "case": 38,
+    "reason": "Harmful switch"
+  },
+  {
+    "case": 39,
+    "reason": "Harmful switch"
+  },
+  {
+    "case": 43,
+    "reason": "Harmful switch"
+  },
+  {
+    "case": 47,
+    "reason": "Closest opposite-outcome pair on this arm"
+  },
+  {
+    "case": 49,
+    "reason": "Task gained"
+  },
+  {
+    "case": 50,
+    "reason": "Harmful switch"
+  },
+  {
+    "case": 52,
+    "reason": "Harmful switch"
+  },
+  {
+    "case": 53,
+    "reason": "Task gained"
+  },
+  {
+    "case": 54,
+    "reason": "Task gained"
+  },
+  {
+    "case": 59,
+    "reason": "Harmful switch"
+  },
+  {
+    "case": 60,
+    "reason": "Harmful switch"
+  },
+  {
+    "case": 61,
+    "reason": "Harmful switch"
+  },
+  {
+    "case": 78,
+    "reason": "Clean rescue"
+  },
+  {
+    "case": 79,
+    "reason": "Clean rescue"
+  },
+  {
+    "case": 81,
+    "reason": "Rule selected a clean rescue"
+  },
+  {
+    "case": 92,
+    "reason": "Clean rescue"
+  },
+  {
+    "case": 93,
+    "reason": "Task gained"
+  },
+  {
+    "case": 98,
+    "reason": "Harmful switch"
+  },
+  {
+    "case": 103,
+    "reason": "Task gained"
+  },
+  {
+    "case": 105,
+    "reason": "Task gained"
+  },
+  {
+    "case": 107,
+    "reason": "Harmful switch"
+  },
+  {
+    "case": 118,
+    "reason": "Harmful switch"
+  },
+  {
+    "case": 120,
+    "reason": "Task gained"
+  },
+  {
+    "case": 129,
+    "reason": "Rule lost an E120 success"
+  },
+  {
+    "case": 135,
+    "reason": "Harmful switch"
+  },
+  {
+    "case": 137,
+    "reason": "Harmful switch"
+  },
+  {
+    "case": 139,
+    "reason": "Harmful switch"
+  },
+  {
+    "case": 141,
+    "reason": "Harmful switch"
+  },
+  {
+    "case": 142,
+    "reason": "Closest opposite-outcome pair on this arm"
+  },
+  {
+    "case": 143,
+    "reason": "Task gained"
+  },
+  {
+    "case": 144,
+    "reason": "Task gained"
+  },
+  {
+    "case": 146,
+    "reason": "Harmful switch"
+  },
+  {
+    "case": 147,
+    "reason": "Clean rescue"
+  },
+  {
+    "case": 148,
+    "reason": "Task gained"
+  },
+  {
+    "case": 149,
+    "reason": "Task gained"
+  },
+  {
+    "case": 152,
+    "reason": "Harmful switch"
+  },
+  {
+    "case": 157,
+    "reason": "Harmful switch"
+  },
+  {
+    "case": 160,
+    "reason": "Closest opposite-outcome pair on this arm"
+  },
+  {
+    "case": 162,
+    "reason": "Task gained"
+  },
+  {
+    "case": 163,
+    "reason": "Clean rescue"
+  },
+  {
+    "case": 174,
+    "reason": "Harmful switch"
+  },
+  {
+    "case": 182,
+    "reason": "Clean rescue"
+  },
+  {
+    "case": 183,
+    "reason": "Clean rescue"
+  },
+  {
+    "case": 184,
+    "reason": "Clean rescue"
+  },
+  {
+    "case": 188,
+    "reason": "Clean rescue"
+  },
+  {
+    "case": 196,
+    "reason": "Task gained"
+  },
+  {
+    "case": 198,
+    "reason": "Closest opposite-outcome pair on this arm"
+  },
+  {
+    "case": 199,
+    "reason": "Rule lost an E120 success"
+  },
+  {
+    "case": 213,
+    "reason": "Harmful switch"
+  },
+  {
+    "case": 224,
+    "reason": "Clean rescue"
+  },
+  {
+    "case": 226,
+    "reason": "Clean rescue"
+  },
+  {
+    "case": 227,
+    "reason": "Harmful switch"
+  },
+  {
+    "case": 231,
+    "reason": "Harmful switch"
+  },
+  {
+    "case": 233,
+    "reason": "Task gained"
+  },
+  {
+    "case": 234,
+    "reason": "Harmful switch"
+  },
+  {
+    "case": 235,
+    "reason": "Harmful switch"
+  },
+  {
+    "case": 236,
+    "reason": "Clean rescue"
+  },
+  {
+    "case": 237,
+    "reason": "Harmful switch"
+  },
+  {
+    "case": 238,
+    "reason": "Clean rescue"
+  },
+  {
+    "case": 239,
+    "reason": "Task gained"
+  },
+  {
+    "case": 241,
+    "reason": "Task gained"
+  },
+  {
+    "case": 242,
+    "reason": "Task gained"
+  },
+  {
+    "case": 246,
+    "reason": "Harmful switch"
+  },
+  {
+    "case": 249,
+    "reason": "Harmful switch"
+  },
+  {
+    "case": 251,
+    "reason": "Harmful switch"
+  },
+  {
+    "case": 253,
+    "reason": "Harmful switch"
+  },
+  {
+    "case": 257,
+    "reason": "Clean rescue"
+  },
+  {
+    "case": 263,
+    "reason": "Task gained"
+  },
+  {
+    "case": 267,
+    "reason": "Task gained"
+  },
+  {
+    "case": 269,
+    "reason": "Closest opposite-outcome pair on this arm"
+  },
+  {
+    "case": 270,
+    "reason": "Clean rescue"
+  },
+  {
+    "case": 277,
+    "reason": "Clean rescue"
+  },
+  {
+    "case": 281,
+    "reason": "Harmful switch"
+  }
+]

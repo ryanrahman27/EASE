@@ -1,0 +1,1745 @@
+[
+  {
+    "case": 25,
+    "file": "case_25.mp4",
+    "sha256": "8d22788984279cd57be67481bf91f46b4f4b5914ed3e67d452ffa9ed96ac84ba",
+    "frames": 111,
+    "prefix_steps_verified": 83,
+    "shown_states_verified": true,
+    "online": {
+      "success": false,
+      "collision": true,
+      "peak_mm": 23.14597672713198,
+      "steps": 701
+    },
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 0.4675321148580884,
+      "steps": 410
+    },
+    "reason": "Closest opposite-outcome pair on this arm"
+  },
+  {
+    "case": 198,
+    "file": "case_198.mp4",
+    "sha256": "ee4326026e63dbd4c9a09f896abf984429be20b3ffb8bcd9c619a6245e64e070",
+    "frames": 107,
+    "prefix_steps_verified": 83,
+    "shown_states_verified": true,
+    "online": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 378
+    },
+    "switched": {
+      "success": false,
+      "collision": true,
+      "peak_mm": 19.160692085766623,
+      "steps": 663
+    },
+    "reason": "Closest opposite-outcome pair on this arm"
+  },
+  {
+    "case": 0,
+    "file": "case_0.mp4",
+    "sha256": "1a5d3449765688bce917cd4c65e2b9729434e1e4375208e5a391843d5d9bb085",
+    "frames": 114,
+    "prefix_steps_verified": 83,
+    "shown_states_verified": true,
+    "online": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 3.2801644826139005,
+      "steps": 482
+    },
+    "switched": {
+      "success": false,
+      "collision": true,
+      "peak_mm": 70.52598354039893,
+      "steps": 722
+    },
+    "reason": "Harmful switch"
+  },
+  {
+    "case": 1,
+    "file": "case_1.mp4",
+    "sha256": "0799d96a0b0b73c07c7a32ade0b349fd1f330d7843f75dff5f43e44b2d104984",
+    "frames": 109,
+    "prefix_steps_verified": 83,
+    "shown_states_verified": true,
+    "online": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 414
+    },
+    "switched": {
+      "success": false,
+      "collision": true,
+      "peak_mm": 33.402686726769936,
+      "steps": 685
+    },
+    "reason": "Harmful switch"
+  },
+  {
+    "case": 9,
+    "file": "case_9.mp4",
+    "sha256": "8544e9b62cd229aa4ae014902be54d05255a46f9fb3aabb05fda247cb0adc5a0",
+    "frames": 117,
+    "prefix_steps_verified": 83,
+    "shown_states_verified": true,
+    "online": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 453
+    },
+    "switched": {
+      "success": false,
+      "collision": true,
+      "peak_mm": 27.629697436003102,
+      "steps": 744
+    },
+    "reason": "Harmful switch"
+  },
+  {
+    "case": 11,
+    "file": "case_11.mp4",
+    "sha256": "5979f94db27b372299a5fc8fb4db1164e2e3212d2e4f4008088b48061c4ff381",
+    "frames": 86,
+    "prefix_steps_verified": 83,
+    "shown_states_verified": true,
+    "online": {
+      "success": false,
+      "collision": true,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 501
+    },
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 400
+    },
+    "reason": "Task gained"
+  },
+  {
+    "case": 12,
+    "file": "case_12.mp4",
+    "sha256": "fbc26c3fe9b7135c72fd10e54469b0624d222887611a214ac873575ecb6c242a",
+    "frames": 117,
+    "prefix_steps_verified": 83,
+    "shown_states_verified": true,
+    "online": {
+      "success": false,
+      "collision": true,
+      "peak_mm": 24.084926592154304,
+      "steps": 743
+    },
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 1.1336459079267072e-09,
+      "steps": 655
+    },
+    "reason": "Clean rescue"
+  },
+  {
+    "case": 15,
+    "file": "case_15.mp4",
+    "sha256": "dff20bd5091be2a2b9b0aa76107b6d536256374b05786245020398b2e36a7a45",
+    "frames": 106,
+    "prefix_steps_verified": 83,
+    "shown_states_verified": true,
+    "online": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 5.443687517729158,
+      "steps": 419
+    },
+    "switched": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 24.185471835038754,
+      "steps": 660
+    },
+    "reason": "Harmful switch"
+  },
+  {
+    "case": 16,
+    "file": "case_16.mp4",
+    "sha256": "9a8d1d336b8fb4eb992b6d956c76503f20219df770dd80730c4f2540bb53e1c0",
+    "frames": 117,
+    "prefix_steps_verified": 83,
+    "shown_states_verified": true,
+    "online": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 2.7755575615628914e-13,
+      "steps": 461
+    },
+    "switched": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 41.72100839258487,
+      "steps": 744
+    },
+    "reason": "Harmful switch"
+  },
+  {
+    "case": 24,
+    "file": "case_24.mp4",
+    "sha256": "3b5bef8a172b20b557be1c247945ab263252f8b1f917804afc0f84cfa801b0dc",
+    "frames": 117,
+    "prefix_steps_verified": 83,
+    "shown_states_verified": true,
+    "online": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 2.7755575615628914e-13,
+      "steps": 501
+    },
+    "switched": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 2.7755575615628914e-13,
+      "steps": 744
+    },
+    "reason": "Harmful switch"
+  },
+  {
+    "case": 98,
+    "file": "case_98.mp4",
+    "sha256": "af022994199c063e0c0abde182ed67a9d850f4d3167f8f4759ebbd2193d6672b",
+    "frames": 84,
+    "prefix_steps_verified": 83,
+    "shown_states_verified": true,
+    "online": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 8.25386556643499e-10,
+      "steps": 375
+    },
+    "switched": {
+      "success": false,
+      "collision": true,
+      "peak_mm": 8.25386556643499e-10,
+      "steps": 479
+    },
+    "reason": "Harmful switch"
+  },
+  {
+    "case": 103,
+    "file": "case_103.mp4",
+    "sha256": "797a86de868446cd8f8c5b2e11afe8932a0c147e057e6d892f779ec84842057e",
+    "frames": 86,
+    "prefix_steps_verified": 83,
+    "shown_states_verified": true,
+    "online": {
+      "success": false,
+      "collision": true,
+      "peak_mm": 2.7755575615628914e-13,
+      "steps": 450
+    },
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 10.463256062933413,
+      "steps": 496
+    },
+    "reason": "Task gained"
+  },
+  {
+    "case": 105,
+    "file": "case_105.mp4",
+    "sha256": "01fdb5274de4321ffc6e9a4e49521cabc41697d0d63e0a8658be98ec79a7411c",
+    "frames": 103,
+    "prefix_steps_verified": 83,
+    "shown_states_verified": true,
+    "online": {
+      "success": false,
+      "collision": true,
+      "peak_mm": 0.09263586612442669,
+      "steps": 559
+    },
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 0.00582406387690735,
+      "steps": 632
+    },
+    "reason": "Task gained"
+  },
+  {
+    "case": 107,
+    "file": "case_107.mp4",
+    "sha256": "0be2812eb6b6e1ccb19fd4524b5c5b9a77bb84db9f0841cf0d84604d813b1114",
+    "frames": 109,
+    "prefix_steps_verified": 83,
+    "shown_states_verified": true,
+    "online": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 2.7755575615628914e-13,
+      "steps": 446
+    },
+    "switched": {
+      "success": false,
+      "collision": true,
+      "peak_mm": 56.29763080744403,
+      "steps": 684
+    },
+    "reason": "Harmful switch"
+  },
+  {
+    "case": 118,
+    "file": "case_118.mp4",
+    "sha256": "840bae55b4c70d7792341bb750011ebc2dc59657b39dfe4b15475ce0f7708b1b",
+    "frames": 106,
+    "prefix_steps_verified": 83,
+    "shown_states_verified": true,
+    "online": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 0.16207489322280183,
+      "steps": 479
+    },
+    "switched": {
+      "success": false,
+      "collision": true,
+      "peak_mm": 19.728663281423305,
+      "steps": 660
+    },
+    "reason": "Harmful switch"
+  },
+  {
+    "case": 120,
+    "file": "case_120.mp4",
+    "sha256": "c3940e22cf0da57aa4f42dd0d732afb4a52e584f7c0da91ac88c8a675159bbbd",
+    "frames": 103,
+    "prefix_steps_verified": 83,
+    "shown_states_verified": true,
+    "online": {
+      "success": false,
+      "collision": true,
+      "peak_mm": 2.7755575615628914e-13,
+      "steps": 637
+    },
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 2.7755575615628914e-13,
+      "steps": 552
+    },
+    "reason": "Task gained"
+  },
+  {
+    "case": 196,
+    "file": "case_196.mp4",
+    "sha256": "8254b8858ea8a702864d356634992c549d93a3c2f80ff613dae162233dbf0d21",
+    "frames": 106,
+    "prefix_steps_verified": 83,
+    "shown_states_verified": true,
+    "online": {
+      "success": false,
+      "collision": true,
+      "peak_mm": 2.7755575615628914e-13,
+      "steps": 658
+    },
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 2.7755575615628914e-13,
+      "steps": 658
+    },
+    "reason": "Task gained"
+  },
+  {
+    "case": 199,
+    "file": "case_199.mp4",
+    "sha256": "61a8eeaf7c596da662a2b7e327be905bbe1a6fd5a0e859def1297a2c8aa84e9e",
+    "frames": 92,
+    "prefix_steps_verified": 83,
+    "shown_states_verified": true,
+    "online": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 542
+    },
+    "switched": {
+      "success": false,
+      "collision": true,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 550
+    },
+    "reason": "Rule lost an E120 success"
+  },
+  {
+    "case": 213,
+    "file": "case_213.mp4",
+    "sha256": "dc91abb57cabf7d7f5392d6dea411111e4534773e42233dac32c9a7ac9db83b0",
+    "frames": 107,
+    "prefix_steps_verified": 83,
+    "shown_states_verified": true,
+    "online": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 2.7755575615628914e-13,
+      "steps": 381
+    },
+    "switched": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 24.85626886874937,
+      "steps": 669
+    },
+    "reason": "Harmful switch"
+  },
+  {
+    "case": 47,
+    "file": "case_47.mp4",
+    "sha256": "939ffa2634ebb0a4751b4093e398bdbea527ac3ac6d2943cd2cbb209ba7ef566",
+    "frames": 117,
+    "prefix_steps_verified": 17,
+    "shown_states_verified": true,
+    "online": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 4.359359335249556,
+      "steps": 678
+    },
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 490
+    },
+    "reason": "Closest opposite-outcome pair on this arm"
+  },
+  {
+    "case": 142,
+    "file": "case_142.mp4",
+    "sha256": "058a0de7e367882e32cdf9ec4e85fbcbf57e1b78685c2928581041b76d465e3e",
+    "frames": 117,
+    "prefix_steps_verified": 18,
+    "shown_states_verified": true,
+    "online": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 502
+    },
+    "switched": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 45.67383621281082,
+      "steps": 679
+    },
+    "reason": "Closest opposite-outcome pair on this arm"
+  },
+  {
+    "case": 37,
+    "file": "case_37.mp4",
+    "sha256": "d03aaaf3cd937a4246a8d4b87438d0e49356aaf19c12a37bf4819486f4d3804e",
+    "frames": 117,
+    "prefix_steps_verified": 11,
+    "shown_states_verified": true,
+    "online": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 672
+    },
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 0.12147417101084665,
+      "steps": 496
+    },
+    "reason": "Task gained"
+  },
+  {
+    "case": 38,
+    "file": "case_38.mp4",
+    "sha256": "e86da83c28e0b92dedcd7ebd4666ad22f0b17043b2612a9f84eb14ea66439316",
+    "frames": 117,
+    "prefix_steps_verified": 13,
+    "shown_states_verified": true,
+    "online": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 2.7755575615628914e-13,
+      "steps": 391
+    },
+    "switched": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 5.986028015647314,
+      "steps": 674
+    },
+    "reason": "Harmful switch"
+  },
+  {
+    "case": 39,
+    "file": "case_39.mp4",
+    "sha256": "f09718219526fbb714e5da1803f961c41d52355ee293192dc5d3370bf3686e4f",
+    "frames": 117,
+    "prefix_steps_verified": 12,
+    "shown_states_verified": true,
+    "online": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 21.42556589335918,
+      "steps": 492
+    },
+    "switched": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 673
+    },
+    "reason": "Harmful switch"
+  },
+  {
+    "case": 43,
+    "file": "case_43.mp4",
+    "sha256": "615b6b85f8e5bf628b469fdef67857d2e2f6ff76d92872295963f98fd599278d",
+    "frames": 117,
+    "prefix_steps_verified": 11,
+    "shown_states_verified": true,
+    "online": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 36.05492394708533,
+      "steps": 552
+    },
+    "switched": {
+      "success": false,
+      "collision": true,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 672
+    },
+    "reason": "Harmful switch"
+  },
+  {
+    "case": 49,
+    "file": "case_49.mp4",
+    "sha256": "709fc31b48849de0c600bd8530668bf7af4297a7117108bc9cc955711ed04d92",
+    "frames": 117,
+    "prefix_steps_verified": 13,
+    "shown_states_verified": true,
+    "online": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 5.117145372969031,
+      "steps": 674
+    },
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 13.23692677618434,
+      "steps": 474
+    },
+    "reason": "Task gained"
+  },
+  {
+    "case": 50,
+    "file": "case_50.mp4",
+    "sha256": "94b16b38596740bc4a61d5f075039c892c71ee73ad31aec918fd418148c9eed8",
+    "frames": 115,
+    "prefix_steps_verified": 8,
+    "shown_states_verified": true,
+    "online": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 3.8851579614074336,
+      "steps": 476
+    },
+    "switched": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 669
+    },
+    "reason": "Harmful switch"
+  },
+  {
+    "case": 52,
+    "file": "case_52.mp4",
+    "sha256": "4c0d7348e2900bbd67f013b02ee1b7e81a7876347cc7c7fd8bf02e2dcf3fc312",
+    "frames": 116,
+    "prefix_steps_verified": 10,
+    "shown_states_verified": true,
+    "online": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 513
+    },
+    "switched": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 671
+    },
+    "reason": "Harmful switch"
+  },
+  {
+    "case": 53,
+    "file": "case_53.mp4",
+    "sha256": "89d53114c71e093300e0beaf7d01837b1dd8d0d96c63c6fc048d21d187262861",
+    "frames": 116,
+    "prefix_steps_verified": 10,
+    "shown_states_verified": true,
+    "online": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 39.49402283140033,
+      "steps": 671
+    },
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 28.14900345210002,
+      "steps": 462
+    },
+    "reason": "Task gained"
+  },
+  {
+    "case": 54,
+    "file": "case_54.mp4",
+    "sha256": "8a3588fb54915f123a3b8cc51d81be6f47fb0596949badc4c70c29d65b2b07ef",
+    "frames": 117,
+    "prefix_steps_verified": 11,
+    "shown_states_verified": true,
+    "online": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 37.2138327918407,
+      "steps": 672
+    },
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 23.672563730644022,
+      "steps": 463
+    },
+    "reason": "Task gained"
+  },
+  {
+    "case": 59,
+    "file": "case_59.mp4",
+    "sha256": "334241674f7e4587eee328ebef4aa14431c400ed127c28533bd6eed8b22ae6f5",
+    "frames": 117,
+    "prefix_steps_verified": 19,
+    "shown_states_verified": true,
+    "online": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 464
+    },
+    "switched": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 680
+    },
+    "reason": "Harmful switch"
+  },
+  {
+    "case": 60,
+    "file": "case_60.mp4",
+    "sha256": "0356e9171050834c1cbc5dd9a3d5e43162509a9d319d01c1116f26bcadf9edaf",
+    "frames": 117,
+    "prefix_steps_verified": 13,
+    "shown_states_verified": true,
+    "online": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 6.839566180698019,
+      "steps": 518
+    },
+    "switched": {
+      "success": false,
+      "collision": true,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 674
+    },
+    "reason": "Harmful switch"
+  },
+  {
+    "case": 61,
+    "file": "case_61.mp4",
+    "sha256": "78efd4407629a3ccd670d4d7e8c82b73263486d9b88924cf0594ea24d09c451d",
+    "frames": 117,
+    "prefix_steps_verified": 14,
+    "shown_states_verified": true,
+    "online": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 512
+    },
+    "switched": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 5.469054713555515,
+      "steps": 675
+    },
+    "reason": "Harmful switch"
+  },
+  {
+    "case": 129,
+    "file": "case_129.mp4",
+    "sha256": "1eebe85934a5d8cca0d79ca51448c90086ae166c914f05b7366f886928ae2a69",
+    "frames": 116,
+    "prefix_steps_verified": 10,
+    "shown_states_verified": true,
+    "online": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 0.22343130594978886,
+      "steps": 500
+    },
+    "switched": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 8.410487957515867,
+      "steps": 671
+    },
+    "reason": "Rule lost an E120 success"
+  },
+  {
+    "case": 135,
+    "file": "case_135.mp4",
+    "sha256": "dee82ba4503254d3c948368fb5e1eed6448aebb507c1cb1b002b203a16b96344",
+    "frames": 129,
+    "prefix_steps_verified": 14,
+    "shown_states_verified": true,
+    "online": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 11.336208567219883,
+      "steps": 502
+    },
+    "switched": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 17.988193992316862,
+      "steps": 772
+    },
+    "reason": "Harmful switch"
+  },
+  {
+    "case": 137,
+    "file": "case_137.mp4",
+    "sha256": "eabd4e462cf45416d834f0f1bc9c0baf24cfaf576815706d8b93044488870e6f",
+    "frames": 117,
+    "prefix_steps_verified": 11,
+    "shown_states_verified": true,
+    "online": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 2.7755575615628914e-13,
+      "steps": 528
+    },
+    "switched": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 4.210369876876209,
+      "steps": 672
+    },
+    "reason": "Harmful switch"
+  },
+  {
+    "case": 139,
+    "file": "case_139.mp4",
+    "sha256": "907116f01a75186fbe5617a06d831257688a97746cde86c94024f5506e88db57",
+    "frames": 116,
+    "prefix_steps_verified": 10,
+    "shown_states_verified": true,
+    "online": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 482
+    },
+    "switched": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 13.214272994977394,
+      "steps": 671
+    },
+    "reason": "Harmful switch"
+  },
+  {
+    "case": 141,
+    "file": "case_141.mp4",
+    "sha256": "ad14abddbc4e912e82612788101a9adf4a2a9fe5d072d044a23d347d4483d0c3",
+    "frames": 117,
+    "prefix_steps_verified": 19,
+    "shown_states_verified": true,
+    "online": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 23.300584040262983,
+      "steps": 501
+    },
+    "switched": {
+      "success": false,
+      "collision": true,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 680
+    },
+    "reason": "Harmful switch"
+  },
+  {
+    "case": 143,
+    "file": "case_143.mp4",
+    "sha256": "b872fe1f3d1a0e28d7ad095cd30a863dd58f590eef096f9a40701fbe7c58e8bf",
+    "frames": 117,
+    "prefix_steps_verified": 18,
+    "shown_states_verified": true,
+    "online": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 679
+    },
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 483
+    },
+    "reason": "Task gained"
+  },
+  {
+    "case": 144,
+    "file": "case_144.mp4",
+    "sha256": "6d2a2768fa2c82fe78187f7a4fd77985a1afce9bbc40587bbb20448d6e70b8b8",
+    "frames": 117,
+    "prefix_steps_verified": 12,
+    "shown_states_verified": true,
+    "online": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 673
+    },
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 7.4044567675716255,
+      "steps": 512
+    },
+    "reason": "Task gained"
+  },
+  {
+    "case": 146,
+    "file": "case_146.mp4",
+    "sha256": "04d1a71b1631c3e4625876f2fa40de18d24adebe26a82579bee455d5e5f7c94c",
+    "frames": 117,
+    "prefix_steps_verified": 13,
+    "shown_states_verified": true,
+    "online": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 525
+    },
+    "switched": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 14.339431504122997,
+      "steps": 674
+    },
+    "reason": "Harmful switch"
+  },
+  {
+    "case": 147,
+    "file": "case_147.mp4",
+    "sha256": "2e77194321613c81909e86041b35d6afebf489be0f02f72135f4302b873a9fa8",
+    "frames": 117,
+    "prefix_steps_verified": 13,
+    "shown_states_verified": true,
+    "online": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 19.859885405451113,
+      "steps": 674
+    },
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 481
+    },
+    "reason": "Clean rescue"
+  },
+  {
+    "case": 148,
+    "file": "case_148.mp4",
+    "sha256": "ed3a31552675c6da1413d59d1ba9f17e8a850fb436e26f6c0cbf09620f78e017",
+    "frames": 117,
+    "prefix_steps_verified": 14,
+    "shown_states_verified": true,
+    "online": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 1.7114271768632778,
+      "steps": 675
+    },
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 6.409896900283458,
+      "steps": 493
+    },
+    "reason": "Task gained"
+  },
+  {
+    "case": 149,
+    "file": "case_149.mp4",
+    "sha256": "34db32a3475e4795c8a19ed2e9e1594bc66481e30ad036e06be93ea30355bf39",
+    "frames": 117,
+    "prefix_steps_verified": 18,
+    "shown_states_verified": true,
+    "online": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 679
+    },
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 8.40927976299452,
+      "steps": 476
+    },
+    "reason": "Task gained"
+  },
+  {
+    "case": 152,
+    "file": "case_152.mp4",
+    "sha256": "9068df8655c50ec1ff07aad2ebdf1857a49b000eab851cbfaa537e04f8c41bd0",
+    "frames": 116,
+    "prefix_steps_verified": 10,
+    "shown_states_verified": true,
+    "online": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 14.629378687886852,
+      "steps": 496
+    },
+    "switched": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 11.955632596379507,
+      "steps": 671
+    },
+    "reason": "Harmful switch"
+  },
+  {
+    "case": 157,
+    "file": "case_157.mp4",
+    "sha256": "c05d6f5b634137cedbfbad46f009b25aa3bc126481f39c9845e831a1fc4af991",
+    "frames": 131,
+    "prefix_steps_verified": 11,
+    "shown_states_verified": true,
+    "online": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 17.221454932159368,
+      "steps": 527
+    },
+    "switched": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 10.346314485620082,
+      "steps": 783
+    },
+    "reason": "Harmful switch"
+  },
+  {
+    "case": 224,
+    "file": "case_224.mp4",
+    "sha256": "cfde710f9b4345f5138af50c99e21c4a6360006d4de84704a20fb970678b8f5f",
+    "frames": 117,
+    "prefix_steps_verified": 14,
+    "shown_states_verified": true,
+    "online": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 35.72095776241618,
+      "steps": 675
+    },
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 495
+    },
+    "reason": "Clean rescue"
+  },
+  {
+    "case": 226,
+    "file": "case_226.mp4",
+    "sha256": "eadd9f7030de8792f01bede650842aa384dcbef3718d75c7145ed609077e67b3",
+    "frames": 115,
+    "prefix_steps_verified": 8,
+    "shown_states_verified": true,
+    "online": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 16.513121535540098,
+      "steps": 669
+    },
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 467
+    },
+    "reason": "Clean rescue"
+  },
+  {
+    "case": 227,
+    "file": "case_227.mp4",
+    "sha256": "05c262278c94f72e2fd4792ab2d32931937a7829e1b0c29e4e872144adfbe00e",
+    "frames": 117,
+    "prefix_steps_verified": 15,
+    "shown_states_verified": true,
+    "online": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 2.7755575615628914e-13,
+      "steps": 500
+    },
+    "switched": {
+      "success": false,
+      "collision": true,
+      "peak_mm": 5.441855584723885,
+      "steps": 676
+    },
+    "reason": "Harmful switch"
+  },
+  {
+    "case": 231,
+    "file": "case_231.mp4",
+    "sha256": "3c5b4d6d5d5eb84e138489faa812509862310a3c3d0194143309b6545ae58bc0",
+    "frames": 117,
+    "prefix_steps_verified": 11,
+    "shown_states_verified": true,
+    "online": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 499
+    },
+    "switched": {
+      "success": false,
+      "collision": true,
+      "peak_mm": 2.8724099443334916,
+      "steps": 672
+    },
+    "reason": "Harmful switch"
+  },
+  {
+    "case": 233,
+    "file": "case_233.mp4",
+    "sha256": "d7a5c4a0b05e7e808b83a29b52e5ae17d5448472add88486473475c5def698f1",
+    "frames": 117,
+    "prefix_steps_verified": 11,
+    "shown_states_verified": true,
+    "online": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 6.523713102307372,
+      "steps": 672
+    },
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 8.91253621305033,
+      "steps": 469
+    },
+    "reason": "Task gained"
+  },
+  {
+    "case": 234,
+    "file": "case_234.mp4",
+    "sha256": "b77645b67f772a532c63714f23f10ef2480b29fa21d129c8c52de87323ec9b88",
+    "frames": 117,
+    "prefix_steps_verified": 14,
+    "shown_states_verified": true,
+    "online": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 503
+    },
+    "switched": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 675
+    },
+    "reason": "Harmful switch"
+  },
+  {
+    "case": 235,
+    "file": "case_235.mp4",
+    "sha256": "9d7f09b50f00996e606e282d61710aaac19f060c8d8815e0abcc40e9169d0bb2",
+    "frames": 117,
+    "prefix_steps_verified": 15,
+    "shown_states_verified": true,
+    "online": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 494
+    },
+    "switched": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 23.117804603109306,
+      "steps": 676
+    },
+    "reason": "Harmful switch"
+  },
+  {
+    "case": 236,
+    "file": "case_236.mp4",
+    "sha256": "a09fb07bbf87f16c30c7bba7bf7174831047533bf0b8281721f57707f4d1e59f",
+    "frames": 116,
+    "prefix_steps_verified": 10,
+    "shown_states_verified": true,
+    "online": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 30.720399071957214,
+      "steps": 671
+    },
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 470
+    },
+    "reason": "Clean rescue"
+  },
+  {
+    "case": 237,
+    "file": "case_237.mp4",
+    "sha256": "2e8334a9e94a17e20ab3c90c101807d262285d3a296d076037589ddba7d38cac",
+    "frames": 117,
+    "prefix_steps_verified": 18,
+    "shown_states_verified": true,
+    "online": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 327
+    },
+    "switched": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 679
+    },
+    "reason": "Harmful switch"
+  },
+  {
+    "case": 238,
+    "file": "case_238.mp4",
+    "sha256": "13dd05e2df228a8c38ed8580a1cd5e6075d7e1dc1afefaa78932acd959f38d86",
+    "frames": 117,
+    "prefix_steps_verified": 12,
+    "shown_states_verified": true,
+    "online": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 16.729183680505134,
+      "steps": 673
+    },
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 6.543035700487319e-13,
+      "steps": 490
+    },
+    "reason": "Clean rescue"
+  },
+  {
+    "case": 239,
+    "file": "case_239.mp4",
+    "sha256": "03768c699b3dc38266db612fa31b681a1ccb54d87326258609cf8d8cf118400b",
+    "frames": 117,
+    "prefix_steps_verified": 11,
+    "shown_states_verified": true,
+    "online": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 27.06342057803892,
+      "steps": 672
+    },
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 1.515599653843287,
+      "steps": 483
+    },
+    "reason": "Task gained"
+  },
+  {
+    "case": 241,
+    "file": "case_241.mp4",
+    "sha256": "956661443bac8e4b1bda5b376f0ec070931bd35f041e4b14af85804b86b708f2",
+    "frames": 117,
+    "prefix_steps_verified": 13,
+    "shown_states_verified": true,
+    "online": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 11.45341370383576,
+      "steps": 674
+    },
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 3.2925828623893287,
+      "steps": 506
+    },
+    "reason": "Task gained"
+  },
+  {
+    "case": 242,
+    "file": "case_242.mp4",
+    "sha256": "440366d6033fe062a1d3fa68893633e502c8688fe98347b915250175b3aba9da",
+    "frames": 117,
+    "prefix_steps_verified": 19,
+    "shown_states_verified": true,
+    "online": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 680
+    },
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 500
+    },
+    "reason": "Task gained"
+  },
+  {
+    "case": 246,
+    "file": "case_246.mp4",
+    "sha256": "d0030f092a2d71691bfdd021e2df595dc47e5db2dbb47b5c42de16f126275aa9",
+    "frames": 116,
+    "prefix_steps_verified": 10,
+    "shown_states_verified": true,
+    "online": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 17.552587330371292,
+      "steps": 497
+    },
+    "switched": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 31.430283087283748,
+      "steps": 671
+    },
+    "reason": "Harmful switch"
+  },
+  {
+    "case": 249,
+    "file": "case_249.mp4",
+    "sha256": "d604f6c1a6a0f23edae50bde11bc1951087b8edf183d5080ab9250c001b702f3",
+    "frames": 117,
+    "prefix_steps_verified": 11,
+    "shown_states_verified": true,
+    "online": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 41.93341371206353,
+      "steps": 481
+    },
+    "switched": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 13.400529046805763,
+      "steps": 672
+    },
+    "reason": "Harmful switch"
+  },
+  {
+    "case": 251,
+    "file": "case_251.mp4",
+    "sha256": "bd435f3170d3028527e55b3b62b96c7b37973c700fe428c6bd9795a89dc89811",
+    "frames": 130,
+    "prefix_steps_verified": 13,
+    "shown_states_verified": true,
+    "online": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 6.543035700487319e-13,
+      "steps": 516
+    },
+    "switched": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 9.666972666553495,
+      "steps": 782
+    },
+    "reason": "Harmful switch"
+  },
+  {
+    "case": 253,
+    "file": "case_253.mp4",
+    "sha256": "230e44c3a7d64eb12da73de8a58537c964577451842b969a0366559219d1ff32",
+    "frames": 117,
+    "prefix_steps_verified": 11,
+    "shown_states_verified": true,
+    "online": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 537
+    },
+    "switched": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 17.09624224636303,
+      "steps": 672
+    },
+    "reason": "Harmful switch"
+  },
+  {
+    "case": 269,
+    "file": "case_269.mp4",
+    "sha256": "c5a3100b6a3364c3262c3a486d9b78a74655fbb9ed7449735dc4012df4c8639a",
+    "frames": 107,
+    "prefix_steps_verified": 59,
+    "shown_states_verified": true,
+    "online": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 21.4021203602034,
+      "steps": 644
+    },
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 359
+    },
+    "reason": "Closest opposite-outcome pair on this arm"
+  },
+  {
+    "case": 160,
+    "file": "case_160.mp4",
+    "sha256": "7039295ded064a8b008522b3edb0438c96afcd8bf610b20dbfc5eeed420a21c6",
+    "frames": 107,
+    "prefix_steps_verified": 55,
+    "shown_states_verified": true,
+    "online": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 3.7112126895693995,
+      "steps": 377
+    },
+    "switched": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 17.880076804818174,
+      "steps": 641
+    },
+    "reason": "Closest opposite-outcome pair on this arm"
+  },
+  {
+    "case": 78,
+    "file": "case_78.mp4",
+    "sha256": "0d782201960c228c4e33a285dd706c4f62f0cc2c57c14bd5bca602ea20e704f5",
+    "frames": 107,
+    "prefix_steps_verified": 45,
+    "shown_states_verified": true,
+    "online": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 19.400890762587157,
+      "steps": 630
+    },
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 0.2403698519329813,
+      "steps": 350
+    },
+    "reason": "Clean rescue"
+  },
+  {
+    "case": 79,
+    "file": "case_79.mp4",
+    "sha256": "7baed71992e5b3677b59099d4c6e97ae66cdfe8f4acb5151697ec7c105123858",
+    "frames": 108,
+    "prefix_steps_verified": 83,
+    "shown_states_verified": true,
+    "online": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 22.279703727386515,
+      "steps": 671
+    },
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 372
+    },
+    "reason": "Clean rescue"
+  },
+  {
+    "case": 81,
+    "file": "case_81.mp4",
+    "sha256": "98c765a9b8b676d7192f15fa2b2c17799696856de1740bf09f0da1c57a433a76",
+    "frames": 107,
+    "prefix_steps_verified": 27,
+    "shown_states_verified": true,
+    "online": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 18.93679353211387,
+      "steps": 614
+    },
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 364
+    },
+    "reason": "Rule selected a clean rescue"
+  },
+  {
+    "case": 92,
+    "file": "case_92.mp4",
+    "sha256": "66c192ccc7eb4eb2b1f0d61d28c803236ba3752c8843a8ff9cfe9d41858e9789",
+    "frames": 108,
+    "prefix_steps_verified": 60,
+    "shown_states_verified": true,
+    "online": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 22.48056844461743,
+      "steps": 649
+    },
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 350
+    },
+    "reason": "Clean rescue"
+  },
+  {
+    "case": 93,
+    "file": "case_93.mp4",
+    "sha256": "d708355b853e72c856158bec74198a4e4b28981dd5970117851d1d11170ed9cf",
+    "frames": 107,
+    "prefix_steps_verified": 83,
+    "shown_states_verified": true,
+    "online": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 20.288448187242476,
+      "steps": 669
+    },
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 2.5985721050947106,
+      "steps": 370
+    },
+    "reason": "Task gained"
+  },
+  {
+    "case": 162,
+    "file": "case_162.mp4",
+    "sha256": "bede6f4a0e44f310e2682786aa5671a281107ebd4a5374359986ad11b91df39a",
+    "frames": 107,
+    "prefix_steps_verified": 83,
+    "shown_states_verified": true,
+    "online": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 30.069790516675425,
+      "steps": 670
+    },
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 8.729685320248139,
+      "steps": 374
+    },
+    "reason": "Task gained"
+  },
+  {
+    "case": 163,
+    "file": "case_163.mp4",
+    "sha256": "8e13fe6806e2e55e1519efe1cb6002fe73fb193b9b8c5374cc78a5904524bc4a",
+    "frames": 107,
+    "prefix_steps_verified": 25,
+    "shown_states_verified": true,
+    "online": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 16.940663827910615,
+      "steps": 609
+    },
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 341
+    },
+    "reason": "Clean rescue"
+  },
+  {
+    "case": 174,
+    "file": "case_174.mp4",
+    "sha256": "ff158ea8f0d6d7d25c03285cb9a3459ab6a7ddb96bacbeab0b680424751f8ed1",
+    "frames": 107,
+    "prefix_steps_verified": 83,
+    "shown_states_verified": true,
+    "online": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 407
+    },
+    "switched": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 19.374458622492455,
+      "steps": 667
+    },
+    "reason": "Harmful switch"
+  },
+  {
+    "case": 182,
+    "file": "case_182.mp4",
+    "sha256": "582e2a531923f2e52c2d227453bee1660c7117e45fa90443fd4e88e52075b0d0",
+    "frames": 107,
+    "prefix_steps_verified": 27,
+    "shown_states_verified": true,
+    "online": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 20.412334528607868,
+      "steps": 611
+    },
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 324
+    },
+    "reason": "Clean rescue"
+  },
+  {
+    "case": 183,
+    "file": "case_183.mp4",
+    "sha256": "cabe23d3c3ff96eba3b67bf9d6b728899e6993e78fc14686b36eb9a24037eef1",
+    "frames": 108,
+    "prefix_steps_verified": 28,
+    "shown_states_verified": true,
+    "online": {
+      "success": false,
+      "collision": true,
+      "peak_mm": 19.02804340746022,
+      "steps": 618
+    },
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 367
+    },
+    "reason": "Clean rescue"
+  },
+  {
+    "case": 184,
+    "file": "case_184.mp4",
+    "sha256": "f884ee5bfc01e422f71c5f6511e25ae60518015496fdd006438433b8008bd408",
+    "frames": 107,
+    "prefix_steps_verified": 83,
+    "shown_states_verified": true,
+    "online": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 23.36893241110939,
+      "steps": 670
+    },
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 0.4880011982295995,
+      "steps": 372
+    },
+    "reason": "Clean rescue"
+  },
+  {
+    "case": 188,
+    "file": "case_188.mp4",
+    "sha256": "0965ff9c0a149c3bc9712741429d629d2777ad46c7432341c9fb22260fff9196",
+    "frames": 107,
+    "prefix_steps_verified": 62,
+    "shown_states_verified": true,
+    "online": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 22.354196193288285,
+      "steps": 648
+    },
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 348
+    },
+    "reason": "Clean rescue"
+  },
+  {
+    "case": 257,
+    "file": "case_257.mp4",
+    "sha256": "5d4394bdb04d4dfc67894d0eda721e608864b3665e2a97b3e25f7554793411a6",
+    "frames": 107,
+    "prefix_steps_verified": 47,
+    "shown_states_verified": true,
+    "online": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 21.081392519215374,
+      "steps": 634
+    },
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 347
+    },
+    "reason": "Clean rescue"
+  },
+  {
+    "case": 263,
+    "file": "case_263.mp4",
+    "sha256": "1b3ec285d248c9627fc4dc4baf83402ede3ccd287c24e5ee849dc9bb9fee9b0a",
+    "frames": 108,
+    "prefix_steps_verified": 83,
+    "shown_states_verified": true,
+    "online": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 19.16396363375658,
+      "steps": 677
+    },
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 3.4623226287821414,
+      "steps": 379
+    },
+    "reason": "Task gained"
+  },
+  {
+    "case": 267,
+    "file": "case_267.mp4",
+    "sha256": "b4f1aaba2b8bad09e1df30776aa7d1aecb19461fd9907c88faa798a2aeb8634c",
+    "frames": 107,
+    "prefix_steps_verified": 83,
+    "shown_states_verified": true,
+    "online": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 18.24303036917401,
+      "steps": 670
+    },
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 7.161306342577714,
+      "steps": 393
+    },
+    "reason": "Task gained"
+  },
+  {
+    "case": 270,
+    "file": "case_270.mp4",
+    "sha256": "e3f0fe273fd17ef0345a297783111807d00d1bc0f9895889b40858ccf26a3c59",
+    "frames": 107,
+    "prefix_steps_verified": 27,
+    "shown_states_verified": true,
+    "online": {
+      "success": false,
+      "collision": true,
+      "peak_mm": 18.017572865633106,
+      "steps": 613
+    },
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 6.790172760021093e-10,
+      "steps": 327
+    },
+    "reason": "Clean rescue"
+  },
+  {
+    "case": 277,
+    "file": "case_277.mp4",
+    "sha256": "adbd4dec15276cd17925ed1892f2f2392af2c14c250a2068644751a4fe6f1b8b",
+    "frames": 107,
+    "prefix_steps_verified": 68,
+    "shown_states_verified": true,
+    "online": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 20.957697425138864,
+      "steps": 654
+    },
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 0.055732626790368674,
+      "steps": 376
+    },
+    "reason": "Clean rescue"
+  },
+  {
+    "case": 281,
+    "file": "case_281.mp4",
+    "sha256": "e0780f2e3248ae842368f8813284eb654ea7d21341662877f0c27e557c4f4b6d",
+    "frames": 107,
+    "prefix_steps_verified": 83,
+    "shown_states_verified": true,
+    "online": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 8.22368418791508,
+      "steps": 386
+    },
+    "switched": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 20.73531884230902,
+      "steps": 667
+    },
+    "reason": "Harmful switch"
+  }
+]

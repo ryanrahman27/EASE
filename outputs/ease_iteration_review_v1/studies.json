@@ -328,5 +328,11 @@
     "folder": "outputs/ease_candidate_action_v1",
     "report_exists": true,
     "videos": 24
+  },
+  {
+    "experiment": "E187",
+    "folder": "outputs/ease_same_arm_switch_v1",
+    "report_exists": true,
+    "videos": 83
   }
 ]

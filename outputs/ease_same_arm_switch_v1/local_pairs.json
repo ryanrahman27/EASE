@@ -1,0 +1,90 @@
+[
+  {
+    "body": 1850102,
+    "rescue": 25,
+    "loss": 198,
+    "distance_mm": 4.656328870947474,
+    "concordance": {
+      "history": 1.0,
+      "history_state": 0.0,
+      "history_actions": 0.0
+    }
+  },
+  {
+    "body": 1850103,
+    "rescue": 47,
+    "loss": 142,
+    "distance_mm": 0.4907750376977553,
+    "concordance": {
+      "history": 0.0,
+      "history_state": 0.0,
+      "history_actions": 0.0
+    }
+  },
+  {
+    "body": 1850103,
+    "rescue": 147,
+    "loss": 234,
+    "distance_mm": 3.5930330396380827,
+    "concordance": {
+      "history": 1.0,
+      "history_state": 1.0,
+      "history_actions": 1.0
+    }
+  },
+  {
+    "body": 1850103,
+    "rescue": 236,
+    "loss": 43,
+    "distance_mm": 1.2759092447100444,
+    "concordance": {
+      "history": 1.0,
+      "history_state": 1.0,
+      "history_actions": 1.0
+    }
+  },
+  {
+    "body": 1850103,
+    "rescue": 238,
+    "loss": 249,
+    "distance_mm": 3.5691295894823227,
+    "concordance": {
+      "history": 1.0,
+      "history_state": 0.0,
+      "history_actions": 0.0
+    }
+  },
+  {
+    "body": 1850110,
+    "rescue": 188,
+    "loss": 281,
+    "distance_mm": 3.536966450008992,
+    "concordance": {
+      "history": 0.0,
+      "history_state": 0.0,
+      "history_actions": 1.0
+    }
+  },
+  {
+    "body": 1850110,
+    "rescue": 269,
+    "loss": 160,
+    "distance_mm": 0.8425613396489174,
+    "concordance": {
+      "history": 1.0,
+      "history_state": 1.0,
+      "history_actions": 1.0
+    }
+  },
+  {
+    "body": 1850110,
+    "rescue": 277,
+    "loss": 174,
+    "distance_mm": 3.8452836604584695,
+    "concordance": {
+      "history": 0.0,
+      "history_state": 0.0,
+      "history_actions": 0.0
+    }
+  }
+]

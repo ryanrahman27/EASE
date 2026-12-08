@@ -1,0 +1,20 @@
+{
+  "case": 236,
+  "file": "case_236.mp4",
+  "sha256": "a09fb07bbf87f16c30c7bba7bf7174831047533bf0b8281721f57707f4d1e59f",
+  "frames": 116,
+  "prefix_steps_verified": 10,
+  "shown_states_verified": true,
+  "online": {
+    "success": false,
+    "collision": false,
+    "peak_mm": 30.720399071957214,
+    "steps": 671
+  },
+  "switched": {
+    "success": true,
+    "collision": false,
+    "peak_mm": 4.440892098500626e-13,
+    "steps": 470
+  }
+}

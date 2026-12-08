@@ -1,0 +1,269 @@
+{
+  "n": 288,
+  "eligible": 288,
+  "rounds": [
+    {
+      "round": 1,
+      "bodies": [
+        {
+          "body": 1850102,
+          "clean": 2,
+          "harms": 6
+        },
+        {
+          "body": 1850103,
+          "clean": 1,
+          "harms": 8
+        },
+        {
+          "body": 1850110,
+          "clean": 4,
+          "harms": 0
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "bodies": [
+        {
+          "body": 1850102,
+          "clean": 0,
+          "harms": 3
+        },
+        {
+          "body": 1850103,
+          "clean": 1,
+          "harms": 9
+        },
+        {
+          "body": 1850110,
+          "clean": 5,
+          "harms": 2
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "bodies": [
+        {
+          "body": 1850102,
+          "clean": 0,
+          "harms": 3
+        },
+        {
+          "body": 1850103,
+          "clean": 4,
+          "harms": 9
+        },
+        {
+          "body": 1850110,
+          "clean": 4,
+          "harms": 1
+        }
+      ]
+    }
+  ],
+  "bodies": [
+    {
+      "body": 1850102,
+      "n": 96,
+      "rescues": 2,
+      "wins": 7,
+      "losses": 12,
+      "comparisons": 24,
+      "strict": {
+        "history": 0.4166666666666667,
+        "history_state": 0.375,
+        "history_actions": 0.0
+      },
+      "task": {
+        "history": 0.4642857142857143,
+        "history_state": 0.4642857142857143,
+        "history_actions": 0.36904761904761907
+      },
+      "matched": 1,
+      "local": {
+        "history": 1.0,
+        "history_state": 0.0,
+        "history_actions": 0.0
+      },
+      "shared_anchor_pairs": 8,
+      "same_anchor": {
+        "history": 0.5,
+        "history_state": 0.375,
+        "history_actions": 0.0
+      }
+    },
+    {
+      "body": 1850103,
+      "n": 96,
+      "rescues": 6,
+      "wins": 18,
+      "losses": 26,
+      "comparisons": 156,
+      "strict": {
+        "history": 0.34615384615384615,
+        "history_state": 0.5,
+        "history_actions": 0.46794871794871795
+      },
+      "task": {
+        "history": 0.38461538461538464,
+        "history_state": 0.4722222222222222,
+        "history_actions": 0.44017094017094016
+      },
+      "matched": 4,
+      "local": {
+        "history": 0.75,
+        "history_state": 0.5,
+        "history_actions": 0.5
+      },
+      "shared_anchor_pairs": 32,
+      "same_anchor": {
+        "history": 0.5,
+        "history_state": 0.4375,
+        "history_actions": 0.46875
+      }
+    },
+    {
+      "body": 1850110,
+      "n": 96,
+      "rescues": 13,
+      "wins": 17,
+      "losses": 3,
+      "comparisons": 39,
+      "strict": {
+        "history": 0.3333333333333333,
+        "history_state": 0.3076923076923077,
+        "history_actions": 0.8461538461538461
+      },
+      "task": {
+        "history": 0.3333333333333333,
+        "history_state": 0.3137254901960784,
+        "history_actions": 0.8823529411764706
+      },
+      "matched": 3,
+      "local": {
+        "history": 0.3333333333333333,
+        "history_state": 0.3333333333333333,
+        "history_actions": 0.6666666666666666
+      },
+      "shared_anchor_pairs": 12,
+      "same_anchor": {
+        "history": 0.3333333333333333,
+        "history_state": 0.3333333333333333,
+        "history_actions": 0.5833333333333334
+      }
+    }
+  ],
+  "macro": {
+    "strict": {
+      "history": 0.36538461538461536,
+      "history_state": 0.3942307692307692,
+      "history_actions": 0.43803418803418803
+    },
+    "task": {
+      "history": 0.39407814407814407,
+      "history_state": 0.416744475568005,
+      "history_actions": 0.5638571667983433
+    },
+    "local": {
+      "history": 0.6944444444444445,
+      "history_state": 0.27777777777777773,
+      "history_actions": 0.38888888888888884
+    },
+    "same_anchor": {
+      "history": 0.4444444444444444,
+      "history_state": 0.3819444444444444,
+      "history_actions": 0.3506944444444445
+    }
+  },
+  "policies": {
+    "online": {
+      "switches": 0,
+      "success": 159,
+      "wins": 0,
+      "losses": 0,
+      "clean_rescues": 0,
+      "collisions": 35,
+      "new_pushes": 0
+    },
+    "always": {
+      "switches": 288,
+      "success": 160,
+      "wins": 42,
+      "losses": 41,
+      "clean_rescues": 21,
+      "collisions": 41,
+      "new_pushes": 44
+    },
+    "history": {
+      "switches": 0,
+      "success": 159,
+      "wins": 0,
+      "losses": 0,
+      "clean_rescues": 0,
+      "collisions": 35,
+      "new_pushes": 0
+    },
+    "history_state": {
+      "switches": 4,
+      "success": 159,
+      "wins": 0,
+      "losses": 0,
+      "clean_rescues": 0,
+      "collisions": 34,
+      "new_pushes": 1
+    },
+    "history_actions": {
+      "switches": 32,
+      "success": 162,
+      "wins": 6,
+      "losses": 3,
+      "clean_rescues": 5,
+      "collisions": 31,
+      "new_pushes": 6
+    }
+  },
+  "leave_one_arm_out_summary": [
+    {
+      "omitted": 1850102,
+      "strict": {
+        "history": 0.33974358974358976,
+        "history_state": 0.40384615384615385,
+        "history_actions": 0.657051282051282
+      },
+      "local": {
+        "history": 0.5416666666666666,
+        "history_state": 0.41666666666666663,
+        "history_actions": 0.5833333333333333
+      }
+    },
+    {
+      "omitted": 1850103,
+      "strict": {
+        "history": 0.375,
+        "history_state": 0.34134615384615385,
+        "history_actions": 0.4230769230769231
+      },
+      "local": {
+        "history": 0.6666666666666666,
+        "history_state": 0.16666666666666666,
+        "history_actions": 0.3333333333333333
+      }
+    },
+    {
+      "omitted": 1850110,
+      "strict": {
+        "history": 0.3814102564102564,
+        "history_state": 0.4375,
+        "history_actions": 0.23397435897435898
+      },
+      "local": {
+        "history": 0.875,
+        "history_state": 0.25,
+        "history_actions": 0.25
+      }
+    }
+  ],
+  "coverage_met": false
+}
