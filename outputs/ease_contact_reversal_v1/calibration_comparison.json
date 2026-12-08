@@ -1,0 +1,7 @@
+{
+  "first_probe_command_gap_rad": 0.020454328200097592,
+  "first_probe_post_tool_gap_mm": 0.6674547549039747,
+  "end_probe_tool_gap_mm": 2.8656867737560487,
+  "initial_joint_gap_rad": 0.021414816266229847,
+  "same_seed_calibration_and_estimator_identical_across_xy": true
+}

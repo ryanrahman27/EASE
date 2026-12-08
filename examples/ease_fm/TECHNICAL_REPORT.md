@@ -8849,3 +8849,7 @@ The earlier E186 ranking of 77.8% pooled rescues and losses across fitting arms.
 The fixed action-aware rule completed 162/288 tasks against 159/288 for E120. It gained 6 tasks and lost 3. These placements were deliberately sampled near prior outcome changes; observed rates describe this fitting distribution.
 
 83 paired videos. Details in `outputs/ease_same_arm_switch_v1/report.md`.
+
+## E188 contact divergence and crossed calibrations
+
+All four original E187 trajectories for 47 and 142 replayed exactly. The frozen analytical switch succeeded at both cube locations with calibration 47 and failed at both with calibration 142. On placement 142 the switched left pad contacted the cube at action 66, substep 6. Recovery planning was rejected 308 ms later because that contact was already active. Swapping only initial estimator memory at a fixed cube location and physical state reversed which controller succeeded. Six synchronized success/failure videos and the native contact records are in `outputs/ease_contact_reversal_v1`.

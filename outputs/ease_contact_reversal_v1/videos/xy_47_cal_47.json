@@ -1,0 +1,21 @@
+{
+  "placement": 47,
+  "physical_cal": 47,
+  "memory": 47,
+  "file": "xy_47_cal_47.mp4",
+  "frames": 196,
+  "sha256": "86bf1e5c22c18ef6530f12456ff600d2a44fdf546d7a1238ccd330c096a74df8",
+  "E120": {
+    "success": false,
+    "collision": false,
+    "peak_mm": 4.359359335249556,
+    "steps": 678
+  },
+  "switch": {
+    "success": true,
+    "collision": false,
+    "peak_mm": 4.440892098500626e-13,
+    "steps": 490
+  },
+  "verified_rendered_states": true
+}

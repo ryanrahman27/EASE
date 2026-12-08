@@ -334,5 +334,11 @@
     "folder": "outputs/ease_same_arm_switch_v1",
     "report_exists": true,
     "videos": 83
+  },
+  {
+    "experiment": "E188",
+    "folder": "outputs/ease_contact_reversal_v1",
+    "report_exists": true,
+    "videos": 6
   }
 ]

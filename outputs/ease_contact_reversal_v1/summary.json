@@ -1,0 +1,152 @@
+[
+  {
+    "xy": 47,
+    "state": 47,
+    "memory": 47,
+    "baseline": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 4.359359335249556,
+      "steps": 678
+    },
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 490
+    },
+    "verified": {
+      "original": true,
+      "states_checked": [
+        646,
+        458
+      ],
+      "substeps": 22080
+    }
+  },
+  {
+    "xy": 142,
+    "state": 142,
+    "memory": 142,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 502
+    },
+    "switched": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 45.67383621281082,
+      "steps": 679
+    },
+    "verified": {
+      "original": true,
+      "states_checked": [
+        470,
+        647
+      ],
+      "substeps": 22340
+    }
+  },
+  {
+    "xy": 47,
+    "state": 142,
+    "memory": 142,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 503
+    },
+    "switched": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 36.32981634316424,
+      "steps": 679
+    },
+    "verified": {
+      "original": false,
+      "states_checked": [
+        471,
+        647
+      ],
+      "substeps": 22360
+    }
+  },
+  {
+    "xy": 142,
+    "state": 47,
+    "memory": 47,
+    "baseline": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 0.9481538796350287,
+      "steps": 678
+    },
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 503
+    },
+    "verified": {
+      "original": false,
+      "states_checked": [
+        646,
+        471
+      ],
+      "substeps": 22340
+    }
+  },
+  {
+    "xy": 142,
+    "state": 47,
+    "memory": 142,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 502
+    },
+    "switched": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 6.7801440143724845,
+      "steps": 678
+    },
+    "verified": {
+      "original": false,
+      "states_checked": [
+        470,
+        646
+      ],
+      "substeps": 22320
+    }
+  },
+  {
+    "xy": 142,
+    "state": 142,
+    "memory": 47,
+    "baseline": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 34.057732924165,
+      "steps": 678
+    },
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 489
+    },
+    "verified": {
+      "original": false,
+      "states_checked": [
+        646,
+        457
+      ],
+      "substeps": 22060
+    }
+  }
+]
