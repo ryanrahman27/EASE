@@ -1,0 +1,77 @@
+[
+  {
+    "case": 25,
+    "method": "analytical_control",
+    "mode": "frozen_bias"
+  },
+  {
+    "case": 25,
+    "method": "analytical_to_frozen_19",
+    "mode": "frozen_bias"
+  },
+  {
+    "case": 25,
+    "method": "analytical_to_online_19",
+    "mode": "frozen_bias"
+  },
+  {
+    "case": 25,
+    "method": "analytical_to_online_8",
+    "mode": "frozen_bias"
+  },
+  {
+    "case": 25,
+    "method": "frozen_control",
+    "mode": "frozen_bias"
+  },
+  {
+    "case": 25,
+    "method": "frozen_to_analytical_19",
+    "mode": "frozen_bias"
+  },
+  {
+    "case": 25,
+    "method": "frozen_to_online_19",
+    "mode": "frozen_bias"
+  },
+  {
+    "case": 25,
+    "method": "frozen_to_online_8",
+    "mode": "frozen_bias"
+  },
+  {
+    "case": 25,
+    "method": "online_control",
+    "mode": "frozen_bias"
+  },
+  {
+    "case": 25,
+    "method": "online_to_analytical_14",
+    "mode": "frozen_bias"
+  },
+  {
+    "case": 25,
+    "method": "online_to_analytical_15",
+    "mode": "frozen_bias"
+  },
+  {
+    "case": 25,
+    "method": "online_to_analytical_19",
+    "mode": "frozen_bias"
+  },
+  {
+    "case": 25,
+    "method": "online_to_frozen_11",
+    "mode": "frozen_bias"
+  },
+  {
+    "case": 25,
+    "method": "online_to_frozen_14",
+    "mode": "frozen_bias"
+  },
+  {
+    "case": 25,
+    "method": "online_to_frozen_19",
+    "mode": "frozen_bias"
+  }
+]

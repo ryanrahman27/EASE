@@ -1,0 +1,171 @@
+{
+  "selection": "Case 25 full replays. The label gives the source, destination and first switched action (zero-based).",
+  "playback": "Saved executed states at 1x.",
+  "videos": [
+    {
+      "file": "25_analytical_control_frozen_bias_success.mp4",
+      "case": 25,
+      "method": "analytical_control",
+      "mode": "frozen_bias",
+      "success": true,
+      "collision": false,
+      "frames": 125,
+      "all_saved_states_match_trace": true,
+      "sha256": "fe398613ac4c650940ed9a2e5ec5daa9acc1f1d351a767766ea2dd4878d62bec"
+    },
+    {
+      "file": "25_analytical_to_frozen_19_frozen_bias_success.mp4",
+      "case": 25,
+      "method": "analytical_to_frozen_19",
+      "mode": "frozen_bias",
+      "success": true,
+      "collision": false,
+      "frames": 120,
+      "all_saved_states_match_trace": true,
+      "sha256": "268f48c8e792bf7133973a398cbf971db841be03bb3eddb4e2633d16a46897b7"
+    },
+    {
+      "file": "25_analytical_to_online_19_frozen_bias_success.mp4",
+      "case": 25,
+      "method": "analytical_to_online_19",
+      "mode": "frozen_bias",
+      "success": true,
+      "collision": false,
+      "frames": 128,
+      "all_saved_states_match_trace": true,
+      "sha256": "df66614dc83de8a903d0d169e54d572b03d598d67b2006e75e648f0e4901dfc0"
+    },
+    {
+      "file": "25_analytical_to_online_8_frozen_bias_failure.mp4",
+      "case": 25,
+      "method": "analytical_to_online_8",
+      "mode": "frozen_bias",
+      "success": false,
+      "collision": false,
+      "frames": 282,
+      "all_saved_states_match_trace": true,
+      "sha256": "1617288861c91bb5a7b56df8f4e24d5f03e76fad106678c135b720f76f2e3c4c"
+    },
+    {
+      "file": "25_frozen_control_frozen_bias_success.mp4",
+      "case": 25,
+      "method": "frozen_control",
+      "mode": "frozen_bias",
+      "success": true,
+      "collision": false,
+      "frames": 121,
+      "all_saved_states_match_trace": true,
+      "sha256": "89740d87867eab77ed2ca90afd6c9bbcd8f78332d04181b274a1c6748c1b935e"
+    },
+    {
+      "file": "25_frozen_to_analytical_19_frozen_bias_success.mp4",
+      "case": 25,
+      "method": "frozen_to_analytical_19",
+      "mode": "frozen_bias",
+      "success": true,
+      "collision": false,
+      "frames": 125,
+      "all_saved_states_match_trace": true,
+      "sha256": "c7f71e2f27c1b0f1a767e1c4a77cbfe2c5d7e4f799abeba440f17f1ed266adac"
+    },
+    {
+      "file": "25_frozen_to_online_19_frozen_bias_success.mp4",
+      "case": 25,
+      "method": "frozen_to_online_19",
+      "mode": "frozen_bias",
+      "success": true,
+      "collision": false,
+      "frames": 132,
+      "all_saved_states_match_trace": true,
+      "sha256": "50c6bd8a935864ad178e418bb414651c0f11959fd7e233d0f70a61235cc6ab75"
+    },
+    {
+      "file": "25_frozen_to_online_8_frozen_bias_failure.mp4",
+      "case": 25,
+      "method": "frozen_to_online_8",
+      "mode": "frozen_bias",
+      "success": false,
+      "collision": false,
+      "frames": 282,
+      "all_saved_states_match_trace": true,
+      "sha256": "816d7a7681e10aeb9a8d51cd79cc5efb4c5b4c0ecf84bbc57fa5708063fab08f"
+    },
+    {
+      "file": "25_online_control_frozen_bias_failure.mp4",
+      "case": 25,
+      "method": "online_control",
+      "mode": "frozen_bias",
+      "success": false,
+      "collision": false,
+      "frames": 282,
+      "all_saved_states_match_trace": true,
+      "sha256": "9d86ef36642e7189c4cdf5cb5d076ddaaf6121586b55af40014b79014d819c21"
+    },
+    {
+      "file": "25_online_to_analytical_14_frozen_bias_success.mp4",
+      "case": 25,
+      "method": "online_to_analytical_14",
+      "mode": "frozen_bias",
+      "success": true,
+      "collision": false,
+      "frames": 126,
+      "all_saved_states_match_trace": true,
+      "sha256": "874e51a6789ac95eadcf3170955fc04ea38bdb514430f7e04a84855eb88d0a66"
+    },
+    {
+      "file": "25_online_to_analytical_15_frozen_bias_failure.mp4",
+      "case": 25,
+      "method": "online_to_analytical_15",
+      "mode": "frozen_bias",
+      "success": false,
+      "collision": false,
+      "frames": 280,
+      "all_saved_states_match_trace": true,
+      "sha256": "65e43566f7dc459328579313f5bf937eb5aec8129ea5984737341bbdbfcfca26"
+    },
+    {
+      "file": "25_online_to_analytical_19_frozen_bias_failure.mp4",
+      "case": 25,
+      "method": "online_to_analytical_19",
+      "mode": "frozen_bias",
+      "success": false,
+      "collision": false,
+      "frames": 281,
+      "all_saved_states_match_trace": true,
+      "sha256": "729ffd6980956c33ac8c1d87990a6996cbddfebe6362bab1ec623dd8992a879e"
+    },
+    {
+      "file": "25_online_to_frozen_11_frozen_bias_failure.mp4",
+      "case": 25,
+      "method": "online_to_frozen_11",
+      "mode": "frozen_bias",
+      "success": false,
+      "collision": false,
+      "frames": 280,
+      "all_saved_states_match_trace": true,
+      "sha256": "ae47e56263139684c3d3813dc7a653f32874099768046ab0007f941f69f837d3"
+    },
+    {
+      "file": "25_online_to_frozen_14_frozen_bias_success.mp4",
+      "case": 25,
+      "method": "online_to_frozen_14",
+      "mode": "frozen_bias",
+      "success": true,
+      "collision": false,
+      "frames": 123,
+      "all_saved_states_match_trace": true,
+      "sha256": "dceecec190545442335f7e14ba1021db01ce21243a39334649f4d626198dd92d"
+    },
+    {
+      "file": "25_online_to_frozen_19_frozen_bias_success.mp4",
+      "case": 25,
+      "method": "online_to_frozen_19",
+      "mode": "frozen_bias",
+      "success": true,
+      "collision": false,
+      "frames": 125,
+      "all_saved_states_match_trace": true,
+      "sha256": "3b56a9a902b38a514c731fc145c36349449911721aa56cf085094782169fa8cd"
+    }
+  ]
+}

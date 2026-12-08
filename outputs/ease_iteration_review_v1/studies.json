@@ -1,0 +1,308 @@
+[
+  {
+    "experiment": "E133",
+    "folder": "outputs/ease_structured_response_v1",
+    "report_exists": true,
+    "videos": 16
+  },
+  {
+    "experiment": "E134",
+    "folder": "outputs/ease_one_step_response_control_v1",
+    "report_exists": true,
+    "videos": 14
+  },
+  {
+    "experiment": "E135",
+    "folder": "outputs/ease_compact_response_value_v1",
+    "report_exists": true,
+    "videos": 8
+  },
+  {
+    "experiment": "E136",
+    "folder": "outputs/ease_combined_response_value_v1",
+    "report_exists": true,
+    "videos": 30
+  },
+  {
+    "experiment": "E137",
+    "folder": "outputs/ease_family_consensus_gate_v1",
+    "report_exists": true,
+    "videos": 6
+  },
+  {
+    "experiment": "E138",
+    "folder": "outputs/ease_expanded_structured_pairs_v1",
+    "report_exists": true,
+    "videos": 9
+  },
+  {
+    "experiment": "E139",
+    "folder": "outputs/ease_rich_structured_value_v1",
+    "report_exists": true,
+    "videos": 17
+  },
+  {
+    "experiment": "E140",
+    "folder": "outputs/ease_paired_effect_classifier_v1",
+    "report_exists": true,
+    "videos": 9
+  },
+  {
+    "experiment": "E141",
+    "folder": "outputs/ease_learned_history_weights_v1",
+    "report_exists": true,
+    "videos": 8
+  },
+  {
+    "experiment": "E142",
+    "folder": "outputs/ease_anchored_history_weights_v1",
+    "report_exists": true,
+    "videos": 0
+  },
+  {
+    "experiment": "E143",
+    "folder": "outputs/ease_history_weight_ensemble_v1",
+    "report_exists": true,
+    "videos": 0
+  },
+  {
+    "experiment": "E144",
+    "folder": "outputs/ease_history_estimator_control_v1",
+    "report_exists": true,
+    "videos": 33
+  },
+  {
+    "experiment": "E145",
+    "folder": "outputs/ease_calibration_prior_control_v1",
+    "report_exists": true,
+    "videos": 8
+  },
+  {
+    "experiment": "E146",
+    "folder": "outputs/ease_calibration_prior_learning_v1",
+    "report_exists": true,
+    "videos": 0
+  },
+  {
+    "experiment": "E147",
+    "folder": "outputs/ease_learned_calibration_control_v1",
+    "report_exists": true,
+    "videos": 13
+  },
+  {
+    "experiment": "E148",
+    "folder": "outputs/ease_dense_joint_supervision_v1",
+    "report_exists": true,
+    "videos": 0
+  },
+  {
+    "experiment": "E149",
+    "folder": "outputs/ease_exact_map_control_v1",
+    "report_exists": true,
+    "videos": 14
+  },
+  {
+    "experiment": "E150",
+    "folder": "outputs/ease_dense_joint_training_v1",
+    "report_exists": true,
+    "videos": 0
+  },
+  {
+    "experiment": "E151",
+    "folder": "outputs/ease_home_posture_control_v1",
+    "report_exists": true,
+    "videos": 27
+  },
+  {
+    "experiment": "E152",
+    "folder": "outputs/ease_prior_posture_reference_v1",
+    "report_exists": true,
+    "videos": 0
+  },
+  {
+    "experiment": "E153",
+    "folder": "outputs/ease_fixed_uniform_learning_v1",
+    "report_exists": true,
+    "videos": 0
+  },
+  {
+    "experiment": "E154",
+    "folder": "outputs/ease_fixed_uniform_control_v1",
+    "report_exists": true,
+    "videos": 20
+  },
+  {
+    "experiment": "E155",
+    "folder": "outputs/ease_prior_projector_control_v1",
+    "report_exists": true,
+    "videos": 12
+  },
+  {
+    "experiment": "E156",
+    "folder": "outputs/ease_lift_posture_control_v1",
+    "report_exists": true,
+    "videos": 12
+  },
+  {
+    "experiment": "E157",
+    "folder": "outputs/ease_conservative_history_weights_v1",
+    "report_exists": true,
+    "videos": 0
+  },
+  {
+    "experiment": "E158",
+    "folder": "outputs/ease_conservative_lift_control_v1",
+    "report_exists": true,
+    "videos": 16
+  },
+  {
+    "experiment": "E159",
+    "folder": "outputs/ease_fresh_fixed_weights_v1",
+    "report_exists": true,
+    "videos": 24
+  },
+  {
+    "experiment": "E160",
+    "folder": "outputs/ease_task_contact_control_v1",
+    "report_exists": true,
+    "videos": 20
+  },
+  {
+    "experiment": "E161",
+    "folder": "outputs/ease_release_clearance_control_v1",
+    "report_exists": true,
+    "videos": 12
+  },
+  {
+    "experiment": "E162",
+    "folder": "outputs/ease_release_clearance_transfer_v1",
+    "report_exists": true,
+    "videos": 20
+  },
+  {
+    "experiment": "E163",
+    "folder": "outputs/ease_early_contact_diagnosis_v1",
+    "report_exists": true,
+    "videos": 0
+  },
+  {
+    "experiment": "E164",
+    "folder": "outputs/ease_early_clearance_control_v1",
+    "report_exists": true,
+    "videos": 13
+  },
+  {
+    "experiment": "E165",
+    "folder": "outputs/ease_conditional_approach_control_v1",
+    "report_exists": true,
+    "videos": 10
+  },
+  {
+    "experiment": "E166",
+    "folder": "outputs/ease_descent_reference_control_v1",
+    "report_exists": true,
+    "videos": 12
+  },
+  {
+    "experiment": "E167",
+    "folder": "outputs/ease_early_exact_diagnostic_v1",
+    "report_exists": true,
+    "videos": 8
+  },
+  {
+    "experiment": "E168",
+    "folder": "outputs/ease_link_clearance_diagnostic_v1",
+    "report_exists": true,
+    "videos": 14
+  },
+  {
+    "experiment": "E169",
+    "folder": "outputs/ease_probe_gripper_clearance_v1",
+    "report_exists": true,
+    "videos": 15
+  },
+  {
+    "experiment": "E170",
+    "folder": "outputs/ease_descent_execution_v1",
+    "report_exists": true,
+    "videos": 17
+  },
+  {
+    "experiment": "E171",
+    "folder": "outputs/ease_descent_progress_v1",
+    "report_exists": true,
+    "videos": 14
+  },
+  {
+    "experiment": "E172",
+    "folder": "outputs/ease_descent_stall_v1",
+    "report_exists": true,
+    "videos": 15
+  },
+  {
+    "experiment": "E173",
+    "folder": "outputs/ease_posture_route_v1",
+    "report_exists": true,
+    "videos": 20
+  },
+  {
+    "experiment": "E174",
+    "folder": "outputs/ease_object_preserving_v1",
+    "report_exists": true,
+    "videos": 20
+  },
+  {
+    "experiment": "E175",
+    "folder": "outputs/ease_early_object_recovery_v1",
+    "report_exists": true,
+    "videos": 18
+  },
+  {
+    "experiment": "E176",
+    "folder": "outputs/ease_frozen_estimator_comparison_v1",
+    "report_exists": true,
+    "videos": 15
+  },
+  {
+    "experiment": "E177",
+    "folder": "outputs/ease_unseen_estimator_v1",
+    "report_exists": true,
+    "videos": 36
+  },
+  {
+    "experiment": "E178",
+    "folder": "outputs/ease_matched_unseen_diagnosis_v1",
+    "report_exists": true,
+    "videos": 12
+  },
+  {
+    "experiment": "E179",
+    "folder": "outputs/ease_metric_readiness_v1",
+    "report_exists": true,
+    "videos": 40
+  },
+  {
+    "experiment": "E180",
+    "folder": "outputs/ease_readiness_recovery_v1",
+    "report_exists": true,
+    "videos": 6
+  },
+  {
+    "experiment": "E181",
+    "folder": "outputs/ease_fresh_recovery_v1",
+    "report_exists": true,
+    "videos": 18
+  },
+  {
+    "experiment": "E182",
+    "folder": "outputs/ease_fresh_update_diagnosis_v1",
+    "report_exists": true,
+    "videos": 18
+  },
+  {
+    "experiment": "E183",
+    "folder": "outputs/ease_case25_switch_v1",
+    "report_exists": true,
+    "videos": 15
+  }
+]
