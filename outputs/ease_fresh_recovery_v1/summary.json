@@ -1,0 +1,52 @@
+{
+  "e120_ensemble": {
+    "success": 34,
+    "collision": 6,
+    "median_steps": 316.0,
+    "total_steps": 19266,
+    "alignment": 4
+  },
+  "analytical": {
+    "success": 35,
+    "collision": 5,
+    "median_steps": 305.5,
+    "total_steps": 19005,
+    "alignment": 4
+  },
+  "e120_frozen": {
+    "success": 32,
+    "collision": 7,
+    "median_steps": 323.0,
+    "total_steps": 20591,
+    "alignment": 5
+  },
+  "versus_analytical": {
+    "wins": [
+      35
+    ],
+    "losses": [
+      9,
+      25
+    ],
+    "difference_pp": -2.083333333333333,
+    "body_bootstrap_95_pp": [
+      -8.333333333333332,
+      4.166666666666666
+    ]
+  },
+  "versus_e120_frozen": {
+    "wins": [
+      6,
+      38,
+      43
+    ],
+    "losses": [
+      25
+    ],
+    "difference_pp": 4.166666666666666,
+    "body_bootstrap_95_pp": [
+      -4.166666666666666,
+      12.5
+    ]
+  }
+}

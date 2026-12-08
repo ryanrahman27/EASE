@@ -1,0 +1,2455 @@
+{
+  "overall": [
+    {
+      "method": "privileged_reference",
+      "successes": 1012,
+      "trials": 1024,
+      "collisions": 12,
+      "mean_steps": 13.4619140625,
+      "success_within": {
+        "10": 465,
+        "25": 994,
+        "50": 1010,
+        "100": 1012,
+        "150": 1012
+      },
+      "by_dof": {
+        "6": {
+          "successes": 500,
+          "trials": 512,
+          "collisions": 12,
+          "mean_steps": 15.9609375,
+          "success_within": {
+            "10": 195,
+            "25": 483,
+            "50": 498,
+            "100": 500,
+            "150": 500
+          }
+        },
+        "7": {
+          "successes": 512,
+          "trials": 512,
+          "collisions": 0,
+          "mean_steps": 10.962890625,
+          "success_within": {
+            "10": 270,
+            "25": 511,
+            "50": 512,
+            "100": 512,
+            "150": 512
+          }
+        }
+      },
+      "conditions": {
+        "geometry_nominal__dynamics_nominal__posture_near": {
+          "successes": 128,
+          "trials": 128,
+          "collisions": 0,
+          "mean_steps": 11.640625,
+          "success_within": {
+            "10": 54,
+            "25": 128,
+            "50": 128,
+            "100": 128,
+            "150": 128
+          }
+        },
+        "geometry_nominal__dynamics_nominal__posture_wide": {
+          "successes": 128,
+          "trials": 128,
+          "collisions": 0,
+          "mean_steps": 12.4765625,
+          "success_within": {
+            "10": 56,
+            "25": 124,
+            "50": 127,
+            "100": 128,
+            "150": 128
+          }
+        },
+        "geometry_nominal__dynamics_shifted__posture_near": {
+          "successes": 128,
+          "trials": 128,
+          "collisions": 0,
+          "mean_steps": 11.421875,
+          "success_within": {
+            "10": 67,
+            "25": 124,
+            "50": 128,
+            "100": 128,
+            "150": 128
+          }
+        },
+        "geometry_nominal__dynamics_shifted__posture_wide": {
+          "successes": 122,
+          "trials": 128,
+          "collisions": 6,
+          "mean_steps": 17.8359375,
+          "success_within": {
+            "10": 71,
+            "25": 119,
+            "50": 121,
+            "100": 122,
+            "150": 122
+          }
+        },
+        "geometry_shifted__dynamics_nominal__posture_near": {
+          "successes": 128,
+          "trials": 128,
+          "collisions": 0,
+          "mean_steps": 12.1015625,
+          "success_within": {
+            "10": 44,
+            "25": 128,
+            "50": 128,
+            "100": 128,
+            "150": 128
+          }
+        },
+        "geometry_shifted__dynamics_nominal__posture_wide": {
+          "successes": 128,
+          "trials": 128,
+          "collisions": 0,
+          "mean_steps": 12.625,
+          "success_within": {
+            "10": 44,
+            "25": 124,
+            "50": 128,
+            "100": 128,
+            "150": 128
+          }
+        },
+        "geometry_shifted__dynamics_shifted__posture_near": {
+          "successes": 128,
+          "trials": 128,
+          "collisions": 0,
+          "mean_steps": 11.578125,
+          "success_within": {
+            "10": 63,
+            "25": 127,
+            "50": 128,
+            "100": 128,
+            "150": 128
+          }
+        },
+        "geometry_shifted__dynamics_shifted__posture_wide": {
+          "successes": 122,
+          "trials": 128,
+          "collisions": 6,
+          "mean_steps": 18.015625,
+          "success_within": {
+            "10": 66,
+            "25": 120,
+            "50": 122,
+            "100": 122,
+            "150": 122
+          }
+        }
+      }
+    },
+    {
+      "method": "fixed_probe_analytical",
+      "successes": 1003,
+      "trials": 1024,
+      "collisions": 19,
+      "mean_steps": 19.763671875,
+      "success_within": {
+        "10": 145,
+        "25": 881,
+        "50": 992,
+        "100": 1003,
+        "150": 1003
+      },
+      "by_dof": {
+        "6": {
+          "successes": 491,
+          "trials": 512,
+          "collisions": 19,
+          "mean_steps": 24.638671875,
+          "success_within": {
+            "10": 57,
+            "25": 394,
+            "50": 480,
+            "100": 491,
+            "150": 491
+          }
+        },
+        "7": {
+          "successes": 512,
+          "trials": 512,
+          "collisions": 0,
+          "mean_steps": 14.888671875,
+          "success_within": {
+            "10": 88,
+            "25": 487,
+            "50": 512,
+            "100": 512,
+            "150": 512
+          }
+        }
+      },
+      "conditions": {
+        "geometry_nominal__dynamics_nominal__posture_near": {
+          "successes": 128,
+          "trials": 128,
+          "collisions": 0,
+          "mean_steps": 16.3828125,
+          "success_within": {
+            "10": 14,
+            "25": 118,
+            "50": 127,
+            "100": 128,
+            "150": 128
+          }
+        },
+        "geometry_nominal__dynamics_nominal__posture_wide": {
+          "successes": 126,
+          "trials": 128,
+          "collisions": 2,
+          "mean_steps": 19.6015625,
+          "success_within": {
+            "10": 14,
+            "25": 111,
+            "50": 122,
+            "100": 126,
+            "150": 126
+          }
+        },
+        "geometry_nominal__dynamics_shifted__posture_near": {
+          "successes": 126,
+          "trials": 128,
+          "collisions": 1,
+          "mean_steps": 17.609375,
+          "success_within": {
+            "10": 31,
+            "25": 116,
+            "50": 125,
+            "100": 126,
+            "150": 126
+          }
+        },
+        "geometry_nominal__dynamics_shifted__posture_wide": {
+          "successes": 120,
+          "trials": 128,
+          "collisions": 8,
+          "mean_steps": 23.8203125,
+          "success_within": {
+            "10": 25,
+            "25": 110,
+            "50": 119,
+            "100": 120,
+            "150": 120
+          }
+        },
+        "geometry_shifted__dynamics_nominal__posture_near": {
+          "successes": 128,
+          "trials": 128,
+          "collisions": 0,
+          "mean_steps": 19.0546875,
+          "success_within": {
+            "10": 13,
+            "25": 101,
+            "50": 127,
+            "100": 128,
+            "150": 128
+          }
+        },
+        "geometry_shifted__dynamics_nominal__posture_wide": {
+          "successes": 128,
+          "trials": 128,
+          "collisions": 0,
+          "mean_steps": 19.375,
+          "success_within": {
+            "10": 13,
+            "25": 107,
+            "50": 126,
+            "100": 128,
+            "150": 128
+          }
+        },
+        "geometry_shifted__dynamics_shifted__posture_near": {
+          "successes": 127,
+          "trials": 128,
+          "collisions": 0,
+          "mean_steps": 17.859375,
+          "success_within": {
+            "10": 18,
+            "25": 108,
+            "50": 126,
+            "100": 127,
+            "150": 127
+          }
+        },
+        "geometry_shifted__dynamics_shifted__posture_wide": {
+          "successes": 120,
+          "trials": 128,
+          "collisions": 8,
+          "mean_steps": 24.40625,
+          "success_within": {
+            "10": 17,
+            "25": 110,
+            "50": 120,
+            "100": 120,
+            "150": 120
+          }
+        }
+      }
+    },
+    {
+      "method": "analytical_cold",
+      "successes": 1003,
+      "trials": 1024,
+      "collisions": 19,
+      "mean_steps": 19.4794921875,
+      "success_within": {
+        "10": 178,
+        "25": 905,
+        "50": 991,
+        "100": 1000,
+        "150": 1003
+      },
+      "by_dof": {
+        "6": {
+          "successes": 491,
+          "trials": 512,
+          "collisions": 19,
+          "mean_steps": 24.400390625,
+          "success_within": {
+            "10": 68,
+            "25": 405,
+            "50": 481,
+            "100": 489,
+            "150": 491
+          }
+        },
+        "7": {
+          "successes": 512,
+          "trials": 512,
+          "collisions": 0,
+          "mean_steps": 14.55859375,
+          "success_within": {
+            "10": 110,
+            "25": 500,
+            "50": 510,
+            "100": 511,
+            "150": 512
+          }
+        }
+      },
+      "conditions": {
+        "geometry_nominal__dynamics_nominal__posture_near": {
+          "successes": 128,
+          "trials": 128,
+          "collisions": 0,
+          "mean_steps": 15.3046875,
+          "success_within": {
+            "10": 22,
+            "25": 124,
+            "50": 127,
+            "100": 128,
+            "150": 128
+          }
+        },
+        "geometry_nominal__dynamics_nominal__posture_wide": {
+          "successes": 127,
+          "trials": 128,
+          "collisions": 1,
+          "mean_steps": 17.8515625,
+          "success_within": {
+            "10": 17,
+            "25": 116,
+            "50": 126,
+            "100": 127,
+            "150": 127
+          }
+        },
+        "geometry_nominal__dynamics_shifted__posture_near": {
+          "successes": 126,
+          "trials": 128,
+          "collisions": 1,
+          "mean_steps": 16.4765625,
+          "success_within": {
+            "10": 36,
+            "25": 119,
+            "50": 125,
+            "100": 126,
+            "150": 126
+          }
+        },
+        "geometry_nominal__dynamics_shifted__posture_wide": {
+          "successes": 120,
+          "trials": 128,
+          "collisions": 8,
+          "mean_steps": 23.6015625,
+          "success_within": {
+            "10": 32,
+            "25": 113,
+            "50": 117,
+            "100": 120,
+            "150": 120
+          }
+        },
+        "geometry_shifted__dynamics_nominal__posture_near": {
+          "successes": 128,
+          "trials": 128,
+          "collisions": 0,
+          "mean_steps": 18.3671875,
+          "success_within": {
+            "10": 14,
+            "25": 115,
+            "50": 127,
+            "100": 127,
+            "150": 128
+          }
+        },
+        "geometry_shifted__dynamics_nominal__posture_wide": {
+          "successes": 127,
+          "trials": 128,
+          "collisions": 1,
+          "mean_steps": 20.0546875,
+          "success_within": {
+            "10": 8,
+            "25": 108,
+            "50": 126,
+            "100": 127,
+            "150": 127
+          }
+        },
+        "geometry_shifted__dynamics_shifted__posture_near": {
+          "successes": 127,
+          "trials": 128,
+          "collisions": 0,
+          "mean_steps": 19.2578125,
+          "success_within": {
+            "10": 28,
+            "25": 107,
+            "50": 124,
+            "100": 126,
+            "150": 127
+          }
+        },
+        "geometry_shifted__dynamics_shifted__posture_wide": {
+          "successes": 120,
+          "trials": 128,
+          "collisions": 8,
+          "mean_steps": 24.921875,
+          "success_within": {
+            "10": 21,
+            "25": 103,
+            "50": 119,
+            "100": 119,
+            "150": 120
+          }
+        }
+      }
+    },
+    {
+      "method": "neural_0",
+      "successes": 985,
+      "trials": 1024,
+      "collisions": 19,
+      "mean_steps": 27.267578125,
+      "success_within": {
+        "10": 47,
+        "25": 759,
+        "50": 930,
+        "100": 978,
+        "150": 985
+      },
+      "by_dof": {
+        "6": {
+          "successes": 477,
+          "trials": 512,
+          "collisions": 19,
+          "mean_steps": 34.548828125,
+          "success_within": {
+            "10": 20,
+            "25": 328,
+            "50": 430,
+            "100": 471,
+            "150": 477
+          }
+        },
+        "7": {
+          "successes": 508,
+          "trials": 512,
+          "collisions": 0,
+          "mean_steps": 19.986328125,
+          "success_within": {
+            "10": 27,
+            "25": 431,
+            "50": 500,
+            "100": 507,
+            "150": 508
+          }
+        }
+      },
+      "conditions": {
+        "geometry_nominal__dynamics_nominal__posture_near": {
+          "successes": 128,
+          "trials": 128,
+          "collisions": 0,
+          "mean_steps": 20.921875,
+          "success_within": {
+            "10": 5,
+            "25": 100,
+            "50": 123,
+            "100": 128,
+            "150": 128
+          }
+        },
+        "geometry_nominal__dynamics_nominal__posture_wide": {
+          "successes": 125,
+          "trials": 128,
+          "collisions": 1,
+          "mean_steps": 28.0703125,
+          "success_within": {
+            "10": 5,
+            "25": 91,
+            "50": 113,
+            "100": 123,
+            "150": 125
+          }
+        },
+        "geometry_nominal__dynamics_shifted__posture_near": {
+          "successes": 120,
+          "trials": 128,
+          "collisions": 1,
+          "mean_steps": 27.65625,
+          "success_within": {
+            "10": 11,
+            "25": 103,
+            "50": 115,
+            "100": 119,
+            "150": 120
+          }
+        },
+        "geometry_nominal__dynamics_shifted__posture_wide": {
+          "successes": 118,
+          "trials": 128,
+          "collisions": 8,
+          "mean_steps": 29.328125,
+          "success_within": {
+            "10": 9,
+            "25": 99,
+            "50": 115,
+            "100": 118,
+            "150": 118
+          }
+        },
+        "geometry_shifted__dynamics_nominal__posture_near": {
+          "successes": 126,
+          "trials": 128,
+          "collisions": 1,
+          "mean_steps": 24.8671875,
+          "success_within": {
+            "10": 5,
+            "25": 91,
+            "50": 120,
+            "100": 125,
+            "150": 126
+          }
+        },
+        "geometry_shifted__dynamics_nominal__posture_wide": {
+          "successes": 123,
+          "trials": 128,
+          "collisions": 0,
+          "mean_steps": 30.6015625,
+          "success_within": {
+            "10": 2,
+            "25": 87,
+            "50": 113,
+            "100": 122,
+            "150": 123
+          }
+        },
+        "geometry_shifted__dynamics_shifted__posture_near": {
+          "successes": 126,
+          "trials": 128,
+          "collisions": 0,
+          "mean_steps": 25.53125,
+          "success_within": {
+            "10": 5,
+            "25": 93,
+            "50": 120,
+            "100": 124,
+            "150": 126
+          }
+        },
+        "geometry_shifted__dynamics_shifted__posture_wide": {
+          "successes": 119,
+          "trials": 128,
+          "collisions": 8,
+          "mean_steps": 31.1640625,
+          "success_within": {
+            "10": 5,
+            "25": 95,
+            "50": 111,
+            "100": 119,
+            "150": 119
+          }
+        }
+      }
+    },
+    {
+      "method": "neural_1",
+      "successes": 1000,
+      "trials": 1024,
+      "collisions": 18,
+      "mean_steps": 21.2890625,
+      "success_within": {
+        "10": 156,
+        "25": 859,
+        "50": 977,
+        "100": 996,
+        "150": 1000
+      },
+      "by_dof": {
+        "6": {
+          "successes": 489,
+          "trials": 512,
+          "collisions": 18,
+          "mean_steps": 26.552734375,
+          "success_within": {
+            "10": 69,
+            "25": 384,
+            "50": 468,
+            "100": 486,
+            "150": 489
+          }
+        },
+        "7": {
+          "successes": 511,
+          "trials": 512,
+          "collisions": 0,
+          "mean_steps": 16.025390625,
+          "success_within": {
+            "10": 87,
+            "25": 475,
+            "50": 509,
+            "100": 510,
+            "150": 511
+          }
+        }
+      },
+      "conditions": {
+        "geometry_nominal__dynamics_nominal__posture_near": {
+          "successes": 127,
+          "trials": 128,
+          "collisions": 0,
+          "mean_steps": 18.8203125,
+          "success_within": {
+            "10": 26,
+            "25": 114,
+            "50": 123,
+            "100": 126,
+            "150": 127
+          }
+        },
+        "geometry_nominal__dynamics_nominal__posture_wide": {
+          "successes": 128,
+          "trials": 128,
+          "collisions": 0,
+          "mean_steps": 19.2109375,
+          "success_within": {
+            "10": 17,
+            "25": 109,
+            "50": 124,
+            "100": 128,
+            "150": 128
+          }
+        },
+        "geometry_nominal__dynamics_shifted__posture_near": {
+          "successes": 126,
+          "trials": 128,
+          "collisions": 0,
+          "mean_steps": 20.0859375,
+          "success_within": {
+            "10": 30,
+            "25": 111,
+            "50": 121,
+            "100": 124,
+            "150": 126
+          }
+        },
+        "geometry_nominal__dynamics_shifted__posture_wide": {
+          "successes": 120,
+          "trials": 128,
+          "collisions": 8,
+          "mean_steps": 24.53125,
+          "success_within": {
+            "10": 18,
+            "25": 111,
+            "50": 118,
+            "100": 120,
+            "150": 120
+          }
+        },
+        "geometry_shifted__dynamics_nominal__posture_near": {
+          "successes": 126,
+          "trials": 128,
+          "collisions": 1,
+          "mean_steps": 20.1171875,
+          "success_within": {
+            "10": 16,
+            "25": 106,
+            "50": 125,
+            "100": 126,
+            "150": 126
+          }
+        },
+        "geometry_shifted__dynamics_nominal__posture_wide": {
+          "successes": 127,
+          "trials": 128,
+          "collisions": 0,
+          "mean_steps": 21.0078125,
+          "success_within": {
+            "10": 8,
+            "25": 100,
+            "50": 126,
+            "100": 127,
+            "150": 127
+          }
+        },
+        "geometry_shifted__dynamics_shifted__posture_near": {
+          "successes": 126,
+          "trials": 128,
+          "collisions": 1,
+          "mean_steps": 19.7890625,
+          "success_within": {
+            "10": 25,
+            "25": 102,
+            "50": 123,
+            "100": 126,
+            "150": 126
+          }
+        },
+        "geometry_shifted__dynamics_shifted__posture_wide": {
+          "successes": 120,
+          "trials": 128,
+          "collisions": 8,
+          "mean_steps": 26.75,
+          "success_within": {
+            "10": 16,
+            "25": 106,
+            "50": 117,
+            "100": 119,
+            "150": 120
+          }
+        }
+      }
+    },
+    {
+      "method": "neural_2",
+      "successes": 995,
+      "trials": 1024,
+      "collisions": 16,
+      "mean_steps": 24.900390625,
+      "success_within": {
+        "10": 69,
+        "25": 795,
+        "50": 950,
+        "100": 989,
+        "150": 995
+      },
+      "by_dof": {
+        "6": {
+          "successes": 486,
+          "trials": 512,
+          "collisions": 16,
+          "mean_steps": 30.375,
+          "success_within": {
+            "10": 22,
+            "25": 351,
+            "50": 453,
+            "100": 482,
+            "150": 486
+          }
+        },
+        "7": {
+          "successes": 509,
+          "trials": 512,
+          "collisions": 0,
+          "mean_steps": 19.42578125,
+          "success_within": {
+            "10": 47,
+            "25": 444,
+            "50": 497,
+            "100": 507,
+            "150": 509
+          }
+        }
+      },
+      "conditions": {
+        "geometry_nominal__dynamics_nominal__posture_near": {
+          "successes": 126,
+          "trials": 128,
+          "collisions": 0,
+          "mean_steps": 23.2734375,
+          "success_within": {
+            "10": 8,
+            "25": 100,
+            "50": 121,
+            "100": 126,
+            "150": 126
+          }
+        },
+        "geometry_nominal__dynamics_nominal__posture_wide": {
+          "successes": 128,
+          "trials": 128,
+          "collisions": 0,
+          "mean_steps": 19.953125,
+          "success_within": {
+            "10": 8,
+            "25": 109,
+            "50": 124,
+            "100": 128,
+            "150": 128
+          }
+        },
+        "geometry_nominal__dynamics_shifted__posture_near": {
+          "successes": 124,
+          "trials": 128,
+          "collisions": 0,
+          "mean_steps": 25.5625,
+          "success_within": {
+            "10": 12,
+            "25": 104,
+            "50": 114,
+            "100": 123,
+            "150": 124
+          }
+        },
+        "geometry_nominal__dynamics_shifted__posture_wide": {
+          "successes": 119,
+          "trials": 128,
+          "collisions": 8,
+          "mean_steps": 28.4375,
+          "success_within": {
+            "10": 13,
+            "25": 98,
+            "50": 116,
+            "100": 118,
+            "150": 119
+          }
+        },
+        "geometry_shifted__dynamics_nominal__posture_near": {
+          "successes": 127,
+          "trials": 128,
+          "collisions": 0,
+          "mean_steps": 25.3515625,
+          "success_within": {
+            "10": 7,
+            "25": 89,
+            "50": 118,
+            "100": 126,
+            "150": 127
+          }
+        },
+        "geometry_shifted__dynamics_nominal__posture_wide": {
+          "successes": 127,
+          "trials": 128,
+          "collisions": 0,
+          "mean_steps": 22.21875,
+          "success_within": {
+            "10": 4,
+            "25": 101,
+            "50": 123,
+            "100": 127,
+            "150": 127
+          }
+        },
+        "geometry_shifted__dynamics_shifted__posture_near": {
+          "successes": 124,
+          "trials": 128,
+          "collisions": 0,
+          "mean_steps": 26.6328125,
+          "success_within": {
+            "10": 7,
+            "25": 95,
+            "50": 118,
+            "100": 121,
+            "150": 124
+          }
+        },
+        "geometry_shifted__dynamics_shifted__posture_wide": {
+          "successes": 120,
+          "trials": 128,
+          "collisions": 8,
+          "mean_steps": 27.7734375,
+          "success_within": {
+            "10": 10,
+            "25": 99,
+            "50": 116,
+            "100": 120,
+            "150": 120
+          }
+        }
+      }
+    }
+  ],
+  "families": [
+    {
+      "method": "privileged_reference",
+      "sequence": "YXYXXZ",
+      "dof": 6,
+      "successes": 64,
+      "trials": 64,
+      "collisions": 0,
+      "mean_steps": 10.0,
+      "success_within": {
+        "10": 45,
+        "25": 64,
+        "50": 64,
+        "100": 64,
+        "150": 64
+      }
+    },
+    {
+      "method": "privileged_reference",
+      "sequence": "ZXZXZZ",
+      "dof": 6,
+      "successes": 64,
+      "trials": 64,
+      "collisions": 0,
+      "mean_steps": 15.28125,
+      "success_within": {
+        "10": 22,
+        "25": 58,
+        "50": 62,
+        "100": 64,
+        "150": 64
+      }
+    },
+    {
+      "method": "privileged_reference",
+      "sequence": "XXZZXY",
+      "dof": 6,
+      "successes": 64,
+      "trials": 64,
+      "collisions": 0,
+      "mean_steps": 12.0625,
+      "success_within": {
+        "10": 23,
+        "25": 64,
+        "50": 64,
+        "100": 64,
+        "150": 64
+      }
+    },
+    {
+      "method": "privileged_reference",
+      "sequence": "XYYZYY",
+      "dof": 6,
+      "successes": 64,
+      "trials": 64,
+      "collisions": 0,
+      "mean_steps": 11.125,
+      "success_within": {
+        "10": 30,
+        "25": 64,
+        "50": 64,
+        "100": 64,
+        "150": 64
+      }
+    },
+    {
+      "method": "privileged_reference",
+      "sequence": "ZYYYXZ",
+      "dof": 6,
+      "successes": 64,
+      "trials": 64,
+      "collisions": 0,
+      "mean_steps": 10.921875,
+      "success_within": {
+        "10": 34,
+        "25": 64,
+        "50": 64,
+        "100": 64,
+        "150": 64
+      }
+    },
+    {
+      "method": "privileged_reference",
+      "sequence": "ZZYYZY",
+      "dof": 6,
+      "successes": 64,
+      "trials": 64,
+      "collisions": 0,
+      "mean_steps": 11.90625,
+      "success_within": {
+        "10": 22,
+        "25": 64,
+        "50": 64,
+        "100": 64,
+        "150": 64
+      }
+    },
+    {
+      "method": "privileged_reference",
+      "sequence": "XXXZYZ",
+      "dof": 6,
+      "successes": 52,
+      "trials": 64,
+      "collisions": 12,
+      "mean_steps": 42.203125,
+      "success_within": {
+        "10": 7,
+        "25": 43,
+        "50": 52,
+        "100": 52,
+        "150": 52
+      }
+    },
+    {
+      "method": "privileged_reference",
+      "sequence": "YXYZYZ",
+      "dof": 6,
+      "successes": 64,
+      "trials": 64,
+      "collisions": 0,
+      "mean_steps": 14.1875,
+      "success_within": {
+        "10": 12,
+        "25": 62,
+        "50": 64,
+        "100": 64,
+        "150": 64
+      }
+    },
+    {
+      "method": "privileged_reference",
+      "sequence": "ZXXZYYX",
+      "dof": 7,
+      "successes": 64,
+      "trials": 64,
+      "collisions": 0,
+      "mean_steps": 10.046875,
+      "success_within": {
+        "10": 45,
+        "25": 64,
+        "50": 64,
+        "100": 64,
+        "150": 64
+      }
+    },
+    {
+      "method": "privileged_reference",
+      "sequence": "YZYXXZZ",
+      "dof": 7,
+      "successes": 64,
+      "trials": 64,
+      "collisions": 0,
+      "mean_steps": 12.234375,
+      "success_within": {
+        "10": 27,
+        "25": 63,
+        "50": 64,
+        "100": 64,
+        "150": 64
+      }
+    },
+    {
+      "method": "privileged_reference",
+      "sequence": "ZZYZYZZ",
+      "dof": 7,
+      "successes": 64,
+      "trials": 64,
+      "collisions": 0,
+      "mean_steps": 11.359375,
+      "success_within": {
+        "10": 34,
+        "25": 64,
+        "50": 64,
+        "100": 64,
+        "150": 64
+      }
+    },
+    {
+      "method": "privileged_reference",
+      "sequence": "XZXZXZX",
+      "dof": 7,
+      "successes": 64,
+      "trials": 64,
+      "collisions": 0,
+      "mean_steps": 10.1875,
+      "success_within": {
+        "10": 39,
+        "25": 64,
+        "50": 64,
+        "100": 64,
+        "150": 64
+      }
+    },
+    {
+      "method": "privileged_reference",
+      "sequence": "XYZXYZZ",
+      "dof": 7,
+      "successes": 64,
+      "trials": 64,
+      "collisions": 0,
+      "mean_steps": 11.296875,
+      "success_within": {
+        "10": 33,
+        "25": 64,
+        "50": 64,
+        "100": 64,
+        "150": 64
+      }
+    },
+    {
+      "method": "privileged_reference",
+      "sequence": "YXXZYXX",
+      "dof": 7,
+      "successes": 64,
+      "trials": 64,
+      "collisions": 0,
+      "mean_steps": 10.3125,
+      "success_within": {
+        "10": 32,
+        "25": 64,
+        "50": 64,
+        "100": 64,
+        "150": 64
+      }
+    },
+    {
+      "method": "privileged_reference",
+      "sequence": "ZZYXXZZ",
+      "dof": 7,
+      "successes": 64,
+      "trials": 64,
+      "collisions": 0,
+      "mean_steps": 12.59375,
+      "success_within": {
+        "10": 13,
+        "25": 64,
+        "50": 64,
+        "100": 64,
+        "150": 64
+      }
+    },
+    {
+      "method": "privileged_reference",
+      "sequence": "YXZYZZY",
+      "dof": 7,
+      "successes": 64,
+      "trials": 64,
+      "collisions": 0,
+      "mean_steps": 9.671875,
+      "success_within": {
+        "10": 47,
+        "25": 64,
+        "50": 64,
+        "100": 64,
+        "150": 64
+      }
+    },
+    {
+      "method": "fixed_probe_analytical",
+      "sequence": "YXYXXZ",
+      "dof": 6,
+      "successes": 64,
+      "trials": 64,
+      "collisions": 0,
+      "mean_steps": 14.78125,
+      "success_within": {
+        "10": 6,
+        "25": 60,
+        "50": 64,
+        "100": 64,
+        "150": 64
+      }
+    },
+    {
+      "method": "fixed_probe_analytical",
+      "sequence": "ZXZXZZ",
+      "dof": 6,
+      "successes": 64,
+      "trials": 64,
+      "collisions": 0,
+      "mean_steps": 21.171875,
+      "success_within": {
+        "10": 11,
+        "25": 46,
+        "50": 62,
+        "100": 64,
+        "150": 64
+      }
+    },
+    {
+      "method": "fixed_probe_analytical",
+      "sequence": "XXZZXY",
+      "dof": 6,
+      "successes": 64,
+      "trials": 64,
+      "collisions": 0,
+      "mean_steps": 23.921875,
+      "success_within": {
+        "10": 0,
+        "25": 42,
+        "50": 62,
+        "100": 64,
+        "150": 64
+      }
+    },
+    {
+      "method": "fixed_probe_analytical",
+      "sequence": "XYYZYY",
+      "dof": 6,
+      "successes": 64,
+      "trials": 64,
+      "collisions": 0,
+      "mean_steps": 14.84375,
+      "success_within": {
+        "10": 8,
+        "25": 62,
+        "50": 64,
+        "100": 64,
+        "150": 64
+      }
+    },
+    {
+      "method": "fixed_probe_analytical",
+      "sequence": "ZYYYXZ",
+      "dof": 6,
+      "successes": 64,
+      "trials": 64,
+      "collisions": 0,
+      "mean_steps": 18.015625,
+      "success_within": {
+        "10": 13,
+        "25": 56,
+        "50": 62,
+        "100": 64,
+        "150": 64
+      }
+    },
+    {
+      "method": "fixed_probe_analytical",
+      "sequence": "ZZYYZY",
+      "dof": 6,
+      "successes": 64,
+      "trials": 64,
+      "collisions": 0,
+      "mean_steps": 15.28125,
+      "success_within": {
+        "10": 17,
+        "25": 58,
+        "50": 63,
+        "100": 64,
+        "150": 64
+      }
+    },
+    {
+      "method": "fixed_probe_analytical",
+      "sequence": "XXXZYZ",
+      "dof": 6,
+      "successes": 43,
+      "trials": 64,
+      "collisions": 19,
+      "mean_steps": 68.828125,
+      "success_within": {
+        "10": 2,
+        "25": 18,
+        "50": 39,
+        "100": 43,
+        "150": 43
+      }
+    },
+    {
+      "method": "fixed_probe_analytical",
+      "sequence": "YXYZYZ",
+      "dof": 6,
+      "successes": 64,
+      "trials": 64,
+      "collisions": 0,
+      "mean_steps": 20.265625,
+      "success_within": {
+        "10": 0,
+        "25": 52,
+        "50": 64,
+        "100": 64,
+        "150": 64
+      }
+    },
+    {
+      "method": "fixed_probe_analytical",
+      "sequence": "ZXXZYYX",
+      "dof": 7,
+      "successes": 64,
+      "trials": 64,
+      "collisions": 0,
+      "mean_steps": 13.140625,
+      "success_within": {
+        "10": 23,
+        "25": 63,
+        "50": 64,
+        "100": 64,
+        "150": 64
+      }
+    },
+    {
+      "method": "fixed_probe_analytical",
+      "sequence": "YZYXXZZ",
+      "dof": 7,
+      "successes": 64,
+      "trials": 64,
+      "collisions": 0,
+      "mean_steps": 17.375,
+      "success_within": {
+        "10": 7,
+        "25": 59,
+        "50": 64,
+        "100": 64,
+        "150": 64
+      }
+    },
+    {
+      "method": "fixed_probe_analytical",
+      "sequence": "ZZYZYZZ",
+      "dof": 7,
+      "successes": 64,
+      "trials": 64,
+      "collisions": 0,
+      "mean_steps": 15.359375,
+      "success_within": {
+        "10": 16,
+        "25": 56,
+        "50": 64,
+        "100": 64,
+        "150": 64
+      }
+    },
+    {
+      "method": "fixed_probe_analytical",
+      "sequence": "XZXZXZX",
+      "dof": 7,
+      "successes": 64,
+      "trials": 64,
+      "collisions": 0,
+      "mean_steps": 15.1875,
+      "success_within": {
+        "10": 9,
+        "25": 61,
+        "50": 64,
+        "100": 64,
+        "150": 64
+      }
+    },
+    {
+      "method": "fixed_probe_analytical",
+      "sequence": "XYZXYZZ",
+      "dof": 7,
+      "successes": 64,
+      "trials": 64,
+      "collisions": 0,
+      "mean_steps": 15.671875,
+      "success_within": {
+        "10": 10,
+        "25": 57,
+        "50": 64,
+        "100": 64,
+        "150": 64
+      }
+    },
+    {
+      "method": "fixed_probe_analytical",
+      "sequence": "YXXZYXX",
+      "dof": 7,
+      "successes": 64,
+      "trials": 64,
+      "collisions": 0,
+      "mean_steps": 14.484375,
+      "success_within": {
+        "10": 5,
+        "25": 64,
+        "50": 64,
+        "100": 64,
+        "150": 64
+      }
+    },
+    {
+      "method": "fixed_probe_analytical",
+      "sequence": "ZZYXXZZ",
+      "dof": 7,
+      "successes": 64,
+      "trials": 64,
+      "collisions": 0,
+      "mean_steps": 14.953125,
+      "success_within": {
+        "10": 4,
+        "25": 63,
+        "50": 64,
+        "100": 64,
+        "150": 64
+      }
+    },
+    {
+      "method": "fixed_probe_analytical",
+      "sequence": "YXZYZZY",
+      "dof": 7,
+      "successes": 64,
+      "trials": 64,
+      "collisions": 0,
+      "mean_steps": 12.9375,
+      "success_within": {
+        "10": 14,
+        "25": 64,
+        "50": 64,
+        "100": 64,
+        "150": 64
+      }
+    },
+    {
+      "method": "analytical_cold",
+      "sequence": "YXYXXZ",
+      "dof": 6,
+      "successes": 64,
+      "trials": 64,
+      "collisions": 0,
+      "mean_steps": 15.03125,
+      "success_within": {
+        "10": 4,
+        "25": 63,
+        "50": 64,
+        "100": 64,
+        "150": 64
+      }
+    },
+    {
+      "method": "analytical_cold",
+      "sequence": "ZXZXZZ",
+      "dof": 6,
+      "successes": 64,
+      "trials": 64,
+      "collisions": 0,
+      "mean_steps": 19.984375,
+      "success_within": {
+        "10": 14,
+        "25": 48,
+        "50": 61,
+        "100": 64,
+        "150": 64
+      }
+    },
+    {
+      "method": "analytical_cold",
+      "sequence": "XXZZXY",
+      "dof": 6,
+      "successes": 64,
+      "trials": 64,
+      "collisions": 0,
+      "mean_steps": 23.125,
+      "success_within": {
+        "10": 0,
+        "25": 38,
+        "50": 64,
+        "100": 64,
+        "150": 64
+      }
+    },
+    {
+      "method": "analytical_cold",
+      "sequence": "XYYZYY",
+      "dof": 6,
+      "successes": 64,
+      "trials": 64,
+      "collisions": 0,
+      "mean_steps": 14.71875,
+      "success_within": {
+        "10": 10,
+        "25": 63,
+        "50": 64,
+        "100": 64,
+        "150": 64
+      }
+    },
+    {
+      "method": "analytical_cold",
+      "sequence": "ZYYYXZ",
+      "dof": 6,
+      "successes": 64,
+      "trials": 64,
+      "collisions": 0,
+      "mean_steps": 12.90625,
+      "success_within": {
+        "10": 21,
+        "25": 63,
+        "50": 64,
+        "100": 64,
+        "150": 64
+      }
+    },
+    {
+      "method": "analytical_cold",
+      "sequence": "ZZYYZY",
+      "dof": 6,
+      "successes": 64,
+      "trials": 64,
+      "collisions": 0,
+      "mean_steps": 16.265625,
+      "success_within": {
+        "10": 16,
+        "25": 58,
+        "50": 63,
+        "100": 64,
+        "150": 64
+      }
+    },
+    {
+      "method": "analytical_cold",
+      "sequence": "XXXZYZ",
+      "dof": 6,
+      "successes": 43,
+      "trials": 64,
+      "collisions": 19,
+      "mean_steps": 71.59375,
+      "success_within": {
+        "10": 1,
+        "25": 20,
+        "50": 39,
+        "100": 42,
+        "150": 43
+      }
+    },
+    {
+      "method": "analytical_cold",
+      "sequence": "YXYZYZ",
+      "dof": 6,
+      "successes": 64,
+      "trials": 64,
+      "collisions": 0,
+      "mean_steps": 21.578125,
+      "success_within": {
+        "10": 2,
+        "25": 52,
+        "50": 62,
+        "100": 63,
+        "150": 64
+      }
+    },
+    {
+      "method": "analytical_cold",
+      "sequence": "ZXXZYYX",
+      "dof": 7,
+      "successes": 64,
+      "trials": 64,
+      "collisions": 0,
+      "mean_steps": 16.015625,
+      "success_within": {
+        "10": 12,
+        "25": 62,
+        "50": 63,
+        "100": 63,
+        "150": 64
+      }
+    },
+    {
+      "method": "analytical_cold",
+      "sequence": "YZYXXZZ",
+      "dof": 7,
+      "successes": 64,
+      "trials": 64,
+      "collisions": 0,
+      "mean_steps": 15.625,
+      "success_within": {
+        "10": 15,
+        "25": 60,
+        "50": 64,
+        "100": 64,
+        "150": 64
+      }
+    },
+    {
+      "method": "analytical_cold",
+      "sequence": "ZZYZYZZ",
+      "dof": 7,
+      "successes": 64,
+      "trials": 64,
+      "collisions": 0,
+      "mean_steps": 13.578125,
+      "success_within": {
+        "10": 21,
+        "25": 62,
+        "50": 64,
+        "100": 64,
+        "150": 64
+      }
+    },
+    {
+      "method": "analytical_cold",
+      "sequence": "XZXZXZX",
+      "dof": 7,
+      "successes": 64,
+      "trials": 64,
+      "collisions": 0,
+      "mean_steps": 15.59375,
+      "success_within": {
+        "10": 15,
+        "25": 62,
+        "50": 63,
+        "100": 64,
+        "150": 64
+      }
+    },
+    {
+      "method": "analytical_cold",
+      "sequence": "XYZXYZZ",
+      "dof": 7,
+      "successes": 64,
+      "trials": 64,
+      "collisions": 0,
+      "mean_steps": 14.390625,
+      "success_within": {
+        "10": 14,
+        "25": 62,
+        "50": 64,
+        "100": 64,
+        "150": 64
+      }
+    },
+    {
+      "method": "analytical_cold",
+      "sequence": "YXXZYXX",
+      "dof": 7,
+      "successes": 64,
+      "trials": 64,
+      "collisions": 0,
+      "mean_steps": 14.25,
+      "success_within": {
+        "10": 6,
+        "25": 64,
+        "50": 64,
+        "100": 64,
+        "150": 64
+      }
+    },
+    {
+      "method": "analytical_cold",
+      "sequence": "ZZYXXZZ",
+      "dof": 7,
+      "successes": 64,
+      "trials": 64,
+      "collisions": 0,
+      "mean_steps": 14.0625,
+      "success_within": {
+        "10": 5,
+        "25": 64,
+        "50": 64,
+        "100": 64,
+        "150": 64
+      }
+    },
+    {
+      "method": "analytical_cold",
+      "sequence": "YXZYZZY",
+      "dof": 7,
+      "successes": 64,
+      "trials": 64,
+      "collisions": 0,
+      "mean_steps": 12.953125,
+      "success_within": {
+        "10": 22,
+        "25": 64,
+        "50": 64,
+        "100": 64,
+        "150": 64
+      }
+    },
+    {
+      "method": "neural_0",
+      "sequence": "YXYXXZ",
+      "dof": 6,
+      "successes": 63,
+      "trials": 64,
+      "collisions": 0,
+      "mean_steps": 24.109375,
+      "success_within": {
+        "10": 2,
+        "25": 49,
+        "50": 59,
+        "100": 63,
+        "150": 63
+      }
+    },
+    {
+      "method": "neural_0",
+      "sequence": "ZXZXZZ",
+      "dof": 6,
+      "successes": 64,
+      "trials": 64,
+      "collisions": 0,
+      "mean_steps": 24.34375,
+      "success_within": {
+        "10": 5,
+        "25": 51,
+        "50": 58,
+        "100": 63,
+        "150": 64
+      }
+    },
+    {
+      "method": "neural_0",
+      "sequence": "XXZZXY",
+      "dof": 6,
+      "successes": 61,
+      "trials": 64,
+      "collisions": 1,
+      "mean_steps": 31.75,
+      "success_within": {
+        "10": 4,
+        "25": 40,
+        "50": 56,
+        "100": 60,
+        "150": 61
+      }
+    },
+    {
+      "method": "neural_0",
+      "sequence": "XYYZYY",
+      "dof": 6,
+      "successes": 64,
+      "trials": 64,
+      "collisions": 0,
+      "mean_steps": 19.75,
+      "success_within": {
+        "10": 2,
+        "25": 52,
+        "50": 63,
+        "100": 64,
+        "150": 64
+      }
+    },
+    {
+      "method": "neural_0",
+      "sequence": "ZYYYXZ",
+      "dof": 6,
+      "successes": 60,
+      "trials": 64,
+      "collisions": 0,
+      "mean_steps": 35.046875,
+      "success_within": {
+        "10": 5,
+        "25": 37,
+        "50": 52,
+        "100": 59,
+        "150": 60
+      }
+    },
+    {
+      "method": "neural_0",
+      "sequence": "ZZYYZY",
+      "dof": 6,
+      "successes": 59,
+      "trials": 64,
+      "collisions": 0,
+      "mean_steps": 32.15625,
+      "success_within": {
+        "10": 2,
+        "25": 48,
+        "50": 55,
+        "100": 59,
+        "150": 59
+      }
+    },
+    {
+      "method": "neural_0",
+      "sequence": "XXXZYZ",
+      "dof": 6,
+      "successes": 42,
+      "trials": 64,
+      "collisions": 18,
+      "mean_steps": 80.984375,
+      "success_within": {
+        "10": 0,
+        "25": 12,
+        "50": 28,
+        "100": 40,
+        "150": 42
+      }
+    },
+    {
+      "method": "neural_0",
+      "sequence": "YXYZYZ",
+      "dof": 6,
+      "successes": 64,
+      "trials": 64,
+      "collisions": 0,
+      "mean_steps": 28.25,
+      "success_within": {
+        "10": 0,
+        "25": 39,
+        "50": 59,
+        "100": 63,
+        "150": 64
+      }
+    },
+    {
+      "method": "neural_0",
+      "sequence": "ZXXZYYX",
+      "dof": 7,
+      "successes": 63,
+      "trials": 64,
+      "collisions": 0,
+      "mean_steps": 18.578125,
+      "success_within": {
+        "10": 4,
+        "25": 57,
+        "50": 62,
+        "100": 63,
+        "150": 63
+      }
+    },
+    {
+      "method": "neural_0",
+      "sequence": "YZYXXZZ",
+      "dof": 7,
+      "successes": 64,
+      "trials": 64,
+      "collisions": 0,
+      "mean_steps": 23.0,
+      "success_within": {
+        "10": 1,
+        "25": 48,
+        "50": 61,
+        "100": 63,
+        "150": 64
+      }
+    },
+    {
+      "method": "neural_0",
+      "sequence": "ZZYZYZZ",
+      "dof": 7,
+      "successes": 64,
+      "trials": 64,
+      "collisions": 0,
+      "mean_steps": 15.640625,
+      "success_within": {
+        "10": 12,
+        "25": 59,
+        "50": 64,
+        "100": 64,
+        "150": 64
+      }
+    },
+    {
+      "method": "neural_0",
+      "sequence": "XZXZXZX",
+      "dof": 7,
+      "successes": 62,
+      "trials": 64,
+      "collisions": 0,
+      "mean_steps": 23.8125,
+      "success_within": {
+        "10": 3,
+        "25": 48,
+        "50": 62,
+        "100": 62,
+        "150": 62
+      }
+    },
+    {
+      "method": "neural_0",
+      "sequence": "XYZXYZZ",
+      "dof": 7,
+      "successes": 64,
+      "trials": 64,
+      "collisions": 0,
+      "mean_steps": 19.59375,
+      "success_within": {
+        "10": 0,
+        "25": 55,
+        "50": 63,
+        "100": 64,
+        "150": 64
+      }
+    },
+    {
+      "method": "neural_0",
+      "sequence": "YXXZYXX",
+      "dof": 7,
+      "successes": 63,
+      "trials": 64,
+      "collisions": 0,
+      "mean_steps": 20.203125,
+      "success_within": {
+        "10": 1,
+        "25": 58,
+        "50": 62,
+        "100": 63,
+        "150": 63
+      }
+    },
+    {
+      "method": "neural_0",
+      "sequence": "ZZYXXZZ",
+      "dof": 7,
+      "successes": 64,
+      "trials": 64,
+      "collisions": 0,
+      "mean_steps": 21.28125,
+      "success_within": {
+        "10": 2,
+        "25": 49,
+        "50": 62,
+        "100": 64,
+        "150": 64
+      }
+    },
+    {
+      "method": "neural_0",
+      "sequence": "YXZYZZY",
+      "dof": 7,
+      "successes": 64,
+      "trials": 64,
+      "collisions": 0,
+      "mean_steps": 17.78125,
+      "success_within": {
+        "10": 4,
+        "25": 57,
+        "50": 64,
+        "100": 64,
+        "150": 64
+      }
+    },
+    {
+      "method": "neural_1",
+      "sequence": "YXYXXZ",
+      "dof": 6,
+      "successes": 64,
+      "trials": 64,
+      "collisions": 0,
+      "mean_steps": 14.203125,
+      "success_within": {
+        "10": 17,
+        "25": 59,
+        "50": 64,
+        "100": 64,
+        "150": 64
+      }
+    },
+    {
+      "method": "neural_1",
+      "sequence": "ZXZXZZ",
+      "dof": 6,
+      "successes": 64,
+      "trials": 64,
+      "collisions": 0,
+      "mean_steps": 18.8125,
+      "success_within": {
+        "10": 22,
+        "25": 51,
+        "50": 62,
+        "100": 64,
+        "150": 64
+      }
+    },
+    {
+      "method": "neural_1",
+      "sequence": "XXZZXY",
+      "dof": 6,
+      "successes": 60,
+      "trials": 64,
+      "collisions": 2,
+      "mean_steps": 32.171875,
+      "success_within": {
+        "10": 7,
+        "25": 40,
+        "50": 56,
+        "100": 59,
+        "150": 60
+      }
+    },
+    {
+      "method": "neural_1",
+      "sequence": "XYYZYY",
+      "dof": 6,
+      "successes": 64,
+      "trials": 64,
+      "collisions": 0,
+      "mean_steps": 17.625,
+      "success_within": {
+        "10": 1,
+        "25": 57,
+        "50": 64,
+        "100": 64,
+        "150": 64
+      }
+    },
+    {
+      "method": "neural_1",
+      "sequence": "ZYYYXZ",
+      "dof": 6,
+      "successes": 62,
+      "trials": 64,
+      "collisions": 0,
+      "mean_steps": 23.3125,
+      "success_within": {
+        "10": 6,
+        "25": 54,
+        "50": 60,
+        "100": 61,
+        "150": 62
+      }
+    },
+    {
+      "method": "neural_1",
+      "sequence": "ZZYYZY",
+      "dof": 6,
+      "successes": 64,
+      "trials": 64,
+      "collisions": 0,
+      "mean_steps": 18.96875,
+      "success_within": {
+        "10": 10,
+        "25": 53,
+        "50": 62,
+        "100": 64,
+        "150": 64
+      }
+    },
+    {
+      "method": "neural_1",
+      "sequence": "XXXZYZ",
+      "dof": 6,
+      "successes": 48,
+      "trials": 64,
+      "collisions": 16,
+      "mean_steps": 59.3125,
+      "success_within": {
+        "10": 1,
+        "25": 25,
+        "50": 44,
+        "100": 48,
+        "150": 48
+      }
+    },
+    {
+      "method": "neural_1",
+      "sequence": "YXYZYZ",
+      "dof": 6,
+      "successes": 63,
+      "trials": 64,
+      "collisions": 0,
+      "mean_steps": 28.015625,
+      "success_within": {
+        "10": 5,
+        "25": 45,
+        "50": 56,
+        "100": 62,
+        "150": 63
+      }
+    },
+    {
+      "method": "neural_1",
+      "sequence": "ZXXZYYX",
+      "dof": 7,
+      "successes": 64,
+      "trials": 64,
+      "collisions": 0,
+      "mean_steps": 15.03125,
+      "success_within": {
+        "10": 11,
+        "25": 61,
+        "50": 64,
+        "100": 64,
+        "150": 64
+      }
+    },
+    {
+      "method": "neural_1",
+      "sequence": "YZYXXZZ",
+      "dof": 7,
+      "successes": 64,
+      "trials": 64,
+      "collisions": 0,
+      "mean_steps": 17.859375,
+      "success_within": {
+        "10": 10,
+        "25": 57,
+        "50": 63,
+        "100": 63,
+        "150": 64
+      }
+    },
+    {
+      "method": "neural_1",
+      "sequence": "ZZYZYZZ",
+      "dof": 7,
+      "successes": 64,
+      "trials": 64,
+      "collisions": 0,
+      "mean_steps": 13.90625,
+      "success_within": {
+        "10": 19,
+        "25": 62,
+        "50": 64,
+        "100": 64,
+        "150": 64
+      }
+    },
+    {
+      "method": "neural_1",
+      "sequence": "XZXZXZX",
+      "dof": 7,
+      "successes": 64,
+      "trials": 64,
+      "collisions": 0,
+      "mean_steps": 18.015625,
+      "success_within": {
+        "10": 2,
+        "25": 55,
+        "50": 64,
+        "100": 64,
+        "150": 64
+      }
+    },
+    {
+      "method": "neural_1",
+      "sequence": "XYZXYZZ",
+      "dof": 7,
+      "successes": 63,
+      "trials": 64,
+      "collisions": 0,
+      "mean_steps": 19.984375,
+      "success_within": {
+        "10": 13,
+        "25": 55,
+        "50": 62,
+        "100": 63,
+        "150": 63
+      }
+    },
+    {
+      "method": "neural_1",
+      "sequence": "YXXZYXX",
+      "dof": 7,
+      "successes": 64,
+      "trials": 64,
+      "collisions": 0,
+      "mean_steps": 13.890625,
+      "success_within": {
+        "10": 9,
+        "25": 64,
+        "50": 64,
+        "100": 64,
+        "150": 64
+      }
+    },
+    {
+      "method": "neural_1",
+      "sequence": "ZZYXXZZ",
+      "dof": 7,
+      "successes": 64,
+      "trials": 64,
+      "collisions": 0,
+      "mean_steps": 15.921875,
+      "success_within": {
+        "10": 3,
+        "25": 61,
+        "50": 64,
+        "100": 64,
+        "150": 64
+      }
+    },
+    {
+      "method": "neural_1",
+      "sequence": "YXZYZZY",
+      "dof": 7,
+      "successes": 64,
+      "trials": 64,
+      "collisions": 0,
+      "mean_steps": 13.59375,
+      "success_within": {
+        "10": 20,
+        "25": 60,
+        "50": 64,
+        "100": 64,
+        "150": 64
+      }
+    },
+    {
+      "method": "neural_2",
+      "sequence": "YXYXXZ",
+      "dof": 6,
+      "successes": 64,
+      "trials": 64,
+      "collisions": 0,
+      "mean_steps": 21.1875,
+      "success_within": {
+        "10": 1,
+        "25": 53,
+        "50": 62,
+        "100": 64,
+        "150": 64
+      }
+    },
+    {
+      "method": "neural_2",
+      "sequence": "ZXZXZZ",
+      "dof": 6,
+      "successes": 64,
+      "trials": 64,
+      "collisions": 0,
+      "mean_steps": 19.40625,
+      "success_within": {
+        "10": 5,
+        "25": 53,
+        "50": 61,
+        "100": 64,
+        "150": 64
+      }
+    },
+    {
+      "method": "neural_2",
+      "sequence": "XXZZXY",
+      "dof": 6,
+      "successes": 63,
+      "trials": 64,
+      "collisions": 0,
+      "mean_steps": 28.84375,
+      "success_within": {
+        "10": 2,
+        "25": 38,
+        "50": 58,
+        "100": 63,
+        "150": 63
+      }
+    },
+    {
+      "method": "neural_2",
+      "sequence": "XYYZYY",
+      "dof": 6,
+      "successes": 64,
+      "trials": 64,
+      "collisions": 0,
+      "mean_steps": 19.78125,
+      "success_within": {
+        "10": 0,
+        "25": 55,
+        "50": 62,
+        "100": 64,
+        "150": 64
+      }
+    },
+    {
+      "method": "neural_2",
+      "sequence": "ZYYYXZ",
+      "dof": 6,
+      "successes": 63,
+      "trials": 64,
+      "collisions": 0,
+      "mean_steps": 25.65625,
+      "success_within": {
+        "10": 4,
+        "25": 45,
+        "50": 59,
+        "100": 63,
+        "150": 63
+      }
+    },
+    {
+      "method": "neural_2",
+      "sequence": "ZZYYZY",
+      "dof": 6,
+      "successes": 63,
+      "trials": 64,
+      "collisions": 0,
+      "mean_steps": 22.4375,
+      "success_within": {
+        "10": 10,
+        "25": 53,
+        "50": 60,
+        "100": 62,
+        "150": 63
+      }
+    },
+    {
+      "method": "neural_2",
+      "sequence": "XXXZYZ",
+      "dof": 6,
+      "successes": 42,
+      "trials": 64,
+      "collisions": 16,
+      "mean_steps": 76.21875,
+      "success_within": {
+        "10": 0,
+        "25": 18,
+        "50": 33,
+        "100": 40,
+        "150": 42
+      }
+    },
+    {
+      "method": "neural_2",
+      "sequence": "YXYZYZ",
+      "dof": 6,
+      "successes": 63,
+      "trials": 64,
+      "collisions": 0,
+      "mean_steps": 29.46875,
+      "success_within": {
+        "10": 0,
+        "25": 36,
+        "50": 58,
+        "100": 62,
+        "150": 63
+      }
+    },
+    {
+      "method": "neural_2",
+      "sequence": "ZXXZYYX",
+      "dof": 7,
+      "successes": 63,
+      "trials": 64,
+      "collisions": 0,
+      "mean_steps": 17.703125,
+      "success_within": {
+        "10": 7,
+        "25": 60,
+        "50": 62,
+        "100": 63,
+        "150": 63
+      }
+    },
+    {
+      "method": "neural_2",
+      "sequence": "YZYXXZZ",
+      "dof": 7,
+      "successes": 64,
+      "trials": 64,
+      "collisions": 0,
+      "mean_steps": 17.578125,
+      "success_within": {
+        "10": 4,
+        "25": 56,
+        "50": 64,
+        "100": 64,
+        "150": 64
+      }
+    },
+    {
+      "method": "neural_2",
+      "sequence": "ZZYZYZZ",
+      "dof": 7,
+      "successes": 63,
+      "trials": 64,
+      "collisions": 0,
+      "mean_steps": 25.703125,
+      "success_within": {
+        "10": 11,
+        "25": 46,
+        "50": 57,
+        "100": 61,
+        "150": 63
+      }
+    },
+    {
+      "method": "neural_2",
+      "sequence": "XZXZXZX",
+      "dof": 7,
+      "successes": 64,
+      "trials": 64,
+      "collisions": 0,
+      "mean_steps": 23.53125,
+      "success_within": {
+        "10": 5,
+        "25": 45,
+        "50": 60,
+        "100": 64,
+        "150": 64
+      }
+    },
+    {
+      "method": "neural_2",
+      "sequence": "XYZXYZZ",
+      "dof": 7,
+      "successes": 64,
+      "trials": 64,
+      "collisions": 0,
+      "mean_steps": 16.515625,
+      "success_within": {
+        "10": 8,
+        "25": 61,
+        "50": 63,
+        "100": 64,
+        "150": 64
+      }
+    },
+    {
+      "method": "neural_2",
+      "sequence": "YXXZYXX",
+      "dof": 7,
+      "successes": 63,
+      "trials": 64,
+      "collisions": 0,
+      "mean_steps": 20.578125,
+      "success_within": {
+        "10": 1,
+        "25": 58,
+        "50": 63,
+        "100": 63,
+        "150": 63
+      }
+    },
+    {
+      "method": "neural_2",
+      "sequence": "ZZYXXZZ",
+      "dof": 7,
+      "successes": 64,
+      "trials": 64,
+      "collisions": 0,
+      "mean_steps": 18.0625,
+      "success_within": {
+        "10": 2,
+        "25": 59,
+        "50": 64,
+        "100": 64,
+        "150": 64
+      }
+    },
+    {
+      "method": "neural_2",
+      "sequence": "YXZYZZY",
+      "dof": 7,
+      "successes": 64,
+      "trials": 64,
+      "collisions": 0,
+      "mean_steps": 15.734375,
+      "success_within": {
+        "10": 9,
+        "25": 59,
+        "50": 64,
+        "100": 64,
+        "150": 64
+      }
+    }
+  ],
+  "paired": [
+    {
+      "seed": 0,
+      "neural_only": 4,
+      "analytical_only": 22,
+      "both_success": 981
+    },
+    {
+      "seed": 1,
+      "neural_only": 5,
+      "analytical_only": 8,
+      "both_success": 995
+    },
+    {
+      "seed": 2,
+      "neural_only": 4,
+      "analytical_only": 12,
+      "both_success": 991
+    }
+  ],
+  "structural_exclusions": {
+    "axis": 3,
+    "home": 0,
+    "goal": 333
+  }
+}

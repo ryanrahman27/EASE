@@ -1,0 +1,90 @@
+\documentclass[conference]{IEEEtran}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\definecolor{rescued}{RGB}{13,91,79}
+\definecolor{lost}{RGB}{146,56,37}
+\definecolor{both}{RGB}{208,222,232}
+\definecolor{neither}{RGB}{245,245,245}
+\newcommand{\cellmark}[3]{\colorbox{#1}{\makebox[.78em]{\textcolor{#2}{\strut #3}}}}
+\newcommand{\B}{\cellmark{both}{black}{=}}
+\newcommand{\N}{\cellmark{neither}{black}{$\cdot$}}
+\newcommand{\G}{\cellmark{rescued}{white}{+}}
+\newcommand{\Lmark}{\cellmark{lost}{white}{$-$}}
+\title{Adapting to Unfamiliar Robot Arms\\from Motion History}
+\author{\IEEEauthorblockN{Ryan Rahman}
+\IEEEauthorblockA{University of Waterloo\\Waterloo, Canada\\r8rahman@uwaterloo.ca}}
+\begin{document}
+\maketitle
+\begin{abstract}
+A controller transferred to a new arm must translate a desired gripper motion into commands for a different kinematic chain. We estimate that relationship from joint and gripper displacements while keeping the learned weights fixed. Across 64 simulated six- and seven-joint arms, three frozen estimators completed 985--1,000 of 1,024 reaching tasks. An analytical estimator completed 1,003. In a separate prospective pick-and-place study on 12 fresh six-joint arms, updating the learned motion map throughout the task completed 34 of 48 placements, compared with 32 when the map was frozen after calibration and 35 for online analytical estimation. Paired trajectories show how updating can bring the gripper into position for closing, but can also cause it to push the cube away during descent. The experiments demonstrate transfer from measured motion and locate individual grasp gains and losses that aggregate completion rates conceal.
+\end{abstract}
+
+\section{Introduction}
+A change in joint-axis order or link length changes the gripper displacement produced by a joint command. One route to transfer is to condition a shared policy on the robot's hardware description \cite{chen}. Another is to identify physical parameters from recent state and action history \cite{yu}. We examine whether the controller can infer enough about how the gripper moves to choose its next command. A local motion estimate provides the same interface to different joint counts and allows a direct comparison with analytical identification.
+
+Reaching and grasping test different parts of that idea. A reach can tolerate an inaccurate command if later observations allow the controller to correct its path. During grasping, an early error can move the object itself. We therefore use reaching to test transfer across kinematic chains and paired pick-and-place episodes to measure when a better approach actually produces a successful grasp.
+
+\section{Controller and evaluation}
+The controller observes joint displacement $\Delta q$ and end-effector displacement $\Delta x$. It estimates a local Jacobian $J$ such that $\Delta x\approx J\Delta q$. A joint-token network maps running joint-motion and joint-to-tool cross-statistics to one response column per active joint. Damped least squares converts the goal error into a bounded joint command. The weights are shared across arms within each task suite. The reaching controller knows the number and ordering of its joints and begins with empty history. There are no target-arm gradient updates. The analytical comparison fits the response matrix by regularized least squares on measured transitions.
+
+\emph{Reaching across joint counts.} In MuJoCo \cite{mujoco}, we tested eight previously unused joint-axis arrangements per joint count, four geometry and dynamics variants per arrangement, two initial postures and eight goals per posture. This gives 1,024 tasks on 64 bodies. Each of three independently trained checkpoints controlled every arm. A reach succeeded after five consecutive steps within 3\,cm of the goal, with a 150-step horizon and a collision-free episode.
+
+\emph{Prospective manipulation transfer.} We tested a contact-aware pose-estimation variant on three new six-joint bodies in each of four previously used axis families. We varied link lengths, masses, strength and damping by up to 10\% around the parent bodies. All 12 passed a common initial-posture screen. Four placements per body yielded 48 paired tasks per condition. Each placement required grasp, lift, transport, release and settling near the target without a prohibited collision.
+
+All three conditions executed the same 32 calibration commands and received the same interaction caps, pre-close probing, simulator-based geometry protections and bounded recovery. Two used the same frozen learned reference and correction ensembles. One updated their input statistics after executed motions. The other kept its calibration estimate while continuing to observe the arm and act on current pose error. The third updated an analytical estimate online. These comparisons distinguish continuing to adapt from the benefit already obtained during calibration.
+
+\section{Results}
+\begin{table}[t]
+\caption{Reaching on previously unused axis arrangements. Each row uses the same goals and bodies.}
+\label{tab:reach}
+\centering\begin{tabular}{lrrr}\hline
+Estimator & Six joints & Seven joints & Total\\
+ & /512 & /512 & /1,024\\\hline
+Learned, seed 0 & 477 & 508 & 985\\
+Learned, seed 1 & 489 & 511 & 1,000\\
+Learned, seed 2 & 486 & 509 & 995\\
+Analytical, fixed probe & 491 & 512 & 1,003\\\hline
+\end{tabular}
+\end{table}
+Every reaching checkpoint transferred across joint counts and axis arrangements (Table~\ref{tab:reach}). The analytical estimator had the highest completion rate of these four conditions. The shared motion representation therefore supports transfer, while this comparison leaves little room for a learned advantage in reaching.
+
+\begin{figure}[t]
+\centering
+{\footnotesize\setlength{\tabcolsep}{.6pt}
+\begin{tabular}{r*{12}{c}}
+Arm &1&2&3&4&5&6&7&8&9&10&11&12\\
+Task 1 &\N&\N&\N&\B&\B&\B&\N&\B&\B&\B&\B&\B\\
+Task 2 &\N&\B&\N&\B&\B&\B&\Lmark&\B&\B&\N&\B&\B\\
+Task 3 &\N&\G&\B&\B&\B&\B&\B&\B&\B&\G&\N&\N\\
+Task 4 &\N&\B&\N&\B&\B&\B&\B&\B&\B&\N&\G&\B\\
+\end{tabular}\\[3pt]
+\B\ Both placed (31)\quad \G\ Online only (3)\\
+\N\ Neither placed (13)\quad \Lmark\ Calibration only (1)}
+\caption{All 48 matched pick-and-place tasks. Each cell compares continued updates with a fixed, calibration-only motion estimate on the same body, object placement and starting state.}
+\label{fig:paired}
+\end{figure}
+
+On the prospective manipulation cohort the online learned controller completed 34/48 tasks, analytical estimation completed 35/48, and calibration-only learned estimation completed 32/48. The learned updates changed four outcomes (Fig.~\ref{fig:paired}). Their difference from calibration alone was +4.2 percentage points, with a 95\% interval of $-4.2$ to $+12.5$ points from 20,000 bootstrap draws resampling whole arms. Against analytical estimation the paired difference was $-2.1$ points (interval $-8.3$ to $+4.2$).
+
+\newpage
+\begin{figure}[!t]
+\centering
+{\footnotesize\makebox[.49\columnwidth]{Online updates}\makebox[.49\columnwidth]{Calibration only}\par}
+\includegraphics[width=\columnwidth]{uk_grasp_pair.jpg}
+\caption{Arm 2, Task 3. The same camera shows the last state before each controller entered the closing phase. With online updates, the gripper reached the orange cube (left). With the calibration estimate fixed, it remained above the cube (right).}
+\label{fig:grasp}
+\end{figure}
+
+\emph{A rescued grasp.} On Arm 2, Task 3 (Fig.~\ref{fig:grasp}), continued updates brought the gripper within 1.8\,mm of its target at close entry. With the motion map frozen, it arrived 343\,mm from the target, exhausted 12 alignment commands and aborted. A different rescue, Arm 11, Task 4, occurred at lift: both learned conditions maintained two-pad contact through closing, but only the updating controller lifted the cube.
+
+\emph{A lost grasp.} On Arm 7, Task 2, the updating controller finished descent only 2.8\,mm from the original gripper goal. By close entry it had displaced the cube 16.9\,mm horizontally, exceeding the shared 8\,mm readiness limit. The calibration-only and analytical branches preserved the cube's starting position and completed the task. A controller can thus reach the commanded pose accurately and still spoil the grasp on the way there.
+
+\section{Discussion}
+Measured motion history supported position control across previously unused six- and seven-joint axis arrangements. For contact-rich manipulation, the prospective evidence covers fresh six-joint bodies in familiar families under simulator-based protections. The paired episodes show where history affected alignment, lift and object displacement. Both paired intervals include zero. A next transfer test is to freeze the manipulation controller and compare it on held-out axis families and seven-joint bodies under the same interaction budget.
+
+\begin{thebibliography}{3}
+\bibitem{chen} T. Chen, A. Murali, and A. Gupta, “Hardware conditioned policies for multi-robot transfer learning,” in \emph{Advances in Neural Information Processing Systems}, 2018.
+\bibitem{yu} W. Yu, J. Tan, C. K. Liu, and G. Turk, “Preparing for the unknown: Learning a universal policy with online system identification,” in \emph{Robotics: Science and Systems}, 2017.
+\bibitem{mujoco} E. Todorov, T. Erez, and Y. Tassa, “MuJoCo: A physics engine for model-based control,” in \emph{IEEE/RSJ International Conference on Intelligent Robots and Systems}, 2012, pp. 5026--5033.
+\end{thebibliography}
+\end{document}
