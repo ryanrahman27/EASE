@@ -304,5 +304,11 @@
     "folder": "outputs/ease_case25_switch_v1",
     "report_exists": true,
     "videos": 15
+  },
+  {
+    "experiment": "E184",
+    "folder": "outputs/ease_descent_history_switch_v1",
+    "report_exists": true,
+    "videos": 8
   }
 ]

@@ -1,0 +1,46 @@
+{
+  "online": {
+    "success": 48,
+    "collisions": 0,
+    "peak_le_1mm": 48,
+    "preserved_success": 48,
+    "utility": 144
+  },
+  "always_3": {
+    "success": 46,
+    "collisions": 0,
+    "peak_le_1mm": 47,
+    "preserved_success": 46,
+    "utility": 138
+  },
+  "always_6": {
+    "success": 42,
+    "collisions": 1,
+    "peak_le_1mm": 45,
+    "preserved_success": 42,
+    "utility": 125
+  },
+  "history_gate": {
+    "success": 48,
+    "collisions": 0,
+    "peak_le_1mm": 48,
+    "preserved_success": 48,
+    "utility": 144
+  },
+  "hindsight": {
+    "success": 48,
+    "collisions": 0,
+    "peak_le_1mm": 48,
+    "preserved_success": 48,
+    "utility": 144
+  },
+  "decisions": {
+    "switches": 4,
+    "before_motion": 4,
+    "helpful": 0,
+    "harmful": 0,
+    "cases_with_opportunity": 0,
+    "eligible_continuations": 96,
+    "pre_motion_continuations": 96
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "selection": "Recorded online and analytical-switch branches on matched fitting placements. Branch examples include alternatives the evaluated gate declined.",
+  "playback": "Saved executed states, every second40ms control step at12.5fps (1x).",
+  "videos": [
+    {
+      "file": "0_online_frozen_bias_success.mp4",
+      "case": 0,
+      "method": "online",
+      "mode": "frozen_bias",
+      "success": true,
+      "collision": false,
+      "frames": 129,
+      "all_saved_states_match_trace": true,
+      "sha256": "de254fa36ea8ef651027db48e0e84100e6a7295a18584f52e4067fdc7d59a4ef"
+    },
+    {
+      "file": "0_after_3_frozen_bias_success.mp4",
+      "case": 0,
+      "method": "after_3",
+      "mode": "frozen_bias",
+      "success": true,
+      "collision": false,
+      "frames": 125,
+      "all_saved_states_match_trace": true,
+      "sha256": "c9a1a9bfd385d2e8878e2756085f2f555164376b319f6d9df36a87bc6d8d5dd2"
+    },
+    {
+      "file": "12_online_frozen_bias_success.mp4",
+      "case": 12,
+      "method": "online",
+      "mode": "frozen_bias",
+      "success": true,
+      "collision": false,
+      "frames": 133,
+      "all_saved_states_match_trace": true,
+      "sha256": "12b166c43796fc7dea66586b72f22c8d959507866f297b728ef5df0c0ed19d81"
+    },
+    {
+      "file": "12_after_6_frozen_bias_success.mp4",
+      "case": 12,
+      "method": "after_6",
+      "mode": "frozen_bias",
+      "success": true,
+      "collision": false,
+      "frames": 126,
+      "all_saved_states_match_trace": true,
+      "sha256": "24725c91349996ed2cbb018197a185a225fc1442ab63a2fc95580e326fe0236b"
+    },
+    {
+      "file": "26_online_frozen_bias_success.mp4",
+      "case": 26,
+      "method": "online",
+      "mode": "frozen_bias",
+      "success": true,
+      "collision": false,
+      "frames": 187,
+      "all_saved_states_match_trace": true,
+      "sha256": "6d57291a023a24dac511d09b08a44fe2f04e6255f18e7adcf101f31423df22e9"
+    },
+    {
+      "file": "26_after_3_frozen_bias_failure.mp4",
+      "case": 26,
+      "method": "after_3",
+      "mode": "frozen_bias",
+      "success": false,
+      "collision": false,
+      "frames": 333,
+      "all_saved_states_match_trace": true,
+      "sha256": "0af887a83182d63a3f438764893ce57dfd0e29bc60f13a2a09f8af284153f651"
+    },
+    {
+      "file": "67_online_frozen_bias_success.mp4",
+      "case": 67,
+      "method": "online",
+      "mode": "frozen_bias",
+      "success": true,
+      "collision": false,
+      "frames": 242,
+      "all_saved_states_match_trace": true,
+      "sha256": "2ee67a230aa5dfe07cdb17e916409c0e1ea74ac8369b2be914438003935a56e4"
+    },
+    {
+      "file": "67_after_6_frozen_bias_failure.mp4",
+      "case": 67,
+      "method": "after_6",
+      "mode": "frozen_bias",
+      "success": false,
+      "collision": true,
+      "frames": 331,
+      "all_saved_states_match_trace": true,
+      "sha256": "aafc959e7accfbcf41378ad143298525c44dd0d442fedd1077c40510f1569442"
+    }
+  ]
+}

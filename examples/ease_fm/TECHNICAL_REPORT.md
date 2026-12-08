@@ -8821,3 +8821,7 @@ This retrospective timing sweep measures sensitivity on one known loss. Each row
 
 
 Artifacts in `outputs/ease_case25_switch_v1`.
+
+## E184 early descent history gate
+
+On 48 placements across two fitting bodies, leave-one-body-out evaluation selected 4 switches. Gate success 48/48, baseline 48/48. Successful placements with ≤1 mm peak drift: 48 versus 48. Full results: `outputs/ease_descent_history_switch_v1/report.md`.

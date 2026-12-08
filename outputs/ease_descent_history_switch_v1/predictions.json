@@ -1,0 +1,2882 @@
+[
+  {
+    "case": 0,
+    "body": 84000,
+    "checkpoint": 3,
+    "switch": 8,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.4409006707707105e-13,
+      "steps": 290
+    },
+    "eligible": true,
+    "x": [
+      2.7272032395060406,
+      0.40875497799531746,
+      2.3946647565428734,
+      6.281829530144229,
+      32.57887670774373,
+      0.04672869672933764
+    ],
+    "pre_peak_mm": 4.440892173982781e-13,
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.4409046149479026e-13,
+      "steps": 281
+    },
+    "predicted_gain": 0.0,
+    "risk_score": 0.0
+  },
+  {
+    "case": 0,
+    "body": 84000,
+    "checkpoint": 6,
+    "switch": 11,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.4409006707707105e-13,
+      "steps": 290
+    },
+    "eligible": true,
+    "x": [
+      2.2937225673019044,
+      0.43624385901787577,
+      2.0015677265488354,
+      11.729932182563092,
+      58.45912150376964,
+      0.04363061445914917
+    ],
+    "pre_peak_mm": 4.440892830641964e-13,
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.4409150472404967e-13,
+      "steps": 281
+    },
+    "predicted_gain": -0.062355340316152724,
+    "risk_score": 0.0
+  },
+  {
+    "case": 1,
+    "body": 84000,
+    "checkpoint": 3,
+    "switch": 8,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 304
+    },
+    "eligible": true,
+    "x": [
+      0.5142378258346753,
+      0.21016714106079792,
+      0.45314557357298724,
+      1.7309733573575106,
+      8.510678548729222,
+      0.03666110577503592
+    ],
+    "pre_peak_mm": 4.440892098500626e-13,
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 304
+    },
+    "predicted_gain": 0.0,
+    "risk_score": 0.0
+  },
+  {
+    "case": 1,
+    "body": 84000,
+    "checkpoint": 6,
+    "switch": 11,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 304
+    },
+    "eligible": true,
+    "x": [
+      0.6525553754774546,
+      0.20613339767184458,
+      0.5412059250299509,
+      4.855269362398742,
+      25.55826634228392,
+      0.0361998839008253
+    ],
+    "pre_peak_mm": 4.440892098500626e-13,
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 302
+    },
+    "predicted_gain": -0.3904206083388094,
+    "risk_score": 0.0
+  },
+  {
+    "case": 12,
+    "body": 84000,
+    "checkpoint": 3,
+    "switch": 12,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 298
+    },
+    "eligible": true,
+    "x": [
+      1.4446166624802197,
+      0.4787072505136401,
+      1.15735776683367,
+      11.818147661329922,
+      37.66634193669005,
+      0.04556828064450839
+    ],
+    "pre_peak_mm": 4.440892098500626e-13,
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 284
+    },
+    "predicted_gain": 0.0,
+    "risk_score": 0.0
+  },
+  {
+    "case": 12,
+    "body": 84000,
+    "checkpoint": 6,
+    "switch": 15,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 298
+    },
+    "eligible": true,
+    "x": [
+      1.1369337007065146,
+      0.42293074108246836,
+      0.9273271168196902,
+      17.1251643332372,
+      60.71776481417468,
+      0.04158138154462597
+    ],
+    "pre_peak_mm": 4.440892098500626e-13,
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 283
+    },
+    "predicted_gain": 0.2036584576761612,
+    "risk_score": 0.0
+  },
+  {
+    "case": 13,
+    "body": 84000,
+    "checkpoint": 3,
+    "switch": 11,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 315
+    },
+    "eligible": true,
+    "x": [
+      2.282974694443762,
+      0.4478025954853217,
+      1.9933159517719041,
+      9.075051218600827,
+      3.0480970948513764,
+      0.034600743056949546
+    ],
+    "pre_peak_mm": 4.440892098500626e-13,
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 316
+    },
+    "predicted_gain": 0.0,
+    "risk_score": 0.0
+  },
+  {
+    "case": 13,
+    "body": 84000,
+    "checkpoint": 6,
+    "switch": 14,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 315
+    },
+    "eligible": true,
+    "x": [
+      1.8062321710186702,
+      0.34573353759478187,
+      1.652381266392376,
+      13.428375350687928,
+      14.402927331959859,
+      0.03384318712987616
+    ],
+    "pre_peak_mm": 4.440892098500626e-13,
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 314
+    },
+    "predicted_gain": -0.7931471290988876,
+    "risk_score": 0.0
+  },
+  {
+    "case": 15,
+    "body": 84001,
+    "checkpoint": 3,
+    "switch": 10,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 283
+    },
+    "eligible": true,
+    "x": [
+      1.8010336311400508,
+      0.5605347399091506,
+      1.7488730159712889,
+      16.982332008329728,
+      32.15455289323022,
+      0.04788057265404339
+    ],
+    "pre_peak_mm": 4.440892098500626e-13,
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 283
+    },
+    "predicted_gain": -0.7356704447926558,
+    "risk_score": 0.0
+  },
+  {
+    "case": 15,
+    "body": 84001,
+    "checkpoint": 6,
+    "switch": 13,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 283
+    },
+    "eligible": true,
+    "x": [
+      1.381582679792285,
+      0.4904962388365739,
+      1.3832753924898284,
+      19.32479971023183,
+      55.98784578103333,
+      0.04168569796685095
+    ],
+    "pre_peak_mm": 4.440892098500626e-13,
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 279
+    },
+    "predicted_gain": -0.4960440863579226,
+    "risk_score": 0.0
+  },
+  {
+    "case": 16,
+    "body": 84001,
+    "checkpoint": 3,
+    "switch": 13,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 289
+    },
+    "eligible": true,
+    "x": [
+      0.8314327435045774,
+      0.36981777162331664,
+      0.7118450938320154,
+      5.435417168374857,
+      26.214891077017576,
+      0.04581915264578997
+    ],
+    "pre_peak_mm": 4.440892098500626e-13,
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 295
+    },
+    "predicted_gain": -0.17414454737771667,
+    "risk_score": 0.0
+  },
+  {
+    "case": 16,
+    "body": 84001,
+    "checkpoint": 6,
+    "switch": 16,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 289
+    },
+    "eligible": true,
+    "x": [
+      1.0433002562345597,
+      0.4103442044074179,
+      0.9101472327967008,
+      7.8296632321764195,
+      53.001891429451106,
+      0.04459303486570512
+    ],
+    "pre_peak_mm": 4.440892098500626e-13,
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 295
+    },
+    "predicted_gain": -0.44216103989422284,
+    "risk_score": 0.0
+  },
+  {
+    "case": 24,
+    "body": 84000,
+    "checkpoint": 3,
+    "switch": 17,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 302
+    },
+    "eligible": true,
+    "x": [
+      1.537853123188619,
+      0.3277659263014677,
+      1.444147173863939,
+      4.935086652458773,
+      30.29933219813824,
+      0.04708864866919582
+    ],
+    "pre_peak_mm": 4.440892098500626e-13,
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 291
+    },
+    "predicted_gain": 0.0,
+    "risk_score": 0.0
+  },
+  {
+    "case": 24,
+    "body": 84000,
+    "checkpoint": 6,
+    "switch": 20,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 302
+    },
+    "eligible": true,
+    "x": [
+      1.3652806744673813,
+      0.3112563603095029,
+      1.2101069268840543,
+      8.21920340443855,
+      58.67793661577614,
+      0.04470151988879688
+    ],
+    "pre_peak_mm": 4.440892098500626e-13,
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 291
+    },
+    "predicted_gain": 0.03441481656084408,
+    "risk_score": 0.0
+  },
+  {
+    "case": 25,
+    "body": 84000,
+    "checkpoint": 3,
+    "switch": 12,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 287
+    },
+    "eligible": true,
+    "x": [
+      2.8949276440562515,
+      0.357641904954751,
+      2.57813625658752,
+      4.83359686566355,
+      28.124980525989773,
+      0.0479826010496207
+    ],
+    "pre_peak_mm": 4.440892098500626e-13,
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 290
+    },
+    "predicted_gain": 0.0,
+    "risk_score": 0.0
+  },
+  {
+    "case": 25,
+    "body": 84000,
+    "checkpoint": 6,
+    "switch": 15,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 287
+    },
+    "eligible": true,
+    "x": [
+      2.2380631259993398,
+      0.4236280763974864,
+      1.9332144844464727,
+      9.794680080522392,
+      55.75974177745835,
+      0.0449268975298705
+    ],
+    "pre_peak_mm": 4.440892098500626e-13,
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 291
+    },
+    "predicted_gain": -0.16560833888874818,
+    "risk_score": 0.0
+  },
+  {
+    "case": 26,
+    "body": 84000,
+    "checkpoint": 3,
+    "switch": 36,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 406
+    },
+    "eligible": true,
+    "x": [
+      1.6602521727504063,
+      1.7205746242999556,
+      0.6037738477727055,
+      10.015732392456107,
+      17.37878651653424,
+      0.04184831108482503
+    ],
+    "pre_peak_mm": 4.440892098500626e-13,
+    "switched": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 0.006041891630209912,
+      "steps": 697
+    },
+    "predicted_gain": 0.0,
+    "risk_score": 0.0
+  },
+  {
+    "case": 26,
+    "body": 84000,
+    "checkpoint": 6,
+    "switch": 39,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 406
+    },
+    "eligible": true,
+    "x": [
+      1.2691403929314435,
+      1.2425661468889568,
+      0.6406441959434838,
+      17.839801021144464,
+      33.59343724109348,
+      0.040903216130403194
+    ],
+    "pre_peak_mm": 4.440892098500626e-13,
+    "switched": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 1.6954763129401884,
+      "steps": 697
+    },
+    "predicted_gain": -0.5970916765511115,
+    "risk_score": 0.0
+  },
+  {
+    "case": 27,
+    "body": 84000,
+    "checkpoint": 3,
+    "switch": 19,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 358
+    },
+    "eligible": true,
+    "x": [
+      2.6753114154258038,
+      1.7895043234943486,
+      2.898546528960501,
+      5.261814080721067,
+      20.298470838310433,
+      0.03939724817372353
+    ],
+    "pre_peak_mm": 4.440892098500626e-13,
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 430
+    },
+    "predicted_gain": 0.0,
+    "risk_score": 0.0
+  },
+  {
+    "case": 27,
+    "body": 84000,
+    "checkpoint": 6,
+    "switch": 22,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 358
+    },
+    "eligible": true,
+    "x": [
+      2.0135361703020638,
+      1.299688207147785,
+      2.1744249600285706,
+      10.74309546650398,
+      37.48348926535689,
+      0.03885929737545069
+    ],
+    "pre_peak_mm": 4.440892098500626e-13,
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 404
+    },
+    "predicted_gain": -0.6827903724521589,
+    "risk_score": 0.0
+  },
+  {
+    "case": 28,
+    "body": 84001,
+    "checkpoint": 3,
+    "switch": 16,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 303
+    },
+    "eligible": true,
+    "x": [
+      1.650700551697041,
+      0.8282755021551228,
+      1.4275470278524731,
+      11.091172601310646,
+      29.905058075803126,
+      0.04506108315230309
+    ],
+    "pre_peak_mm": 4.440892098500626e-13,
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 310
+    },
+    "predicted_gain": -0.48023490449967876,
+    "risk_score": 0.0
+  },
+  {
+    "case": 28,
+    "body": 84001,
+    "checkpoint": 6,
+    "switch": 19,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 303
+    },
+    "eligible": true,
+    "x": [
+      1.8325441008462058,
+      0.8298548075842189,
+      1.3318470589436426,
+      16.90193401668163,
+      54.19827326835252,
+      0.04268503948553543
+    ],
+    "pre_peak_mm": 4.440892098500626e-13,
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 330
+    },
+    "predicted_gain": -0.5815656709002172,
+    "risk_score": 0.0
+  },
+  {
+    "case": 29,
+    "body": 84001,
+    "checkpoint": 3,
+    "switch": 20,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 290
+    },
+    "eligible": true,
+    "x": [
+      3.996524492753133,
+      1.1522347475569952,
+      3.3558788575950937,
+      11.357268380628565,
+      36.6431596972987,
+      0.044508727751071696
+    ],
+    "pre_peak_mm": 4.440892098500626e-13,
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 285
+    },
+    "predicted_gain": -0.08962463804573148,
+    "risk_score": 0.0
+  },
+  {
+    "case": 29,
+    "body": 84001,
+    "checkpoint": 6,
+    "switch": 23,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 290
+    },
+    "eligible": true,
+    "x": [
+      2.941328246427893,
+      0.9463500633282562,
+      2.4127009730452467,
+      14.353796169307975,
+      61.48604260814117,
+      0.03899151138404055
+    ],
+    "pre_peak_mm": 4.440892098500626e-13,
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 288
+    },
+    "predicted_gain": -0.035567633714047475,
+    "risk_score": 0.0
+  },
+  {
+    "case": 3,
+    "body": 84001,
+    "checkpoint": 3,
+    "switch": 8,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440948445084162e-13,
+      "steps": 279
+    },
+    "eligible": true,
+    "x": [
+      1.7041703174574725,
+      0.6023311262782508,
+      1.3803449113159647,
+      10.204965604616492,
+      33.338392682567054,
+      0.047963371907139084
+    ],
+    "pre_peak_mm": 4.440894781424499e-13,
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.4409570337183383e-13,
+      "steps": 276
+    },
+    "predicted_gain": -0.2900972466712609,
+    "risk_score": 0.0
+  },
+  {
+    "case": 3,
+    "body": 84001,
+    "checkpoint": 6,
+    "switch": 11,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440948445084162e-13,
+      "steps": 279
+    },
+    "eligible": true,
+    "x": [
+      1.5139497408697948,
+      0.5944379328392615,
+      1.22276405323443,
+      13.16910050016202,
+      57.56709013756567,
+      0.04248341616056361
+    ],
+    "pre_peak_mm": 4.4409055118447553e-13,
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.4409497988571767e-13,
+      "steps": 275
+    },
+    "predicted_gain": -0.42597012534163936,
+    "risk_score": 0.0
+  },
+  {
+    "case": 30,
+    "body": 84001,
+    "checkpoint": 3,
+    "switch": 22,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 320
+    },
+    "eligible": true,
+    "x": [
+      1.0525398737540628,
+      0.7310257019546724,
+      1.2094592341386785,
+      4.236912023751243,
+      28.12008381853487,
+      0.04279490067235058
+    ],
+    "pre_peak_mm": 4.440892098500626e-13,
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 300
+    },
+    "predicted_gain": -0.10706267722884377,
+    "risk_score": 0.0
+  },
+  {
+    "case": 30,
+    "body": 84001,
+    "checkpoint": 6,
+    "switch": 25,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 320
+    },
+    "eligible": true,
+    "x": [
+      1.0567486971180409,
+      0.6142469882036109,
+      1.2354279580325298,
+      6.635317990083295,
+      54.08657670864731,
+      0.041274814106568816
+    ],
+    "pre_peak_mm": 4.440892098500626e-13,
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 301
+    },
+    "predicted_gain": -0.5002014638843546,
+    "risk_score": 0.0
+  },
+  {
+    "case": 31,
+    "body": 84001,
+    "checkpoint": 3,
+    "switch": 36,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 326
+    },
+    "eligible": true,
+    "x": [
+      7.755300493106482,
+      3.1593915826887384,
+      4.740650372674952,
+      20.944502939596397,
+      29.356352434863176,
+      0.047351570327250334
+    ],
+    "pre_peak_mm": 4.440892098500626e-13,
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 323
+    },
+    "predicted_gain": -0.6420782349811158,
+    "risk_score": 0.0
+  },
+  {
+    "case": 31,
+    "body": 84001,
+    "checkpoint": 6,
+    "switch": 39,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 326
+    },
+    "eligible": true,
+    "x": [
+      5.578576065334678,
+      2.3068051223677664,
+      3.4096511739519304,
+      28.091026377889154,
+      56.52739193341005,
+      0.044309120058265136
+    ],
+    "pre_peak_mm": 4.440892098500626e-13,
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 327
+    },
+    "predicted_gain": -0.1440959041684705,
+    "risk_score": 0.0
+  },
+  {
+    "case": 4,
+    "body": 84001,
+    "checkpoint": 3,
+    "switch": 8,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 288
+    },
+    "eligible": true,
+    "x": [
+      1.2820642213920435,
+      0.2442053322149823,
+      1.1548327489870358,
+      7.0914323808524875,
+      26.338762578876963,
+      0.04590857584128129
+    ],
+    "pre_peak_mm": 4.440892098500626e-13,
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 289
+    },
+    "predicted_gain": -0.18782976084451503,
+    "risk_score": 0.0
+  },
+  {
+    "case": 4,
+    "body": 84001,
+    "checkpoint": 6,
+    "switch": 11,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 288
+    },
+    "eligible": true,
+    "x": [
+      1.7299996286433914,
+      0.3686316280596657,
+      1.4609965116138446,
+      11.755805035387352,
+      50.89669006763597,
+      0.04287102699439585
+    ],
+    "pre_peak_mm": 4.440892098500626e-13,
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 288
+    },
+    "predicted_gain": -0.28579115371226926,
+    "risk_score": 0.0
+  },
+  {
+    "case": 40,
+    "body": 84000,
+    "checkpoint": 3,
+    "switch": 23,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 308
+    },
+    "eligible": true,
+    "x": [
+      7.0242126120822554,
+      2.4901301625553245,
+      5.770420569272495,
+      14.290642914659017,
+      36.46661214827118,
+      0.04465823261595672
+    ],
+    "pre_peak_mm": 4.440892098500626e-13,
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 296
+    },
+    "predicted_gain": 0.0,
+    "risk_score": 0.0
+  },
+  {
+    "case": 40,
+    "body": 84000,
+    "checkpoint": 6,
+    "switch": 26,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 308
+    },
+    "eligible": true,
+    "x": [
+      5.109177774604153,
+      1.8944421204877666,
+      4.216335170646106,
+      18.095950352286522,
+      54.601368511188795,
+      0.04097324462187149
+    ],
+    "pre_peak_mm": 4.440892098500626e-13,
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 297
+    },
+    "predicted_gain": -0.6533077325115885,
+    "risk_score": 0.0
+  },
+  {
+    "case": 41,
+    "body": 84000,
+    "checkpoint": 3,
+    "switch": 22,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 303
+    },
+    "eligible": true,
+    "x": [
+      2.7398177922838003,
+      1.1601741100404952,
+      2.0991056241832537,
+      10.013734561181263,
+      33.38042837664973,
+      0.04605307059004838
+    ],
+    "pre_peak_mm": 4.440892098500626e-13,
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 293
+    },
+    "predicted_gain": 0.0,
+    "risk_score": 0.0
+  },
+  {
+    "case": 41,
+    "body": 84000,
+    "checkpoint": 6,
+    "switch": 25,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 303
+    },
+    "eligible": true,
+    "x": [
+      1.978928765726847,
+      0.8253616281977696,
+      1.5502329343305876,
+      13.231420108596666,
+      60.92564772969061,
+      0.04360332884796703
+    ],
+    "pre_peak_mm": 4.440892098500626e-13,
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 295
+    },
+    "predicted_gain": -0.015102428177213023,
+    "risk_score": 0.0
+  },
+  {
+    "case": 42,
+    "body": 84000,
+    "checkpoint": 3,
+    "switch": 24,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 408
+    },
+    "eligible": true,
+    "x": [
+      3.8425549839511186,
+      1.7133397753621684,
+      2.5843379857605058,
+      7.607074601356366,
+      25.811426362882585,
+      0.04178763779741181
+    ],
+    "pre_peak_mm": 4.440892098500626e-13,
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 414
+    },
+    "predicted_gain": 0.0,
+    "risk_score": 0.0
+  },
+  {
+    "case": 42,
+    "body": 84000,
+    "checkpoint": 6,
+    "switch": 27,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 408
+    },
+    "eligible": true,
+    "x": [
+      3.076387396367039,
+      1.2748660329755477,
+      2.24781154548679,
+      13.59102974220595,
+      45.908439657745994,
+      0.035209977836210764
+    ],
+    "pre_peak_mm": 4.440892098500626e-13,
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 312
+    },
+    "predicted_gain": -0.24825134893385992,
+    "risk_score": 0.0
+  },
+  {
+    "case": 43,
+    "body": 84000,
+    "checkpoint": 3,
+    "switch": 22,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 524
+    },
+    "eligible": true,
+    "x": [
+      0.6952915351427431,
+      0.7036673164035799,
+      0.621577627591678,
+      16.58205792589846,
+      1.2027451965159197,
+      0.027628030181610193
+    ],
+    "pre_peak_mm": 4.440892098500626e-13,
+    "switched": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 35.57737395040923,
+      "steps": 799
+    },
+    "predicted_gain": 0.0,
+    "risk_score": 0.0
+  },
+  {
+    "case": 43,
+    "body": 84000,
+    "checkpoint": 6,
+    "switch": 25,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 524
+    },
+    "eligible": true,
+    "x": [
+      0.7147770082183326,
+      0.7118888784313859,
+      0.7417801290167545,
+      22.135229028532493,
+      0.764113962077928,
+      0.026261453637585672
+    ],
+    "pre_peak_mm": 4.440892098500626e-13,
+    "switched": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 12.673400025746167,
+      "steps": 788
+    },
+    "predicted_gain": -0.8558852114143827,
+    "risk_score": 0.0
+  },
+  {
+    "case": 44,
+    "body": 84001,
+    "checkpoint": 3,
+    "switch": 25,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 307
+    },
+    "eligible": true,
+    "x": [
+      2.014580630264732,
+      1.0994324609568893,
+      1.2552854084696208,
+      6.830369903259169,
+      36.7520442327165,
+      0.04121159787011627
+    ],
+    "pre_peak_mm": 4.440892098500626e-13,
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 294
+    },
+    "predicted_gain": -0.21814701811404683,
+    "risk_score": 0.0
+  },
+  {
+    "case": 44,
+    "body": 84001,
+    "checkpoint": 6,
+    "switch": 28,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 307
+    },
+    "eligible": true,
+    "x": [
+      1.6224663340270886,
+      0.855649128171407,
+      1.06020040121716,
+      9.275330520693482,
+      60.47044929561635,
+      0.036594455640808765
+    ],
+    "pre_peak_mm": 4.440892098500626e-13,
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 296
+    },
+    "predicted_gain": -0.6673085417310676,
+    "risk_score": 0.0
+  },
+  {
+    "case": 45,
+    "body": 84001,
+    "checkpoint": 3,
+    "switch": 36,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 320
+    },
+    "eligible": true,
+    "x": [
+      0.9661007963806116,
+      0.9460278110453334,
+      1.5983521769134028,
+      6.2723099928261465,
+      24.562811977074162,
+      0.03732128402266613
+    ],
+    "pre_peak_mm": 4.440892098500626e-13,
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 310
+    },
+    "predicted_gain": -0.3956141548955483,
+    "risk_score": 0.0
+  },
+  {
+    "case": 45,
+    "body": 84001,
+    "checkpoint": 6,
+    "switch": 39,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 320
+    },
+    "eligible": true,
+    "x": [
+      0.9274229155842717,
+      0.8247967308631915,
+      1.3237738852484016,
+      10.974593052850176,
+      47.4145858162085,
+      0.036505977754057166
+    ],
+    "pre_peak_mm": 4.440892098500626e-13,
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 312
+    },
+    "predicted_gain": -0.9519194987402428,
+    "risk_score": 0.0
+  },
+  {
+    "case": 46,
+    "body": 84001,
+    "checkpoint": 3,
+    "switch": 26,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 319
+    },
+    "eligible": true,
+    "x": [
+      1.9240145776014097,
+      1.087751488209018,
+      1.403967004582735,
+      6.82873388923907,
+      25.61910933966938,
+      0.03765094268136644
+    ],
+    "pre_peak_mm": 4.440892098500626e-13,
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 308
+    },
+    "predicted_gain": -0.39407033365530175,
+    "risk_score": 0.0
+  },
+  {
+    "case": 46,
+    "body": 84001,
+    "checkpoint": 6,
+    "switch": 29,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 319
+    },
+    "eligible": true,
+    "x": [
+      1.5078792134771064,
+      0.8309836626975395,
+      1.1461242939275667,
+      10.867880524157806,
+      50.51782886756156,
+      0.038185414286253695
+    ],
+    "pre_peak_mm": 4.440892098500626e-13,
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 307
+    },
+    "predicted_gain": -0.8099684582348725,
+    "risk_score": 0.0
+  },
+  {
+    "case": 47,
+    "body": 84001,
+    "checkpoint": 3,
+    "switch": 36,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 493
+    },
+    "eligible": true,
+    "x": [
+      3.9408223305128844,
+      2.3802965048898015,
+      4.3173024584042095,
+      16.93433668319877,
+      24.78577148987815,
+      0.049153890763688673
+    ],
+    "pre_peak_mm": 4.440892098500626e-13,
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 485
+    },
+    "predicted_gain": -0.5713210775344356,
+    "risk_score": 0.0
+  },
+  {
+    "case": 47,
+    "body": 84001,
+    "checkpoint": 6,
+    "switch": 39,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 493
+    },
+    "eligible": true,
+    "x": [
+      2.843202669114361,
+      1.7185263201031735,
+      3.1044079041622785,
+      19.140100663002904,
+      45.91714935587721,
+      0.04765217001679692
+    ],
+    "pre_peak_mm": 4.440892098500626e-13,
+    "switched": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 480
+    },
+    "predicted_gain": -0.31892873950097134,
+    "risk_score": 0.0
+  },
+  {
+    "case": 56,
+    "body": 84000,
+    "checkpoint": 3,
+    "switch": 20,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 307
+    },
+    "eligible": true,
+    "x": [
+      2.073212112251122,
+      0.9915299211684071,
+      2.1857818414363464,
+      16.048755148158552,
+      36.98285617585345,
+      0.045631145174860985
+    ],
+    "pre_peak_mm": 4.440892098500626e-13,
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 295
+    },
+    "predicted_gain": 0.0,
+    "risk_score": 0.0
+  },
+  {
+    "case": 56,
+    "body": 84000,
+    "checkpoint": 6,
+    "switch": 23,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 307
+    },
+    "eligible": true,
+    "x": [
+      1.6190583510790857,
+      0.7680910784745845,
+      1.6172123269265917,
+      17.618989751030778,
+      63.000609180970166,
+      0.04307726462209908
+    ],
+    "pre_peak_mm": 4.440892098500626e-13,
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 295
+    },
+    "predicted_gain": 0.01670651122590658,
+    "risk_score": 0.0
+  },
+  {
+    "case": 57,
+    "body": 84000,
+    "checkpoint": 3,
+    "switch": 10,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 292
+    },
+    "eligible": true,
+    "x": [
+      4.544440164437811,
+      0.3503635176320406,
+      4.44687941147851,
+      10.826938368268392,
+      26.363247856351247,
+      0.04897339209432403
+    ],
+    "pre_peak_mm": 4.440892098500626e-13,
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 282
+    },
+    "predicted_gain": 0.0,
+    "risk_score": 0.0
+  },
+  {
+    "case": 57,
+    "body": 84000,
+    "checkpoint": 6,
+    "switch": 13,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 292
+    },
+    "eligible": true,
+    "x": [
+      3.2332109053197446,
+      0.33060186828657523,
+      3.163257485688656,
+      12.834335023110494,
+      51.07808986309742,
+      0.047082620721888166
+    ],
+    "pre_peak_mm": 4.440892098500626e-13,
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 283
+    },
+    "predicted_gain": -0.5452252754049478,
+    "risk_score": 0.0
+  },
+  {
+    "case": 58,
+    "body": 84000,
+    "checkpoint": 3,
+    "switch": 15,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 311
+    },
+    "eligible": true,
+    "x": [
+      2.0678600941683802,
+      0.42213981655487415,
+      2.210011345408261,
+      6.890207944105531,
+      29.609664441986318,
+      0.047757856531728655
+    ],
+    "pre_peak_mm": 4.440892098500626e-13,
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 292
+    },
+    "predicted_gain": 0.0,
+    "risk_score": 0.0
+  },
+  {
+    "case": 58,
+    "body": 84000,
+    "checkpoint": 6,
+    "switch": 18,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 311
+    },
+    "eligible": true,
+    "x": [
+      1.596303626582684,
+      0.35137874856496426,
+      1.6867906618645034,
+      11.582873182958345,
+      59.335089408002474,
+      0.04656047993014317
+    ],
+    "pre_peak_mm": 4.440892098500626e-13,
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 290
+    },
+    "predicted_gain": -0.1228861208208614,
+    "risk_score": 0.0
+  },
+  {
+    "case": 59,
+    "body": 84000,
+    "checkpoint": 3,
+    "switch": 21,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 306
+    },
+    "eligible": true,
+    "x": [
+      2.7669103685660064,
+      1.3994269272414452,
+      2.474744720950288,
+      7.313180911425409,
+      19.91242959617684,
+      0.05064140229616507
+    ],
+    "pre_peak_mm": 4.440892098500626e-13,
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 303
+    },
+    "predicted_gain": 0.0,
+    "risk_score": 0.0
+  },
+  {
+    "case": 59,
+    "body": 84000,
+    "checkpoint": 6,
+    "switch": 24,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 306
+    },
+    "eligible": true,
+    "x": [
+      2.0991704855055904,
+      1.0834556207987218,
+      1.9299030556934773,
+      13.619703323321904,
+      46.25823143834129,
+      0.04880289669136686
+    ],
+    "pre_peak_mm": 4.440892098500626e-13,
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 304
+    },
+    "predicted_gain": -0.7350625722899883,
+    "risk_score": 0.0
+  },
+  {
+    "case": 60,
+    "body": 84000,
+    "checkpoint": 3,
+    "switch": 18,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 297
+    },
+    "eligible": true,
+    "x": [
+      3.1040050101589167,
+      0.803919815438971,
+      2.5435946631207584,
+      7.110445339088509,
+      24.49416839256857,
+      0.04862502983096976
+    ],
+    "pre_peak_mm": 4.440892098500626e-13,
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 296
+    },
+    "predicted_gain": 0.0,
+    "risk_score": 0.0
+  },
+  {
+    "case": 60,
+    "body": 84000,
+    "checkpoint": 6,
+    "switch": 21,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 297
+    },
+    "eligible": true,
+    "x": [
+      2.303435063460072,
+      0.64833978290714,
+      1.8579262586453495,
+      11.23800835739484,
+      49.78920024572353,
+      0.04780842582422655
+    ],
+    "pre_peak_mm": 4.440892098500626e-13,
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 298
+    },
+    "predicted_gain": -0.466864304548077,
+    "risk_score": 0.0
+  },
+  {
+    "case": 61,
+    "body": 84000,
+    "checkpoint": 3,
+    "switch": 13,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 326
+    },
+    "eligible": true,
+    "x": [
+      2.9885893323318355,
+      0.48915197491973333,
+      2.7132391139857854,
+      10.883008804475056,
+      35.941705364899434,
+      0.049295145853994485
+    ],
+    "pre_peak_mm": 4.440892098500626e-13,
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 289
+    },
+    "predicted_gain": 0.0,
+    "risk_score": 0.0
+  },
+  {
+    "case": 61,
+    "body": 84000,
+    "checkpoint": 6,
+    "switch": 16,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 326
+    },
+    "eligible": true,
+    "x": [
+      2.325342171619084,
+      0.39271556952302816,
+      2.15057445848104,
+      14.956935194414282,
+      55.08258463754756,
+      0.04399950290585296
+    ],
+    "pre_peak_mm": 4.440892098500626e-13,
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 290
+    },
+    "predicted_gain": -0.19419625358678633,
+    "risk_score": 0.0
+  },
+  {
+    "case": 62,
+    "body": 84000,
+    "checkpoint": 3,
+    "switch": 22,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 527
+    },
+    "eligible": true,
+    "x": [
+      0.697818781638683,
+      0.5085864810056064,
+      0.42856391125250953,
+      1.0217694789932656,
+      5.431876523234235,
+      0.037459035396490134
+    ],
+    "pre_peak_mm": 4.440892098500626e-13,
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 510
+    },
+    "predicted_gain": 0.0,
+    "risk_score": 0.0
+  },
+  {
+    "case": 62,
+    "body": 84000,
+    "checkpoint": 6,
+    "switch": 25,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 527
+    },
+    "eligible": true,
+    "x": [
+      0.6620898163467509,
+      0.47753884229572924,
+      0.5293879954663101,
+      1.5000506851903743,
+      9.232738015717224,
+      0.036243926524136015
+    ],
+    "pre_peak_mm": 4.440892098500626e-13,
+    "switched": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 683
+    },
+    "predicted_gain": -0.8713055058728907,
+    "risk_score": 0.0
+  },
+  {
+    "case": 63,
+    "body": 84000,
+    "checkpoint": 3,
+    "switch": 28,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 367
+    },
+    "eligible": true,
+    "x": [
+      2.4922348544329154,
+      1.7114579468443125,
+      1.6411818481654374,
+      2.9393216112023137,
+      24.73143407937656,
+      0.04121802899537928
+    ],
+    "pre_peak_mm": 4.440892098500626e-13,
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 491
+    },
+    "predicted_gain": 0.0,
+    "risk_score": 0.0
+  },
+  {
+    "case": 63,
+    "body": 84000,
+    "checkpoint": 6,
+    "switch": 31,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 367
+    },
+    "eligible": true,
+    "x": [
+      1.9640409641113534,
+      1.2564067845871643,
+      1.3084698044250973,
+      5.072344276985215,
+      38.85729573589563,
+      0.03873340192620886
+    ],
+    "pre_peak_mm": 4.440892098500626e-13,
+    "switched": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 522
+    },
+    "predicted_gain": -0.43212173492571426,
+    "risk_score": 0.0
+  },
+  {
+    "case": 64,
+    "body": 84000,
+    "checkpoint": 3,
+    "switch": 30,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 319
+    },
+    "eligible": true,
+    "x": [
+      3.9250748651270113,
+      1.9071058439312134,
+      2.5966303921768783,
+      3.382286596486367,
+      30.771202801380902,
+      0.03905945495558588
+    ],
+    "pre_peak_mm": 4.440892098500626e-13,
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 448
+    },
+    "predicted_gain": 0.0,
+    "risk_score": 0.0
+  },
+  {
+    "case": 64,
+    "body": 84000,
+    "checkpoint": 6,
+    "switch": 33,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 319
+    },
+    "eligible": true,
+    "x": [
+      3.0310528753473,
+      1.445291538273314,
+      2.0321018307795655,
+      5.741610116079097,
+      55.6719490011916,
+      0.03629113673510723
+    ],
+    "pre_peak_mm": 4.440892098500626e-13,
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 467
+    },
+    "predicted_gain": -0.007252893690234075,
+    "risk_score": 0.0
+  },
+  {
+    "case": 65,
+    "body": 84000,
+    "checkpoint": 3,
+    "switch": 24,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 506
+    },
+    "eligible": true,
+    "x": [
+      2.016636713291301,
+      1.1425534054549495,
+      1.2470956110566507,
+      2.5064343237606064,
+      8.777590524080614,
+      0.0388816291031579
+    ],
+    "pre_peak_mm": 4.440892098500626e-13,
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 495
+    },
+    "predicted_gain": 0.0,
+    "risk_score": 0.0
+  },
+  {
+    "case": 65,
+    "body": 84000,
+    "checkpoint": 6,
+    "switch": 27,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 506
+    },
+    "eligible": true,
+    "x": [
+      1.6725254946472876,
+      0.9065019995313672,
+      1.063530026189685,
+      4.354944209124013,
+      14.17763507574632,
+      0.03841090130741583
+    ],
+    "pre_peak_mm": 4.440892098500626e-13,
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 497
+    },
+    "predicted_gain": -0.9607577302449655,
+    "risk_score": 0.0
+  },
+  {
+    "case": 66,
+    "body": 84000,
+    "checkpoint": 3,
+    "switch": 23,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 329
+    },
+    "eligible": true,
+    "x": [
+      3.254545018209928,
+      2.0226793858100223,
+      1.9169921698372303,
+      9.3137978767272,
+      24.305831628223583,
+      0.046204765803472596
+    ],
+    "pre_peak_mm": 4.440892098500626e-13,
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 327
+    },
+    "predicted_gain": 0.0,
+    "risk_score": 0.0
+  },
+  {
+    "case": 66,
+    "body": 84000,
+    "checkpoint": 6,
+    "switch": 26,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 329
+    },
+    "eligible": true,
+    "x": [
+      2.578846262295406,
+      1.5952504939947567,
+      1.6971841304634216,
+      12.224218796647417,
+      52.88351856147733,
+      0.041048153720879214
+    ],
+    "pre_peak_mm": 4.440892098500626e-13,
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 316
+    },
+    "predicted_gain": -0.2801194566475772,
+    "risk_score": 0.0
+  },
+  {
+    "case": 67,
+    "body": 84000,
+    "checkpoint": 3,
+    "switch": 32,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 515
+    },
+    "eligible": true,
+    "x": [
+      1.825604834649174,
+      1.4876791170719348,
+      0.7719606843971978,
+      7.236231530008257,
+      6.208084328445662,
+      0.03556772456387789
+    ],
+    "pre_peak_mm": 4.440892098500626e-13,
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 505
+    },
+    "predicted_gain": 0.0,
+    "risk_score": 0.0
+  },
+  {
+    "case": 67,
+    "body": 84000,
+    "checkpoint": 6,
+    "switch": 35,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 515
+    },
+    "eligible": true,
+    "x": [
+      1.3288542283011144,
+      1.0965830266743863,
+      0.5969099597645776,
+      12.147574732291025,
+      6.553864210905591,
+      0.03070272867569506
+    ],
+    "pre_peak_mm": 4.440892098500626e-13,
+    "switched": {
+      "success": false,
+      "collision": true,
+      "peak_mm": 7.883622026387841,
+      "steps": 693
+    },
+    "predicted_gain": -0.852671774792196,
+    "risk_score": 0.0
+  },
+  {
+    "case": 68,
+    "body": 84001,
+    "checkpoint": 3,
+    "switch": 29,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 303
+    },
+    "eligible": true,
+    "x": [
+      4.247217300114865,
+      1.4790037675612737,
+      3.0590450563500395,
+      4.901674464905841,
+      39.66924226126345,
+      0.04225689612486173
+    ],
+    "pre_peak_mm": 4.440892098500626e-13,
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 297
+    },
+    "predicted_gain": 0.29524286948044065,
+    "risk_score": 0.0
+  },
+  {
+    "case": 68,
+    "body": 84001,
+    "checkpoint": 6,
+    "switch": 32,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 303
+    },
+    "eligible": true,
+    "x": [
+      3.05112482930404,
+      1.1026403698800067,
+      2.1999360707995512,
+      6.59251743390611,
+      61.63937125961966,
+      0.037239982416193786
+    ],
+    "pre_peak_mm": 4.440892098500626e-13,
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 299
+    },
+    "predicted_gain": -0.09594340277763369,
+    "risk_score": 0.0
+  },
+  {
+    "case": 69,
+    "body": 84001,
+    "checkpoint": 3,
+    "switch": 32,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 314
+    },
+    "eligible": true,
+    "x": [
+      2.1923797523971573,
+      1.3801036469499595,
+      2.2099417421353067,
+      3.7631160315361996,
+      37.91612942879558,
+      0.04345840970331643
+    ],
+    "pre_peak_mm": 4.440892098500626e-13,
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 303
+    },
+    "predicted_gain": 0.15210882327859332,
+    "risk_score": 0.0
+  },
+  {
+    "case": 69,
+    "body": 84001,
+    "checkpoint": 6,
+    "switch": 35,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 314
+    },
+    "eligible": true,
+    "x": [
+      1.670070311735862,
+      1.0298746251946296,
+      1.6803206543430582,
+      5.469437027920365,
+      61.06232924155697,
+      0.0382560459618467
+    ],
+    "pre_peak_mm": 4.440892098500626e-13,
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 310
+    },
+    "predicted_gain": -0.41145280406554396,
+    "risk_score": 0.0
+  },
+  {
+    "case": 70,
+    "body": 84001,
+    "checkpoint": 3,
+    "switch": 15,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 290
+    },
+    "eligible": true,
+    "x": [
+      2.599759688690231,
+      0.7372570493520378,
+      2.094459478056835,
+      8.425639097772107,
+      32.98691506199303,
+      0.03870761609967738
+    ],
+    "pre_peak_mm": 4.440892098500626e-13,
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 284
+    },
+    "predicted_gain": -0.23217524313630375,
+    "risk_score": 0.0
+  },
+  {
+    "case": 70,
+    "body": 84001,
+    "checkpoint": 6,
+    "switch": 18,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 290
+    },
+    "eligible": true,
+    "x": [
+      1.9286520227028485,
+      0.5784581894697266,
+      1.5283313635788893,
+      10.089743660461512,
+      55.46987042679691,
+      0.035084678650428996
+    ],
+    "pre_peak_mm": 4.440892098500626e-13,
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 284
+    },
+    "predicted_gain": -0.4733996328403461,
+    "risk_score": 0.0
+  },
+  {
+    "case": 71,
+    "body": 84001,
+    "checkpoint": 3,
+    "switch": 15,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 291
+    },
+    "eligible": true,
+    "x": [
+      1.7419563981553796,
+      0.6476532749713456,
+      1.537036799487683,
+      8.314524576327024,
+      32.79073518122022,
+      0.04595200233023727
+    ],
+    "pre_peak_mm": 4.440892098500626e-13,
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 287
+    },
+    "predicted_gain": -0.186836088137588,
+    "risk_score": 0.0
+  },
+  {
+    "case": 71,
+    "body": 84001,
+    "checkpoint": 6,
+    "switch": 18,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 291
+    },
+    "eligible": true,
+    "x": [
+      1.3123449029242251,
+      0.669981760265877,
+      1.1336814850644379,
+      11.854440428471962,
+      57.598148060698406,
+      0.041474523967420365
+    ],
+    "pre_peak_mm": 4.440892098500626e-13,
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 287
+    },
+    "predicted_gain": -0.5368431911068696,
+    "risk_score": 0.0
+  },
+  {
+    "case": 72,
+    "body": 84001,
+    "checkpoint": 3,
+    "switch": 83,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 377
+    },
+    "eligible": true,
+    "x": [
+      1.8133716196903695,
+      1.2245976114893893,
+      2.762863447161629,
+      9.011940033332635,
+      28.82228908362483,
+      0.042277571880686
+    ],
+    "pre_peak_mm": 4.440892098500626e-13,
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 369
+    },
+    "predicted_gain": -0.2824011772578568,
+    "risk_score": 0.0
+  },
+  {
+    "case": 72,
+    "body": 84001,
+    "checkpoint": 6,
+    "switch": 86,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 377
+    },
+    "eligible": true,
+    "x": [
+      1.445283587177255,
+      0.9259970825026936,
+      2.1480856592355133,
+      17.363840201226633,
+      49.65724527952153,
+      0.03790664846333514
+    ],
+    "pre_peak_mm": 4.440892098500626e-13,
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 370
+    },
+    "predicted_gain": -0.6610402984931508,
+    "risk_score": 0.0
+  },
+  {
+    "case": 73,
+    "body": 84001,
+    "checkpoint": 3,
+    "switch": 26,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 308
+    },
+    "eligible": true,
+    "x": [
+      2.682970286198649,
+      0.8874569808657127,
+      2.201920130487558,
+      8.820873756968224,
+      33.1821950939436,
+      0.04213914598094263
+    ],
+    "pre_peak_mm": 4.440892098500626e-13,
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 297
+    },
+    "predicted_gain": -0.18748980522138037,
+    "risk_score": 0.0
+  },
+  {
+    "case": 73,
+    "body": 84001,
+    "checkpoint": 6,
+    "switch": 29,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 308
+    },
+    "eligible": true,
+    "x": [
+      1.9465241174205532,
+      0.6942209534766528,
+      1.6826005292792507,
+      10.975001767668871,
+      58.12311662480235,
+      0.037967933600662314
+    ],
+    "pre_peak_mm": 4.440892098500626e-13,
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 298
+    },
+    "predicted_gain": -0.3501019960810227,
+    "risk_score": 0.0
+  },
+  {
+    "case": 74,
+    "body": 84001,
+    "checkpoint": 3,
+    "switch": 13,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 291
+    },
+    "eligible": true,
+    "x": [
+      1.116543145850535,
+      0.30216007986510485,
+      0.9292957859895095,
+      4.873152691561813,
+      25.176445541185533,
+      0.04555521997677384
+    ],
+    "pre_peak_mm": 4.440892098500626e-13,
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 293
+    },
+    "predicted_gain": -0.09410374137502009,
+    "risk_score": 0.0
+  },
+  {
+    "case": 74,
+    "body": 84001,
+    "checkpoint": 6,
+    "switch": 16,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 291
+    },
+    "eligible": true,
+    "x": [
+      0.9056883152744444,
+      0.3936356474936914,
+      0.8214472417343097,
+      7.4222618248308105,
+      51.826202402309676,
+      0.04432371736665499
+    ],
+    "pre_peak_mm": 4.440892098500626e-13,
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 293
+    },
+    "predicted_gain": -0.5096271253001781,
+    "risk_score": 0.0
+  },
+  {
+    "case": 75,
+    "body": 84001,
+    "checkpoint": 3,
+    "switch": 17,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 335
+    },
+    "eligible": true,
+    "x": [
+      1.2780893848360912,
+      0.5503310820173454,
+      1.0666171785812983,
+      3.79597724594511,
+      23.00878810077428,
+      0.04004768704460888
+    ],
+    "pre_peak_mm": 4.440892098500626e-13,
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 324
+    },
+    "predicted_gain": -0.16236535176829497,
+    "risk_score": 0.0
+  },
+  {
+    "case": 75,
+    "body": 84001,
+    "checkpoint": 6,
+    "switch": 20,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 335
+    },
+    "eligible": true,
+    "x": [
+      1.0624304769037782,
+      0.5590922188017258,
+      1.00966280025244,
+      6.132299480857083,
+      47.13612502344472,
+      0.04251143658133941
+    ],
+    "pre_peak_mm": 4.440892098500626e-13,
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 338
+    },
+    "predicted_gain": -0.6332477291711901,
+    "risk_score": 0.0
+  },
+  {
+    "case": 76,
+    "body": 84001,
+    "checkpoint": 3,
+    "switch": 22,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 301
+    },
+    "eligible": true,
+    "x": [
+      4.505250506583419,
+      2.0735810530803485,
+      3.7238213137878273,
+      8.005874906896564,
+      23.67680410053041,
+      0.04928924167054103
+    ],
+    "pre_peak_mm": 4.440892098500626e-13,
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 298
+    },
+    "predicted_gain": 0.07457111909601544,
+    "risk_score": 0.0
+  },
+  {
+    "case": 76,
+    "body": 84001,
+    "checkpoint": 6,
+    "switch": 25,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 301
+    },
+    "eligible": true,
+    "x": [
+      3.3779913640996626,
+      1.5773014238464753,
+      2.7248634885482343,
+      12.741813428364848,
+      51.50206461565831,
+      0.04519544012364494
+    ],
+    "pre_peak_mm": 4.440892098500626e-13,
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 297
+    },
+    "predicted_gain": -0.1558790489007259,
+    "risk_score": 0.0
+  },
+  {
+    "case": 77,
+    "body": 84001,
+    "checkpoint": 3,
+    "switch": 37,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 318
+    },
+    "eligible": true,
+    "x": [
+      1.9312316184783722,
+      2.1200232433611426,
+      0.9012995941729824,
+      3.1156613942241496,
+      32.93449564917195,
+      0.04421474812422937
+    ],
+    "pre_peak_mm": 4.440892098500626e-13,
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 316
+    },
+    "predicted_gain": -0.11512099980151913,
+    "risk_score": 0.0
+  },
+  {
+    "case": 77,
+    "body": 84001,
+    "checkpoint": 6,
+    "switch": 40,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 318
+    },
+    "eligible": true,
+    "x": [
+      1.5917926370567226,
+      1.5641485848417298,
+      1.1626392098244334,
+      5.892888719177382,
+      56.70592906969307,
+      0.04054854065770159
+    ],
+    "pre_peak_mm": 4.440892098500626e-13,
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 317
+    },
+    "predicted_gain": -0.8954268467736921,
+    "risk_score": 0.0
+  },
+  {
+    "case": 78,
+    "body": 84001,
+    "checkpoint": 3,
+    "switch": 17,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 326
+    },
+    "eligible": true,
+    "x": [
+      3.7314958682805,
+      1.076754214651238,
+      2.703595040287796,
+      12.266419378539647,
+      27.404290892408923,
+      0.04500953591217666
+    ],
+    "pre_peak_mm": 4.440892098500626e-13,
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 293
+    },
+    "predicted_gain": -0.32574581047247925,
+    "risk_score": 0.0
+  },
+  {
+    "case": 78,
+    "body": 84001,
+    "checkpoint": 6,
+    "switch": 20,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 326
+    },
+    "eligible": true,
+    "x": [
+      2.9360217490787215,
+      0.8203727680751991,
+      2.2292134697185344,
+      16.17774665402999,
+      52.571872811505216,
+      0.04233721656668998
+    ],
+    "pre_peak_mm": 4.440892098500626e-13,
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 295
+    },
+    "predicted_gain": -0.12830033803093333,
+    "risk_score": 0.0
+  },
+  {
+    "case": 79,
+    "body": 84001,
+    "checkpoint": 3,
+    "switch": 22,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 332
+    },
+    "eligible": true,
+    "x": [
+      2.563716839161321,
+      0.646656913577996,
+      2.556375559980729,
+      4.664729798434677,
+      26.567255050034046,
+      0.04310776838938576
+    ],
+    "pre_peak_mm": 4.440892098500626e-13,
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 303
+    },
+    "predicted_gain": 0.13359445294525163,
+    "risk_score": 0.0
+  },
+  {
+    "case": 79,
+    "body": 84001,
+    "checkpoint": 6,
+    "switch": 25,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 332
+    },
+    "eligible": true,
+    "x": [
+      1.975439238793448,
+      0.5705441212176323,
+      1.9872378861207516,
+      7.784128013786358,
+      51.735912751206094,
+      0.04097905252731464
+    ],
+    "pre_peak_mm": 4.440892098500626e-13,
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 303
+    },
+    "predicted_gain": -0.15107534676419399,
+    "risk_score": 0.0
+  }
+]
