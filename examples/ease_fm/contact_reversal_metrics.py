@@ -45,15 +45,15 @@ def branch(xy,cal,method,diagnostic_root=None):
     out=ref["baseline" if method=="E120" else "switched"]
     planpath=folder/"planning/25.json"
     plan=read(planpath) if planpath.exists() else {}
-    e=events["first_contact"];a=e["action"]
+    e=events.get("first_contact")
     # Use the last completed state strictly before this action to describe the
     # approach; the first contact's native solve precedes its integrated state.
-    before=tr["trace"][a-1]
-    before_gap=(np.array(before["position"])-np.array([*origin,.24]))*1000
+    before=tr["trace"][e["action"]-1] if e and e["action"]>0 else None
+    before_gap=(np.array(before["position"])-np.array([*origin,.24]))*1000 if before else None
     fields=dict(case=xy,cal=cal,method=method,switch=switch,outcome=out,events=events,preclose_peak_substep_mm=max_preclose,
-                first_contact_approach_gap_mm=before_gap.tolist(),first_contact_start_axis_error=before["rotation_error"],
+                first_contact_approach_gap_mm=before_gap.tolist() if before else None,first_contact_start_axis_error=before["rotation_error"] if before else None,
                 grasped=tr["grasped"],lifted=tr["lifted"],planner={k:plan.get(k) for k in ("available","kind","failure","initial_contacts") if k in plan},
-                first_contact_control_aperture=logs[a]["aperture"],contact_substeps=total)
+                first_contact_control_aperture=logs[e["action"]]["aperture"] if e else None,contact_substeps=total)
     save(root/f"{method}_events.json",fields)
     save(root/f"{method}_steps.json",peaks)
     return fields,logs,tr,ticks

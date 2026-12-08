@@ -1,0 +1,146 @@
+[
+  {
+    "physical": 47,
+    "motion": 47,
+    "bias": 47,
+    "method": "E120",
+    "states": true,
+    "trace": true,
+    "controller_log": true
+  },
+  {
+    "physical": 47,
+    "motion": 47,
+    "bias": 47,
+    "method": "switch",
+    "states": true,
+    "trace": true,
+    "controller_log": true
+  },
+  {
+    "physical": 47,
+    "motion": 47,
+    "bias": 142,
+    "method": "E120",
+    "states": true,
+    "trace": true,
+    "controller_log": true
+  },
+  {
+    "physical": 47,
+    "motion": 47,
+    "bias": 142,
+    "method": "switch",
+    "states": true,
+    "trace": true,
+    "controller_log": true
+  },
+  {
+    "physical": 47,
+    "motion": 142,
+    "bias": 47,
+    "method": "E120",
+    "states": true,
+    "trace": true,
+    "controller_log": true
+  },
+  {
+    "physical": 47,
+    "motion": 142,
+    "bias": 47,
+    "method": "switch",
+    "states": true,
+    "trace": true,
+    "controller_log": true
+  },
+  {
+    "physical": 47,
+    "motion": 142,
+    "bias": 142,
+    "method": "E120",
+    "states": true,
+    "trace": true,
+    "controller_log": true
+  },
+  {
+    "physical": 47,
+    "motion": 142,
+    "bias": 142,
+    "method": "switch",
+    "states": true,
+    "trace": true,
+    "controller_log": true
+  },
+  {
+    "physical": 142,
+    "motion": 47,
+    "bias": 47,
+    "method": "E120",
+    "states": true,
+    "trace": true,
+    "controller_log": true
+  },
+  {
+    "physical": 142,
+    "motion": 47,
+    "bias": 47,
+    "method": "switch",
+    "states": true,
+    "trace": true,
+    "controller_log": true
+  },
+  {
+    "physical": 142,
+    "motion": 47,
+    "bias": 142,
+    "method": "E120",
+    "states": true,
+    "trace": true,
+    "controller_log": true
+  },
+  {
+    "physical": 142,
+    "motion": 47,
+    "bias": 142,
+    "method": "switch",
+    "states": true,
+    "trace": true,
+    "controller_log": true
+  },
+  {
+    "physical": 142,
+    "motion": 142,
+    "bias": 47,
+    "method": "E120",
+    "states": true,
+    "trace": true,
+    "controller_log": true
+  },
+  {
+    "physical": 142,
+    "motion": 142,
+    "bias": 47,
+    "method": "switch",
+    "states": true,
+    "trace": true,
+    "controller_log": true
+  },
+  {
+    "physical": 142,
+    "motion": 142,
+    "bias": 142,
+    "method": "E120",
+    "states": true,
+    "trace": true,
+    "controller_log": true
+  },
+  {
+    "physical": 142,
+    "motion": 142,
+    "bias": 142,
+    "method": "switch",
+    "states": true,
+    "trace": true,
+    "controller_log": true
+  }
+]

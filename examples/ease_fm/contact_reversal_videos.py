@@ -11,9 +11,12 @@ from .contact_reversal import ROOT, archives, scene_dir, read, save, digest
 from .contact_reversal_metrics import branch
 
 
-def render(xy,cal,memory):
-    root=scene_dir(xy,cal) if cal==memory else ROOT/f"xy_{xy}_state_{cal}_memory_{memory}"
-    where=ROOT/"videos"; basename=root.name
+def render(xy,cal,memory,*,root=None,where=None,heading=None,components=None):
+    if root is None:
+        root=scene_dir(xy,cal) if cal==memory else ROOT/f"xy_{xy}_state_{cal}_memory_{memory}"
+    if where is None:where=ROOT/"videos"
+    if heading is None:heading=f"Placement {xy}   |   Calibration state {cal} / history {memory}"
+    basename=root.name
     tracks=[]
     for method in ("E120","switch"):
         folder,stem,log=archives(root,cal,method)
@@ -45,7 +48,7 @@ def render(xy,cal,memory):
     try:
         for idx,stride in indices:
             im=Image.new("RGB",(896,464),"#142027");dr=ImageDraw.Draw(im)
-            dr.text((12,5),f"Placement {xy}   |   Calibration state {cal} / history {memory}   |   Action {idx}   |   {stride/2:g}x",fill="white",font=font)
+            dr.text((12,5),f"{heading}   |   Action {idx}   |   {stride/2:g}x",fill="white",font=font)
             for j,(ev,t,m,d,ren,obj,site,cam,st,meta) in enumerate(tracks):
                 h=min(idx,len(st)-1); row=t["trace"][h]
                 d.qpos[:]=st[h,:m.nq];d.qvel[:]=st[h,m.nq:];mujoco.mj_forward(m,d)
@@ -69,8 +72,11 @@ def render(xy,cal,memory):
     reader=imageio.get_reader(file)
     try:assert reader.count_frames()==frames
     finally:reader.close()
-    save(where/f"{basename}.json",dict(placement=xy,physical_cal=cal,memory=memory,file=file.name,frames=frames,sha256=digest(file),
-         E120=tracks[0][0]["outcome"],switch=tracks[1][0]["outcome"],verified_rendered_states=True))
+    record=dict(placement=xy,physical_cal=cal,file=file.name,frames=frames,sha256=digest(file),
+         E120=tracks[0][0]["outcome"],switch=tracks[1][0]["outcome"],verified_rendered_states=True)
+    if components is None:record["memory"]=memory
+    else:record["components"]=components
+    save(where/f"{basename}.json",record)
 
 
 if __name__=="__main__":render(*map(int,sys.argv[1:]))

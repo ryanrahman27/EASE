@@ -1,0 +1,1724 @@
+[
+  {
+    "physical": 47,
+    "history": 47,
+    "motion": 47,
+    "bias": 47,
+    "changed": "none",
+    "switch_step": 17,
+    "E120": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 0.9481538796350287,
+      "steps": 678,
+      "first_command_gap_rad": 0.0,
+      "initial_motion_map_gap": 0.0,
+      "initial_bias_gap_rad": 0.0,
+      "same_native_states": true,
+      "first_rebuild": {
+        "post_calibration_steps": 114,
+        "original_entries": 0,
+        "entries": 32
+      },
+      "contact": {
+        "action": 100,
+        "substep": 5,
+        "ms_from_switch": 3330,
+        "phase": "descend",
+        "pads": [
+          "gripper_left_pad"
+        ],
+        "contacts": [
+          {
+            "geom": "gripper_left_pad",
+            "normal_N": 0.05226214789140514,
+            "pos_m": [
+              0.2879301654620383,
+              0.005495153012844509,
+              0.2115663034970876
+            ],
+            "dist_m": -4.385183612433327e-06
+          }
+        ],
+        "drift_mm": 0.00040098336323635115
+      },
+      "route": null,
+      "planner": {}
+    },
+    "switch": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 503,
+      "first_command_gap_rad": 0.0,
+      "initial_motion_map_gap": 0.0,
+      "initial_bias_gap_rad": 0.0,
+      "same_native_states": true,
+      "first_rebuild": {
+        "post_calibration_steps": 230,
+        "original_entries": 0,
+        "entries": 32
+      },
+      "contact": {
+        "action": 262,
+        "substep": 12,
+        "ms_from_switch": 9824,
+        "phase": "close",
+        "pads": [
+          "gripper_right_pad"
+        ],
+        "contacts": [
+          {
+            "geom": "gripper_right_pad",
+            "normal_N": 1.2518541997093906,
+            "pos_m": [
+              0.31757005297282453,
+              0.005787582747826377,
+              0.21349181995575808
+            ],
+            "dist_m": -0.0009278315801524142
+          },
+          {
+            "geom": "gripper_right_pad",
+            "normal_N": 0.6167357865545059,
+            "pos_m": [
+              0.3176712735197875,
+              0.005704589590876941,
+              0.2299275978299051
+            ],
+            "dist_m": -0.0006660418689113791
+          }
+        ],
+        "drift_mm": 0.043889888922909744
+      },
+      "route": {
+        "action": 73,
+        "substep": 0,
+        "ms_from_switch": 2240,
+        "phase": "descend",
+        "trigger": "late_stall"
+      },
+      "planner": {
+        "available": true,
+        "kind": "strict_object_clear_grasp_first"
+      }
+    },
+    "winner": "Analytical switch"
+  },
+  {
+    "physical": 47,
+    "history": 47,
+    "motion": 47,
+    "bias": 142,
+    "changed": "bias",
+    "switch_step": 18,
+    "E120": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 679,
+      "first_command_gap_rad": 0.0015666435649404078,
+      "initial_motion_map_gap": 0.0,
+      "initial_bias_gap_rad": 0.0035133912871016474,
+      "same_native_states": false,
+      "first_rebuild": {
+        "post_calibration_steps": 115,
+        "original_entries": 0,
+        "entries": 32
+      },
+      "contact": {
+        "action": 148,
+        "substep": 11,
+        "ms_from_switch": 5222,
+        "phase": "close",
+        "pads": [
+          "gripper_left_pad"
+        ],
+        "contacts": [
+          {
+            "geom": "gripper_left_pad",
+            "normal_N": 0.8248532602188403,
+            "pos_m": [
+              0.2880009865259121,
+              0.005585029943987024,
+              0.21253520745303373
+            ],
+            "dist_m": -0.00023323863755483952
+          }
+        ],
+        "drift_mm": 0.033202031736140926
+      },
+      "route": null,
+      "planner": {}
+    },
+    "switch": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 494,
+      "first_command_gap_rad": 0.0015666435649404078,
+      "initial_motion_map_gap": 0.0,
+      "initial_bias_gap_rad": 0.0035133912871016474,
+      "same_native_states": false,
+      "first_rebuild": {
+        "post_calibration_steps": 231,
+        "original_entries": 0,
+        "entries": 32
+      },
+      "contact": {
+        "action": 263,
+        "substep": 13,
+        "ms_from_switch": 9826,
+        "phase": "close",
+        "pads": [
+          "gripper_right_pad"
+        ],
+        "contacts": [
+          {
+            "geom": "gripper_right_pad",
+            "normal_N": 1.4058975122645723,
+            "pos_m": [
+              0.3178830555555447,
+              0.005530924947889434,
+              0.21408472698106035
+            ],
+            "dist_m": -0.00011827900920879716
+          }
+        ],
+        "drift_mm": 0.04723051544828172
+      },
+      "route": {
+        "action": 74,
+        "substep": 0,
+        "ms_from_switch": 2240,
+        "phase": "descend",
+        "trigger": "late_stall"
+      },
+      "planner": {
+        "available": true,
+        "kind": "strict_object_clear_grasp_first"
+      }
+    },
+    "winner": "Analytical switch"
+  },
+  {
+    "physical": 47,
+    "history": 47,
+    "motion": 142,
+    "bias": 47,
+    "changed": "motion",
+    "switch_step": 16,
+    "E120": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 37.17024552196656,
+      "steps": 677,
+      "first_command_gap_rad": 0.026488223351893995,
+      "initial_motion_map_gap": 0.24346607629658978,
+      "initial_bias_gap_rad": 0.0,
+      "same_native_states": false,
+      "first_rebuild": {
+        "post_calibration_steps": 113,
+        "original_entries": 0,
+        "entries": 32
+      },
+      "contact": {
+        "action": 64,
+        "substep": 5,
+        "ms_from_switch": 1930,
+        "phase": "descend",
+        "pads": [
+          "gripper_left_pad"
+        ],
+        "contacts": [
+          {
+            "geom": "gripper_left_pad",
+            "normal_N": 1.4946891910336704,
+            "pos_m": [
+              0.28797106607760564,
+              0.010163452690182645,
+              0.22991413897278828
+            ],
+            "dist_m": -8.871923066315918e-05
+          }
+        ],
+        "drift_mm": 0.018741585157971263
+      },
+      "route": null,
+      "planner": {
+        "available": false,
+        "kind": null,
+        "failure": "initial_robot_object_contact",
+        "initial_contacts": [
+          [
+            "cube",
+            "gripper_left_pad"
+          ]
+        ]
+      }
+    },
+    "switch": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 677,
+      "first_command_gap_rad": 0.026488223351893995,
+      "initial_motion_map_gap": 0.24346607629658978,
+      "initial_bias_gap_rad": 0.0,
+      "same_native_states": false,
+      "first_rebuild": {
+        "post_calibration_steps": 113,
+        "original_entries": 0,
+        "entries": 32
+      },
+      "contact": {
+        "action": 150,
+        "substep": 11,
+        "ms_from_switch": 5382,
+        "phase": "close",
+        "pads": [
+          "gripper_left_pad"
+        ],
+        "contacts": [
+          {
+            "geom": "gripper_left_pad",
+            "normal_N": 0.16702451550143452,
+            "pos_m": [
+              0.28795194479420266,
+              0.005528767964904934,
+              0.2299262848628399
+            ],
+            "dist_m": -8.451323121551357e-05
+          }
+        ],
+        "drift_mm": 0.0031949574208566867
+      },
+      "route": null,
+      "planner": {}
+    },
+    "winner": "Both fail"
+  },
+  {
+    "physical": 47,
+    "history": 47,
+    "motion": 142,
+    "bias": 142,
+    "changed": "motion + bias",
+    "switch_step": 17,
+    "E120": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 502,
+      "first_command_gap_rad": 0.025041567409435635,
+      "initial_motion_map_gap": 0.24346607629658978,
+      "initial_bias_gap_rad": 0.0035133912871016474,
+      "same_native_states": false,
+      "first_rebuild": {
+        "post_calibration_steps": 234,
+        "original_entries": 0,
+        "entries": 32
+      },
+      "contact": {
+        "action": 266,
+        "substep": 13,
+        "ms_from_switch": 9986,
+        "phase": "close",
+        "pads": [
+          "gripper_right_pad"
+        ],
+        "contacts": [
+          {
+            "geom": "gripper_right_pad",
+            "normal_N": 1.406205582724451,
+            "pos_m": [
+              0.31788200901346986,
+              0.0055317826184073885,
+              0.21408501615642297
+            ],
+            "dist_m": -0.00012098518660969002
+          }
+        ],
+        "drift_mm": 0.0472358682807698
+      },
+      "route": {
+        "action": 76,
+        "substep": 0,
+        "ms_from_switch": 2360,
+        "phase": "descend",
+        "trigger": "late_stall"
+      },
+      "planner": {
+        "available": true,
+        "kind": "strict_object_clear_grasp_first"
+      }
+    },
+    "switch": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 6.7801440143724845,
+      "steps": 678,
+      "first_command_gap_rad": 0.025041567409435635,
+      "initial_motion_map_gap": 0.24346607629658978,
+      "initial_bias_gap_rad": 0.0035133912871016474,
+      "same_native_states": false,
+      "first_rebuild": {
+        "post_calibration_steps": 114,
+        "original_entries": 0,
+        "entries": 32
+      },
+      "contact": {
+        "action": 75,
+        "substep": 17,
+        "ms_from_switch": 2354,
+        "phase": "descend",
+        "pads": [
+          "gripper_left_pad"
+        ],
+        "contacts": [
+          {
+            "geom": "gripper_left_pad",
+            "normal_N": 0.03606299378753931,
+            "pos_m": [
+              0.2879310533672149,
+              0.00549714838554302,
+              0.2299273918461933
+            ],
+            "dist_m": -8.691879413040451e-06
+          }
+        ],
+        "drift_mm": 0.0003482888787682968
+      },
+      "route": null,
+      "planner": {}
+    },
+    "winner": "E120"
+  },
+  {
+    "physical": 47,
+    "history": 142,
+    "motion": 47,
+    "bias": 47,
+    "changed": "history",
+    "switch_step": 17,
+    "E120": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 0.9481538796350287,
+      "steps": 678,
+      "first_command_gap_rad": 0.0,
+      "initial_motion_map_gap": 0.0,
+      "initial_bias_gap_rad": 0.0,
+      "same_native_states": true,
+      "first_rebuild": {
+        "post_calibration_steps": 114,
+        "original_entries": 0,
+        "entries": 32
+      },
+      "contact": {
+        "action": 100,
+        "substep": 5,
+        "ms_from_switch": 3330,
+        "phase": "descend",
+        "pads": [
+          "gripper_left_pad"
+        ],
+        "contacts": [
+          {
+            "geom": "gripper_left_pad",
+            "normal_N": 0.05226214789140514,
+            "pos_m": [
+              0.2879301654620383,
+              0.005495153012844509,
+              0.2115663034970876
+            ],
+            "dist_m": -4.385183612433327e-06
+          }
+        ],
+        "drift_mm": 0.00040098336323635115
+      },
+      "route": null,
+      "planner": {}
+    },
+    "switch": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 503,
+      "first_command_gap_rad": 0.0,
+      "initial_motion_map_gap": 0.0,
+      "initial_bias_gap_rad": 0.0,
+      "same_native_states": true,
+      "first_rebuild": {
+        "post_calibration_steps": 230,
+        "original_entries": 0,
+        "entries": 32
+      },
+      "contact": {
+        "action": 262,
+        "substep": 12,
+        "ms_from_switch": 9824,
+        "phase": "close",
+        "pads": [
+          "gripper_right_pad"
+        ],
+        "contacts": [
+          {
+            "geom": "gripper_right_pad",
+            "normal_N": 1.2518541997093906,
+            "pos_m": [
+              0.31757005297282453,
+              0.005787582747826377,
+              0.21349181995575808
+            ],
+            "dist_m": -0.0009278315801524142
+          },
+          {
+            "geom": "gripper_right_pad",
+            "normal_N": 0.6167357865545059,
+            "pos_m": [
+              0.3176712735197875,
+              0.005704589590876941,
+              0.2299275978299051
+            ],
+            "dist_m": -0.0006660418689113791
+          }
+        ],
+        "drift_mm": 0.043889888922909744
+      },
+      "route": {
+        "action": 73,
+        "substep": 0,
+        "ms_from_switch": 2240,
+        "phase": "descend",
+        "trigger": "late_stall"
+      },
+      "planner": {
+        "available": true,
+        "kind": "strict_object_clear_grasp_first"
+      }
+    },
+    "winner": "Analytical switch"
+  },
+  {
+    "physical": 47,
+    "history": 142,
+    "motion": 47,
+    "bias": 142,
+    "changed": "history + bias",
+    "switch_step": 18,
+    "E120": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 679,
+      "first_command_gap_rad": 0.0015666435649404078,
+      "initial_motion_map_gap": 0.0,
+      "initial_bias_gap_rad": 0.0035133912871016474,
+      "same_native_states": false,
+      "first_rebuild": {
+        "post_calibration_steps": 115,
+        "original_entries": 0,
+        "entries": 32
+      },
+      "contact": {
+        "action": 148,
+        "substep": 11,
+        "ms_from_switch": 5222,
+        "phase": "close",
+        "pads": [
+          "gripper_left_pad"
+        ],
+        "contacts": [
+          {
+            "geom": "gripper_left_pad",
+            "normal_N": 0.8248532602188403,
+            "pos_m": [
+              0.2880009865259121,
+              0.005585029943987024,
+              0.21253520745303373
+            ],
+            "dist_m": -0.00023323863755483952
+          }
+        ],
+        "drift_mm": 0.033202031736140926
+      },
+      "route": null,
+      "planner": {}
+    },
+    "switch": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 494,
+      "first_command_gap_rad": 0.0015666435649404078,
+      "initial_motion_map_gap": 0.0,
+      "initial_bias_gap_rad": 0.0035133912871016474,
+      "same_native_states": false,
+      "first_rebuild": {
+        "post_calibration_steps": 231,
+        "original_entries": 0,
+        "entries": 32
+      },
+      "contact": {
+        "action": 263,
+        "substep": 13,
+        "ms_from_switch": 9826,
+        "phase": "close",
+        "pads": [
+          "gripper_right_pad"
+        ],
+        "contacts": [
+          {
+            "geom": "gripper_right_pad",
+            "normal_N": 1.4058975122645723,
+            "pos_m": [
+              0.3178830555555447,
+              0.005530924947889434,
+              0.21408472698106035
+            ],
+            "dist_m": -0.00011827900920879716
+          }
+        ],
+        "drift_mm": 0.04723051544828172
+      },
+      "route": {
+        "action": 74,
+        "substep": 0,
+        "ms_from_switch": 2240,
+        "phase": "descend",
+        "trigger": "late_stall"
+      },
+      "planner": {
+        "available": true,
+        "kind": "strict_object_clear_grasp_first"
+      }
+    },
+    "winner": "Analytical switch"
+  },
+  {
+    "physical": 47,
+    "history": 142,
+    "motion": 142,
+    "bias": 47,
+    "changed": "history + motion",
+    "switch_step": 16,
+    "E120": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 37.17024552196656,
+      "steps": 677,
+      "first_command_gap_rad": 0.026488223351893995,
+      "initial_motion_map_gap": 0.24346607629658978,
+      "initial_bias_gap_rad": 0.0,
+      "same_native_states": false,
+      "first_rebuild": {
+        "post_calibration_steps": 113,
+        "original_entries": 0,
+        "entries": 32
+      },
+      "contact": {
+        "action": 64,
+        "substep": 5,
+        "ms_from_switch": 1930,
+        "phase": "descend",
+        "pads": [
+          "gripper_left_pad"
+        ],
+        "contacts": [
+          {
+            "geom": "gripper_left_pad",
+            "normal_N": 1.4946891910336704,
+            "pos_m": [
+              0.28797106607760564,
+              0.010163452690182645,
+              0.22991413897278828
+            ],
+            "dist_m": -8.871923066315918e-05
+          }
+        ],
+        "drift_mm": 0.018741585157971263
+      },
+      "route": null,
+      "planner": {
+        "available": false,
+        "kind": null,
+        "failure": "initial_robot_object_contact",
+        "initial_contacts": [
+          [
+            "cube",
+            "gripper_left_pad"
+          ]
+        ]
+      }
+    },
+    "switch": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 677,
+      "first_command_gap_rad": 0.026488223351893995,
+      "initial_motion_map_gap": 0.24346607629658978,
+      "initial_bias_gap_rad": 0.0,
+      "same_native_states": false,
+      "first_rebuild": {
+        "post_calibration_steps": 113,
+        "original_entries": 0,
+        "entries": 32
+      },
+      "contact": {
+        "action": 150,
+        "substep": 11,
+        "ms_from_switch": 5382,
+        "phase": "close",
+        "pads": [
+          "gripper_left_pad"
+        ],
+        "contacts": [
+          {
+            "geom": "gripper_left_pad",
+            "normal_N": 0.16702451550143452,
+            "pos_m": [
+              0.28795194479420266,
+              0.005528767964904934,
+              0.2299262848628399
+            ],
+            "dist_m": -8.451323121551357e-05
+          }
+        ],
+        "drift_mm": 0.0031949574208566867
+      },
+      "route": null,
+      "planner": {}
+    },
+    "winner": "Both fail"
+  },
+  {
+    "physical": 47,
+    "history": 142,
+    "motion": 142,
+    "bias": 142,
+    "changed": "history + motion + bias",
+    "switch_step": 17,
+    "E120": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 502,
+      "first_command_gap_rad": 0.025041567409435635,
+      "initial_motion_map_gap": 0.24346607629658978,
+      "initial_bias_gap_rad": 0.0035133912871016474,
+      "same_native_states": false,
+      "first_rebuild": {
+        "post_calibration_steps": 234,
+        "original_entries": 0,
+        "entries": 32
+      },
+      "contact": {
+        "action": 266,
+        "substep": 13,
+        "ms_from_switch": 9986,
+        "phase": "close",
+        "pads": [
+          "gripper_right_pad"
+        ],
+        "contacts": [
+          {
+            "geom": "gripper_right_pad",
+            "normal_N": 1.406205582724451,
+            "pos_m": [
+              0.31788200901346986,
+              0.0055317826184073885,
+              0.21408501615642297
+            ],
+            "dist_m": -0.00012098518660969002
+          }
+        ],
+        "drift_mm": 0.0472358682807698
+      },
+      "route": {
+        "action": 76,
+        "substep": 0,
+        "ms_from_switch": 2360,
+        "phase": "descend",
+        "trigger": "late_stall"
+      },
+      "planner": {
+        "available": true,
+        "kind": "strict_object_clear_grasp_first"
+      }
+    },
+    "switch": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 6.7801440143724845,
+      "steps": 678,
+      "first_command_gap_rad": 0.025041567409435635,
+      "initial_motion_map_gap": 0.24346607629658978,
+      "initial_bias_gap_rad": 0.0035133912871016474,
+      "same_native_states": false,
+      "first_rebuild": {
+        "post_calibration_steps": 114,
+        "original_entries": 0,
+        "entries": 32
+      },
+      "contact": {
+        "action": 75,
+        "substep": 17,
+        "ms_from_switch": 2354,
+        "phase": "descend",
+        "pads": [
+          "gripper_left_pad"
+        ],
+        "contacts": [
+          {
+            "geom": "gripper_left_pad",
+            "normal_N": 0.03606299378753931,
+            "pos_m": [
+              0.2879310533672149,
+              0.00549714838554302,
+              0.2299273918461933
+            ],
+            "dist_m": -8.691879413040451e-06
+          }
+        ],
+        "drift_mm": 0.0003482888787682968
+      },
+      "route": null,
+      "planner": {}
+    },
+    "winner": "E120"
+  },
+  {
+    "physical": 142,
+    "history": 47,
+    "motion": 47,
+    "bias": 47,
+    "changed": "history + motion + bias",
+    "switch_step": 17,
+    "E120": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 34.057732924165,
+      "steps": 678,
+      "first_command_gap_rad": 0.031338917262673495,
+      "initial_motion_map_gap": 0.24346607629658978,
+      "initial_bias_gap_rad": 0.0035133912871016474,
+      "same_native_states": false,
+      "first_rebuild": {
+        "post_calibration_steps": 114,
+        "original_entries": 0,
+        "entries": 32
+      },
+      "contact": {
+        "action": 56,
+        "substep": 2,
+        "ms_from_switch": 1564,
+        "phase": "descend",
+        "pads": [
+          "gripper_left_pad"
+        ],
+        "contacts": [
+          {
+            "geom": "gripper_left_pad",
+            "normal_N": 1.7683910072779574,
+            "pos_m": [
+              0.29440031526378097,
+              0.005498887074227268,
+              0.2299103651576176
+            ],
+            "dist_m": -3.614641860094095e-05
+          }
+        ],
+        "drift_mm": 0.021081911292476073
+      },
+      "route": null,
+      "planner": {
+        "available": false,
+        "kind": null,
+        "failure": "initial_robot_object_contact",
+        "initial_contacts": [
+          [
+            "cube",
+            "gripper_left_pad"
+          ]
+        ]
+      }
+    },
+    "switch": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 489,
+      "first_command_gap_rad": 0.031338917262673495,
+      "initial_motion_map_gap": 0.24346607629658978,
+      "initial_bias_gap_rad": 0.0035133912871016474,
+      "same_native_states": false,
+      "first_rebuild": {
+        "post_calibration_steps": 230,
+        "original_entries": 0,
+        "entries": 32
+      },
+      "contact": {
+        "action": 262,
+        "substep": 12,
+        "ms_from_switch": 9824,
+        "phase": "close",
+        "pads": [
+          "gripper_right_pad"
+        ],
+        "contacts": [
+          {
+            "geom": "gripper_right_pad",
+            "normal_N": 1.2494370468614864,
+            "pos_m": [
+              0.31756327042880145,
+              0.005793007212406279,
+              0.21340282826555745
+            ],
+            "dist_m": -0.0009452001436197658
+          },
+          {
+            "geom": "gripper_right_pad",
+            "normal_N": 0.6221225590439633,
+            "pos_m": [
+              0.3176654370349986,
+              0.005709276568808196,
+              0.22992759782990513
+            ],
+            "dist_m": -0.0006810120583532792
+          }
+        ],
+        "drift_mm": 0.04381746327002433
+      },
+      "route": {
+        "action": 73,
+        "substep": 0,
+        "ms_from_switch": 2240,
+        "phase": "descend",
+        "trigger": "late_stall"
+      },
+      "planner": {
+        "available": true,
+        "kind": "strict_object_clear_grasp_first"
+      }
+    },
+    "winner": "Analytical switch"
+  },
+  {
+    "physical": 142,
+    "history": 47,
+    "motion": 47,
+    "bias": 142,
+    "changed": "history + motion",
+    "switch_step": 18,
+    "E120": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 9.878717633030075,
+      "steps": 534,
+      "first_command_gap_rad": 0.031801403157398885,
+      "initial_motion_map_gap": 0.24346607629658978,
+      "initial_bias_gap_rad": 0.0,
+      "same_native_states": false,
+      "first_rebuild": {
+        "post_calibration_steps": 245,
+        "original_entries": 0,
+        "entries": 32
+      },
+      "contact": {
+        "action": 74,
+        "substep": 4,
+        "ms_from_switch": 2248,
+        "phase": "descend",
+        "pads": [
+          "gripper_left_pad"
+        ],
+        "contacts": [
+          {
+            "geom": "gripper_left_pad",
+            "normal_N": 0.2283540502916623,
+            "pos_m": [
+              0.28796117333146803,
+              0.005536215992536869,
+              0.21656398475160094
+            ],
+            "dist_m": -0.00010729441744631141
+          }
+        ],
+        "drift_mm": 0.00834268954059333
+      },
+      "route": {
+        "action": 86,
+        "substep": 0,
+        "ms_from_switch": 2720,
+        "phase": "descend",
+        "trigger": "late_stall"
+      },
+      "planner": {
+        "available": true,
+        "kind": "strict_object_clear_grasp_first"
+      }
+    },
+    "switch": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 492,
+      "first_command_gap_rad": 0.031801403157398885,
+      "initial_motion_map_gap": 0.24346607629658978,
+      "initial_bias_gap_rad": 0.0,
+      "same_native_states": false,
+      "first_rebuild": {
+        "post_calibration_steps": 231,
+        "original_entries": 0,
+        "entries": 32
+      },
+      "contact": {
+        "action": 263,
+        "substep": 13,
+        "ms_from_switch": 9826,
+        "phase": "close",
+        "pads": [
+          "gripper_right_pad"
+        ],
+        "contacts": [
+          {
+            "geom": "gripper_right_pad",
+            "normal_N": 1.4060380397731211,
+            "pos_m": [
+              0.3178825750960665,
+              0.005531319177240013,
+              0.21408473344288526
+            ],
+            "dist_m": -0.00011952200228499753
+          }
+        ],
+        "drift_mm": 0.04723300934519111
+      },
+      "route": {
+        "action": 74,
+        "substep": 0,
+        "ms_from_switch": 2240,
+        "phase": "descend",
+        "trigger": "late_stall"
+      },
+      "planner": {
+        "available": true,
+        "kind": "strict_object_clear_grasp_first"
+      }
+    },
+    "winner": "Both succeed"
+  },
+  {
+    "physical": 142,
+    "history": 47,
+    "motion": 142,
+    "bias": 47,
+    "changed": "history + bias",
+    "switch_step": 17,
+    "E120": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 501,
+      "first_command_gap_rad": 0.0037273975894833926,
+      "initial_motion_map_gap": 0.0,
+      "initial_bias_gap_rad": 0.0035133912871016474,
+      "same_native_states": false,
+      "first_rebuild": {
+        "post_calibration_steps": 235,
+        "original_entries": 0,
+        "entries": 32
+      },
+      "contact": {
+        "action": 267,
+        "substep": 12,
+        "ms_from_switch": 10024,
+        "phase": "close",
+        "pads": [
+          "gripper_right_pad"
+        ],
+        "contacts": [
+          {
+            "geom": "gripper_right_pad",
+            "normal_N": 1.2465091895472318,
+            "pos_m": [
+              0.3175494097958866,
+              0.005804494794752253,
+              0.21343790300277776
+            ],
+            "dist_m": -0.0009812041565486654
+          },
+          {
+            "geom": "gripper_right_pad",
+            "normal_N": 0.6310622937778946,
+            "pos_m": [
+              0.31765251719166043,
+              0.005719958312779556,
+              0.22992759782990513
+            ],
+            "dist_m": -0.0007145391843638503
+          }
+        ],
+        "drift_mm": 0.04366245208875949
+      },
+      "route": {
+        "action": 76,
+        "substep": 0,
+        "ms_from_switch": 2360,
+        "phase": "descend",
+        "trigger": "late_stall"
+      },
+      "planner": {
+        "available": true,
+        "kind": "strict_object_clear_grasp_first"
+      }
+    },
+    "switch": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 495,
+      "first_command_gap_rad": 0.0037273975894833926,
+      "initial_motion_map_gap": 0.0,
+      "initial_bias_gap_rad": 0.0035133912871016474,
+      "same_native_states": false,
+      "first_rebuild": {
+        "post_calibration_steps": 236,
+        "original_entries": 0,
+        "entries": 32
+      },
+      "contact": {
+        "action": 268,
+        "substep": 12,
+        "ms_from_switch": 10064,
+        "phase": "close",
+        "pads": [
+          "gripper_right_pad"
+        ],
+        "contacts": [
+          {
+            "geom": "gripper_right_pad",
+            "normal_N": 1.2473071539627278,
+            "pos_m": [
+              0.31755526502004305,
+              0.005799824427297503,
+              0.21349038567485462
+            ],
+            "dist_m": -0.0009662260821468901
+          },
+          {
+            "geom": "gripper_right_pad",
+            "normal_N": 0.628071506401456,
+            "pos_m": [
+              0.31765695122640947,
+              0.005716417700875295,
+              0.2299275978299051
+            ],
+            "dist_m": -0.0007031917377911564
+          }
+        ],
+        "drift_mm": 0.0436938172501103
+      },
+      "route": {
+        "action": 79,
+        "substep": 0,
+        "ms_from_switch": 2480,
+        "phase": "descend",
+        "trigger": "late_stall"
+      },
+      "planner": {
+        "available": true,
+        "kind": "strict_object_clear_grasp_first"
+      }
+    },
+    "winner": "Both succeed"
+  },
+  {
+    "physical": 142,
+    "history": 47,
+    "motion": 142,
+    "bias": 142,
+    "changed": "history",
+    "switch_step": 18,
+    "E120": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 502,
+      "first_command_gap_rad": 0.0,
+      "initial_motion_map_gap": 0.0,
+      "initial_bias_gap_rad": 0.0,
+      "same_native_states": true,
+      "first_rebuild": {
+        "post_calibration_steps": 241,
+        "original_entries": 0,
+        "entries": 32
+      },
+      "contact": {
+        "action": 273,
+        "substep": 13,
+        "ms_from_switch": 10226,
+        "phase": "close",
+        "pads": [
+          "gripper_right_pad"
+        ],
+        "contacts": [
+          {
+            "geom": "gripper_right_pad",
+            "normal_N": 0.8988160953886796,
+            "pos_m": [
+              0.3178799486723513,
+              0.005533472666233976,
+              0.21408502229966433
+            ],
+            "dist_m": -0.0001263148266402389
+          },
+          {
+            "geom": "gripper_right_pad",
+            "normal_N": 0.612828479537745,
+            "pos_m": [
+              0.3179279663159163,
+              0.005494120677712195,
+              0.2299275978299051
+            ],
+            "dist_m": -2.1492421306444183e-06
+          }
+        ],
+        "drift_mm": 0.04231522093588507
+      },
+      "route": {
+        "action": 82,
+        "substep": 0,
+        "ms_from_switch": 2560,
+        "phase": "descend",
+        "trigger": "late_stall"
+      },
+      "planner": {
+        "available": true,
+        "kind": "strict_object_clear_grasp_first"
+      }
+    },
+    "switch": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 45.67383621281082,
+      "steps": 679,
+      "first_command_gap_rad": 0.0,
+      "initial_motion_map_gap": 0.0,
+      "initial_bias_gap_rad": 0.0,
+      "same_native_states": true,
+      "first_rebuild": {
+        "post_calibration_steps": 115,
+        "original_entries": 0,
+        "entries": 32
+      },
+      "contact": {
+        "action": 66,
+        "substep": 6,
+        "ms_from_switch": 1932,
+        "phase": "descend",
+        "pads": [
+          "gripper_left_pad"
+        ],
+        "contacts": [
+          {
+            "geom": "gripper_left_pad",
+            "normal_N": 0.8412646774503234,
+            "pos_m": [
+              0.29256271953986185,
+              0.005493602756048374,
+              0.229926976946861
+            ],
+            "dist_m": -1.2839678434881026e-06
+          }
+        ],
+        "drift_mm": 0.00339622906363858
+      },
+      "route": null,
+      "planner": {
+        "available": false,
+        "kind": null,
+        "failure": "initial_robot_object_contact",
+        "initial_contacts": [
+          [
+            "cube",
+            "gripper_left_pad"
+          ],
+          [
+            "cube",
+            "gripper_left_pad"
+          ]
+        ]
+      }
+    },
+    "winner": "E120"
+  },
+  {
+    "physical": 142,
+    "history": 142,
+    "motion": 47,
+    "bias": 47,
+    "changed": "motion + bias",
+    "switch_step": 17,
+    "E120": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 34.057732924165,
+      "steps": 678,
+      "first_command_gap_rad": 0.031338917262673495,
+      "initial_motion_map_gap": 0.24346607629658978,
+      "initial_bias_gap_rad": 0.0035133912871016474,
+      "same_native_states": false,
+      "first_rebuild": {
+        "post_calibration_steps": 114,
+        "original_entries": 0,
+        "entries": 32
+      },
+      "contact": {
+        "action": 56,
+        "substep": 2,
+        "ms_from_switch": 1564,
+        "phase": "descend",
+        "pads": [
+          "gripper_left_pad"
+        ],
+        "contacts": [
+          {
+            "geom": "gripper_left_pad",
+            "normal_N": 1.7683910072779574,
+            "pos_m": [
+              0.29440031526378097,
+              0.005498887074227268,
+              0.2299103651576176
+            ],
+            "dist_m": -3.614641860094095e-05
+          }
+        ],
+        "drift_mm": 0.021081911292476073
+      },
+      "route": null,
+      "planner": {
+        "available": false,
+        "kind": null,
+        "failure": "initial_robot_object_contact",
+        "initial_contacts": [
+          [
+            "cube",
+            "gripper_left_pad"
+          ]
+        ]
+      }
+    },
+    "switch": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 489,
+      "first_command_gap_rad": 0.031338917262673495,
+      "initial_motion_map_gap": 0.24346607629658978,
+      "initial_bias_gap_rad": 0.0035133912871016474,
+      "same_native_states": false,
+      "first_rebuild": {
+        "post_calibration_steps": 230,
+        "original_entries": 0,
+        "entries": 32
+      },
+      "contact": {
+        "action": 262,
+        "substep": 12,
+        "ms_from_switch": 9824,
+        "phase": "close",
+        "pads": [
+          "gripper_right_pad"
+        ],
+        "contacts": [
+          {
+            "geom": "gripper_right_pad",
+            "normal_N": 1.2494370468614864,
+            "pos_m": [
+              0.31756327042880145,
+              0.005793007212406279,
+              0.21340282826555745
+            ],
+            "dist_m": -0.0009452001436197658
+          },
+          {
+            "geom": "gripper_right_pad",
+            "normal_N": 0.6221225590439633,
+            "pos_m": [
+              0.3176654370349986,
+              0.005709276568808196,
+              0.22992759782990513
+            ],
+            "dist_m": -0.0006810120583532792
+          }
+        ],
+        "drift_mm": 0.04381746327002433
+      },
+      "route": {
+        "action": 73,
+        "substep": 0,
+        "ms_from_switch": 2240,
+        "phase": "descend",
+        "trigger": "late_stall"
+      },
+      "planner": {
+        "available": true,
+        "kind": "strict_object_clear_grasp_first"
+      }
+    },
+    "winner": "Analytical switch"
+  },
+  {
+    "physical": 142,
+    "history": 142,
+    "motion": 47,
+    "bias": 142,
+    "changed": "motion",
+    "switch_step": 18,
+    "E120": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 9.878717633030075,
+      "steps": 534,
+      "first_command_gap_rad": 0.031801403157398885,
+      "initial_motion_map_gap": 0.24346607629658978,
+      "initial_bias_gap_rad": 0.0,
+      "same_native_states": false,
+      "first_rebuild": {
+        "post_calibration_steps": 245,
+        "original_entries": 0,
+        "entries": 32
+      },
+      "contact": {
+        "action": 74,
+        "substep": 4,
+        "ms_from_switch": 2248,
+        "phase": "descend",
+        "pads": [
+          "gripper_left_pad"
+        ],
+        "contacts": [
+          {
+            "geom": "gripper_left_pad",
+            "normal_N": 0.2283540502916623,
+            "pos_m": [
+              0.28796117333146803,
+              0.005536215992536869,
+              0.21656398475160094
+            ],
+            "dist_m": -0.00010729441744631141
+          }
+        ],
+        "drift_mm": 0.00834268954059333
+      },
+      "route": {
+        "action": 86,
+        "substep": 0,
+        "ms_from_switch": 2720,
+        "phase": "descend",
+        "trigger": "late_stall"
+      },
+      "planner": {
+        "available": true,
+        "kind": "strict_object_clear_grasp_first"
+      }
+    },
+    "switch": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 492,
+      "first_command_gap_rad": 0.031801403157398885,
+      "initial_motion_map_gap": 0.24346607629658978,
+      "initial_bias_gap_rad": 0.0,
+      "same_native_states": false,
+      "first_rebuild": {
+        "post_calibration_steps": 231,
+        "original_entries": 0,
+        "entries": 32
+      },
+      "contact": {
+        "action": 263,
+        "substep": 13,
+        "ms_from_switch": 9826,
+        "phase": "close",
+        "pads": [
+          "gripper_right_pad"
+        ],
+        "contacts": [
+          {
+            "geom": "gripper_right_pad",
+            "normal_N": 1.4060380397731211,
+            "pos_m": [
+              0.3178825750960665,
+              0.005531319177240013,
+              0.21408473344288526
+            ],
+            "dist_m": -0.00011952200228499753
+          }
+        ],
+        "drift_mm": 0.04723300934519111
+      },
+      "route": {
+        "action": 74,
+        "substep": 0,
+        "ms_from_switch": 2240,
+        "phase": "descend",
+        "trigger": "late_stall"
+      },
+      "planner": {
+        "available": true,
+        "kind": "strict_object_clear_grasp_first"
+      }
+    },
+    "winner": "Both succeed"
+  },
+  {
+    "physical": 142,
+    "history": 142,
+    "motion": 142,
+    "bias": 47,
+    "changed": "bias",
+    "switch_step": 17,
+    "E120": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 501,
+      "first_command_gap_rad": 0.0037273975894833926,
+      "initial_motion_map_gap": 0.0,
+      "initial_bias_gap_rad": 0.0035133912871016474,
+      "same_native_states": false,
+      "first_rebuild": {
+        "post_calibration_steps": 235,
+        "original_entries": 0,
+        "entries": 32
+      },
+      "contact": {
+        "action": 267,
+        "substep": 12,
+        "ms_from_switch": 10024,
+        "phase": "close",
+        "pads": [
+          "gripper_right_pad"
+        ],
+        "contacts": [
+          {
+            "geom": "gripper_right_pad",
+            "normal_N": 1.2465091895472318,
+            "pos_m": [
+              0.3175494097958866,
+              0.005804494794752253,
+              0.21343790300277776
+            ],
+            "dist_m": -0.0009812041565486654
+          },
+          {
+            "geom": "gripper_right_pad",
+            "normal_N": 0.6310622937778946,
+            "pos_m": [
+              0.31765251719166043,
+              0.005719958312779556,
+              0.22992759782990513
+            ],
+            "dist_m": -0.0007145391843638503
+          }
+        ],
+        "drift_mm": 0.04366245208875949
+      },
+      "route": {
+        "action": 76,
+        "substep": 0,
+        "ms_from_switch": 2360,
+        "phase": "descend",
+        "trigger": "late_stall"
+      },
+      "planner": {
+        "available": true,
+        "kind": "strict_object_clear_grasp_first"
+      }
+    },
+    "switch": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 495,
+      "first_command_gap_rad": 0.0037273975894833926,
+      "initial_motion_map_gap": 0.0,
+      "initial_bias_gap_rad": 0.0035133912871016474,
+      "same_native_states": false,
+      "first_rebuild": {
+        "post_calibration_steps": 236,
+        "original_entries": 0,
+        "entries": 32
+      },
+      "contact": {
+        "action": 268,
+        "substep": 12,
+        "ms_from_switch": 10064,
+        "phase": "close",
+        "pads": [
+          "gripper_right_pad"
+        ],
+        "contacts": [
+          {
+            "geom": "gripper_right_pad",
+            "normal_N": 1.2473071539627278,
+            "pos_m": [
+              0.31755526502004305,
+              0.005799824427297503,
+              0.21349038567485462
+            ],
+            "dist_m": -0.0009662260821468901
+          },
+          {
+            "geom": "gripper_right_pad",
+            "normal_N": 0.628071506401456,
+            "pos_m": [
+              0.31765695122640947,
+              0.005716417700875295,
+              0.2299275978299051
+            ],
+            "dist_m": -0.0007031917377911564
+          }
+        ],
+        "drift_mm": 0.0436938172501103
+      },
+      "route": {
+        "action": 79,
+        "substep": 0,
+        "ms_from_switch": 2480,
+        "phase": "descend",
+        "trigger": "late_stall"
+      },
+      "planner": {
+        "available": true,
+        "kind": "strict_object_clear_grasp_first"
+      }
+    },
+    "winner": "Both succeed"
+  },
+  {
+    "physical": 142,
+    "history": 142,
+    "motion": 142,
+    "bias": 142,
+    "changed": "none",
+    "switch_step": 18,
+    "E120": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 502,
+      "first_command_gap_rad": 0.0,
+      "initial_motion_map_gap": 0.0,
+      "initial_bias_gap_rad": 0.0,
+      "same_native_states": true,
+      "first_rebuild": {
+        "post_calibration_steps": 241,
+        "original_entries": 0,
+        "entries": 32
+      },
+      "contact": {
+        "action": 273,
+        "substep": 13,
+        "ms_from_switch": 10226,
+        "phase": "close",
+        "pads": [
+          "gripper_right_pad"
+        ],
+        "contacts": [
+          {
+            "geom": "gripper_right_pad",
+            "normal_N": 0.8988160953886796,
+            "pos_m": [
+              0.3178799486723513,
+              0.005533472666233976,
+              0.21408502229966433
+            ],
+            "dist_m": -0.0001263148266402389
+          },
+          {
+            "geom": "gripper_right_pad",
+            "normal_N": 0.612828479537745,
+            "pos_m": [
+              0.3179279663159163,
+              0.005494120677712195,
+              0.2299275978299051
+            ],
+            "dist_m": -2.1492421306444183e-06
+          }
+        ],
+        "drift_mm": 0.04231522093588507
+      },
+      "route": {
+        "action": 82,
+        "substep": 0,
+        "ms_from_switch": 2560,
+        "phase": "descend",
+        "trigger": "late_stall"
+      },
+      "planner": {
+        "available": true,
+        "kind": "strict_object_clear_grasp_first"
+      }
+    },
+    "switch": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 45.67383621281082,
+      "steps": 679,
+      "first_command_gap_rad": 0.0,
+      "initial_motion_map_gap": 0.0,
+      "initial_bias_gap_rad": 0.0,
+      "same_native_states": true,
+      "first_rebuild": {
+        "post_calibration_steps": 115,
+        "original_entries": 0,
+        "entries": 32
+      },
+      "contact": {
+        "action": 66,
+        "substep": 6,
+        "ms_from_switch": 1932,
+        "phase": "descend",
+        "pads": [
+          "gripper_left_pad"
+        ],
+        "contacts": [
+          {
+            "geom": "gripper_left_pad",
+            "normal_N": 0.8412646774503234,
+            "pos_m": [
+              0.29256271953986185,
+              0.005493602756048374,
+              0.229926976946861
+            ],
+            "dist_m": -1.2839678434881026e-06
+          }
+        ],
+        "drift_mm": 0.00339622906363858
+      },
+      "route": null,
+      "planner": {
+        "available": false,
+        "kind": null,
+        "failure": "initial_robot_object_contact",
+        "initial_contacts": [
+          [
+            "cube",
+            "gripper_left_pad"
+          ],
+          [
+            "cube",
+            "gripper_left_pad"
+          ]
+        ]
+      }
+    },
+    "winner": "E120"
+  }
+]

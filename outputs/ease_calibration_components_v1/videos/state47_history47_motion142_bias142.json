@@ -1,0 +1,25 @@
+{
+  "placement": 142,
+  "physical_cal": 47,
+  "file": "state47_history47_motion142_bias142.mp4",
+  "frames": 188,
+  "sha256": "71dd6d3d02ec0fe56ed644f058043343a3da505e23ace984dd9bef10bc905c3e",
+  "E120": {
+    "success": true,
+    "collision": false,
+    "peak_mm": 4.440892098500626e-13,
+    "steps": 502
+  },
+  "switch": {
+    "success": false,
+    "collision": false,
+    "peak_mm": 6.7801440143724845,
+    "steps": 678
+  },
+  "verified_rendered_states": true,
+  "components": {
+    "history": 47,
+    "motion": 142,
+    "bias": 142
+  }
+}

@@ -340,5 +340,11 @@
     "folder": "outputs/ease_contact_reversal_v1",
     "report_exists": true,
     "videos": 6
+  },
+  {
+    "experiment": "E189",
+    "folder": "outputs/ease_calibration_components_v1",
+    "report_exists": true,
+    "videos": 16
   }
 ]

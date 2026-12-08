@@ -8853,3 +8853,7 @@ The fixed action-aware rule completed 162/288 tasks against 159/288 for E120. It
 ## E188 contact divergence and crossed calibrations
 
 All four original E187 trajectories for 47 and 142 replayed exactly. The frozen analytical switch succeeded at both cube locations with calibration 47 and failed at both with calibration 142. On placement 142 the switched left pad contacted the cube at action 66, substep 6. Recovery planning was rejected 308 ms later because that contact was already active. Swapping only initial estimator memory at a fixed cube location and physical state reversed which controller succeeded. Six synchronized success/failure videos and the native contact records are in `outputs/ease_contact_reversal_v1`.
+
+## E189 calibration component swaps at fixed placement 142
+
+A single-component swap reversed the winner in 0 of the six primary comparisons. A reversal requires that the former winner fails and the former loser succeeds. Exchanging motion and bias together with native history reversed the winner for 2/2 physical starts. History-buffer contrasts reproduced 16/16 full trajectories. All 16 paired replay videos and the report are in `outputs/ease_calibration_components_v1`.
