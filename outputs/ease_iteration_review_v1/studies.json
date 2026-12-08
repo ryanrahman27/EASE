@@ -352,5 +352,11 @@
     "folder": "outputs/ease_calibration_panel_v1",
     "report_exists": true,
     "videos": 36
+  },
+  {
+    "experiment": "E191",
+    "folder": "outputs/ease_placement208_divergence_v1",
+    "report_exists": true,
+    "videos": 8
   }
 ]

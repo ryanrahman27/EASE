@@ -1,0 +1,4974 @@
+[
+  {
+    "left": [
+      208,
+      "native",
+      "E120"
+    ],
+    "right": [
+      208,
+      "native",
+      "switch"
+    ],
+    "alignment": "command",
+    "starts": [
+      0,
+      0
+    ],
+    "first": {
+      "distinct_command": {
+        "a": 83,
+        "b": 83,
+        "delta_action_rad": 0.0516763583186044,
+        "delta_joint_pre_rad": 0.0,
+        "delta_tool_post_mm": 4.720050928167939,
+        "phases": [
+          "descend",
+          "descend"
+        ]
+      },
+      "distinct_tool": {
+        "a": 83,
+        "b": 83,
+        "delta_action_rad": 0.0516763583186044,
+        "delta_joint_pre_rad": 0.0,
+        "delta_tool_post_mm": 4.720050928167939,
+        "phases": [
+          "descend",
+          "descend"
+        ]
+      },
+      "tool_1mm": {
+        "a": 83,
+        "b": 83,
+        "delta_action_rad": 0.0516763583186044,
+        "delta_joint_pre_rad": 0.0,
+        "delta_tool_post_mm": 4.720050928167939,
+        "phases": [
+          "descend",
+          "descend"
+        ]
+      },
+      "distinct_pre_q": {
+        "a": 84,
+        "b": 84,
+        "delta_action_rad": 0.046257401192320115,
+        "delta_joint_pre_rad": 0.022593344256324345,
+        "delta_tool_post_mm": 6.891095234665338,
+        "phases": [
+          "descend",
+          "descend"
+        ]
+      },
+      "tool_5mm": {
+        "a": 84,
+        "b": 84,
+        "delta_action_rad": 0.046257401192320115,
+        "delta_joint_pre_rad": 0.022593344256324345,
+        "delta_tool_post_mm": 6.891095234665338,
+        "phases": [
+          "descend",
+          "descend"
+        ]
+      },
+      "contact": {
+        "a": 91,
+        "b": 91,
+        "substep": 13,
+        "left": [],
+        "right": [
+          "gripper_left_pad"
+        ]
+      },
+      "phase": {
+        "a": 102,
+        "b": 102,
+        "delta_action_rad": 0.01712028103511283,
+        "delta_joint_pre_rad": 0.03015961749517334,
+        "delta_tool_post_mm": 4.209058062612485,
+        "phases": [
+          "descend",
+          "probe"
+        ]
+      },
+      "distinct_executed": {
+        "a": 83,
+        "b": 83,
+        "difference_rad": 0.05045263288173867
+      },
+      "cube_1mm": {
+        "a": 94,
+        "b": 94,
+        "difference_mm": 1.0483969535760187
+      }
+    }
+  },
+  {
+    "left": [
+      208,
+      "motion",
+      "E120"
+    ],
+    "right": [
+      208,
+      "motion",
+      "switch"
+    ],
+    "alignment": "command",
+    "starts": [
+      0,
+      0
+    ],
+    "first": {
+      "distinct_command": {
+        "a": 53,
+        "b": 53,
+        "delta_action_rad": 0.08740923476195256,
+        "delta_joint_pre_rad": 0.0,
+        "delta_tool_post_mm": 7.840280659268419,
+        "phases": [
+          "descend",
+          "descend"
+        ]
+      },
+      "distinct_tool": {
+        "a": 53,
+        "b": 53,
+        "delta_action_rad": 0.08740923476195256,
+        "delta_joint_pre_rad": 0.0,
+        "delta_tool_post_mm": 7.840280659268419,
+        "phases": [
+          "descend",
+          "descend"
+        ]
+      },
+      "tool_1mm": {
+        "a": 53,
+        "b": 53,
+        "delta_action_rad": 0.08740923476195256,
+        "delta_joint_pre_rad": 0.0,
+        "delta_tool_post_mm": 7.840280659268419,
+        "phases": [
+          "descend",
+          "descend"
+        ]
+      },
+      "tool_5mm": {
+        "a": 53,
+        "b": 53,
+        "delta_action_rad": 0.08740923476195256,
+        "delta_joint_pre_rad": 0.0,
+        "delta_tool_post_mm": 7.840280659268419,
+        "phases": [
+          "descend",
+          "descend"
+        ]
+      },
+      "distinct_pre_q": {
+        "a": 54,
+        "b": 54,
+        "delta_action_rad": 0.09666433474564305,
+        "delta_joint_pre_rad": 0.03864989212775754,
+        "delta_tool_post_mm": 14.138843935137459,
+        "phases": [
+          "descend",
+          "descend"
+        ]
+      },
+      "contact": {
+        "a": 69,
+        "b": 69,
+        "substep": 6,
+        "left": [
+          "gripper_left_pad"
+        ],
+        "right": []
+      },
+      "phase": {
+        "a": 73,
+        "b": 73,
+        "delta_action_rad": 0.03901736425158478,
+        "delta_joint_pre_rad": 0.12295827372578273,
+        "delta_tool_post_mm": 12.083881217133815,
+        "phases": [
+          "descend",
+          "probe"
+        ]
+      },
+      "distinct_executed": {
+        "a": 53,
+        "b": 53,
+        "difference_rad": 0.08658600301903949
+      },
+      "cube_1mm": {
+        "a": 70,
+        "b": 70,
+        "difference_mm": 1.6447510347467358
+      }
+    }
+  },
+  {
+    "left": [
+      208,
+      "bias",
+      "E120"
+    ],
+    "right": [
+      208,
+      "bias",
+      "switch"
+    ],
+    "alignment": "command",
+    "starts": [
+      0,
+      0
+    ],
+    "first": {
+      "distinct_command": {
+        "a": 77,
+        "b": 77,
+        "delta_action_rad": 0.048040866695155594,
+        "delta_joint_pre_rad": 0.0,
+        "delta_tool_post_mm": 3.5674597906562813,
+        "phases": [
+          "descend",
+          "descend"
+        ]
+      },
+      "distinct_tool": {
+        "a": 77,
+        "b": 77,
+        "delta_action_rad": 0.048040866695155594,
+        "delta_joint_pre_rad": 0.0,
+        "delta_tool_post_mm": 3.5674597906562813,
+        "phases": [
+          "descend",
+          "descend"
+        ]
+      },
+      "tool_1mm": {
+        "a": 77,
+        "b": 77,
+        "delta_action_rad": 0.048040866695155594,
+        "delta_joint_pre_rad": 0.0,
+        "delta_tool_post_mm": 3.5674597906562813,
+        "phases": [
+          "descend",
+          "descend"
+        ]
+      },
+      "distinct_pre_q": {
+        "a": 78,
+        "b": 78,
+        "delta_action_rad": 0.04678051007892152,
+        "delta_joint_pre_rad": 0.020839475138941053,
+        "delta_tool_post_mm": 6.585219794354655,
+        "phases": [
+          "descend",
+          "descend"
+        ]
+      },
+      "tool_5mm": {
+        "a": 78,
+        "b": 78,
+        "delta_action_rad": 0.04678051007892152,
+        "delta_joint_pre_rad": 0.020839475138941053,
+        "delta_tool_post_mm": 6.585219794354655,
+        "phases": [
+          "descend",
+          "descend"
+        ]
+      },
+      "contact": {
+        "a": 87,
+        "b": 87,
+        "substep": 12,
+        "left": [
+          "gripper_left_pad"
+        ],
+        "right": []
+      },
+      "phase": {
+        "a": 95,
+        "b": 95,
+        "delta_action_rad": 0.017275540097898227,
+        "delta_joint_pre_rad": 0.03847769391383607,
+        "delta_tool_post_mm": 5.095423510004295,
+        "phases": [
+          "descend",
+          "probe"
+        ]
+      },
+      "distinct_executed": {
+        "a": 77,
+        "b": 77,
+        "difference_rad": 0.04629780751164033
+      },
+      "cube_1mm": {
+        "a": 88,
+        "b": 88,
+        "difference_mm": 1.456355173268061
+      }
+    }
+  },
+  {
+    "left": [
+      208,
+      "both",
+      "E120"
+    ],
+    "right": [
+      208,
+      "both",
+      "switch"
+    ],
+    "alignment": "command",
+    "starts": [
+      0,
+      0
+    ],
+    "first": {
+      "distinct_command": {
+        "a": 49,
+        "b": 49,
+        "delta_action_rad": 0.08861135762769637,
+        "delta_joint_pre_rad": 0.0,
+        "delta_tool_post_mm": 7.5399300855493205,
+        "phases": [
+          "descend",
+          "descend"
+        ]
+      },
+      "distinct_tool": {
+        "a": 49,
+        "b": 49,
+        "delta_action_rad": 0.08861135762769637,
+        "delta_joint_pre_rad": 0.0,
+        "delta_tool_post_mm": 7.5399300855493205,
+        "phases": [
+          "descend",
+          "descend"
+        ]
+      },
+      "tool_1mm": {
+        "a": 49,
+        "b": 49,
+        "delta_action_rad": 0.08861135762769637,
+        "delta_joint_pre_rad": 0.0,
+        "delta_tool_post_mm": 7.5399300855493205,
+        "phases": [
+          "descend",
+          "descend"
+        ]
+      },
+      "tool_5mm": {
+        "a": 49,
+        "b": 49,
+        "delta_action_rad": 0.08861135762769637,
+        "delta_joint_pre_rad": 0.0,
+        "delta_tool_post_mm": 7.5399300855493205,
+        "phases": [
+          "descend",
+          "descend"
+        ]
+      },
+      "distinct_pre_q": {
+        "a": 50,
+        "b": 50,
+        "delta_action_rad": 0.08291689437601149,
+        "delta_joint_pre_rad": 0.03935117020978732,
+        "delta_tool_post_mm": 13.988012773212075,
+        "phases": [
+          "descend",
+          "descend"
+        ]
+      },
+      "contact": {
+        "a": 63,
+        "b": 63,
+        "substep": 13,
+        "left": [
+          "gripper_left_pad"
+        ],
+        "right": []
+      },
+      "phase": {
+        "a": 68,
+        "b": 68,
+        "delta_action_rad": 0.04372484690560764,
+        "delta_joint_pre_rad": 0.14114549021474848,
+        "delta_tool_post_mm": 12.120812943147147,
+        "phases": [
+          "descend",
+          "probe"
+        ]
+      },
+      "distinct_executed": {
+        "a": 49,
+        "b": 49,
+        "difference_rad": 0.08792734302248942
+      },
+      "cube_1mm": {
+        "a": 65,
+        "b": 65,
+        "difference_mm": 2.0730706625348847
+      }
+    }
+  },
+  {
+    "left": [
+      1902,
+      "native",
+      "E120"
+    ],
+    "right": [
+      1902,
+      "native",
+      "switch"
+    ],
+    "alignment": "command",
+    "starts": [
+      0,
+      0
+    ],
+    "first": {
+      "distinct_command": {
+        "a": 45,
+        "b": 45,
+        "delta_action_rad": 0.051937305677882406,
+        "delta_joint_pre_rad": 0.0,
+        "delta_tool_post_mm": 2.284691102973693,
+        "phases": [
+          "descend",
+          "descend"
+        ]
+      },
+      "distinct_tool": {
+        "a": 45,
+        "b": 45,
+        "delta_action_rad": 0.051937305677882406,
+        "delta_joint_pre_rad": 0.0,
+        "delta_tool_post_mm": 2.284691102973693,
+        "phases": [
+          "descend",
+          "descend"
+        ]
+      },
+      "tool_1mm": {
+        "a": 45,
+        "b": 45,
+        "delta_action_rad": 0.051937305677882406,
+        "delta_joint_pre_rad": 0.0,
+        "delta_tool_post_mm": 2.284691102973693,
+        "phases": [
+          "descend",
+          "descend"
+        ]
+      },
+      "distinct_pre_q": {
+        "a": 46,
+        "b": 46,
+        "delta_action_rad": 0.049544107635367915,
+        "delta_joint_pre_rad": 0.02286522040196513,
+        "delta_tool_post_mm": 5.247013211862968,
+        "phases": [
+          "descend",
+          "descend"
+        ]
+      },
+      "tool_5mm": {
+        "a": 46,
+        "b": 46,
+        "delta_action_rad": 0.049544107635367915,
+        "delta_joint_pre_rad": 0.02286522040196513,
+        "delta_tool_post_mm": 5.247013211862968,
+        "phases": [
+          "descend",
+          "descend"
+        ]
+      },
+      "contact": {
+        "a": 55,
+        "b": 55,
+        "substep": 20,
+        "left": [
+          "gripper_left_pad"
+        ],
+        "right": []
+      },
+      "phase": {
+        "a": 64,
+        "b": 64,
+        "delta_action_rad": 0.01675190479214335,
+        "delta_joint_pre_rad": 0.0399311525441047,
+        "delta_tool_post_mm": 3.9837886047286926,
+        "phases": [
+          "descend",
+          "probe"
+        ]
+      },
+      "distinct_executed": {
+        "a": 45,
+        "b": 45,
+        "difference_rad": 0.05073139909261243
+      },
+      "cube_1mm": {
+        "a": 57,
+        "b": 57,
+        "difference_mm": 1.9930319556330343
+      }
+    }
+  },
+  {
+    "left": [
+      1902,
+      "motion",
+      "E120"
+    ],
+    "right": [
+      1902,
+      "motion",
+      "switch"
+    ],
+    "alignment": "command",
+    "starts": [
+      0,
+      0
+    ],
+    "first": {
+      "distinct_command": {
+        "a": 83,
+        "b": 83,
+        "delta_action_rad": 0.017227987029988328,
+        "delta_joint_pre_rad": 0.0,
+        "delta_tool_post_mm": 2.0503448192333567,
+        "phases": [
+          "descend",
+          "descend"
+        ]
+      },
+      "distinct_tool": {
+        "a": 83,
+        "b": 83,
+        "delta_action_rad": 0.017227987029988328,
+        "delta_joint_pre_rad": 0.0,
+        "delta_tool_post_mm": 2.0503448192333567,
+        "phases": [
+          "descend",
+          "descend"
+        ]
+      },
+      "tool_1mm": {
+        "a": 83,
+        "b": 83,
+        "delta_action_rad": 0.017227987029988328,
+        "delta_joint_pre_rad": 0.0,
+        "delta_tool_post_mm": 2.0503448192333567,
+        "phases": [
+          "descend",
+          "descend"
+        ]
+      },
+      "distinct_pre_q": {
+        "a": 84,
+        "b": 84,
+        "delta_action_rad": 0.02921768464947724,
+        "delta_joint_pre_rad": 0.007289993549862355,
+        "delta_tool_post_mm": 6.397731606849285,
+        "phases": [
+          "descend",
+          "descend"
+        ]
+      },
+      "tool_5mm": {
+        "a": 84,
+        "b": 84,
+        "delta_action_rad": 0.02921768464947724,
+        "delta_joint_pre_rad": 0.007289993549862355,
+        "delta_tool_post_mm": 6.397731606849285,
+        "phases": [
+          "descend",
+          "descend"
+        ]
+      },
+      "contact": {
+        "a": 91,
+        "b": 91,
+        "substep": 9,
+        "left": [],
+        "right": [
+          "gripper_left_pad"
+        ]
+      },
+      "phase": {
+        "a": 103,
+        "b": 103,
+        "delta_action_rad": 0.01150771157554827,
+        "delta_joint_pre_rad": 0.021931909169924296,
+        "delta_tool_post_mm": 2.351281723007464,
+        "phases": [
+          "descend",
+          "probe"
+        ]
+      },
+      "distinct_executed": {
+        "a": 83,
+        "b": 83,
+        "difference_rad": 0.017153697632471168
+      },
+      "cube_1mm": {
+        "a": 92,
+        "b": 92,
+        "difference_mm": 3.0982359509191415
+      }
+    }
+  },
+  {
+    "left": [
+      1902,
+      "bias",
+      "E120"
+    ],
+    "right": [
+      1902,
+      "bias",
+      "switch"
+    ],
+    "alignment": "command",
+    "starts": [
+      0,
+      0
+    ],
+    "first": {
+      "distinct_command": {
+        "a": 50,
+        "b": 50,
+        "delta_action_rad": 0.04459906247062989,
+        "delta_joint_pre_rad": 0.0,
+        "delta_tool_post_mm": 2.066710239939257,
+        "phases": [
+          "descend",
+          "descend"
+        ]
+      },
+      "distinct_tool": {
+        "a": 50,
+        "b": 50,
+        "delta_action_rad": 0.04459906247062989,
+        "delta_joint_pre_rad": 0.0,
+        "delta_tool_post_mm": 2.066710239939257,
+        "phases": [
+          "descend",
+          "descend"
+        ]
+      },
+      "tool_1mm": {
+        "a": 50,
+        "b": 50,
+        "delta_action_rad": 0.04459906247062989,
+        "delta_joint_pre_rad": 0.0,
+        "delta_tool_post_mm": 2.066710239939257,
+        "phases": [
+          "descend",
+          "descend"
+        ]
+      },
+      "distinct_pre_q": {
+        "a": 51,
+        "b": 51,
+        "delta_action_rad": 0.05725825988280282,
+        "delta_joint_pre_rad": 0.01925422823941253,
+        "delta_tool_post_mm": 5.545507173603778,
+        "phases": [
+          "descend",
+          "descend"
+        ]
+      },
+      "tool_5mm": {
+        "a": 51,
+        "b": 51,
+        "delta_action_rad": 0.05725825988280282,
+        "delta_joint_pre_rad": 0.01925422823941253,
+        "delta_tool_post_mm": 5.545507173603778,
+        "phases": [
+          "descend",
+          "descend"
+        ]
+      },
+      "contact": {
+        "a": 61,
+        "b": 61,
+        "substep": 12,
+        "left": [
+          "gripper_left_pad"
+        ],
+        "right": []
+      },
+      "phase": {
+        "a": 69,
+        "b": 69,
+        "delta_action_rad": 0.02005493749762391,
+        "delta_joint_pre_rad": 0.043056479447090165,
+        "delta_tool_post_mm": 3.8970762913880024,
+        "phases": [
+          "descend",
+          "probe"
+        ]
+      },
+      "distinct_executed": {
+        "a": 50,
+        "b": 50,
+        "difference_rad": 0.04300363831322968
+      },
+      "cube_1mm": {
+        "a": 62,
+        "b": 62,
+        "difference_mm": 1.4167218285895438
+      }
+    }
+  },
+  {
+    "left": [
+      1902,
+      "both",
+      "E120"
+    ],
+    "right": [
+      1902,
+      "both",
+      "switch"
+    ],
+    "alignment": "command",
+    "starts": [
+      0,
+      0
+    ],
+    "first": {
+      "distinct_command": {
+        "a": 83,
+        "b": 83,
+        "delta_action_rad": 0.021916650865932186,
+        "delta_joint_pre_rad": 0.0,
+        "delta_tool_post_mm": 2.857922130316588,
+        "phases": [
+          "descend",
+          "descend"
+        ]
+      },
+      "distinct_tool": {
+        "a": 83,
+        "b": 83,
+        "delta_action_rad": 0.021916650865932186,
+        "delta_joint_pre_rad": 0.0,
+        "delta_tool_post_mm": 2.857922130316588,
+        "phases": [
+          "descend",
+          "descend"
+        ]
+      },
+      "tool_1mm": {
+        "a": 83,
+        "b": 83,
+        "delta_action_rad": 0.021916650865932186,
+        "delta_joint_pre_rad": 0.0,
+        "delta_tool_post_mm": 2.857922130316588,
+        "phases": [
+          "descend",
+          "descend"
+        ]
+      },
+      "distinct_pre_q": {
+        "a": 84,
+        "b": 84,
+        "delta_action_rad": 0.02114287101687724,
+        "delta_joint_pre_rad": 0.009263909493573213,
+        "delta_tool_post_mm": 6.572812938652959,
+        "phases": [
+          "descend",
+          "descend"
+        ]
+      },
+      "tool_5mm": {
+        "a": 84,
+        "b": 84,
+        "delta_action_rad": 0.02114287101687724,
+        "delta_joint_pre_rad": 0.009263909493573213,
+        "delta_tool_post_mm": 6.572812938652959,
+        "phases": [
+          "descend",
+          "descend"
+        ]
+      },
+      "contact": {
+        "a": 91,
+        "b": 91,
+        "substep": 15,
+        "left": [],
+        "right": [
+          "gripper_left_pad"
+        ]
+      },
+      "phase": {
+        "a": 104,
+        "b": 104,
+        "delta_action_rad": 0.006909201034023628,
+        "delta_joint_pre_rad": 0.0035683980485578734,
+        "delta_tool_post_mm": 0.46414357487602603,
+        "phases": [
+          "descend",
+          "probe"
+        ]
+      },
+      "distinct_executed": {
+        "a": 83,
+        "b": 83,
+        "difference_rad": 0.021916650865932225
+      },
+      "cube_1mm": {
+        "a": 92,
+        "b": 92,
+        "difference_mm": 2.419285592089002
+      }
+    }
+  },
+  {
+    "left": [
+      208,
+      "native",
+      "E120"
+    ],
+    "right": [
+      208,
+      "motion",
+      "E120"
+    ],
+    "alignment": "command",
+    "starts": [
+      0,
+      0
+    ],
+    "first": {
+      "distinct_command": {
+        "a": 0,
+        "b": 0,
+        "delta_action_rad": 0.043269896849494,
+        "delta_joint_pre_rad": 0.0,
+        "delta_tool_post_mm": 3.155440919059686,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "distinct_tool": {
+        "a": 0,
+        "b": 0,
+        "delta_action_rad": 0.043269896849494,
+        "delta_joint_pre_rad": 0.0,
+        "delta_tool_post_mm": 3.155440919059686,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "tool_1mm": {
+        "a": 0,
+        "b": 0,
+        "delta_action_rad": 0.043269896849494,
+        "delta_joint_pre_rad": 0.0,
+        "delta_tool_post_mm": 3.155440919059686,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "distinct_pre_q": {
+        "a": 1,
+        "b": 1,
+        "delta_action_rad": 0.04642302866622047,
+        "delta_joint_pre_rad": 0.020098695480620855,
+        "delta_tool_post_mm": 2.0692003211233776,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "tool_5mm": {
+        "a": 3,
+        "b": 3,
+        "delta_action_rad": 0.013807674529389533,
+        "delta_joint_pre_rad": 0.02770486209869414,
+        "delta_tool_post_mm": 5.071571240078128,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "phase": {
+        "a": 50,
+        "b": 50,
+        "delta_action_rad": 0.09061606245333455,
+        "delta_joint_pre_rad": 0.11261550344624391,
+        "delta_tool_post_mm": 21.320997024393126,
+        "phases": [
+          "approach",
+          "descend"
+        ]
+      },
+      "contact": {
+        "a": 69,
+        "b": 69,
+        "substep": 6,
+        "left": [],
+        "right": [
+          "gripper_left_pad"
+        ]
+      },
+      "distinct_executed": {
+        "a": 0,
+        "b": 0,
+        "difference_rad": 0.04326989684949395
+      },
+      "cube_1mm": {
+        "a": 70,
+        "b": 70,
+        "difference_mm": 1.6447510347467358
+      }
+    }
+  },
+  {
+    "left": [
+      208,
+      "native",
+      "E120"
+    ],
+    "right": [
+      208,
+      "bias",
+      "E120"
+    ],
+    "alignment": "command",
+    "starts": [
+      0,
+      0
+    ],
+    "first": {
+      "distinct_command": {
+        "a": 0,
+        "b": 0,
+        "delta_action_rad": 0.002092463222383134,
+        "delta_joint_pre_rad": 0.0,
+        "delta_tool_post_mm": 0.22397968106022187,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "distinct_tool": {
+        "a": 0,
+        "b": 0,
+        "delta_action_rad": 0.002092463222383134,
+        "delta_joint_pre_rad": 0.0,
+        "delta_tool_post_mm": 0.22397968106022187,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "distinct_pre_q": {
+        "a": 1,
+        "b": 1,
+        "delta_action_rad": 0.0016523068788040188,
+        "delta_joint_pre_rad": 0.000947459123657768,
+        "delta_tool_post_mm": 0.44355942180381236,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "tool_1mm": {
+        "a": 4,
+        "b": 4,
+        "delta_action_rad": 0.002724784381901709,
+        "delta_joint_pre_rad": 0.0034186714054563654,
+        "delta_tool_post_mm": 1.1831134471958247,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "tool_5mm": {
+        "a": 58,
+        "b": 58,
+        "delta_action_rad": 0.007227624202670945,
+        "delta_joint_pre_rad": 0.03432646215855457,
+        "delta_tool_post_mm": 5.0993156989090105,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "phase": {
+        "a": 74,
+        "b": 74,
+        "delta_action_rad": 0.0924085116995351,
+        "delta_joint_pre_rad": 0.05195404844104074,
+        "delta_tool_post_mm": 14.305514991244634,
+        "phases": [
+          "approach",
+          "descend"
+        ]
+      },
+      "contact": {
+        "a": 87,
+        "b": 87,
+        "substep": 12,
+        "left": [],
+        "right": [
+          "gripper_left_pad"
+        ]
+      },
+      "distinct_executed": {
+        "a": 0,
+        "b": 0,
+        "difference_rad": 0.002092463222383141
+      },
+      "cube_1mm": {
+        "a": 88,
+        "b": 88,
+        "difference_mm": 1.456355173268061
+      }
+    }
+  },
+  {
+    "left": [
+      208,
+      "native",
+      "E120"
+    ],
+    "right": [
+      208,
+      "both",
+      "E120"
+    ],
+    "alignment": "command",
+    "starts": [
+      0,
+      0
+    ],
+    "first": {
+      "distinct_command": {
+        "a": 0,
+        "b": 0,
+        "delta_action_rad": 0.042091419816939306,
+        "delta_joint_pre_rad": 0.0,
+        "delta_tool_post_mm": 2.947252529554364,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "distinct_tool": {
+        "a": 0,
+        "b": 0,
+        "delta_action_rad": 0.042091419816939306,
+        "delta_joint_pre_rad": 0.0,
+        "delta_tool_post_mm": 2.947252529554364,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "tool_1mm": {
+        "a": 0,
+        "b": 0,
+        "delta_action_rad": 0.042091419816939306,
+        "delta_joint_pre_rad": 0.0,
+        "delta_tool_post_mm": 2.947252529554364,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "distinct_pre_q": {
+        "a": 1,
+        "b": 1,
+        "delta_action_rad": 0.04501539232695022,
+        "delta_joint_pre_rad": 0.019548648058835803,
+        "delta_tool_post_mm": 1.6745213276392996,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "tool_5mm": {
+        "a": 14,
+        "b": 14,
+        "delta_action_rad": 0.010771546862170385,
+        "delta_joint_pre_rad": 0.02010452365286699,
+        "delta_tool_post_mm": 5.206393611070708,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "phase": {
+        "a": 46,
+        "b": 46,
+        "delta_action_rad": 0.09077516624633178,
+        "delta_joint_pre_rad": 0.124010890246117,
+        "delta_tool_post_mm": 22.84772341203568,
+        "phases": [
+          "approach",
+          "descend"
+        ]
+      },
+      "contact": {
+        "a": 63,
+        "b": 63,
+        "substep": 13,
+        "left": [],
+        "right": [
+          "gripper_left_pad"
+        ]
+      },
+      "distinct_executed": {
+        "a": 0,
+        "b": 0,
+        "difference_rad": 0.0420914198169393
+      },
+      "cube_1mm": {
+        "a": 65,
+        "b": 65,
+        "difference_mm": 2.0730706625348847
+      }
+    }
+  },
+  {
+    "left": [
+      208,
+      "motion",
+      "E120"
+    ],
+    "right": [
+      208,
+      "bias",
+      "E120"
+    ],
+    "alignment": "command",
+    "starts": [
+      0,
+      0
+    ],
+    "first": {
+      "distinct_command": {
+        "a": 0,
+        "b": 0,
+        "delta_action_rad": 0.04451209452195891,
+        "delta_joint_pre_rad": 0.0,
+        "delta_tool_post_mm": 3.362249470742298,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "distinct_tool": {
+        "a": 0,
+        "b": 0,
+        "delta_action_rad": 0.04451209452195891,
+        "delta_joint_pre_rad": 0.0,
+        "delta_tool_post_mm": 3.362249470742298,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "tool_1mm": {
+        "a": 0,
+        "b": 0,
+        "delta_action_rad": 0.04451209452195891,
+        "delta_joint_pre_rad": 0.0,
+        "delta_tool_post_mm": 3.362249470742298,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "distinct_pre_q": {
+        "a": 1,
+        "b": 1,
+        "delta_action_rad": 0.047247297994696624,
+        "delta_joint_pre_rad": 0.020675400044156234,
+        "delta_tool_post_mm": 2.4201321628596784,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "tool_5mm": {
+        "a": 3,
+        "b": 3,
+        "delta_action_rad": 0.013290790792248064,
+        "delta_joint_pre_rad": 0.029029946959463808,
+        "delta_tool_post_mm": 5.234590388018266,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "phase": {
+        "a": 50,
+        "b": 50,
+        "delta_action_rad": 0.08946506363561257,
+        "delta_joint_pre_rad": 0.0904469204312243,
+        "delta_tool_post_mm": 18.250362855982967,
+        "phases": [
+          "descend",
+          "approach"
+        ]
+      },
+      "contact": {
+        "a": 69,
+        "b": 69,
+        "substep": 6,
+        "left": [
+          "gripper_left_pad"
+        ],
+        "right": []
+      },
+      "distinct_executed": {
+        "a": 0,
+        "b": 0,
+        "difference_rad": 0.044512094521958895
+      },
+      "cube_1mm": {
+        "a": 70,
+        "b": 70,
+        "difference_mm": 1.6447510347467358
+      }
+    }
+  },
+  {
+    "left": [
+      208,
+      "motion",
+      "E120"
+    ],
+    "right": [
+      208,
+      "both",
+      "E120"
+    ],
+    "alignment": "command",
+    "starts": [
+      0,
+      0
+    ],
+    "first": {
+      "distinct_command": {
+        "a": 0,
+        "b": 0,
+        "delta_action_rad": 0.0021654036125266845,
+        "delta_joint_pre_rad": 0.0,
+        "delta_tool_post_mm": 0.22833375016410004,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "distinct_tool": {
+        "a": 0,
+        "b": 0,
+        "delta_action_rad": 0.0021654036125266845,
+        "delta_joint_pre_rad": 0.0,
+        "delta_tool_post_mm": 0.22833375016410004,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "distinct_pre_q": {
+        "a": 1,
+        "b": 1,
+        "delta_action_rad": 0.002632147630526123,
+        "delta_joint_pre_rad": 0.0009788396631478804,
+        "delta_tool_post_mm": 0.4941837231953288,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "tool_1mm": {
+        "a": 3,
+        "b": 3,
+        "delta_action_rad": 0.002804182629450855,
+        "delta_joint_pre_rad": 0.003336788894880292,
+        "delta_tool_post_mm": 1.0104933440364405,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "tool_5mm": {
+        "a": 46,
+        "b": 46,
+        "delta_action_rad": 0.08963672622100766,
+        "delta_joint_pre_rad": 0.017542796445085298,
+        "delta_tool_post_mm": 9.587586345881284,
+        "phases": [
+          "approach",
+          "descend"
+        ]
+      },
+      "phase": {
+        "a": 46,
+        "b": 46,
+        "delta_action_rad": 0.08963672622100766,
+        "delta_joint_pre_rad": 0.017542796445085298,
+        "delta_tool_post_mm": 9.587586345881284,
+        "phases": [
+          "approach",
+          "descend"
+        ]
+      },
+      "contact": {
+        "a": 63,
+        "b": 63,
+        "substep": 13,
+        "left": [],
+        "right": [
+          "gripper_left_pad"
+        ]
+      },
+      "distinct_executed": {
+        "a": 0,
+        "b": 0,
+        "difference_rad": 0.0021654036125266524
+      },
+      "cube_1mm": {
+        "a": 65,
+        "b": 65,
+        "difference_mm": 2.0730706625348847
+      }
+    }
+  },
+  {
+    "left": [
+      208,
+      "bias",
+      "E120"
+    ],
+    "right": [
+      208,
+      "both",
+      "E120"
+    ],
+    "alignment": "command",
+    "starts": [
+      0,
+      0
+    ],
+    "first": {
+      "distinct_command": {
+        "a": 0,
+        "b": 0,
+        "delta_action_rad": 0.04326630794160432,
+        "delta_joint_pre_rad": 0.0,
+        "delta_tool_post_mm": 3.1522678102428907,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "distinct_tool": {
+        "a": 0,
+        "b": 0,
+        "delta_action_rad": 0.04326630794160432,
+        "delta_joint_pre_rad": 0.0,
+        "delta_tool_post_mm": 3.1522678102428907,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "tool_1mm": {
+        "a": 0,
+        "b": 0,
+        "delta_action_rad": 0.04326630794160432,
+        "delta_joint_pre_rad": 0.0,
+        "delta_tool_post_mm": 3.1522678102428907,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "distinct_pre_q": {
+        "a": 1,
+        "b": 1,
+        "delta_action_rad": 0.04578622408560685,
+        "delta_joint_pre_rad": 0.020096615102186185,
+        "delta_tool_post_mm": 1.987382514072046,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "tool_5mm": {
+        "a": 17,
+        "b": 17,
+        "delta_action_rad": 0.013164133787141676,
+        "delta_joint_pre_rad": 0.02617809740492969,
+        "delta_tool_post_mm": 5.6462072682755435,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "phase": {
+        "a": 46,
+        "b": 46,
+        "delta_action_rad": 0.09016850389445662,
+        "delta_joint_pre_rad": 0.104145629872264,
+        "delta_tool_post_mm": 20.03128575671906,
+        "phases": [
+          "approach",
+          "descend"
+        ]
+      },
+      "contact": {
+        "a": 63,
+        "b": 63,
+        "substep": 13,
+        "left": [],
+        "right": [
+          "gripper_left_pad"
+        ]
+      },
+      "distinct_executed": {
+        "a": 0,
+        "b": 0,
+        "difference_rad": 0.04326630794160433
+      },
+      "cube_1mm": {
+        "a": 65,
+        "b": 65,
+        "difference_mm": 2.0730706625348847
+      }
+    }
+  },
+  {
+    "left": [
+      1902,
+      "native",
+      "E120"
+    ],
+    "right": [
+      1902,
+      "motion",
+      "E120"
+    ],
+    "alignment": "command",
+    "starts": [
+      0,
+      0
+    ],
+    "first": {
+      "distinct_command": {
+        "a": 0,
+        "b": 0,
+        "delta_action_rad": 0.042349986759244805,
+        "delta_joint_pre_rad": 0.0,
+        "delta_tool_post_mm": 3.034734147060671,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "distinct_tool": {
+        "a": 0,
+        "b": 0,
+        "delta_action_rad": 0.042349986759244805,
+        "delta_joint_pre_rad": 0.0,
+        "delta_tool_post_mm": 3.034734147060671,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "tool_1mm": {
+        "a": 0,
+        "b": 0,
+        "delta_action_rad": 0.042349986759244805,
+        "delta_joint_pre_rad": 0.0,
+        "delta_tool_post_mm": 3.034734147060671,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "distinct_pre_q": {
+        "a": 1,
+        "b": 1,
+        "delta_action_rad": 0.041859537273718384,
+        "delta_joint_pre_rad": 0.01966823246795857,
+        "delta_tool_post_mm": 1.7879958896553811,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "tool_5mm": {
+        "a": 15,
+        "b": 15,
+        "delta_action_rad": 0.014896278293514689,
+        "delta_joint_pre_rad": 0.024620620689706642,
+        "delta_tool_post_mm": 5.700631732938758,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "phase": {
+        "a": 42,
+        "b": 42,
+        "delta_action_rad": 0.09697582020335221,
+        "delta_joint_pre_rad": 0.11752566490496899,
+        "delta_tool_post_mm": 22.85316910124957,
+        "phases": [
+          "descend",
+          "approach"
+        ]
+      },
+      "contact": {
+        "a": 55,
+        "b": 55,
+        "substep": 20,
+        "left": [
+          "gripper_left_pad"
+        ],
+        "right": []
+      },
+      "distinct_executed": {
+        "a": 0,
+        "b": 0,
+        "difference_rad": 0.04234998675924484
+      },
+      "cube_1mm": {
+        "a": 57,
+        "b": 57,
+        "difference_mm": 1.9930319556330343
+      }
+    }
+  },
+  {
+    "left": [
+      1902,
+      "native",
+      "E120"
+    ],
+    "right": [
+      1902,
+      "bias",
+      "E120"
+    ],
+    "alignment": "command",
+    "starts": [
+      0,
+      0
+    ],
+    "first": {
+      "distinct_command": {
+        "a": 0,
+        "b": 0,
+        "delta_action_rad": 0.002240960560286732,
+        "delta_joint_pre_rad": 0.0,
+        "delta_tool_post_mm": 0.23595430946271337,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "distinct_tool": {
+        "a": 0,
+        "b": 0,
+        "delta_action_rad": 0.002240960560286732,
+        "delta_joint_pre_rad": 0.0,
+        "delta_tool_post_mm": 0.23595430946271337,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "distinct_pre_q": {
+        "a": 1,
+        "b": 1,
+        "delta_action_rad": 0.0026249259102391273,
+        "delta_joint_pre_rad": 0.0010131800933170807,
+        "delta_tool_post_mm": 0.512352395900606,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "tool_1mm": {
+        "a": 3,
+        "b": 3,
+        "delta_action_rad": 0.002547599463472712,
+        "delta_joint_pre_rad": 0.0035104966049427874,
+        "delta_tool_post_mm": 1.0017260371637575,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "tool_5mm": {
+        "a": 42,
+        "b": 42,
+        "delta_action_rad": 0.09345107026096343,
+        "delta_joint_pre_rad": 0.020552927574715905,
+        "delta_tool_post_mm": 10.31579852602693,
+        "phases": [
+          "descend",
+          "approach"
+        ]
+      },
+      "phase": {
+        "a": 42,
+        "b": 42,
+        "delta_action_rad": 0.09345107026096343,
+        "delta_joint_pre_rad": 0.020552927574715905,
+        "delta_tool_post_mm": 10.31579852602693,
+        "phases": [
+          "descend",
+          "approach"
+        ]
+      },
+      "contact": {
+        "a": 55,
+        "b": 55,
+        "substep": 20,
+        "left": [
+          "gripper_left_pad"
+        ],
+        "right": []
+      },
+      "distinct_executed": {
+        "a": 0,
+        "b": 0,
+        "difference_rad": 0.002240960560286786
+      },
+      "cube_1mm": {
+        "a": 57,
+        "b": 57,
+        "difference_mm": 1.9930319556330343
+      }
+    }
+  },
+  {
+    "left": [
+      1902,
+      "native",
+      "E120"
+    ],
+    "right": [
+      1902,
+      "both",
+      "E120"
+    ],
+    "alignment": "command",
+    "starts": [
+      0,
+      0
+    ],
+    "first": {
+      "distinct_command": {
+        "a": 0,
+        "b": 0,
+        "delta_action_rad": 0.04121231365638799,
+        "delta_joint_pre_rad": 0.0,
+        "delta_tool_post_mm": 2.831410613986343,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "distinct_tool": {
+        "a": 0,
+        "b": 0,
+        "delta_action_rad": 0.04121231365638799,
+        "delta_joint_pre_rad": 0.0,
+        "delta_tool_post_mm": 2.831410613986343,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "tool_1mm": {
+        "a": 0,
+        "b": 0,
+        "delta_action_rad": 0.04121231365638799,
+        "delta_joint_pre_rad": 0.0,
+        "delta_tool_post_mm": 2.831410613986343,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "distinct_pre_q": {
+        "a": 1,
+        "b": 1,
+        "delta_action_rad": 0.04107358264217911,
+        "delta_joint_pre_rad": 0.01913641174016987,
+        "delta_tool_post_mm": 1.4526552306115628,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "tool_5mm": {
+        "a": 13,
+        "b": 13,
+        "delta_action_rad": 0.014134264085780205,
+        "delta_joint_pre_rad": 0.02015240710217275,
+        "delta_tool_post_mm": 5.463438676059972,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "phase": {
+        "a": 42,
+        "b": 42,
+        "delta_action_rad": 0.0969715596099938,
+        "delta_joint_pre_rad": 0.12931356076636977,
+        "delta_tool_post_mm": 24.673126727774516,
+        "phases": [
+          "descend",
+          "approach"
+        ]
+      },
+      "contact": {
+        "a": 55,
+        "b": 55,
+        "substep": 20,
+        "left": [
+          "gripper_left_pad"
+        ],
+        "right": []
+      },
+      "distinct_executed": {
+        "a": 0,
+        "b": 0,
+        "difference_rad": 0.041212313656388014
+      },
+      "cube_1mm": {
+        "a": 57,
+        "b": 57,
+        "difference_mm": 1.9930319556330343
+      }
+    }
+  },
+  {
+    "left": [
+      1902,
+      "motion",
+      "E120"
+    ],
+    "right": [
+      1902,
+      "bias",
+      "E120"
+    ],
+    "alignment": "command",
+    "starts": [
+      0,
+      0
+    ],
+    "first": {
+      "distinct_command": {
+        "a": 0,
+        "b": 0,
+        "delta_action_rad": 0.04357586528464116,
+        "delta_joint_pre_rad": 0.0,
+        "delta_tool_post_mm": 3.247535571080548,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "distinct_tool": {
+        "a": 0,
+        "b": 0,
+        "delta_action_rad": 0.04357586528464116,
+        "delta_joint_pre_rad": 0.0,
+        "delta_tool_post_mm": 3.247535571080548,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "tool_1mm": {
+        "a": 0,
+        "b": 0,
+        "delta_action_rad": 0.04357586528464116,
+        "delta_joint_pre_rad": 0.0,
+        "delta_tool_post_mm": 3.247535571080548,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "distinct_pre_q": {
+        "a": 1,
+        "b": 1,
+        "delta_action_rad": 0.043390284506294535,
+        "delta_joint_pre_rad": 0.02023894060380137,
+        "delta_tool_post_mm": 2.2751937119053953,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "tool_5mm": {
+        "a": 17,
+        "b": 17,
+        "delta_action_rad": 0.014166592358866237,
+        "delta_joint_pre_rad": 0.024375199676554528,
+        "delta_tool_post_mm": 5.722710256936029,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "phase": {
+        "a": 47,
+        "b": 47,
+        "delta_action_rad": 0.09680240310731134,
+        "delta_joint_pre_rad": 0.10939550152142884,
+        "delta_tool_post_mm": 21.80264198950418,
+        "phases": [
+          "approach",
+          "descend"
+        ]
+      },
+      "contact": {
+        "a": 61,
+        "b": 61,
+        "substep": 12,
+        "left": [],
+        "right": [
+          "gripper_left_pad"
+        ]
+      },
+      "distinct_executed": {
+        "a": 0,
+        "b": 0,
+        "difference_rad": 0.04357586528464123
+      },
+      "cube_1mm": {
+        "a": 62,
+        "b": 62,
+        "difference_mm": 1.4167218285895438
+      }
+    }
+  },
+  {
+    "left": [
+      1902,
+      "motion",
+      "E120"
+    ],
+    "right": [
+      1902,
+      "both",
+      "E120"
+    ],
+    "alignment": "command",
+    "starts": [
+      0,
+      0
+    ],
+    "first": {
+      "distinct_command": {
+        "a": 0,
+        "b": 0,
+        "delta_action_rad": 0.002092463222383134,
+        "delta_joint_pre_rad": 0.0,
+        "delta_tool_post_mm": 0.22414186896860974,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "distinct_tool": {
+        "a": 0,
+        "b": 0,
+        "delta_action_rad": 0.002092463222383134,
+        "delta_joint_pre_rad": 0.0,
+        "delta_tool_post_mm": 0.22414186896860974,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "distinct_pre_q": {
+        "a": 1,
+        "b": 1,
+        "delta_action_rad": 0.00166682845547517,
+        "delta_joint_pre_rad": 0.0009475322221448182,
+        "delta_tool_post_mm": 0.4367914081804472,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "tool_1mm": {
+        "a": 4,
+        "b": 4,
+        "delta_action_rad": 0.00325123330216759,
+        "delta_joint_pre_rad": 0.0038475988014905083,
+        "delta_tool_post_mm": 1.1945644381776475,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "tool_5mm": {
+        "a": 87,
+        "b": 87,
+        "delta_action_rad": 0.0456165148294967,
+        "delta_joint_pre_rad": 0.024715686533917865,
+        "delta_tool_post_mm": 7.383287871633838,
+        "phases": [
+          "descend",
+          "descend"
+        ]
+      },
+      "contact": {
+        "a": 93,
+        "b": 93,
+        "substep": 14,
+        "left": [],
+        "right": [
+          "gripper_left_pad"
+        ]
+      },
+      "phase": {
+        "a": 105,
+        "b": 105,
+        "delta_action_rad": 0.008171176176606539,
+        "delta_joint_pre_rad": 0.004730621836964035,
+        "delta_tool_post_mm": 0.9246925430402629,
+        "phases": [
+          "descend",
+          "probe"
+        ]
+      },
+      "distinct_executed": {
+        "a": 0,
+        "b": 0,
+        "difference_rad": 0.002092463222383141
+      },
+      "cube_1mm": {
+        "a": 94,
+        "b": 94,
+        "difference_mm": 2.5722852052310774
+      }
+    }
+  },
+  {
+    "left": [
+      1902,
+      "bias",
+      "E120"
+    ],
+    "right": [
+      1902,
+      "both",
+      "E120"
+    ],
+    "alignment": "command",
+    "starts": [
+      0,
+      0
+    ],
+    "first": {
+      "distinct_command": {
+        "a": 0,
+        "b": 0,
+        "delta_action_rad": 0.04236782563497256,
+        "delta_joint_pre_rad": 0.0,
+        "delta_tool_post_mm": 3.0426741360423324,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "distinct_tool": {
+        "a": 0,
+        "b": 0,
+        "delta_action_rad": 0.04236782563497256,
+        "delta_joint_pre_rad": 0.0,
+        "delta_tool_post_mm": 3.0426741360423324,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "tool_1mm": {
+        "a": 0,
+        "b": 0,
+        "delta_action_rad": 0.04236782563497256,
+        "delta_joint_pre_rad": 0.0,
+        "delta_tool_post_mm": 3.0426741360423324,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "distinct_pre_q": {
+        "a": 1,
+        "b": 1,
+        "delta_action_rad": 0.04254148601244533,
+        "delta_joint_pre_rad": 0.019677118136120917,
+        "delta_tool_post_mm": 1.9129193769082906,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "tool_5mm": {
+        "a": 15,
+        "b": 15,
+        "delta_action_rad": 0.014575490808835578,
+        "delta_joint_pre_rad": 0.019654596719439796,
+        "delta_tool_post_mm": 5.330835069331304,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "phase": {
+        "a": 47,
+        "b": 47,
+        "delta_action_rad": 0.09692375505184883,
+        "delta_joint_pre_rad": 0.12090940539652144,
+        "delta_tool_post_mm": 23.562876843234363,
+        "phases": [
+          "descend",
+          "approach"
+        ]
+      },
+      "contact": {
+        "a": 61,
+        "b": 61,
+        "substep": 12,
+        "left": [
+          "gripper_left_pad"
+        ],
+        "right": []
+      },
+      "distinct_executed": {
+        "a": 0,
+        "b": 0,
+        "difference_rad": 0.0423678256349726
+      },
+      "cube_1mm": {
+        "a": 62,
+        "b": 62,
+        "difference_mm": 1.4167218285895438
+      }
+    }
+  },
+  {
+    "left": [
+      208,
+      "native",
+      "E120"
+    ],
+    "right": [
+      1902,
+      "both",
+      "E120"
+    ],
+    "alignment": "command",
+    "starts": [
+      0,
+      0
+    ],
+    "first": {
+      "distinct_command": {
+        "a": 0,
+        "b": 0,
+        "delta_action_rad": 0.008408120919273876,
+        "delta_joint_pre_rad": 0.019374105888557078,
+        "delta_tool_post_mm": 4.355496180709203,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "distinct_pre_q": {
+        "a": 0,
+        "b": 0,
+        "delta_action_rad": 0.008408120919273876,
+        "delta_joint_pre_rad": 0.019374105888557078,
+        "delta_tool_post_mm": 4.355496180709203,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "distinct_tool": {
+        "a": 0,
+        "b": 0,
+        "delta_action_rad": 0.008408120919273876,
+        "delta_joint_pre_rad": 0.019374105888557078,
+        "delta_tool_post_mm": 4.355496180709203,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "tool_1mm": {
+        "a": 0,
+        "b": 0,
+        "delta_action_rad": 0.008408120919273876,
+        "delta_joint_pre_rad": 0.019374105888557078,
+        "delta_tool_post_mm": 4.355496180709203,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "tool_5mm": {
+        "a": 69,
+        "b": 69,
+        "delta_action_rad": 0.011334125226764524,
+        "delta_joint_pre_rad": 0.03587140282964932,
+        "delta_tool_post_mm": 5.108545729735424,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "contact": {
+        "a": 93,
+        "b": 93,
+        "substep": 14,
+        "left": [],
+        "right": [
+          "gripper_left_pad"
+        ]
+      },
+      "phase": {
+        "a": 105,
+        "b": 105,
+        "delta_action_rad": 0.00891433290876142,
+        "delta_joint_pre_rad": 0.011715016273327543,
+        "delta_tool_post_mm": 1.0869119831187966,
+        "phases": [
+          "descend",
+          "probe"
+        ]
+      },
+      "distinct_executed": {
+        "a": 0,
+        "b": 0,
+        "difference_rad": 0.008408120919273844
+      },
+      "cube_1mm": {
+        "a": 94,
+        "b": 94,
+        "difference_mm": 2.3022398694869977
+      }
+    }
+  },
+  {
+    "left": [
+      208,
+      "native",
+      "E120"
+    ],
+    "right": [
+      1902,
+      "both",
+      "E120"
+    ],
+    "alignment": "switch",
+    "starts": [
+      83,
+      83
+    ],
+    "first": {
+      "distinct_command": {
+        "a": 83,
+        "b": 83,
+        "delta_action_rad": 0.04758591313413535,
+        "delta_joint_pre_rad": 0.08330187468671203,
+        "delta_tool_post_mm": 14.61223223007619,
+        "phases": [
+          "descend",
+          "descend"
+        ]
+      },
+      "distinct_pre_q": {
+        "a": 83,
+        "b": 83,
+        "delta_action_rad": 0.04758591313413535,
+        "delta_joint_pre_rad": 0.08330187468671203,
+        "delta_tool_post_mm": 14.61223223007619,
+        "phases": [
+          "descend",
+          "descend"
+        ]
+      },
+      "distinct_tool": {
+        "a": 83,
+        "b": 83,
+        "delta_action_rad": 0.04758591313413535,
+        "delta_joint_pre_rad": 0.08330187468671203,
+        "delta_tool_post_mm": 14.61223223007619,
+        "phases": [
+          "descend",
+          "descend"
+        ]
+      },
+      "tool_1mm": {
+        "a": 83,
+        "b": 83,
+        "delta_action_rad": 0.04758591313413535,
+        "delta_joint_pre_rad": 0.08330187468671203,
+        "delta_tool_post_mm": 14.61223223007619,
+        "phases": [
+          "descend",
+          "descend"
+        ]
+      },
+      "tool_5mm": {
+        "a": 83,
+        "b": 83,
+        "delta_action_rad": 0.04758591313413535,
+        "delta_joint_pre_rad": 0.08330187468671203,
+        "delta_tool_post_mm": 14.61223223007619,
+        "phases": [
+          "descend",
+          "descend"
+        ]
+      },
+      "contact": {
+        "a": 93,
+        "b": 93,
+        "substep": 14,
+        "left": [],
+        "right": [
+          "gripper_left_pad"
+        ]
+      },
+      "phase": {
+        "a": 105,
+        "b": 105,
+        "delta_action_rad": 0.00891433290876142,
+        "delta_joint_pre_rad": 0.011715016273327543,
+        "delta_tool_post_mm": 1.0869119831187966,
+        "phases": [
+          "descend",
+          "probe"
+        ]
+      },
+      "distinct_executed": {
+        "a": 83,
+        "b": 83,
+        "difference_rad": 0.04759645190395342
+      },
+      "cube_1mm": {
+        "a": 94,
+        "b": 94,
+        "difference_mm": 2.3022398694869977
+      }
+    }
+  },
+  {
+    "left": [
+      208,
+      "motion",
+      "E120"
+    ],
+    "right": [
+      1902,
+      "bias",
+      "E120"
+    ],
+    "alignment": "command",
+    "starts": [
+      0,
+      0
+    ],
+    "first": {
+      "distinct_command": {
+        "a": 0,
+        "b": 0,
+        "delta_action_rad": 0.007241891934805737,
+        "delta_joint_pre_rad": 0.019374105888557078,
+        "delta_tool_post_mm": 4.344771072021102,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "distinct_pre_q": {
+        "a": 0,
+        "b": 0,
+        "delta_action_rad": 0.007241891934805737,
+        "delta_joint_pre_rad": 0.019374105888557078,
+        "delta_tool_post_mm": 4.344771072021102,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "distinct_tool": {
+        "a": 0,
+        "b": 0,
+        "delta_action_rad": 0.007241891934805737,
+        "delta_joint_pre_rad": 0.019374105888557078,
+        "delta_tool_post_mm": 4.344771072021102,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "tool_1mm": {
+        "a": 0,
+        "b": 0,
+        "delta_action_rad": 0.007241891934805737,
+        "delta_joint_pre_rad": 0.019374105888557078,
+        "delta_tool_post_mm": 4.344771072021102,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "tool_5mm": {
+        "a": 47,
+        "b": 47,
+        "delta_action_rad": 0.09320888717343426,
+        "delta_joint_pre_rad": 0.011875796737484687,
+        "delta_tool_post_mm": 9.690006287670162,
+        "phases": [
+          "approach",
+          "descend"
+        ]
+      },
+      "phase": {
+        "a": 47,
+        "b": 47,
+        "delta_action_rad": 0.09320888717343426,
+        "delta_joint_pre_rad": 0.011875796737484687,
+        "delta_tool_post_mm": 9.690006287670162,
+        "phases": [
+          "approach",
+          "descend"
+        ]
+      },
+      "contact": {
+        "a": 61,
+        "b": 61,
+        "substep": 12,
+        "left": [],
+        "right": [
+          "gripper_left_pad"
+        ]
+      },
+      "distinct_executed": {
+        "a": 0,
+        "b": 0,
+        "difference_rad": 0.007241891934805797
+      },
+      "cube_1mm": {
+        "a": 62,
+        "b": 62,
+        "difference_mm": 1.4167218285895438
+      }
+    }
+  },
+  {
+    "left": [
+      208,
+      "motion",
+      "E120"
+    ],
+    "right": [
+      1902,
+      "bias",
+      "E120"
+    ],
+    "alignment": "switch",
+    "starts": [
+      53,
+      50
+    ],
+    "first": {
+      "distinct_command": {
+        "a": 53,
+        "b": 50,
+        "delta_action_rad": 0.05874220308555383,
+        "delta_joint_pre_rad": 0.02987349725940705,
+        "delta_tool_post_mm": 3.815305634722648,
+        "phases": [
+          "descend",
+          "descend"
+        ]
+      },
+      "distinct_pre_q": {
+        "a": 53,
+        "b": 50,
+        "delta_action_rad": 0.05874220308555383,
+        "delta_joint_pre_rad": 0.02987349725940705,
+        "delta_tool_post_mm": 3.815305634722648,
+        "phases": [
+          "descend",
+          "descend"
+        ]
+      },
+      "distinct_tool": {
+        "a": 53,
+        "b": 50,
+        "delta_action_rad": 0.05874220308555383,
+        "delta_joint_pre_rad": 0.02987349725940705,
+        "delta_tool_post_mm": 3.815305634722648,
+        "phases": [
+          "descend",
+          "descend"
+        ]
+      },
+      "tool_1mm": {
+        "a": 53,
+        "b": 50,
+        "delta_action_rad": 0.05874220308555383,
+        "delta_joint_pre_rad": 0.02987349725940705,
+        "delta_tool_post_mm": 3.815305634722648,
+        "phases": [
+          "descend",
+          "descend"
+        ]
+      },
+      "tool_5mm": {
+        "a": 54,
+        "b": 51,
+        "delta_action_rad": 0.05156331820546261,
+        "delta_joint_pre_rad": 0.029249503814572027,
+        "delta_tool_post_mm": 8.023725203513413,
+        "phases": [
+          "descend",
+          "descend"
+        ]
+      },
+      "contact": {
+        "a": 64,
+        "b": 61,
+        "substep": 12,
+        "left": [],
+        "right": [
+          "gripper_left_pad"
+        ]
+      },
+      "phase": {
+        "a": 77,
+        "b": 74,
+        "delta_action_rad": 0.01994217613915181,
+        "delta_joint_pre_rad": 0.05259142582624246,
+        "delta_tool_post_mm": 4.246889095928598,
+        "phases": [
+          "descend",
+          "probe"
+        ]
+      },
+      "distinct_executed": {
+        "a": 53,
+        "b": 50,
+        "difference_rad": 0.058747813357960116
+      },
+      "cube_1mm": {
+        "a": 65,
+        "b": 62,
+        "difference_mm": 1.4167218285895438
+      }
+    }
+  },
+  {
+    "left": [
+      208,
+      "bias",
+      "E120"
+    ],
+    "right": [
+      1902,
+      "motion",
+      "E120"
+    ],
+    "alignment": "command",
+    "starts": [
+      0,
+      0
+    ],
+    "first": {
+      "distinct_command": {
+        "a": 0,
+        "b": 0,
+        "delta_action_rad": 0.008408120919273876,
+        "delta_joint_pre_rad": 0.019374105888557078,
+        "delta_tool_post_mm": 4.352907474850187,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "distinct_pre_q": {
+        "a": 0,
+        "b": 0,
+        "delta_action_rad": 0.008408120919273876,
+        "delta_joint_pre_rad": 0.019374105888557078,
+        "delta_tool_post_mm": 4.352907474850187,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "distinct_tool": {
+        "a": 0,
+        "b": 0,
+        "delta_action_rad": 0.008408120919273876,
+        "delta_joint_pre_rad": 0.019374105888557078,
+        "delta_tool_post_mm": 4.352907474850187,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "tool_1mm": {
+        "a": 0,
+        "b": 0,
+        "delta_action_rad": 0.008408120919273876,
+        "delta_joint_pre_rad": 0.019374105888557078,
+        "delta_tool_post_mm": 4.352907474850187,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "tool_5mm": {
+        "a": 59,
+        "b": 59,
+        "delta_action_rad": 0.011412376416044407,
+        "delta_joint_pre_rad": 0.036665224013204614,
+        "delta_tool_post_mm": 5.113684234225287,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "phase": {
+        "a": 74,
+        "b": 74,
+        "delta_action_rad": 0.0973159599616899,
+        "delta_joint_pre_rad": 0.09155067596246382,
+        "delta_tool_post_mm": 18.90647358147202,
+        "phases": [
+          "descend",
+          "approach"
+        ]
+      },
+      "contact": {
+        "a": 87,
+        "b": 87,
+        "substep": 12,
+        "left": [
+          "gripper_left_pad"
+        ],
+        "right": []
+      },
+      "distinct_executed": {
+        "a": 0,
+        "b": 0,
+        "difference_rad": 0.008408120919273844
+      },
+      "cube_1mm": {
+        "a": 88,
+        "b": 88,
+        "difference_mm": 1.456355173268061
+      }
+    }
+  },
+  {
+    "left": [
+      208,
+      "bias",
+      "E120"
+    ],
+    "right": [
+      1902,
+      "motion",
+      "E120"
+    ],
+    "alignment": "switch",
+    "starts": [
+      77,
+      83
+    ],
+    "first": {
+      "distinct_command": {
+        "a": 77,
+        "b": 83,
+        "delta_action_rad": 0.06076344729542004,
+        "delta_joint_pre_rad": 0.09424725233825053,
+        "delta_tool_post_mm": 13.544458274239016,
+        "phases": [
+          "descend",
+          "descend"
+        ]
+      },
+      "distinct_pre_q": {
+        "a": 77,
+        "b": 83,
+        "delta_action_rad": 0.06076344729542004,
+        "delta_joint_pre_rad": 0.09424725233825053,
+        "delta_tool_post_mm": 13.544458274239016,
+        "phases": [
+          "descend",
+          "descend"
+        ]
+      },
+      "distinct_tool": {
+        "a": 77,
+        "b": 83,
+        "delta_action_rad": 0.06076344729542004,
+        "delta_joint_pre_rad": 0.09424725233825053,
+        "delta_tool_post_mm": 13.544458274239016,
+        "phases": [
+          "descend",
+          "descend"
+        ]
+      },
+      "tool_1mm": {
+        "a": 77,
+        "b": 83,
+        "delta_action_rad": 0.06076344729542004,
+        "delta_joint_pre_rad": 0.09424725233825053,
+        "delta_tool_post_mm": 13.544458274239016,
+        "phases": [
+          "descend",
+          "descend"
+        ]
+      },
+      "tool_5mm": {
+        "a": 77,
+        "b": 83,
+        "delta_action_rad": 0.06076344729542004,
+        "delta_joint_pre_rad": 0.09424725233825053,
+        "delta_tool_post_mm": 13.544458274239016,
+        "phases": [
+          "descend",
+          "descend"
+        ]
+      },
+      "contact": {
+        "a": 87,
+        "b": 93,
+        "substep": 12,
+        "left": [
+          "gripper_left_pad"
+        ],
+        "right": []
+      },
+      "phase": {
+        "a": 201,
+        "b": 207,
+        "delta_action_rad": 0.08453034229388147,
+        "delta_joint_pre_rad": 0.5859229169991969,
+        "delta_tool_post_mm": 100.53092166857323,
+        "phases": [
+          "lift",
+          "transport"
+        ]
+      },
+      "distinct_executed": {
+        "a": 77,
+        "b": 83,
+        "difference_rad": 0.060760222093444956
+      },
+      "cube_1mm": {
+        "a": 88,
+        "b": 94,
+        "difference_mm": 1.1952300393222561
+      }
+    }
+  },
+  {
+    "left": [
+      208,
+      "both",
+      "E120"
+    ],
+    "right": [
+      1902,
+      "native",
+      "E120"
+    ],
+    "alignment": "command",
+    "starts": [
+      0,
+      0
+    ],
+    "first": {
+      "distinct_command": {
+        "a": 0,
+        "b": 0,
+        "delta_action_rad": 0.007219425552528707,
+        "delta_joint_pre_rad": 0.019374105888557078,
+        "delta_tool_post_mm": 4.368903363573573,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "distinct_pre_q": {
+        "a": 0,
+        "b": 0,
+        "delta_action_rad": 0.007219425552528707,
+        "delta_joint_pre_rad": 0.019374105888557078,
+        "delta_tool_post_mm": 4.368903363573573,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "distinct_tool": {
+        "a": 0,
+        "b": 0,
+        "delta_action_rad": 0.007219425552528707,
+        "delta_joint_pre_rad": 0.019374105888557078,
+        "delta_tool_post_mm": 4.368903363573573,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "tool_1mm": {
+        "a": 0,
+        "b": 0,
+        "delta_action_rad": 0.007219425552528707,
+        "delta_joint_pre_rad": 0.019374105888557078,
+        "delta_tool_post_mm": 4.368903363573573,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "tool_5mm": {
+        "a": 42,
+        "b": 42,
+        "delta_action_rad": 0.09298194377784287,
+        "delta_joint_pre_rad": 0.01656361265239356,
+        "delta_tool_post_mm": 9.973696120452828,
+        "phases": [
+          "approach",
+          "descend"
+        ]
+      },
+      "phase": {
+        "a": 42,
+        "b": 42,
+        "delta_action_rad": 0.09298194377784287,
+        "delta_joint_pre_rad": 0.01656361265239356,
+        "delta_tool_post_mm": 9.973696120452828,
+        "phases": [
+          "approach",
+          "descend"
+        ]
+      },
+      "contact": {
+        "a": 55,
+        "b": 55,
+        "substep": 20,
+        "left": [],
+        "right": [
+          "gripper_left_pad"
+        ]
+      },
+      "distinct_executed": {
+        "a": 0,
+        "b": 0,
+        "difference_rad": 0.0072194255525287
+      },
+      "cube_1mm": {
+        "a": 57,
+        "b": 57,
+        "difference_mm": 1.9930319556330343
+      }
+    }
+  },
+  {
+    "left": [
+      208,
+      "both",
+      "E120"
+    ],
+    "right": [
+      1902,
+      "native",
+      "E120"
+    ],
+    "alignment": "switch",
+    "starts": [
+      49,
+      45
+    ],
+    "first": {
+      "distinct_command": {
+        "a": 49,
+        "b": 45,
+        "delta_action_rad": 0.04807823125557494,
+        "delta_joint_pre_rad": 0.02250080156972795,
+        "delta_tool_post_mm": 4.500002479900057,
+        "phases": [
+          "descend",
+          "descend"
+        ]
+      },
+      "distinct_pre_q": {
+        "a": 49,
+        "b": 45,
+        "delta_action_rad": 0.04807823125557494,
+        "delta_joint_pre_rad": 0.02250080156972795,
+        "delta_tool_post_mm": 4.500002479900057,
+        "phases": [
+          "descend",
+          "descend"
+        ]
+      },
+      "distinct_tool": {
+        "a": 49,
+        "b": 45,
+        "delta_action_rad": 0.04807823125557494,
+        "delta_joint_pre_rad": 0.02250080156972795,
+        "delta_tool_post_mm": 4.500002479900057,
+        "phases": [
+          "descend",
+          "descend"
+        ]
+      },
+      "tool_1mm": {
+        "a": 49,
+        "b": 45,
+        "delta_action_rad": 0.04807823125557494,
+        "delta_joint_pre_rad": 0.02250080156972795,
+        "delta_tool_post_mm": 4.500002479900057,
+        "phases": [
+          "descend",
+          "descend"
+        ]
+      },
+      "tool_5mm": {
+        "a": 50,
+        "b": 46,
+        "delta_action_rad": 0.04601738775244849,
+        "delta_joint_pre_rad": 0.027357454238851105,
+        "delta_tool_post_mm": 9.723475819705788,
+        "phases": [
+          "descend",
+          "descend"
+        ]
+      },
+      "contact": {
+        "a": 59,
+        "b": 55,
+        "substep": 20,
+        "left": [],
+        "right": [
+          "gripper_left_pad"
+        ]
+      },
+      "phase": {
+        "a": 72,
+        "b": 68,
+        "delta_action_rad": 0.02161102798030081,
+        "delta_joint_pre_rad": 0.05982079953753953,
+        "delta_tool_post_mm": 3.8563748689790525,
+        "phases": [
+          "descend",
+          "probe"
+        ]
+      },
+      "distinct_executed": {
+        "a": 49,
+        "b": 45,
+        "difference_rad": 0.048086182426447445
+      },
+      "cube_1mm": {
+        "a": 61,
+        "b": 57,
+        "difference_mm": 1.9930319556330343
+      }
+    }
+  },
+  {
+    "left": [
+      208,
+      "native",
+      "switch"
+    ],
+    "right": [
+      208,
+      "motion",
+      "switch"
+    ],
+    "alignment": "command",
+    "starts": [
+      0,
+      0
+    ],
+    "first": {
+      "distinct_command": {
+        "a": 0,
+        "b": 0,
+        "delta_action_rad": 0.043269896849494,
+        "delta_joint_pre_rad": 0.0,
+        "delta_tool_post_mm": 3.155440919059686,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "distinct_tool": {
+        "a": 0,
+        "b": 0,
+        "delta_action_rad": 0.043269896849494,
+        "delta_joint_pre_rad": 0.0,
+        "delta_tool_post_mm": 3.155440919059686,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "tool_1mm": {
+        "a": 0,
+        "b": 0,
+        "delta_action_rad": 0.043269896849494,
+        "delta_joint_pre_rad": 0.0,
+        "delta_tool_post_mm": 3.155440919059686,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "distinct_pre_q": {
+        "a": 1,
+        "b": 1,
+        "delta_action_rad": 0.04642302866622047,
+        "delta_joint_pre_rad": 0.020098695480620855,
+        "delta_tool_post_mm": 2.0692003211233776,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "tool_5mm": {
+        "a": 3,
+        "b": 3,
+        "delta_action_rad": 0.013807674529389533,
+        "delta_joint_pre_rad": 0.02770486209869414,
+        "delta_tool_post_mm": 5.071571240078128,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "phase": {
+        "a": 50,
+        "b": 50,
+        "delta_action_rad": 0.09061606245333455,
+        "delta_joint_pre_rad": 0.11261550344624391,
+        "delta_tool_post_mm": 21.320997024393126,
+        "phases": [
+          "approach",
+          "descend"
+        ]
+      },
+      "contact": {
+        "a": 91,
+        "b": 91,
+        "substep": 13,
+        "left": [
+          "gripper_left_pad"
+        ],
+        "right": []
+      },
+      "distinct_executed": {
+        "a": 0,
+        "b": 0,
+        "difference_rad": 0.04326989684949395
+      },
+      "cube_1mm": {
+        "a": 108,
+        "b": 108,
+        "difference_mm": 1.0788331176912702
+      }
+    }
+  },
+  {
+    "left": [
+      208,
+      "native",
+      "switch"
+    ],
+    "right": [
+      208,
+      "bias",
+      "switch"
+    ],
+    "alignment": "command",
+    "starts": [
+      0,
+      0
+    ],
+    "first": {
+      "distinct_command": {
+        "a": 0,
+        "b": 0,
+        "delta_action_rad": 0.002092463222383134,
+        "delta_joint_pre_rad": 0.0,
+        "delta_tool_post_mm": 0.22397968106022187,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "distinct_tool": {
+        "a": 0,
+        "b": 0,
+        "delta_action_rad": 0.002092463222383134,
+        "delta_joint_pre_rad": 0.0,
+        "delta_tool_post_mm": 0.22397968106022187,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "distinct_pre_q": {
+        "a": 1,
+        "b": 1,
+        "delta_action_rad": 0.0016523068788040188,
+        "delta_joint_pre_rad": 0.000947459123657768,
+        "delta_tool_post_mm": 0.44355942180381236,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "tool_1mm": {
+        "a": 4,
+        "b": 4,
+        "delta_action_rad": 0.002724784381901709,
+        "delta_joint_pre_rad": 0.0034186714054563654,
+        "delta_tool_post_mm": 1.1831134471958247,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "tool_5mm": {
+        "a": 58,
+        "b": 58,
+        "delta_action_rad": 0.007227624202670945,
+        "delta_joint_pre_rad": 0.03432646215855457,
+        "delta_tool_post_mm": 5.0993156989090105,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "phase": {
+        "a": 74,
+        "b": 74,
+        "delta_action_rad": 0.0924085116995351,
+        "delta_joint_pre_rad": 0.05195404844104074,
+        "delta_tool_post_mm": 14.305514991244634,
+        "phases": [
+          "approach",
+          "descend"
+        ]
+      },
+      "contact": {
+        "a": 91,
+        "b": 91,
+        "substep": 13,
+        "left": [
+          "gripper_left_pad"
+        ],
+        "right": []
+      },
+      "distinct_executed": {
+        "a": 0,
+        "b": 0,
+        "difference_rad": 0.002092463222383141
+      },
+      "cube_1mm": {
+        "a": 133,
+        "b": 133,
+        "difference_mm": 1.0022841893993981
+      }
+    }
+  },
+  {
+    "left": [
+      208,
+      "native",
+      "switch"
+    ],
+    "right": [
+      208,
+      "both",
+      "switch"
+    ],
+    "alignment": "command",
+    "starts": [
+      0,
+      0
+    ],
+    "first": {
+      "distinct_command": {
+        "a": 0,
+        "b": 0,
+        "delta_action_rad": 0.042091419816939306,
+        "delta_joint_pre_rad": 0.0,
+        "delta_tool_post_mm": 2.947252529554364,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "distinct_tool": {
+        "a": 0,
+        "b": 0,
+        "delta_action_rad": 0.042091419816939306,
+        "delta_joint_pre_rad": 0.0,
+        "delta_tool_post_mm": 2.947252529554364,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "tool_1mm": {
+        "a": 0,
+        "b": 0,
+        "delta_action_rad": 0.042091419816939306,
+        "delta_joint_pre_rad": 0.0,
+        "delta_tool_post_mm": 2.947252529554364,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "distinct_pre_q": {
+        "a": 1,
+        "b": 1,
+        "delta_action_rad": 0.04501539232695022,
+        "delta_joint_pre_rad": 0.019548648058835803,
+        "delta_tool_post_mm": 1.6745213276392996,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "tool_5mm": {
+        "a": 14,
+        "b": 14,
+        "delta_action_rad": 0.010771546862170385,
+        "delta_joint_pre_rad": 0.02010452365286699,
+        "delta_tool_post_mm": 5.206393611070708,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "phase": {
+        "a": 46,
+        "b": 46,
+        "delta_action_rad": 0.09077516624633178,
+        "delta_joint_pre_rad": 0.124010890246117,
+        "delta_tool_post_mm": 22.84772341203568,
+        "phases": [
+          "approach",
+          "descend"
+        ]
+      },
+      "contact": {
+        "a": 91,
+        "b": 91,
+        "substep": 13,
+        "left": [
+          "gripper_left_pad"
+        ],
+        "right": []
+      },
+      "distinct_executed": {
+        "a": 0,
+        "b": 0,
+        "difference_rad": 0.0420914198169393
+      },
+      "cube_1mm": {
+        "a": 104,
+        "b": 104,
+        "difference_mm": 1.0412130512260636
+      }
+    }
+  },
+  {
+    "left": [
+      208,
+      "motion",
+      "switch"
+    ],
+    "right": [
+      208,
+      "bias",
+      "switch"
+    ],
+    "alignment": "command",
+    "starts": [
+      0,
+      0
+    ],
+    "first": {
+      "distinct_command": {
+        "a": 0,
+        "b": 0,
+        "delta_action_rad": 0.04451209452195891,
+        "delta_joint_pre_rad": 0.0,
+        "delta_tool_post_mm": 3.362249470742298,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "distinct_tool": {
+        "a": 0,
+        "b": 0,
+        "delta_action_rad": 0.04451209452195891,
+        "delta_joint_pre_rad": 0.0,
+        "delta_tool_post_mm": 3.362249470742298,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "tool_1mm": {
+        "a": 0,
+        "b": 0,
+        "delta_action_rad": 0.04451209452195891,
+        "delta_joint_pre_rad": 0.0,
+        "delta_tool_post_mm": 3.362249470742298,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "distinct_pre_q": {
+        "a": 1,
+        "b": 1,
+        "delta_action_rad": 0.047247297994696624,
+        "delta_joint_pre_rad": 0.020675400044156234,
+        "delta_tool_post_mm": 2.4201321628596784,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "tool_5mm": {
+        "a": 3,
+        "b": 3,
+        "delta_action_rad": 0.013290790792248064,
+        "delta_joint_pre_rad": 0.029029946959463808,
+        "delta_tool_post_mm": 5.234590388018266,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "phase": {
+        "a": 50,
+        "b": 50,
+        "delta_action_rad": 0.08946506363561257,
+        "delta_joint_pre_rad": 0.0904469204312243,
+        "delta_tool_post_mm": 18.250362855982967,
+        "phases": [
+          "descend",
+          "approach"
+        ]
+      },
+      "contact": {
+        "a": 105,
+        "b": 105,
+        "substep": 13,
+        "left": [
+          "gripper_left_pad"
+        ],
+        "right": []
+      },
+      "distinct_executed": {
+        "a": 0,
+        "b": 0,
+        "difference_rad": 0.044512094521958895
+      },
+      "cube_1mm": {
+        "a": 108,
+        "b": 108,
+        "difference_mm": 1.0819976815756431
+      }
+    }
+  },
+  {
+    "left": [
+      208,
+      "motion",
+      "switch"
+    ],
+    "right": [
+      208,
+      "both",
+      "switch"
+    ],
+    "alignment": "command",
+    "starts": [
+      0,
+      0
+    ],
+    "first": {
+      "distinct_command": {
+        "a": 0,
+        "b": 0,
+        "delta_action_rad": 0.0021654036125266845,
+        "delta_joint_pre_rad": 0.0,
+        "delta_tool_post_mm": 0.22833375016410004,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "distinct_tool": {
+        "a": 0,
+        "b": 0,
+        "delta_action_rad": 0.0021654036125266845,
+        "delta_joint_pre_rad": 0.0,
+        "delta_tool_post_mm": 0.22833375016410004,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "distinct_pre_q": {
+        "a": 1,
+        "b": 1,
+        "delta_action_rad": 0.002632147630526123,
+        "delta_joint_pre_rad": 0.0009788396631478804,
+        "delta_tool_post_mm": 0.4941837231953288,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "tool_1mm": {
+        "a": 3,
+        "b": 3,
+        "delta_action_rad": 0.002804182629450855,
+        "delta_joint_pre_rad": 0.003336788894880292,
+        "delta_tool_post_mm": 1.0104933440364405,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "tool_5mm": {
+        "a": 46,
+        "b": 46,
+        "delta_action_rad": 0.08963672622100766,
+        "delta_joint_pre_rad": 0.017542796445085298,
+        "delta_tool_post_mm": 9.587586345881284,
+        "phases": [
+          "approach",
+          "descend"
+        ]
+      },
+      "phase": {
+        "a": 46,
+        "b": 46,
+        "delta_action_rad": 0.08963672622100766,
+        "delta_joint_pre_rad": 0.017542796445085298,
+        "delta_tool_post_mm": 9.587586345881284,
+        "phases": [
+          "approach",
+          "descend"
+        ]
+      },
+      "contact": {
+        "a": 100,
+        "b": 100,
+        "substep": 13,
+        "left": [],
+        "right": [
+          "gripper_right_pad"
+        ]
+      },
+      "distinct_executed": {
+        "a": 0,
+        "b": 0,
+        "difference_rad": 0.0021654036125266524
+      },
+      "cube_1mm": {
+        "a": 104,
+        "b": 104,
+        "difference_mm": 1.0558481360020462
+      }
+    }
+  },
+  {
+    "left": [
+      208,
+      "bias",
+      "switch"
+    ],
+    "right": [
+      208,
+      "both",
+      "switch"
+    ],
+    "alignment": "command",
+    "starts": [
+      0,
+      0
+    ],
+    "first": {
+      "distinct_command": {
+        "a": 0,
+        "b": 0,
+        "delta_action_rad": 0.04326630794160432,
+        "delta_joint_pre_rad": 0.0,
+        "delta_tool_post_mm": 3.1522678102428907,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "distinct_tool": {
+        "a": 0,
+        "b": 0,
+        "delta_action_rad": 0.04326630794160432,
+        "delta_joint_pre_rad": 0.0,
+        "delta_tool_post_mm": 3.1522678102428907,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "tool_1mm": {
+        "a": 0,
+        "b": 0,
+        "delta_action_rad": 0.04326630794160432,
+        "delta_joint_pre_rad": 0.0,
+        "delta_tool_post_mm": 3.1522678102428907,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "distinct_pre_q": {
+        "a": 1,
+        "b": 1,
+        "delta_action_rad": 0.04578622408560685,
+        "delta_joint_pre_rad": 0.020096615102186185,
+        "delta_tool_post_mm": 1.987382514072046,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "tool_5mm": {
+        "a": 17,
+        "b": 17,
+        "delta_action_rad": 0.013164133787141676,
+        "delta_joint_pre_rad": 0.02617809740492969,
+        "delta_tool_post_mm": 5.6462072682755435,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "phase": {
+        "a": 46,
+        "b": 46,
+        "delta_action_rad": 0.09016850389445662,
+        "delta_joint_pre_rad": 0.104145629872264,
+        "delta_tool_post_mm": 20.03128575671906,
+        "phases": [
+          "approach",
+          "descend"
+        ]
+      },
+      "contact": {
+        "a": 100,
+        "b": 100,
+        "substep": 13,
+        "left": [],
+        "right": [
+          "gripper_right_pad"
+        ]
+      },
+      "distinct_executed": {
+        "a": 0,
+        "b": 0,
+        "difference_rad": 0.04326630794160433
+      },
+      "cube_1mm": {
+        "a": 104,
+        "b": 104,
+        "difference_mm": 1.0558481360020462
+      }
+    }
+  },
+  {
+    "left": [
+      1902,
+      "native",
+      "switch"
+    ],
+    "right": [
+      1902,
+      "motion",
+      "switch"
+    ],
+    "alignment": "command",
+    "starts": [
+      0,
+      0
+    ],
+    "first": {
+      "distinct_command": {
+        "a": 0,
+        "b": 0,
+        "delta_action_rad": 0.042349986759244805,
+        "delta_joint_pre_rad": 0.0,
+        "delta_tool_post_mm": 3.034734147060671,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "distinct_tool": {
+        "a": 0,
+        "b": 0,
+        "delta_action_rad": 0.042349986759244805,
+        "delta_joint_pre_rad": 0.0,
+        "delta_tool_post_mm": 3.034734147060671,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "tool_1mm": {
+        "a": 0,
+        "b": 0,
+        "delta_action_rad": 0.042349986759244805,
+        "delta_joint_pre_rad": 0.0,
+        "delta_tool_post_mm": 3.034734147060671,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "distinct_pre_q": {
+        "a": 1,
+        "b": 1,
+        "delta_action_rad": 0.041859537273718384,
+        "delta_joint_pre_rad": 0.01966823246795857,
+        "delta_tool_post_mm": 1.7879958896553811,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "tool_5mm": {
+        "a": 15,
+        "b": 15,
+        "delta_action_rad": 0.014896278293514689,
+        "delta_joint_pre_rad": 0.024620620689706642,
+        "delta_tool_post_mm": 5.700631732938758,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "phase": {
+        "a": 42,
+        "b": 42,
+        "delta_action_rad": 0.09697582020335221,
+        "delta_joint_pre_rad": 0.11752566490496899,
+        "delta_tool_post_mm": 22.85316910124957,
+        "phases": [
+          "descend",
+          "approach"
+        ]
+      },
+      "contact": {
+        "a": 91,
+        "b": 91,
+        "substep": 9,
+        "left": [],
+        "right": [
+          "gripper_left_pad"
+        ]
+      },
+      "distinct_executed": {
+        "a": 0,
+        "b": 0,
+        "difference_rad": 0.04234998675924484
+      },
+      "cube_1mm": {
+        "a": 92,
+        "b": 92,
+        "difference_mm": 3.0982359509191415
+      }
+    }
+  },
+  {
+    "left": [
+      1902,
+      "native",
+      "switch"
+    ],
+    "right": [
+      1902,
+      "bias",
+      "switch"
+    ],
+    "alignment": "command",
+    "starts": [
+      0,
+      0
+    ],
+    "first": {
+      "distinct_command": {
+        "a": 0,
+        "b": 0,
+        "delta_action_rad": 0.002240960560286732,
+        "delta_joint_pre_rad": 0.0,
+        "delta_tool_post_mm": 0.23595430946271337,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "distinct_tool": {
+        "a": 0,
+        "b": 0,
+        "delta_action_rad": 0.002240960560286732,
+        "delta_joint_pre_rad": 0.0,
+        "delta_tool_post_mm": 0.23595430946271337,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "distinct_pre_q": {
+        "a": 1,
+        "b": 1,
+        "delta_action_rad": 0.0026249259102391273,
+        "delta_joint_pre_rad": 0.0010131800933170807,
+        "delta_tool_post_mm": 0.512352395900606,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "tool_1mm": {
+        "a": 3,
+        "b": 3,
+        "delta_action_rad": 0.002547599463472712,
+        "delta_joint_pre_rad": 0.0035104966049427874,
+        "delta_tool_post_mm": 1.0017260371637575,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "tool_5mm": {
+        "a": 42,
+        "b": 42,
+        "delta_action_rad": 0.09345107026096343,
+        "delta_joint_pre_rad": 0.020552927574715905,
+        "delta_tool_post_mm": 10.31579852602693,
+        "phases": [
+          "descend",
+          "approach"
+        ]
+      },
+      "phase": {
+        "a": 42,
+        "b": 42,
+        "delta_action_rad": 0.09345107026096343,
+        "delta_joint_pre_rad": 0.020552927574715905,
+        "delta_tool_post_mm": 10.31579852602693,
+        "phases": [
+          "descend",
+          "approach"
+        ]
+      },
+      "contact": {
+        "a": 96,
+        "b": 96,
+        "substep": 13,
+        "left": [
+          "gripper_right_pad"
+        ],
+        "right": []
+      },
+      "distinct_executed": {
+        "a": 0,
+        "b": 0,
+        "difference_rad": 0.002240960560286786
+      },
+      "cube_1mm": {
+        "a": 101,
+        "b": 101,
+        "difference_mm": 1.498855666463881
+      }
+    }
+  },
+  {
+    "left": [
+      1902,
+      "native",
+      "switch"
+    ],
+    "right": [
+      1902,
+      "both",
+      "switch"
+    ],
+    "alignment": "command",
+    "starts": [
+      0,
+      0
+    ],
+    "first": {
+      "distinct_command": {
+        "a": 0,
+        "b": 0,
+        "delta_action_rad": 0.04121231365638799,
+        "delta_joint_pre_rad": 0.0,
+        "delta_tool_post_mm": 2.831410613986343,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "distinct_tool": {
+        "a": 0,
+        "b": 0,
+        "delta_action_rad": 0.04121231365638799,
+        "delta_joint_pre_rad": 0.0,
+        "delta_tool_post_mm": 2.831410613986343,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "tool_1mm": {
+        "a": 0,
+        "b": 0,
+        "delta_action_rad": 0.04121231365638799,
+        "delta_joint_pre_rad": 0.0,
+        "delta_tool_post_mm": 2.831410613986343,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "distinct_pre_q": {
+        "a": 1,
+        "b": 1,
+        "delta_action_rad": 0.04107358264217911,
+        "delta_joint_pre_rad": 0.01913641174016987,
+        "delta_tool_post_mm": 1.4526552306115628,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "tool_5mm": {
+        "a": 13,
+        "b": 13,
+        "delta_action_rad": 0.014134264085780205,
+        "delta_joint_pre_rad": 0.02015240710217275,
+        "delta_tool_post_mm": 5.463438676059972,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "phase": {
+        "a": 42,
+        "b": 42,
+        "delta_action_rad": 0.0969715596099938,
+        "delta_joint_pre_rad": 0.12931356076636977,
+        "delta_tool_post_mm": 24.673126727774516,
+        "phases": [
+          "descend",
+          "approach"
+        ]
+      },
+      "contact": {
+        "a": 91,
+        "b": 91,
+        "substep": 15,
+        "left": [],
+        "right": [
+          "gripper_left_pad"
+        ]
+      },
+      "distinct_executed": {
+        "a": 0,
+        "b": 0,
+        "difference_rad": 0.041212313656388014
+      },
+      "cube_1mm": {
+        "a": 92,
+        "b": 92,
+        "difference_mm": 2.419285592089002
+      }
+    }
+  },
+  {
+    "left": [
+      1902,
+      "motion",
+      "switch"
+    ],
+    "right": [
+      1902,
+      "bias",
+      "switch"
+    ],
+    "alignment": "command",
+    "starts": [
+      0,
+      0
+    ],
+    "first": {
+      "distinct_command": {
+        "a": 0,
+        "b": 0,
+        "delta_action_rad": 0.04357586528464116,
+        "delta_joint_pre_rad": 0.0,
+        "delta_tool_post_mm": 3.247535571080548,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "distinct_tool": {
+        "a": 0,
+        "b": 0,
+        "delta_action_rad": 0.04357586528464116,
+        "delta_joint_pre_rad": 0.0,
+        "delta_tool_post_mm": 3.247535571080548,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "tool_1mm": {
+        "a": 0,
+        "b": 0,
+        "delta_action_rad": 0.04357586528464116,
+        "delta_joint_pre_rad": 0.0,
+        "delta_tool_post_mm": 3.247535571080548,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "distinct_pre_q": {
+        "a": 1,
+        "b": 1,
+        "delta_action_rad": 0.043390284506294535,
+        "delta_joint_pre_rad": 0.02023894060380137,
+        "delta_tool_post_mm": 2.2751937119053953,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "tool_5mm": {
+        "a": 17,
+        "b": 17,
+        "delta_action_rad": 0.014166592358866237,
+        "delta_joint_pre_rad": 0.024375199676554528,
+        "delta_tool_post_mm": 5.722710256936029,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "phase": {
+        "a": 47,
+        "b": 47,
+        "delta_action_rad": 0.09680240310731134,
+        "delta_joint_pre_rad": 0.10939550152142884,
+        "delta_tool_post_mm": 21.80264198950418,
+        "phases": [
+          "approach",
+          "descend"
+        ]
+      },
+      "contact": {
+        "a": 91,
+        "b": 91,
+        "substep": 9,
+        "left": [
+          "gripper_left_pad"
+        ],
+        "right": []
+      },
+      "distinct_executed": {
+        "a": 0,
+        "b": 0,
+        "difference_rad": 0.04357586528464123
+      },
+      "cube_1mm": {
+        "a": 92,
+        "b": 92,
+        "difference_mm": 3.0982359509191415
+      }
+    }
+  },
+  {
+    "left": [
+      1902,
+      "motion",
+      "switch"
+    ],
+    "right": [
+      1902,
+      "both",
+      "switch"
+    ],
+    "alignment": "command",
+    "starts": [
+      0,
+      0
+    ],
+    "first": {
+      "distinct_command": {
+        "a": 0,
+        "b": 0,
+        "delta_action_rad": 0.002092463222383134,
+        "delta_joint_pre_rad": 0.0,
+        "delta_tool_post_mm": 0.22414186896860974,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "distinct_tool": {
+        "a": 0,
+        "b": 0,
+        "delta_action_rad": 0.002092463222383134,
+        "delta_joint_pre_rad": 0.0,
+        "delta_tool_post_mm": 0.22414186896860974,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "distinct_pre_q": {
+        "a": 1,
+        "b": 1,
+        "delta_action_rad": 0.00166682845547517,
+        "delta_joint_pre_rad": 0.0009475322221448182,
+        "delta_tool_post_mm": 0.4367914081804472,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "tool_1mm": {
+        "a": 4,
+        "b": 4,
+        "delta_action_rad": 0.00325123330216759,
+        "delta_joint_pre_rad": 0.0038475988014905083,
+        "delta_tool_post_mm": 1.1945644381776475,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "tool_5mm": {
+        "a": 90,
+        "b": 90,
+        "delta_action_rad": 0.06053324748425748,
+        "delta_joint_pre_rad": 0.020186049858152002,
+        "delta_tool_post_mm": 6.5278283542125575,
+        "phases": [
+          "descend",
+          "descend"
+        ]
+      },
+      "contact": {
+        "a": 91,
+        "b": 91,
+        "substep": 9,
+        "left": [
+          "gripper_left_pad"
+        ],
+        "right": []
+      },
+      "phase": {
+        "a": 103,
+        "b": 103,
+        "delta_action_rad": 0.008811123657360235,
+        "delta_joint_pre_rad": 0.01876156008451746,
+        "delta_tool_post_mm": 1.548839136006859,
+        "phases": [
+          "probe",
+          "descend"
+        ]
+      },
+      "distinct_executed": {
+        "a": 0,
+        "b": 0,
+        "difference_rad": 0.002092463222383141
+      },
+      "cube_1mm": {
+        "a": 94,
+        "b": 94,
+        "difference_mm": 7.133812920419045
+      }
+    }
+  },
+  {
+    "left": [
+      1902,
+      "bias",
+      "switch"
+    ],
+    "right": [
+      1902,
+      "both",
+      "switch"
+    ],
+    "alignment": "command",
+    "starts": [
+      0,
+      0
+    ],
+    "first": {
+      "distinct_command": {
+        "a": 0,
+        "b": 0,
+        "delta_action_rad": 0.04236782563497256,
+        "delta_joint_pre_rad": 0.0,
+        "delta_tool_post_mm": 3.0426741360423324,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "distinct_tool": {
+        "a": 0,
+        "b": 0,
+        "delta_action_rad": 0.04236782563497256,
+        "delta_joint_pre_rad": 0.0,
+        "delta_tool_post_mm": 3.0426741360423324,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "tool_1mm": {
+        "a": 0,
+        "b": 0,
+        "delta_action_rad": 0.04236782563497256,
+        "delta_joint_pre_rad": 0.0,
+        "delta_tool_post_mm": 3.0426741360423324,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "distinct_pre_q": {
+        "a": 1,
+        "b": 1,
+        "delta_action_rad": 0.04254148601244533,
+        "delta_joint_pre_rad": 0.019677118136120917,
+        "delta_tool_post_mm": 1.9129193769082906,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "tool_5mm": {
+        "a": 15,
+        "b": 15,
+        "delta_action_rad": 0.014575490808835578,
+        "delta_joint_pre_rad": 0.019654596719439796,
+        "delta_tool_post_mm": 5.330835069331304,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "phase": {
+        "a": 47,
+        "b": 47,
+        "delta_action_rad": 0.09692375505184883,
+        "delta_joint_pre_rad": 0.12090940539652144,
+        "delta_tool_post_mm": 23.562876843234363,
+        "phases": [
+          "descend",
+          "approach"
+        ]
+      },
+      "contact": {
+        "a": 91,
+        "b": 91,
+        "substep": 15,
+        "left": [],
+        "right": [
+          "gripper_left_pad"
+        ]
+      },
+      "distinct_executed": {
+        "a": 0,
+        "b": 0,
+        "difference_rad": 0.0423678256349726
+      },
+      "cube_1mm": {
+        "a": 92,
+        "b": 92,
+        "difference_mm": 2.419285592089002
+      }
+    }
+  },
+  {
+    "left": [
+      208,
+      "native",
+      "switch"
+    ],
+    "right": [
+      1902,
+      "both",
+      "switch"
+    ],
+    "alignment": "command",
+    "starts": [
+      0,
+      0
+    ],
+    "first": {
+      "distinct_command": {
+        "a": 0,
+        "b": 0,
+        "delta_action_rad": 0.008408120919273876,
+        "delta_joint_pre_rad": 0.019374105888557078,
+        "delta_tool_post_mm": 4.355496180709203,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "distinct_pre_q": {
+        "a": 0,
+        "b": 0,
+        "delta_action_rad": 0.008408120919273876,
+        "delta_joint_pre_rad": 0.019374105888557078,
+        "delta_tool_post_mm": 4.355496180709203,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "distinct_tool": {
+        "a": 0,
+        "b": 0,
+        "delta_action_rad": 0.008408120919273876,
+        "delta_joint_pre_rad": 0.019374105888557078,
+        "delta_tool_post_mm": 4.355496180709203,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "tool_1mm": {
+        "a": 0,
+        "b": 0,
+        "delta_action_rad": 0.008408120919273876,
+        "delta_joint_pre_rad": 0.019374105888557078,
+        "delta_tool_post_mm": 4.355496180709203,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "tool_5mm": {
+        "a": 69,
+        "b": 69,
+        "delta_action_rad": 0.011334125226764524,
+        "delta_joint_pre_rad": 0.03587140282964932,
+        "delta_tool_post_mm": 5.108545729735424,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "contact": {
+        "a": 91,
+        "b": 91,
+        "substep": 13,
+        "left": [
+          "gripper_left_pad"
+        ],
+        "right": []
+      },
+      "phase": {
+        "a": 102,
+        "b": 102,
+        "delta_action_rad": 0.010860238758949236,
+        "delta_joint_pre_rad": 0.013328815820632865,
+        "delta_tool_post_mm": 1.11890143871038,
+        "phases": [
+          "probe",
+          "descend"
+        ]
+      },
+      "distinct_executed": {
+        "a": 0,
+        "b": 0,
+        "difference_rad": 0.008408120919273844
+      },
+      "cube_1mm": {
+        "a": 92,
+        "b": 92,
+        "difference_mm": 2.391217090076591
+      }
+    }
+  },
+  {
+    "left": [
+      208,
+      "native",
+      "switch"
+    ],
+    "right": [
+      1902,
+      "both",
+      "switch"
+    ],
+    "alignment": "switch",
+    "starts": [
+      83,
+      83
+    ],
+    "first": {
+      "distinct_command": {
+        "a": 83,
+        "b": 83,
+        "delta_action_rad": 0.014456651028204625,
+        "delta_joint_pre_rad": 0.08330187468671203,
+        "delta_tool_post_mm": 14.934526586039826,
+        "phases": [
+          "descend",
+          "descend"
+        ]
+      },
+      "distinct_pre_q": {
+        "a": 83,
+        "b": 83,
+        "delta_action_rad": 0.014456651028204625,
+        "delta_joint_pre_rad": 0.08330187468671203,
+        "delta_tool_post_mm": 14.934526586039826,
+        "phases": [
+          "descend",
+          "descend"
+        ]
+      },
+      "distinct_tool": {
+        "a": 83,
+        "b": 83,
+        "delta_action_rad": 0.014456651028204625,
+        "delta_joint_pre_rad": 0.08330187468671203,
+        "delta_tool_post_mm": 14.934526586039826,
+        "phases": [
+          "descend",
+          "descend"
+        ]
+      },
+      "tool_1mm": {
+        "a": 83,
+        "b": 83,
+        "delta_action_rad": 0.014456651028204625,
+        "delta_joint_pre_rad": 0.08330187468671203,
+        "delta_tool_post_mm": 14.934526586039826,
+        "phases": [
+          "descend",
+          "descend"
+        ]
+      },
+      "tool_5mm": {
+        "a": 83,
+        "b": 83,
+        "delta_action_rad": 0.014456651028204625,
+        "delta_joint_pre_rad": 0.08330187468671203,
+        "delta_tool_post_mm": 14.934526586039826,
+        "phases": [
+          "descend",
+          "descend"
+        ]
+      },
+      "contact": {
+        "a": 91,
+        "b": 91,
+        "substep": 13,
+        "left": [
+          "gripper_left_pad"
+        ],
+        "right": []
+      },
+      "phase": {
+        "a": 102,
+        "b": 102,
+        "delta_action_rad": 0.010860238758949236,
+        "delta_joint_pre_rad": 0.013328815820632865,
+        "delta_tool_post_mm": 1.11890143871038,
+        "phases": [
+          "probe",
+          "descend"
+        ]
+      },
+      "distinct_executed": {
+        "a": 83,
+        "b": 83,
+        "difference_rad": 0.009220630109372234
+      },
+      "cube_1mm": {
+        "a": 92,
+        "b": 92,
+        "difference_mm": 2.391217090076591
+      }
+    }
+  },
+  {
+    "left": [
+      208,
+      "motion",
+      "switch"
+    ],
+    "right": [
+      1902,
+      "bias",
+      "switch"
+    ],
+    "alignment": "command",
+    "starts": [
+      0,
+      0
+    ],
+    "first": {
+      "distinct_command": {
+        "a": 0,
+        "b": 0,
+        "delta_action_rad": 0.007241891934805737,
+        "delta_joint_pre_rad": 0.019374105888557078,
+        "delta_tool_post_mm": 4.344771072021102,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "distinct_pre_q": {
+        "a": 0,
+        "b": 0,
+        "delta_action_rad": 0.007241891934805737,
+        "delta_joint_pre_rad": 0.019374105888557078,
+        "delta_tool_post_mm": 4.344771072021102,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "distinct_tool": {
+        "a": 0,
+        "b": 0,
+        "delta_action_rad": 0.007241891934805737,
+        "delta_joint_pre_rad": 0.019374105888557078,
+        "delta_tool_post_mm": 4.344771072021102,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "tool_1mm": {
+        "a": 0,
+        "b": 0,
+        "delta_action_rad": 0.007241891934805737,
+        "delta_joint_pre_rad": 0.019374105888557078,
+        "delta_tool_post_mm": 4.344771072021102,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "tool_5mm": {
+        "a": 47,
+        "b": 47,
+        "delta_action_rad": 0.09320888717343426,
+        "delta_joint_pre_rad": 0.011875796737484687,
+        "delta_tool_post_mm": 9.690006287670162,
+        "phases": [
+          "approach",
+          "descend"
+        ]
+      },
+      "phase": {
+        "a": 47,
+        "b": 47,
+        "delta_action_rad": 0.09320888717343426,
+        "delta_joint_pre_rad": 0.011875796737484687,
+        "delta_tool_post_mm": 9.690006287670162,
+        "phases": [
+          "approach",
+          "descend"
+        ]
+      },
+      "contact": {
+        "a": 101,
+        "b": 101,
+        "substep": 12,
+        "left": [],
+        "right": [
+          "gripper_left_pad"
+        ]
+      },
+      "distinct_executed": {
+        "a": 0,
+        "b": 0,
+        "difference_rad": 0.007241891934805797
+      },
+      "cube_1mm": {
+        "a": 102,
+        "b": 102,
+        "difference_mm": 1.4549610290090207
+      }
+    }
+  },
+  {
+    "left": [
+      208,
+      "motion",
+      "switch"
+    ],
+    "right": [
+      1902,
+      "bias",
+      "switch"
+    ],
+    "alignment": "switch",
+    "starts": [
+      53,
+      50
+    ],
+    "first": {
+      "distinct_command": {
+        "a": 53,
+        "b": 50,
+        "delta_action_rad": 0.005328438627507768,
+        "delta_joint_pre_rad": 0.02987349725940705,
+        "delta_tool_post_mm": 5.769576066737266,
+        "phases": [
+          "descend",
+          "descend"
+        ]
+      },
+      "distinct_pre_q": {
+        "a": 53,
+        "b": 50,
+        "delta_action_rad": 0.005328438627507768,
+        "delta_joint_pre_rad": 0.02987349725940705,
+        "delta_tool_post_mm": 5.769576066737266,
+        "phases": [
+          "descend",
+          "descend"
+        ]
+      },
+      "distinct_tool": {
+        "a": 53,
+        "b": 50,
+        "delta_action_rad": 0.005328438627507768,
+        "delta_joint_pre_rad": 0.02987349725940705,
+        "delta_tool_post_mm": 5.769576066737266,
+        "phases": [
+          "descend",
+          "descend"
+        ]
+      },
+      "tool_1mm": {
+        "a": 53,
+        "b": 50,
+        "delta_action_rad": 0.005328438627507768,
+        "delta_joint_pre_rad": 0.02987349725940705,
+        "delta_tool_post_mm": 5.769576066737266,
+        "phases": [
+          "descend",
+          "descend"
+        ]
+      },
+      "tool_5mm": {
+        "a": 53,
+        "b": 50,
+        "delta_action_rad": 0.005328438627507768,
+        "delta_joint_pre_rad": 0.02987349725940705,
+        "delta_tool_post_mm": 5.769576066737266,
+        "phases": [
+          "descend",
+          "descend"
+        ]
+      },
+      "phase": {
+        "a": 72,
+        "b": 69,
+        "delta_action_rad": 0.008060493714746932,
+        "delta_joint_pre_rad": 0.004659986485787257,
+        "delta_tool_post_mm": 0.5921208592615929,
+        "phases": [
+          "descend",
+          "probe"
+        ]
+      },
+      "contact": {
+        "a": 104,
+        "b": 101,
+        "substep": 12,
+        "left": [],
+        "right": [
+          "gripper_left_pad"
+        ]
+      },
+      "distinct_executed": {
+        "a": 53,
+        "b": 50,
+        "difference_rad": 0.0053879564102338445
+      },
+      "cube_1mm": {
+        "a": 105,
+        "b": 102,
+        "difference_mm": 1.0419729291813618
+      }
+    }
+  },
+  {
+    "left": [
+      208,
+      "bias",
+      "switch"
+    ],
+    "right": [
+      1902,
+      "motion",
+      "switch"
+    ],
+    "alignment": "command",
+    "starts": [
+      0,
+      0
+    ],
+    "first": {
+      "distinct_command": {
+        "a": 0,
+        "b": 0,
+        "delta_action_rad": 0.008408120919273876,
+        "delta_joint_pre_rad": 0.019374105888557078,
+        "delta_tool_post_mm": 4.352907474850187,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "distinct_pre_q": {
+        "a": 0,
+        "b": 0,
+        "delta_action_rad": 0.008408120919273876,
+        "delta_joint_pre_rad": 0.019374105888557078,
+        "delta_tool_post_mm": 4.352907474850187,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "distinct_tool": {
+        "a": 0,
+        "b": 0,
+        "delta_action_rad": 0.008408120919273876,
+        "delta_joint_pre_rad": 0.019374105888557078,
+        "delta_tool_post_mm": 4.352907474850187,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "tool_1mm": {
+        "a": 0,
+        "b": 0,
+        "delta_action_rad": 0.008408120919273876,
+        "delta_joint_pre_rad": 0.019374105888557078,
+        "delta_tool_post_mm": 4.352907474850187,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "tool_5mm": {
+        "a": 59,
+        "b": 59,
+        "delta_action_rad": 0.011412376416044407,
+        "delta_joint_pre_rad": 0.036665224013204614,
+        "delta_tool_post_mm": 5.113684234225287,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "phase": {
+        "a": 74,
+        "b": 74,
+        "delta_action_rad": 0.0973159599616899,
+        "delta_joint_pre_rad": 0.09155067596246382,
+        "delta_tool_post_mm": 18.90647358147202,
+        "phases": [
+          "descend",
+          "approach"
+        ]
+      },
+      "contact": {
+        "a": 91,
+        "b": 91,
+        "substep": 9,
+        "left": [],
+        "right": [
+          "gripper_left_pad"
+        ]
+      },
+      "distinct_executed": {
+        "a": 0,
+        "b": 0,
+        "difference_rad": 0.008408120919273844
+      },
+      "cube_1mm": {
+        "a": 92,
+        "b": 92,
+        "difference_mm": 3.0982359509191415
+      }
+    }
+  },
+  {
+    "left": [
+      208,
+      "bias",
+      "switch"
+    ],
+    "right": [
+      1902,
+      "motion",
+      "switch"
+    ],
+    "alignment": "switch",
+    "starts": [
+      77,
+      83
+    ],
+    "first": {
+      "distinct_command": {
+        "a": 77,
+        "b": 83,
+        "delta_action_rad": 0.014987178477039167,
+        "delta_joint_pre_rad": 0.09424725233825053,
+        "delta_tool_post_mm": 15.47899577714203,
+        "phases": [
+          "descend",
+          "descend"
+        ]
+      },
+      "distinct_pre_q": {
+        "a": 77,
+        "b": 83,
+        "delta_action_rad": 0.014987178477039167,
+        "delta_joint_pre_rad": 0.09424725233825053,
+        "delta_tool_post_mm": 15.47899577714203,
+        "phases": [
+          "descend",
+          "descend"
+        ]
+      },
+      "distinct_tool": {
+        "a": 77,
+        "b": 83,
+        "delta_action_rad": 0.014987178477039167,
+        "delta_joint_pre_rad": 0.09424725233825053,
+        "delta_tool_post_mm": 15.47899577714203,
+        "phases": [
+          "descend",
+          "descend"
+        ]
+      },
+      "tool_1mm": {
+        "a": 77,
+        "b": 83,
+        "delta_action_rad": 0.014987178477039167,
+        "delta_joint_pre_rad": 0.09424725233825053,
+        "delta_tool_post_mm": 15.47899577714203,
+        "phases": [
+          "descend",
+          "descend"
+        ]
+      },
+      "tool_5mm": {
+        "a": 77,
+        "b": 83,
+        "delta_action_rad": 0.014987178477039167,
+        "delta_joint_pre_rad": 0.09424725233825053,
+        "delta_tool_post_mm": 15.47899577714203,
+        "phases": [
+          "descend",
+          "descend"
+        ]
+      },
+      "contact": {
+        "a": 85,
+        "b": 91,
+        "substep": 9,
+        "left": [],
+        "right": [
+          "gripper_left_pad"
+        ]
+      },
+      "phase": {
+        "a": 95,
+        "b": 101,
+        "delta_action_rad": 0.01077949571481317,
+        "delta_joint_pre_rad": 0.016692540465351326,
+        "delta_tool_post_mm": 1.4501732186099092,
+        "phases": [
+          "probe",
+          "descend"
+        ]
+      },
+      "distinct_executed": {
+        "a": 77,
+        "b": 83,
+        "difference_rad": 0.007895560938050711
+      },
+      "cube_1mm": {
+        "a": 86,
+        "b": 92,
+        "difference_mm": 3.0982359509191415
+      }
+    }
+  },
+  {
+    "left": [
+      208,
+      "both",
+      "switch"
+    ],
+    "right": [
+      1902,
+      "native",
+      "switch"
+    ],
+    "alignment": "command",
+    "starts": [
+      0,
+      0
+    ],
+    "first": {
+      "distinct_command": {
+        "a": 0,
+        "b": 0,
+        "delta_action_rad": 0.007219425552528707,
+        "delta_joint_pre_rad": 0.019374105888557078,
+        "delta_tool_post_mm": 4.368903363573573,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "distinct_pre_q": {
+        "a": 0,
+        "b": 0,
+        "delta_action_rad": 0.007219425552528707,
+        "delta_joint_pre_rad": 0.019374105888557078,
+        "delta_tool_post_mm": 4.368903363573573,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "distinct_tool": {
+        "a": 0,
+        "b": 0,
+        "delta_action_rad": 0.007219425552528707,
+        "delta_joint_pre_rad": 0.019374105888557078,
+        "delta_tool_post_mm": 4.368903363573573,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "tool_1mm": {
+        "a": 0,
+        "b": 0,
+        "delta_action_rad": 0.007219425552528707,
+        "delta_joint_pre_rad": 0.019374105888557078,
+        "delta_tool_post_mm": 4.368903363573573,
+        "phases": [
+          "approach",
+          "approach"
+        ]
+      },
+      "tool_5mm": {
+        "a": 42,
+        "b": 42,
+        "delta_action_rad": 0.09298194377784287,
+        "delta_joint_pre_rad": 0.01656361265239356,
+        "delta_tool_post_mm": 9.973696120452828,
+        "phases": [
+          "approach",
+          "descend"
+        ]
+      },
+      "phase": {
+        "a": 42,
+        "b": 42,
+        "delta_action_rad": 0.09298194377784287,
+        "delta_joint_pre_rad": 0.01656361265239356,
+        "delta_tool_post_mm": 9.973696120452828,
+        "phases": [
+          "approach",
+          "descend"
+        ]
+      },
+      "contact": {
+        "a": 96,
+        "b": 96,
+        "substep": 13,
+        "left": [],
+        "right": [
+          "gripper_right_pad"
+        ]
+      },
+      "distinct_executed": {
+        "a": 0,
+        "b": 0,
+        "difference_rad": 0.0072194255525287
+      },
+      "cube_1mm": {
+        "a": 136,
+        "b": 136,
+        "difference_mm": 6.363508520575346
+      }
+    }
+  },
+  {
+    "left": [
+      208,
+      "both",
+      "switch"
+    ],
+    "right": [
+      1902,
+      "native",
+      "switch"
+    ],
+    "alignment": "switch",
+    "starts": [
+      49,
+      45
+    ],
+    "first": {
+      "distinct_command": {
+        "a": 49,
+        "b": 45,
+        "delta_action_rad": 0.006432428421142082,
+        "delta_joint_pre_rad": 0.02250080156972795,
+        "delta_tool_post_mm": 3.636917460216904,
+        "phases": [
+          "descend",
+          "descend"
+        ]
+      },
+      "distinct_pre_q": {
+        "a": 49,
+        "b": 45,
+        "delta_action_rad": 0.006432428421142082,
+        "delta_joint_pre_rad": 0.02250080156972795,
+        "delta_tool_post_mm": 3.636917460216904,
+        "phases": [
+          "descend",
+          "descend"
+        ]
+      },
+      "distinct_tool": {
+        "a": 49,
+        "b": 45,
+        "delta_action_rad": 0.006432428421142082,
+        "delta_joint_pre_rad": 0.02250080156972795,
+        "delta_tool_post_mm": 3.636917460216904,
+        "phases": [
+          "descend",
+          "descend"
+        ]
+      },
+      "tool_1mm": {
+        "a": 49,
+        "b": 45,
+        "delta_action_rad": 0.006432428421142082,
+        "delta_joint_pre_rad": 0.02250080156972795,
+        "delta_tool_post_mm": 3.636917460216904,
+        "phases": [
+          "descend",
+          "descend"
+        ]
+      },
+      "tool_5mm": {
+        "a": 55,
+        "b": 51,
+        "delta_action_rad": 0.0032268013754942065,
+        "delta_joint_pre_rad": 0.021689316329689366,
+        "delta_tool_post_mm": 5.113570924640434,
+        "phases": [
+          "descend",
+          "descend"
+        ]
+      },
+      "distinct_executed": {
+        "a": 49,
+        "b": 45,
+        "difference_rad": 0.006490122352476764
+      },
+      "cube_1mm": {
+        "a": 140,
+        "b": 136,
+        "difference_mm": 1.371785417137526
+      }
+    }
+  }
+]

@@ -8861,3 +8861,7 @@ A single-component swap reversed the winner in 0 of the six primary comparisons.
 ## E190 cross-arm calibration component panel
 
 The exact E189 winner reversal appeared in 0/32 fixed physical starts (0/2 with a sole native winner), on 0/8 placements and 0/4 arms. It appeared in both directions for 0/16 placement/seed-pair comparisons; 0 had it in one direction only. E120 remains the baseline. The separate historical-seed check restored a verified sole native winner on each arm. The strict reversal appeared in 1/8 directions, including 0/4 selected historical starts. At placement 208, reads from donor calibration 208 flipped the sole winner from the analytical switch to E120 when starting from physical calibration 1902. The reverse swap preserved the analytical win. The bidirectional E189 pattern appeared in 0/4 supplementary pairs. Full results and 36 paired replays in `outputs/ease_calibration_panel_v1`.
+
+## E191 · Placement 208 contact divergence
+
+On start 1902 the motion swap rescued E120. Adding bias increased the analytical branch’s pre-close pad loading from 102 to 710 ms and peak cube drift from 4.41 to 22.60 mm. All four conditions on start 208 retained the analytical win. All 16 trajectories reproduced E190 exactly with recovery frozen. [Report](../../outputs/ease_placement208_divergence_v1/report.md) · [Eight paired videos](../../outputs/ease_placement208_divergence_v1/videos/index.html)

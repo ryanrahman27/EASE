@@ -1,0 +1,2219 @@
+[
+  {
+    "start": 208,
+    "swap": "native",
+    "method": "E120",
+    "components": {
+      "physical": 208,
+      "history": 208,
+      "motion": 208,
+      "bias": 208
+    },
+    "outcome": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 23.473889850194706,
+      "steps": 671
+    },
+    "descent": 80,
+    "switch": 83,
+    "first_contact": {
+      "action": 93,
+      "substep": 17,
+      "ms_from_switch": 434,
+      "phase": "descend",
+      "pads": [
+        "gripper_left_pad"
+      ],
+      "contacts": [
+        {
+          "geom": "gripper_left_pad",
+          "normal_N": 1.6622040614228182,
+          "pos_m": [
+            0.2894002087094327,
+            0.08776330249364127,
+            0.22987729131505988
+          ],
+          "dist_m": -0.00010061778762449948
+        }
+      ],
+      "drift_mm": 0.006909331927303876
+    },
+    "contact_point_offset_from_initial_cube_xy_mm": [
+      -14.999510754929501,
+      -0.6756085456724736
+    ],
+    "precontact_command_start_tool_offset_xy_mm": [
+      9.717958538622785,
+      -32.07428158939672
+    ],
+    "first_each_geom": {
+      "gripper_left_pad": {
+        "action": 93,
+        "substep": 17,
+        "phase": "descend"
+      }
+    },
+    "first_bilateral": null,
+    "one_mm": {
+      "action": 94,
+      "substep": 19,
+      "ms_from_switch": 478,
+      "phase": "descend",
+      "xy_delta_mm": [
+        -0.06416326755404045,
+        1.0204173682169249
+      ],
+      "drift_mm": 1.0224326531669294,
+      "pads": [
+        "gripper_left_pad"
+      ]
+    },
+    "eight_mm": {
+      "action": 99,
+      "substep": 9,
+      "ms_from_switch": 658,
+      "phase": "descend",
+      "xy_delta_mm": [
+        -3.4779844701000595,
+        7.256291949278459
+      ],
+      "drift_mm": 8.046747717396176,
+      "pads": [
+        "gripper_left_pad"
+      ]
+    },
+    "peak_preclose_mm": 23.506190261492033,
+    "close": 139,
+    "entry_drift_xy_mm": [
+      2.9612465247675357,
+      22.158040938208334
+    ],
+    "preclose_loaded_ms": 612,
+    "preclose_normal_impulse_Ns": 3.417791568043263,
+    "preclose_contact_span_ms": 1336,
+    "switch_entry_offset_xyz_mm": [
+      0.3884661896363384,
+      -13.776445879478267,
+      65.24528007524516
+    ],
+    "entry_tool_minus_cube_xy_mm": [
+      -2.094364527078063,
+      -24.247040641279334
+    ],
+    "entry_axis_error": 0.006263362392031349,
+    "ready": null,
+    "aborted": {
+      "action": 179,
+      "substep": 0,
+      "ms_from_switch": 3840,
+      "phase": "lift",
+      "trigger": null
+    },
+    "route": null,
+    "planned": null,
+    "last_close_good": 0,
+    "grasped": false,
+    "lifted": false,
+    "rebuild": {
+      "action": 107,
+      "retained": 0
+    }
+  },
+  {
+    "start": 208,
+    "swap": "native",
+    "method": "switch",
+    "components": {
+      "physical": 208,
+      "history": 208,
+      "motion": 208,
+      "bias": 208
+    },
+    "outcome": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 0.05775741930991439,
+      "steps": 370
+    },
+    "descent": 80,
+    "switch": 83,
+    "first_contact": {
+      "action": 91,
+      "substep": 13,
+      "ms_from_switch": 346,
+      "phase": "descend",
+      "pads": [
+        "gripper_left_pad"
+      ],
+      "contacts": [
+        {
+          "geom": "gripper_left_pad",
+          "normal_N": 0.7728063680468809,
+          "pos_m": [
+            0.2896883584470712,
+            0.1034382794636396,
+            0.22991205404056794
+          ],
+          "dist_m": -3.111323029132543e-05
+        },
+        {
+          "geom": "gripper_left_pad",
+          "normal_N": 0.7677256292461639,
+          "pos_m": [
+            0.28939971946436266,
+            0.10322850674381562,
+            0.22991631227092954
+          ],
+          "dist_m": -2.2589742292369637e-05
+        },
+        {
+          "geom": "gripper_left_pad",
+          "normal_N": 0.7495994695381398,
+          "pos_m": [
+            0.28939971946436266,
+            0.10343846695870962,
+            0.22991666850561046
+          ],
+          "dist_m": -2.1876685043236017e-05
+        }
+      ],
+      "drift_mm": 0.015298099306339382
+    },
+    "contact_point_offset_from_initial_cube_xy_mm": [
+      -14.711361017291036,
+      14.999368424325866
+    ],
+    "precontact_command_start_tool_offset_xy_mm": [
+      -2.226184237148321,
+      -23.782296716019335
+    ],
+    "first_each_geom": {
+      "gripper_left_pad": {
+        "action": 91,
+        "substep": 13,
+        "phase": "descend"
+      },
+      "gripper_right_pad": {
+        "action": 134,
+        "substep": 15,
+        "phase": "close"
+      }
+    },
+    "first_bilateral": {
+      "action": 134,
+      "substep": 15,
+      "ms_from_switch": 2070,
+      "phase": "close",
+      "pads": [
+        "gripper_left_pad",
+        "gripper_right_pad"
+      ]
+    },
+    "one_mm": {
+      "action": 135,
+      "substep": 1,
+      "ms_from_switch": 2082,
+      "phase": "close",
+      "xy_delta_mm": [
+        0.7716574187077163,
+        -0.6437325696473373
+      ],
+      "drift_mm": 1.0049113359254236,
+      "pads": [
+        "gripper_left_pad",
+        "gripper_right_pad"
+      ]
+    },
+    "eight_mm": {
+      "action": 175,
+      "substep": 19,
+      "ms_from_switch": 3718,
+      "phase": "lift",
+      "xy_delta_mm": [
+        -1.2256572419631073,
+        -8.255429437199119
+      ],
+      "drift_mm": 8.345918215951459,
+      "pads": [
+        "gripper_left_pad",
+        "gripper_right_pad"
+      ]
+    },
+    "peak_preclose_mm": 0.05775741930991438,
+    "close": 134,
+    "entry_drift_xy_mm": [
+      0.004555308871945218,
+      0.013908171917237366
+    ],
+    "preclose_loaded_ms": 2,
+    "preclose_normal_impulse_Ns": 0.0045802629336623695,
+    "preclose_contact_span_ms": 2,
+    "switch_entry_offset_xyz_mm": [
+      0.3884661896363384,
+      -13.776445879478267,
+      65.24528007524516
+    ],
+    "entry_tool_minus_cube_xy_mm": [
+      0.04752925547707454,
+      -2.491970267891233
+    ],
+    "entry_axis_error": 0.005571223712103279,
+    "ready": {
+      "action": 134,
+      "substep": 0,
+      "ms_from_switch": 2040,
+      "phase": "close",
+      "trigger": null
+    },
+    "aborted": null,
+    "route": null,
+    "planned": null,
+    "last_close_good": 40,
+    "grasped": true,
+    "lifted": true,
+    "rebuild": {
+      "action": 102,
+      "retained": 0
+    }
+  },
+  {
+    "start": 208,
+    "swap": "motion",
+    "method": "E120",
+    "components": {
+      "physical": 208,
+      "history": 208,
+      "motion": 1902,
+      "bias": 208
+    },
+    "outcome": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 21.67071251660015,
+      "steps": 646
+    },
+    "descent": 50,
+    "switch": 53,
+    "first_contact": {
+      "action": 69,
+      "substep": 6,
+      "ms_from_switch": 652,
+      "phase": "descend",
+      "pads": [
+        "gripper_left_pad"
+      ],
+      "contacts": [
+        {
+          "geom": "gripper_left_pad",
+          "normal_N": 1.9792632592555823,
+          "pos_m": [
+            0.28940207588300265,
+            0.09155084339664746,
+            0.22986382798899904
+          ],
+          "dist_m": -0.00012762672632323307
+        }
+      ],
+      "drift_mm": 0.006767004981236574
+    },
+    "contact_point_offset_from_initial_cube_xy_mm": [
+      -14.997643581359576,
+      3.111932357333716
+    ],
+    "precontact_command_start_tool_offset_xy_mm": [
+      10.041032512764447,
+      -26.19839383965809
+    ],
+    "first_each_geom": {
+      "gripper_left_pad": {
+        "action": 69,
+        "substep": 6,
+        "phase": "descend"
+      }
+    },
+    "first_bilateral": null,
+    "one_mm": {
+      "action": 70,
+      "substep": 9,
+      "ms_from_switch": 698,
+      "phase": "descend",
+      "xy_delta_mm": [
+        -0.47325709614243205,
+        0.9400760021149729
+      ],
+      "drift_mm": 1.0524804838103354,
+      "pads": [
+        "gripper_left_pad"
+      ]
+    },
+    "eight_mm": {
+      "action": 78,
+      "substep": 16,
+      "ms_from_switch": 1032,
+      "phase": "descend",
+      "xy_delta_mm": [
+        -2.416004696674523,
+        7.6486399183185725
+      ],
+      "drift_mm": 8.021145260774778,
+      "pads": [
+        "gripper_left_pad"
+      ]
+    },
+    "peak_preclose_mm": 21.67516423715142,
+    "close": 114,
+    "entry_drift_xy_mm": [
+      2.3610289890787506,
+      20.11911699014239
+    ],
+    "preclose_loaded_ms": 608,
+    "preclose_normal_impulse_Ns": 2.6380612542702813,
+    "preclose_contact_span_ms": 1322,
+    "switch_entry_offset_xyz_mm": [
+      0.2541005080304304,
+      -13.100904772084046,
+      68.53167399827082
+    ],
+    "entry_tool_minus_cube_xy_mm": [
+      -0.5937799532689803,
+      -22.833679253102034
+    ],
+    "entry_axis_error": 0.008517718679379739,
+    "ready": null,
+    "aborted": {
+      "action": 154,
+      "substep": 0,
+      "ms_from_switch": 4040,
+      "phase": "lift",
+      "trigger": null
+    },
+    "route": null,
+    "planned": null,
+    "last_close_good": 0,
+    "grasped": false,
+    "lifted": false,
+    "rebuild": {
+      "action": 82,
+      "retained": 0
+    }
+  },
+  {
+    "start": 208,
+    "swap": "motion",
+    "method": "switch",
+    "components": {
+      "physical": 208,
+      "history": 208,
+      "motion": 1902,
+      "bias": 208
+    },
+    "outcome": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 341
+    },
+    "descent": 50,
+    "switch": 53,
+    "first_contact": {
+      "action": 105,
+      "substep": 13,
+      "ms_from_switch": 2106,
+      "phase": "close",
+      "pads": [
+        "gripper_left_pad"
+      ],
+      "contacts": [
+        {
+          "geom": "gripper_left_pad",
+          "normal_N": 0.9704284525625665,
+          "pos_m": [
+            0.2898150639263253,
+            0.10301455867087372,
+            0.21776118516846069
+          ],
+          "dist_m": -0.0011875817601284169
+        },
+        {
+          "geom": "gripper_left_pad",
+          "normal_N": 0.7328238326328083,
+          "pos_m": [
+            0.2898242805055304,
+            0.10300514220436756,
+            0.2299262829882076
+          ],
+          "dist_m": -0.0012139344441223334
+        }
+      ],
+      "drift_mm": 0.035204770043552366
+    },
+    "contact_point_offset_from_initial_cube_xy_mm": [
+      -14.58465553803695,
+      14.575647631559981
+    ],
+    "precontact_command_start_tool_offset_xy_mm": [
+      -0.20025550711522122,
+      -2.029596195095948
+    ],
+    "first_each_geom": {
+      "gripper_left_pad": {
+        "action": 105,
+        "substep": 13,
+        "phase": "close"
+      },
+      "gripper_right_pad": {
+        "action": 105,
+        "substep": 15,
+        "phase": "close"
+      }
+    },
+    "first_bilateral": {
+      "action": 105,
+      "substep": 15,
+      "ms_from_switch": 2110,
+      "phase": "close",
+      "pads": [
+        "gripper_left_pad",
+        "gripper_right_pad"
+      ]
+    },
+    "one_mm": {
+      "action": 108,
+      "substep": 5,
+      "ms_from_switch": 2210,
+      "phase": "close",
+      "xy_delta_mm": [
+        0.9923067902778415,
+        -0.16851835771079793
+      ],
+      "drift_mm": 1.0065143828664629,
+      "pads": [
+        "gripper_left_pad",
+        "gripper_right_pad"
+      ]
+    },
+    "eight_mm": {
+      "action": 146,
+      "substep": 20,
+      "ms_from_switch": 3760,
+      "phase": "lift",
+      "xy_delta_mm": [
+        -0.22700798635988395,
+        -8.185127869762027
+      ],
+      "drift_mm": 8.188275207284269,
+      "pads": [
+        "gripper_left_pad",
+        "gripper_right_pad"
+      ]
+    },
+    "peak_preclose_mm": 4.440892098500626e-13,
+    "close": 105,
+    "entry_drift_xy_mm": [
+      4.440892098500626e-13,
+      0.0
+    ],
+    "preclose_loaded_ms": 0,
+    "preclose_normal_impulse_Ns": 0.0,
+    "preclose_contact_span_ms": 0,
+    "switch_entry_offset_xyz_mm": [
+      0.2541005080304304,
+      -13.100904772084046,
+      68.53167399827082
+    ],
+    "entry_tool_minus_cube_xy_mm": [
+      -0.2002555071156653,
+      -2.029596195095948
+    ],
+    "entry_axis_error": 0.0033838301078472355,
+    "ready": {
+      "action": 105,
+      "substep": 0,
+      "ms_from_switch": 2080,
+      "phase": "close",
+      "trigger": null
+    },
+    "aborted": null,
+    "route": null,
+    "planned": null,
+    "last_close_good": 40,
+    "grasped": true,
+    "lifted": true,
+    "rebuild": {
+      "action": 73,
+      "retained": 0
+    }
+  },
+  {
+    "start": 208,
+    "swap": "bias",
+    "method": "E120",
+    "components": {
+      "physical": 208,
+      "history": 208,
+      "motion": 208,
+      "bias": 1902
+    },
+    "outcome": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 24.711304867465167,
+      "steps": 664
+    },
+    "descent": 74,
+    "switch": 77,
+    "first_contact": {
+      "action": 87,
+      "substep": 12,
+      "ms_from_switch": 424,
+      "phase": "descend",
+      "pads": [
+        "gripper_left_pad"
+      ],
+      "contacts": [
+        {
+          "geom": "gripper_left_pad",
+          "normal_N": 1.4066789174516467,
+          "pos_m": [
+            0.289399974154187,
+            0.08996076235647617,
+            0.22985890458453756
+          ],
+          "dist_m": -0.00013738743503001997
+        },
+        {
+          "geom": "gripper_left_pad",
+          "normal_N": 1.4902221915177132,
+          "pos_m": [
+            0.30924062790599055,
+            0.10343891103931374,
+            0.2298956853324841
+          ],
+          "dist_m": -6.382543352861002e-05
+        },
+        {
+          "geom": "gripper_left_pad",
+          "normal_N": 0.6910802643974627,
+          "pos_m": [
+            0.2893997808575008,
+            0.10343891103931374,
+            0.22991103928104284
+          ],
+          "dist_m": -3.3117325347440396e-05
+        }
+      ],
+      "drift_mm": 0.010556770464306095
+    },
+    "contact_point_offset_from_initial_cube_xy_mm": [
+      -14.999745310175228,
+      1.521851317162426
+    ],
+    "precontact_command_start_tool_offset_xy_mm": [
+      7.444613307333647,
+      -29.896661031081518
+    ],
+    "first_each_geom": {
+      "gripper_left_pad": {
+        "action": 87,
+        "substep": 12,
+        "phase": "descend"
+      }
+    },
+    "first_bilateral": null,
+    "one_mm": {
+      "action": 88,
+      "substep": 12,
+      "ms_from_switch": 464,
+      "phase": "descend",
+      "xy_delta_mm": [
+        -0.2781561160563051,
+        0.9948271023010186
+      ],
+      "drift_mm": 1.032981988406463,
+      "pads": [
+        "gripper_left_pad"
+      ]
+    },
+    "eight_mm": {
+      "action": 92,
+      "substep": 8,
+      "ms_from_switch": 616,
+      "phase": "descend",
+      "xy_delta_mm": [
+        -3.6093366436055763,
+        7.226896994292104
+      ],
+      "drift_mm": 8.078078433203173,
+      "pads": [
+        "gripper_left_pad"
+      ]
+    },
+    "peak_preclose_mm": 24.756271051083033,
+    "close": 132,
+    "entry_drift_xy_mm": [
+      1.8289147588897992,
+      23.429404469663947
+    ],
+    "preclose_loaded_ms": 632,
+    "preclose_normal_impulse_Ns": 2.7915696306350637,
+    "preclose_contact_span_ms": 1312,
+    "switch_entry_offset_xyz_mm": [
+      -2.544997441576158,
+      -11.264373253108417,
+      65.00218081854509
+    ],
+    "entry_tool_minus_cube_xy_mm": [
+      -2.789591015953552,
+      -24.919803356135485
+    ],
+    "entry_axis_error": 0.004882077943927568,
+    "ready": null,
+    "aborted": {
+      "action": 172,
+      "substep": 0,
+      "ms_from_switch": 3800,
+      "phase": "lift",
+      "trigger": null
+    },
+    "route": null,
+    "planned": null,
+    "last_close_good": 0,
+    "grasped": false,
+    "lifted": false,
+    "rebuild": {
+      "action": 100,
+      "retained": 0
+    }
+  },
+  {
+    "start": 208,
+    "swap": "bias",
+    "method": "switch",
+    "components": {
+      "physical": 208,
+      "history": 208,
+      "motion": 208,
+      "bias": 1902
+    },
+    "outcome": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 365
+    },
+    "descent": 74,
+    "switch": 77,
+    "first_contact": {
+      "action": 127,
+      "substep": 13,
+      "ms_from_switch": 2026,
+      "phase": "close",
+      "pads": [
+        "gripper_right_pad"
+      ],
+      "contacts": [
+        {
+          "geom": "gripper_right_pad",
+          "normal_N": 0.9355307480703211,
+          "pos_m": [
+            0.3192372409141996,
+            0.07360292904323038,
+            0.21717372666347934
+          ],
+          "dist_m": -0.0004617409874460006
+        },
+        {
+          "geom": "gripper_right_pad",
+          "normal_N": 0.6512204009161026,
+          "pos_m": [
+            0.3192551416979897,
+            0.07358485865287513,
+            0.22992759782990513
+          ],
+          "dist_m": -0.00041086949964026207
+        }
+      ],
+      "drift_mm": 0.04018645062539099
+    },
+    "contact_point_offset_from_initial_cube_xy_mm": [
+      14.837521449837354,
+      -14.835981996083367
+    ],
+    "precontact_command_start_tool_offset_xy_mm": [
+      -2.4308072563221095,
+      -1.6351701923197903
+    ],
+    "first_each_geom": {
+      "gripper_right_pad": {
+        "action": 127,
+        "substep": 13,
+        "phase": "close"
+      },
+      "gripper_left_pad": {
+        "action": 127,
+        "substep": 14,
+        "phase": "close"
+      }
+    },
+    "first_bilateral": {
+      "action": 127,
+      "substep": 14,
+      "ms_from_switch": 2028,
+      "phase": "close",
+      "pads": [
+        "gripper_left_pad",
+        "gripper_right_pad"
+      ]
+    },
+    "one_mm": {
+      "action": 133,
+      "substep": 10,
+      "ms_from_switch": 2260,
+      "phase": "close",
+      "xy_delta_mm": [
+        0.3246616186043383,
+        0.946275974078592
+      ],
+      "drift_mm": 1.0004216039816298,
+      "pads": [
+        "gripper_left_pad",
+        "gripper_right_pad"
+      ]
+    },
+    "eight_mm": {
+      "action": 169,
+      "substep": 7,
+      "ms_from_switch": 3694,
+      "phase": "lift",
+      "xy_delta_mm": [
+        -0.08561967480336108,
+        -8.03526017261784
+      ],
+      "drift_mm": 8.035716319680025,
+      "pads": [
+        "gripper_left_pad",
+        "gripper_right_pad"
+      ]
+    },
+    "peak_preclose_mm": 4.440892098500626e-13,
+    "close": 127,
+    "entry_drift_xy_mm": [
+      4.440892098500626e-13,
+      0.0
+    ],
+    "preclose_loaded_ms": 0,
+    "preclose_normal_impulse_Ns": 0.0,
+    "preclose_contact_span_ms": 0,
+    "switch_entry_offset_xyz_mm": [
+      -2.544997441576158,
+      -11.264373253108417,
+      65.00218081854509
+    ],
+    "entry_tool_minus_cube_xy_mm": [
+      -2.4308072563225536,
+      -1.6351701923197903
+    ],
+    "entry_axis_error": 0.011724243108190322,
+    "ready": {
+      "action": 127,
+      "substep": 0,
+      "ms_from_switch": 2000,
+      "phase": "close",
+      "trigger": null
+    },
+    "aborted": null,
+    "route": null,
+    "planned": null,
+    "last_close_good": 40,
+    "grasped": true,
+    "lifted": true,
+    "rebuild": {
+      "action": 95,
+      "retained": 0
+    }
+  },
+  {
+    "start": 208,
+    "swap": "both",
+    "method": "E120",
+    "components": {
+      "physical": 208,
+      "history": 208,
+      "motion": 1902,
+      "bias": 1902
+    },
+    "outcome": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 22.973467958293053,
+      "steps": 640
+    },
+    "descent": 46,
+    "switch": 49,
+    "first_contact": {
+      "action": 63,
+      "substep": 13,
+      "ms_from_switch": 586,
+      "phase": "descend",
+      "pads": [
+        "gripper_left_pad"
+      ],
+      "contacts": [
+        {
+          "geom": "gripper_left_pad",
+          "normal_N": 1.175752294994508,
+          "pos_m": [
+            0.28940081747926566,
+            0.08829811100457978,
+            0.22988937428324668
+          ],
+          "dist_m": -7.64786285409795e-05
+        }
+      ],
+      "drift_mm": 0.004884917717173224
+    },
+    "contact_point_offset_from_initial_cube_xy_mm": [
+      -14.99890198509657,
+      -0.1408000347339622
+    ],
+    "precontact_command_start_tool_offset_xy_mm": [
+      10.348257306720788,
+      -31.695870399533142
+    ],
+    "first_each_geom": {
+      "gripper_left_pad": {
+        "action": 63,
+        "substep": 13,
+        "phase": "descend"
+      }
+    },
+    "first_bilateral": null,
+    "one_mm": {
+      "action": 65,
+      "substep": 1,
+      "ms_from_switch": 642,
+      "phase": "descend",
+      "xy_delta_mm": [
+        -0.3626362310494846,
+        0.9759352438537122
+      ],
+      "drift_mm": 1.0411314212267249,
+      "pads": [
+        "gripper_left_pad"
+      ]
+    },
+    "eight_mm": {
+      "action": 68,
+      "substep": 19,
+      "ms_from_switch": 798,
+      "phase": "descend",
+      "xy_delta_mm": [
+        -3.9396259684562063,
+        7.0941203569942495
+      ],
+      "drift_mm": 8.114628544231381,
+      "pads": [
+        "gripper_left_pad"
+      ]
+    },
+    "peak_preclose_mm": 22.99005409052549,
+    "close": 108,
+    "entry_drift_xy_mm": [
+      1.1750932792297664,
+      22.09422456242581
+    ],
+    "preclose_loaded_ms": 640,
+    "preclose_normal_impulse_Ns": 2.7985283902364295,
+    "preclose_contact_span_ms": 1306,
+    "switch_entry_offset_xyz_mm": [
+      -1.2080425653360205,
+      -12.598643296203429,
+      68.18452595408964
+    ],
+    "entry_tool_minus_cube_xy_mm": [
+      -1.8602586056211123,
+      -24.53578581696224
+    ],
+    "entry_axis_error": 0.004988634233358533,
+    "ready": null,
+    "aborted": {
+      "action": 148,
+      "substep": 0,
+      "ms_from_switch": 3960,
+      "phase": "lift",
+      "trigger": null
+    },
+    "route": null,
+    "planned": null,
+    "last_close_good": 0,
+    "grasped": false,
+    "lifted": false,
+    "rebuild": {
+      "action": 76,
+      "retained": 0
+    }
+  },
+  {
+    "start": 208,
+    "swap": "both",
+    "method": "switch",
+    "components": {
+      "physical": 208,
+      "history": 208,
+      "motion": 1902,
+      "bias": 1902
+    },
+    "outcome": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 338
+    },
+    "descent": 46,
+    "switch": 49,
+    "first_contact": {
+      "action": 100,
+      "substep": 13,
+      "ms_from_switch": 2066,
+      "phase": "close",
+      "pads": [
+        "gripper_right_pad"
+      ],
+      "contacts": [
+        {
+          "geom": "gripper_right_pad",
+          "normal_N": 0.9687380353441287,
+          "pos_m": [
+            0.3191929587517258,
+            0.07364784112083708,
+            0.2168174171493182
+          ],
+          "dist_m": -0.0005878835641705177
+        },
+        {
+          "geom": "gripper_right_pad",
+          "normal_N": 0.6480779732703082,
+          "pos_m": [
+            0.3192136593370562,
+            0.07362692334141226,
+            0.2299275978299051
+          ],
+          "dist_m": -0.0005290255068092081
+        }
+      ],
+      "drift_mm": 0.039204638308036846
+    },
+    "contact_point_offset_from_initial_cube_xy_mm": [
+      14.79323928736359,
+      -14.79106991847666
+    ],
+    "precontact_command_start_tool_offset_xy_mm": [
+      -2.839491741423006,
+      -1.8661050360821718
+    ],
+    "first_each_geom": {
+      "gripper_right_pad": {
+        "action": 100,
+        "substep": 13,
+        "phase": "close"
+      },
+      "gripper_left_pad": {
+        "action": 100,
+        "substep": 14,
+        "phase": "close"
+      }
+    },
+    "first_bilateral": {
+      "action": 100,
+      "substep": 14,
+      "ms_from_switch": 2068,
+      "phase": "close",
+      "pads": [
+        "gripper_left_pad",
+        "gripper_right_pad"
+      ]
+    },
+    "one_mm": {
+      "action": 104,
+      "substep": 11,
+      "ms_from_switch": 2222,
+      "phase": "close",
+      "xy_delta_mm": [
+        0.3043285885825364,
+        0.9589903222437801
+      ],
+      "drift_mm": 1.006120434135928,
+      "pads": [
+        "gripper_left_pad",
+        "gripper_right_pad"
+      ]
+    },
+    "eight_mm": {
+      "action": 142,
+      "substep": 8,
+      "ms_from_switch": 3736,
+      "phase": "lift",
+      "xy_delta_mm": [
+        0.41254692936087967,
+        -7.9930464928278795
+      ],
+      "drift_mm": 8.003685851245859,
+      "pads": [
+        "gripper_left_pad",
+        "gripper_right_pad"
+      ]
+    },
+    "peak_preclose_mm": 4.440892098500626e-13,
+    "close": 100,
+    "entry_drift_xy_mm": [
+      4.440892098500626e-13,
+      0.0
+    ],
+    "preclose_loaded_ms": 0,
+    "preclose_normal_impulse_Ns": 0.0,
+    "preclose_contact_span_ms": 0,
+    "switch_entry_offset_xyz_mm": [
+      -1.2080425653360205,
+      -12.598643296203429,
+      68.18452595408964
+    ],
+    "entry_tool_minus_cube_xy_mm": [
+      -2.83949174142345,
+      -1.8661050360821718
+    ],
+    "entry_axis_error": 0.013088050090839493,
+    "ready": {
+      "action": 100,
+      "substep": 0,
+      "ms_from_switch": 2040,
+      "phase": "close",
+      "trigger": null
+    },
+    "aborted": null,
+    "route": null,
+    "planned": null,
+    "last_close_good": 40,
+    "grasped": true,
+    "lifted": true,
+    "rebuild": {
+      "action": 68,
+      "retained": 0
+    }
+  },
+  {
+    "start": 1902,
+    "swap": "native",
+    "method": "E120",
+    "components": {
+      "physical": 1902,
+      "history": 1902,
+      "motion": 1902,
+      "bias": 1902
+    },
+    "outcome": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 23.57147839368828,
+      "steps": 632
+    },
+    "descent": 42,
+    "switch": 45,
+    "first_contact": {
+      "action": 55,
+      "substep": 20,
+      "ms_from_switch": 440,
+      "phase": "descend",
+      "pads": [
+        "gripper_left_pad"
+      ],
+      "contacts": [
+        {
+          "geom": "gripper_left_pad",
+          "normal_N": 0.8966065312583135,
+          "pos_m": [
+            0.2893999574321106,
+            0.0929040807438059,
+            0.22990957566065215
+          ],
+          "dist_m": -3.604748053505364e-05
+        }
+      ],
+      "drift_mm": 0.004552815935081223
+    },
+    "contact_point_offset_from_initial_cube_xy_mm": [
+      -14.999762032251617,
+      4.465169704492164
+    ],
+    "precontact_command_start_tool_offset_xy_mm": [
+      9.149590454278933,
+      -29.44160430431094
+    ],
+    "first_each_geom": {
+      "gripper_left_pad": {
+        "action": 55,
+        "substep": 20,
+        "phase": "descend"
+      }
+    },
+    "first_bilateral": null,
+    "one_mm": {
+      "action": 57,
+      "substep": 4,
+      "ms_from_switch": 488,
+      "phase": "descend",
+      "xy_delta_mm": [
+        -0.4970627670576322,
+        0.9213464293439388
+      ],
+      "drift_mm": 1.046876610331808,
+      "pads": [
+        "gripper_left_pad"
+      ]
+    },
+    "eight_mm": {
+      "action": 60,
+      "substep": 6,
+      "ms_from_switch": 612,
+      "phase": "descend",
+      "xy_delta_mm": [
+        -4.07887632735765,
+        6.892653316270453
+      ],
+      "drift_mm": 8.009113673320707,
+      "pads": [
+        "gripper_left_pad"
+      ]
+    },
+    "peak_preclose_mm": 23.57147839368828,
+    "close": 100,
+    "entry_drift_xy_mm": [
+      0.2614093837313147,
+      22.318500314627066
+    ],
+    "preclose_loaded_ms": 562,
+    "preclose_normal_impulse_Ns": 1.8759942754121186,
+    "preclose_contact_span_ms": 1294,
+    "switch_entry_offset_xyz_mm": [
+      -0.8778241082902927,
+      -9.799152583287341,
+      67.38958830276687
+    ],
+    "entry_tool_minus_cube_xy_mm": [
+      -0.785420534430592,
+      -23.41098848209196
+    ],
+    "entry_axis_error": 0.0021729051668451537,
+    "ready": null,
+    "aborted": {
+      "action": 140,
+      "substep": 0,
+      "ms_from_switch": 3800,
+      "phase": "lift",
+      "trigger": null
+    },
+    "route": null,
+    "planned": null,
+    "last_close_good": 0,
+    "grasped": false,
+    "lifted": false,
+    "rebuild": {
+      "action": 68,
+      "retained": 0
+    }
+  },
+  {
+    "start": 1902,
+    "swap": "native",
+    "method": "switch",
+    "components": {
+      "physical": 1902,
+      "history": 1902,
+      "motion": 1902,
+      "bias": 1902
+    },
+    "outcome": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 334
+    },
+    "descent": 42,
+    "switch": 45,
+    "first_contact": {
+      "action": 96,
+      "substep": 13,
+      "ms_from_switch": 2066,
+      "phase": "close",
+      "pads": [
+        "gripper_right_pad"
+      ],
+      "contacts": [
+        {
+          "geom": "gripper_right_pad",
+          "normal_N": 0.8997969599814897,
+          "pos_m": [
+            0.31929643703043326,
+            0.07354335271089976,
+            0.21684965505823817
+          ],
+          "dist_m": -0.0002937708217101954
+        },
+        {
+          "geom": "gripper_right_pad",
+          "normal_N": 0.648926795018167,
+          "pos_m": [
+            0.3193154540086779,
+            0.07352412228689811,
+            0.22992759782990513
+          ],
+          "dist_m": -0.00023967998445136946
+        }
+      ],
+      "drift_mm": 0.041652089099354944
+    },
+    "contact_point_offset_from_initial_cube_xy_mm": [
+      14.896717566071027,
+      -14.89555832841398
+    ],
+    "precontact_command_start_tool_offset_xy_mm": [
+      -2.2069179934718908,
+      -1.6715783172392695
+    ],
+    "first_each_geom": {
+      "gripper_right_pad": {
+        "action": 96,
+        "substep": 13,
+        "phase": "close"
+      },
+      "gripper_left_pad": {
+        "action": 96,
+        "substep": 14,
+        "phase": "close"
+      }
+    },
+    "first_bilateral": {
+      "action": 96,
+      "substep": 14,
+      "ms_from_switch": 2068,
+      "phase": "close",
+      "pads": [
+        "gripper_left_pad",
+        "gripper_right_pad"
+      ]
+    },
+    "one_mm": {
+      "action": 103,
+      "substep": 6,
+      "ms_from_switch": 2332,
+      "phase": "close",
+      "xy_delta_mm": [
+        0.36649287260620556,
+        0.9313810390422644
+      ],
+      "drift_mm": 1.000893433667439,
+      "pads": [
+        "gripper_left_pad",
+        "gripper_right_pad"
+      ]
+    },
+    "eight_mm": {
+      "action": 138,
+      "substep": 8,
+      "ms_from_switch": 3736,
+      "phase": "lift",
+      "xy_delta_mm": [
+        0.47968549132099136,
+        -8.023200666739893
+      ],
+      "drift_mm": 8.037527425107756,
+      "pads": [
+        "gripper_left_pad",
+        "gripper_right_pad"
+      ]
+    },
+    "peak_preclose_mm": 4.440892098500626e-13,
+    "close": 96,
+    "entry_drift_xy_mm": [
+      4.440892098500626e-13,
+      0.0
+    ],
+    "preclose_loaded_ms": 0,
+    "preclose_normal_impulse_Ns": 0.0,
+    "preclose_contact_span_ms": 0,
+    "switch_entry_offset_xyz_mm": [
+      -0.8778241082902927,
+      -9.799152583287341,
+      67.38958830276687
+    ],
+    "entry_tool_minus_cube_xy_mm": [
+      -2.206917993472335,
+      -1.6715783172392695
+    ],
+    "entry_axis_error": 0.010119270216341378,
+    "ready": {
+      "action": 96,
+      "substep": 0,
+      "ms_from_switch": 2040,
+      "phase": "close",
+      "trigger": null
+    },
+    "aborted": null,
+    "route": null,
+    "planned": null,
+    "last_close_good": 40,
+    "grasped": true,
+    "lifted": true,
+    "rebuild": {
+      "action": 64,
+      "retained": 0
+    }
+  },
+  {
+    "start": 1902,
+    "swap": "motion",
+    "method": "E120",
+    "components": {
+      "physical": 1902,
+      "history": 1902,
+      "motion": 208,
+      "bias": 1902
+    },
+    "outcome": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 7.375621730343565,
+      "steps": 386
+    },
+    "descent": 80,
+    "switch": 83,
+    "first_contact": {
+      "action": 94,
+      "substep": 14,
+      "ms_from_switch": 468,
+      "phase": "descend",
+      "pads": [
+        "gripper_left_pad"
+      ],
+      "contacts": [
+        {
+          "geom": "gripper_left_pad",
+          "normal_N": 1.3767668965815314,
+          "pos_m": [
+            0.28940015096389926,
+            0.09884716752272416,
+            0.22985384382160506
+          ],
+          "dist_m": -0.00014751054107658913
+        },
+        {
+          "geom": "gripper_left_pad",
+          "normal_N": 1.6328709573713867,
+          "pos_m": [
+            0.29594206418123686,
+            0.10343891103931374,
+            0.2298729803016202
+          ],
+          "dist_m": -0.00010923692603656555
+        },
+        {
+          "geom": "gripper_left_pad",
+          "normal_N": 0.9747248316939309,
+          "pos_m": [
+            0.28939994257451307,
+            0.10343891103931374,
+            0.22988946275330074
+          ],
+          "dist_m": -7.627145850873531e-05
+        }
+      ],
+      "drift_mm": 0.0180968330572834
+    },
+    "contact_point_offset_from_initial_cube_xy_mm": [
+      -14.999568500462967,
+      10.408256483410414
+    ],
+    "precontact_command_start_tool_offset_xy_mm": [
+      4.022390742754456,
+      -23.42730651504711
+    ],
+    "first_each_geom": {
+      "gripper_left_pad": {
+        "action": 94,
+        "substep": 14,
+        "phase": "descend"
+      },
+      "gripper_right_pad": {
+        "action": 138,
+        "substep": 10,
+        "phase": "close"
+      }
+    },
+    "first_bilateral": {
+      "action": 138,
+      "substep": 17,
+      "ms_from_switch": 2234,
+      "phase": "close",
+      "pads": [
+        "gripper_left_pad",
+        "gripper_right_pad"
+      ]
+    },
+    "one_mm": {
+      "action": 95,
+      "substep": 7,
+      "ms_from_switch": 494,
+      "phase": "descend",
+      "xy_delta_mm": [
+        -0.43073941275301175,
+        1.005850641874348
+      ],
+      "drift_mm": 1.0941992302400179,
+      "pads": [
+        "gripper_left_pad"
+      ]
+    },
+    "eight_mm": {
+      "action": 189,
+      "substep": 14,
+      "ms_from_switch": 4268,
+      "phase": "lift",
+      "xy_delta_mm": [
+        8.056163660051519,
+        0.1905815121182458
+      ],
+      "drift_mm": 8.058417600887656,
+      "pads": [
+        "gripper_left_pad",
+        "gripper_right_pad"
+      ]
+    },
+    "peak_preclose_mm": 7.742168274824027,
+    "close": 138,
+    "entry_drift_xy_mm": [
+      2.7145902035999314,
+      -5.661161675941703
+    ],
+    "preclose_loaded_ms": 172,
+    "preclose_normal_impulse_Ns": 1.227083246447509,
+    "preclose_contact_span_ms": 172,
+    "switch_entry_offset_xyz_mm": [
+      -2.2250461235612806,
+      -28.130240295951875,
+      63.57184268680799
+    ],
+    "entry_tool_minus_cube_xy_mm": [
+      -4.021423679568869,
+      3.4688000948921713
+    ],
+    "entry_axis_error": 0.004717801838582878,
+    "ready": {
+      "action": 138,
+      "substep": 0,
+      "ms_from_switch": 2200,
+      "phase": "close",
+      "trigger": null
+    },
+    "aborted": null,
+    "route": null,
+    "planned": null,
+    "last_close_good": 40,
+    "grasped": true,
+    "lifted": true,
+    "rebuild": {
+      "action": 106,
+      "retained": 0
+    }
+  },
+  {
+    "start": 1902,
+    "swap": "motion",
+    "method": "switch",
+    "components": {
+      "physical": 1902,
+      "history": 1902,
+      "motion": 208,
+      "bias": 1902
+    },
+    "outcome": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.0126013908704525,
+      "steps": 373
+    },
+    "descent": 80,
+    "switch": 83,
+    "first_contact": {
+      "action": 91,
+      "substep": 9,
+      "ms_from_switch": 338,
+      "phase": "descend",
+      "pads": [
+        "gripper_left_pad"
+      ],
+      "contacts": [
+        {
+          "geom": "gripper_left_pad",
+          "normal_N": 1.8161734207711113,
+          "pos_m": [
+            0.2938879855942659,
+            0.10343573218806842,
+            0.22986893889830243
+          ],
+          "dist_m": -0.00011749000556655156
+        }
+      ],
+      "drift_mm": 0.011062738549536138
+    },
+    "contact_point_offset_from_initial_cube_xy_mm": [
+      -10.511733870096352,
+      14.996821148754682
+    ],
+    "precontact_command_start_tool_offset_xy_mm": [
+      -4.779084607895556,
+      -28.090144318746972
+    ],
+    "first_each_geom": {
+      "gripper_left_pad": {
+        "action": 91,
+        "substep": 9,
+        "phase": "descend"
+      },
+      "gripper_right_pad": {
+        "action": 135,
+        "substep": 12,
+        "phase": "close"
+      }
+    },
+    "first_bilateral": {
+      "action": 135,
+      "substep": 15,
+      "ms_from_switch": 2110,
+      "phase": "close",
+      "pads": [
+        "gripper_left_pad",
+        "gripper_right_pad"
+      ]
+    },
+    "one_mm": {
+      "action": 92,
+      "substep": 3,
+      "ms_from_switch": 366,
+      "phase": "descend",
+      "xy_delta_mm": [
+        -0.25286521837386555,
+        1.1102138448765149
+      ],
+      "drift_mm": 1.1386463893671102,
+      "pads": [
+        "gripper_left_pad"
+      ]
+    },
+    "eight_mm": {
+      "action": 177,
+      "substep": 10,
+      "ms_from_switch": 3780,
+      "phase": "lift",
+      "xy_delta_mm": [
+        1.9626655112717772,
+        -7.810053311180412
+      ],
+      "drift_mm": 8.052886975030496,
+      "pads": [
+        "gripper_left_pad",
+        "gripper_right_pad"
+      ]
+    },
+    "peak_preclose_mm": 4.414175188148713,
+    "close": 135,
+    "entry_drift_xy_mm": [
+      1.1346070778686657,
+      -1.2374948110634165
+    ],
+    "preclose_loaded_ms": 102,
+    "preclose_normal_impulse_Ns": 0.5499839875890012,
+    "preclose_contact_span_ms": 102,
+    "switch_entry_offset_xyz_mm": [
+      -2.2250461235612806,
+      -28.130240295951875,
+      63.57184268680799
+    ],
+    "entry_tool_minus_cube_xy_mm": [
+      -3.7090568499609233,
+      -0.7535336734959264
+    ],
+    "entry_axis_error": 0.009217690921646092,
+    "ready": {
+      "action": 135,
+      "substep": 0,
+      "ms_from_switch": 2080,
+      "phase": "close",
+      "trigger": null
+    },
+    "aborted": null,
+    "route": null,
+    "planned": null,
+    "last_close_good": 40,
+    "grasped": true,
+    "lifted": true,
+    "rebuild": {
+      "action": 103,
+      "retained": 0
+    }
+  },
+  {
+    "start": 1902,
+    "swap": "bias",
+    "method": "E120",
+    "components": {
+      "physical": 1902,
+      "history": 1902,
+      "motion": 1902,
+      "bias": 208
+    },
+    "outcome": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 21.97916643160185,
+      "steps": 638
+    },
+    "descent": 47,
+    "switch": 50,
+    "first_contact": {
+      "action": 61,
+      "substep": 12,
+      "ms_from_switch": 464,
+      "phase": "descend",
+      "pads": [
+        "gripper_left_pad"
+      ],
+      "contacts": [
+        {
+          "geom": "gripper_left_pad",
+          "normal_N": 1.3357174802738154,
+          "pos_m": [
+            0.28940027947894714,
+            0.09385428117971957,
+            0.22990206784968206
+          ],
+          "dist_m": -5.1072243206025545e-05
+        }
+      ],
+      "drift_mm": 0.007330008516517888
+    },
+    "contact_point_offset_from_initial_cube_xy_mm": [
+      -14.999439985415087,
+      5.4153701404058285
+    ],
+    "precontact_command_start_tool_offset_xy_mm": [
+      10.377206102001214,
+      -25.7697867578148
+    ],
+    "first_each_geom": {
+      "gripper_left_pad": {
+        "action": 61,
+        "substep": 12,
+        "phase": "descend"
+      }
+    },
+    "first_bilateral": null,
+    "one_mm": {
+      "action": 62,
+      "substep": 13,
+      "ms_from_switch": 506,
+      "phase": "descend",
+      "xy_delta_mm": [
+        -0.6679942749309165,
+        0.7680319346979186
+      ],
+      "drift_mm": 1.0178847695374504,
+      "pads": [
+        "gripper_left_pad"
+      ]
+    },
+    "eight_mm": {
+      "action": 68,
+      "substep": 15,
+      "ms_from_switch": 750,
+      "phase": "descend",
+      "xy_delta_mm": [
+        -4.116337970484052,
+        6.868135632140948
+      ],
+      "drift_mm": 8.00721707890656,
+      "pads": [
+        "gripper_left_pad"
+      ]
+    },
+    "peak_preclose_mm": 21.9805044020051,
+    "close": 106,
+    "entry_drift_xy_mm": [
+      0.8892882857834405,
+      20.653316370979322
+    ],
+    "preclose_loaded_ms": 584,
+    "preclose_normal_impulse_Ns": 2.0114704447010943,
+    "preclose_contact_span_ms": 1310,
+    "switch_entry_offset_xyz_mm": [
+      1.7761063039130054,
+      -8.796824773741289,
+      69.67602167813408
+    ],
+    "entry_tool_minus_cube_xy_mm": [
+      0.2845863295865003,
+      -22.51567220453059
+    ],
+    "entry_axis_error": 0.005956589753572943,
+    "ready": null,
+    "aborted": {
+      "action": 146,
+      "substep": 0,
+      "ms_from_switch": 3840,
+      "phase": "lift",
+      "trigger": null
+    },
+    "route": null,
+    "planned": null,
+    "last_close_good": 0,
+    "grasped": false,
+    "lifted": false,
+    "rebuild": {
+      "action": 74,
+      "retained": 0
+    }
+  },
+  {
+    "start": 1902,
+    "swap": "bias",
+    "method": "switch",
+    "components": {
+      "physical": 1902,
+      "history": 1902,
+      "motion": 1902,
+      "bias": 208
+    },
+    "outcome": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 337
+    },
+    "descent": 47,
+    "switch": 50,
+    "first_contact": {
+      "action": 101,
+      "substep": 12,
+      "ms_from_switch": 2064,
+      "phase": "close",
+      "pads": [
+        "gripper_left_pad"
+      ],
+      "contacts": [
+        {
+          "geom": "gripper_left_pad",
+          "normal_N": 0.9056139263552023,
+          "pos_m": [
+            0.2894216304017929,
+            0.10341627893309266,
+            0.2181274099911164
+          ],
+          "dist_m": -6.300209276478165e-05
+        },
+        {
+          "geom": "gripper_left_pad",
+          "normal_N": 0.7354378263989947,
+          "pos_m": [
+            0.28943732429890134,
+            0.10340006849264427,
+            0.22992739107870705
+          ],
+          "dist_m": -0.00010812788277794486
+        }
+      ],
+      "drift_mm": 0.044303100799206685
+    },
+    "contact_point_offset_from_initial_cube_xy_mm": [
+      -14.97808906256931,
+      14.977367893778917
+    ],
+    "precontact_command_start_tool_offset_xy_mm": [
+      0.07052975028021269,
+      -2.1184063123800003
+    ],
+    "first_each_geom": {
+      "gripper_left_pad": {
+        "action": 101,
+        "substep": 12,
+        "phase": "close"
+      },
+      "gripper_right_pad": {
+        "action": 101,
+        "substep": 15,
+        "phase": "close"
+      }
+    },
+    "first_bilateral": {
+      "action": 101,
+      "substep": 15,
+      "ms_from_switch": 2070,
+      "phase": "close",
+      "pads": [
+        "gripper_left_pad",
+        "gripper_right_pad"
+      ]
+    },
+    "one_mm": {
+      "action": 102,
+      "substep": 2,
+      "ms_from_switch": 2084,
+      "phase": "close",
+      "xy_delta_mm": [
+        0.8074821396703569,
+        -0.6804525396023192
+      ],
+      "drift_mm": 1.0559559955499394,
+      "pads": [
+        "gripper_left_pad",
+        "gripper_right_pad"
+      ]
+    },
+    "eight_mm": {
+      "action": 142,
+      "substep": 18,
+      "ms_from_switch": 3716,
+      "phase": "lift",
+      "xy_delta_mm": [
+        -1.7260695624430888,
+        -7.902907554207167
+      ],
+      "drift_mm": 8.089206632589947,
+      "pads": [
+        "gripper_left_pad",
+        "gripper_right_pad"
+      ]
+    },
+    "peak_preclose_mm": 4.440892098500626e-13,
+    "close": 101,
+    "entry_drift_xy_mm": [
+      4.440892098500626e-13,
+      0.0
+    ],
+    "preclose_loaded_ms": 0,
+    "preclose_normal_impulse_Ns": 0.0,
+    "preclose_contact_span_ms": 0,
+    "switch_entry_offset_xyz_mm": [
+      1.7761063039130054,
+      -8.796824773741289,
+      69.67602167813408
+    ],
+    "entry_tool_minus_cube_xy_mm": [
+      0.0705297502797686,
+      -2.1184063123800003
+    ],
+    "entry_axis_error": 0.005432060783540737,
+    "ready": {
+      "action": 101,
+      "substep": 0,
+      "ms_from_switch": 2040,
+      "phase": "close",
+      "trigger": null
+    },
+    "aborted": null,
+    "route": null,
+    "planned": null,
+    "last_close_good": 40,
+    "grasped": true,
+    "lifted": true,
+    "rebuild": {
+      "action": 69,
+      "retained": 0
+    }
+  },
+  {
+    "start": 1902,
+    "swap": "both",
+    "method": "E120",
+    "components": {
+      "physical": 1902,
+      "history": 1902,
+      "motion": 208,
+      "bias": 208
+    },
+    "outcome": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.643508718240034,
+      "steps": 390
+    },
+    "descent": 80,
+    "switch": 83,
+    "first_contact": {
+      "action": 93,
+      "substep": 14,
+      "ms_from_switch": 428,
+      "phase": "descend",
+      "pads": [
+        "gripper_left_pad"
+      ],
+      "contacts": [
+        {
+          "geom": "gripper_left_pad",
+          "normal_N": 0.7504537714453337,
+          "pos_m": [
+            0.29308865107587145,
+            0.10343824964151326,
+            0.2298702361037016
+          ],
+          "dist_m": -0.00011473107826730595
+        },
+        {
+          "geom": "gripper_left_pad",
+          "normal_N": 0.6382208780988985,
+          "pos_m": [
+            0.28939971946436266,
+            0.10072225232896945,
+            0.22988589319218886
+          ],
+          "dist_m": -8.341481978693202e-05
+        },
+        {
+          "geom": "gripper_left_pad",
+          "normal_N": 0.5912688465810554,
+          "pos_m": [
+            0.28939971946436266,
+            0.10343832349109121,
+            0.22987664093188115
+          ],
+          "dist_m": -0.00010192057042890244
+        }
+      ],
+      "drift_mm": 0.008458044845740644
+    },
+    "contact_point_offset_from_initial_cube_xy_mm": [
+      -11.311068388490774,
+      14.999338602199513
+    ],
+    "precontact_command_start_tool_offset_xy_mm": [
+      1.1432359266470016,
+      -22.49883582634214
+    ],
+    "first_each_geom": {
+      "gripper_left_pad": {
+        "action": 93,
+        "substep": 14,
+        "phase": "descend"
+      },
+      "gripper_right_pad": {
+        "action": 137,
+        "substep": 14,
+        "phase": "close"
+      }
+    },
+    "first_bilateral": {
+      "action": 137,
+      "substep": 14,
+      "ms_from_switch": 2188,
+      "phase": "close",
+      "pads": [
+        "gripper_left_pad",
+        "gripper_right_pad"
+      ]
+    },
+    "one_mm": {
+      "action": 94,
+      "substep": 9,
+      "ms_from_switch": 458,
+      "phase": "descend",
+      "xy_delta_mm": [
+        -0.8752727660942816,
+        0.6105801160021518
+      ],
+      "drift_mm": 1.0671974949012653,
+      "pads": [
+        "gripper_left_pad"
+      ]
+    },
+    "eight_mm": {
+      "action": 182,
+      "substep": 7,
+      "ms_from_switch": 3974,
+      "phase": "lift",
+      "xy_delta_mm": [
+        -7.753384868855906,
+        -1.9725753393346896
+      ],
+      "drift_mm": 8.000376890744278,
+      "pads": [
+        "gripper_left_pad",
+        "gripper_right_pad"
+      ]
+    },
+    "peak_preclose_mm": 4.704721020448722,
+    "close": 137,
+    "entry_drift_xy_mm": [
+      1.167277971673153,
+      -0.8507236627496167
+    ],
+    "preclose_loaded_ms": 84,
+    "preclose_normal_impulse_Ns": 0.6102633319384975,
+    "preclose_contact_span_ms": 84,
+    "switch_entry_offset_xyz_mm": [
+      -0.2953434679861533,
+      -29.951972825481885,
+      64.7015634428093
+    ],
+    "entry_tool_minus_cube_xy_mm": [
+      -0.9260243532052681,
+      -1.3858642311672942
+    ],
+    "entry_axis_error": 0.0037925089592338434,
+    "ready": {
+      "action": 137,
+      "substep": 0,
+      "ms_from_switch": 2160,
+      "phase": "close",
+      "trigger": null
+    },
+    "aborted": null,
+    "route": null,
+    "planned": null,
+    "last_close_good": 40,
+    "grasped": true,
+    "lifted": true,
+    "rebuild": {
+      "action": 105,
+      "retained": 0
+    }
+  },
+  {
+    "start": 1902,
+    "swap": "both",
+    "method": "switch",
+    "components": {
+      "physical": 1902,
+      "history": 1902,
+      "motion": 208,
+      "bias": 208
+    },
+    "outcome": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 22.58222454884241,
+      "steps": 668
+    },
+    "descent": 80,
+    "switch": 83,
+    "first_contact": {
+      "action": 91,
+      "substep": 15,
+      "ms_from_switch": 350,
+      "phase": "descend",
+      "pads": [
+        "gripper_left_pad"
+      ],
+      "contacts": [
+        {
+          "geom": "gripper_left_pad",
+          "normal_N": 1.075412724258312,
+          "pos_m": [
+            0.3007891204388593,
+            0.10343891103931374,
+            0.22991087441310112
+          ],
+          "dist_m": -3.3446833607967313e-05
+        },
+        {
+          "geom": "gripper_left_pad",
+          "normal_N": 1.25460392207194,
+          "pos_m": [
+            0.301719250813861,
+            0.10198194490617454,
+            0.22989377949875095
+          ],
+          "dist_m": -6.76366623083291e-05
+        }
+      ],
+      "drift_mm": 0.015102366436966401
+    },
+    "contact_point_offset_from_initial_cube_xy_mm": [
+      -3.610599025502925,
+      15.0
+    ],
+    "precontact_command_start_tool_offset_xy_mm": [
+      -3.9414418740785773,
+      -34.44829802441437
+    ],
+    "first_each_geom": {
+      "gripper_left_pad": {
+        "action": 91,
+        "substep": 15,
+        "phase": "descend"
+      }
+    },
+    "first_bilateral": null,
+    "one_mm": {
+      "action": 92,
+      "substep": 6,
+      "ms_from_switch": 372,
+      "phase": "descend",
+      "xy_delta_mm": [
+        0.10781146921629015,
+        1.0157882785169214
+      ],
+      "drift_mm": 1.0214935827830471,
+      "pads": [
+        "gripper_left_pad"
+      ]
+    },
+    "eight_mm": {
+      "action": 95,
+      "substep": 15,
+      "ms_from_switch": 510,
+      "phase": "descend",
+      "xy_delta_mm": [
+        0.48795869386553115,
+        7.987170228265991
+      ],
+      "drift_mm": 8.00206173071775,
+      "pads": [
+        "gripper_left_pad"
+      ]
+    },
+    "peak_preclose_mm": 22.604364333972004,
+    "close": 136,
+    "entry_drift_xy_mm": [
+      2.994870899915958,
+      22.189900421633656
+    ],
+    "preclose_loaded_ms": 710,
+    "preclose_normal_impulse_Ns": 1.4384390298253138,
+    "preclose_contact_span_ms": 1312,
+    "switch_entry_offset_xyz_mm": [
+      -0.2953434679861533,
+      -29.951972825481885,
+      64.7015634428093
+    ],
+    "entry_tool_minus_cube_xy_mm": [
+      -2.990786484830532,
+      -24.697821289299718
+    ],
+    "entry_axis_error": 0.004329457658617044,
+    "ready": null,
+    "aborted": {
+      "action": 176,
+      "substep": 0,
+      "ms_from_switch": 3720,
+      "phase": "lift",
+      "trigger": null
+    },
+    "route": null,
+    "planned": null,
+    "last_close_good": 0,
+    "grasped": false,
+    "lifted": false,
+    "rebuild": {
+      "action": 104,
+      "retained": 0
+    }
+  }
+]

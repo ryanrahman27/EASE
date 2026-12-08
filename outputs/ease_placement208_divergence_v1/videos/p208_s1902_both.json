@@ -1,0 +1,27 @@
+{
+  "placement": 208,
+  "physical_cal": 1902,
+  "file": "p208_s1902_both.mp4",
+  "frames": 183,
+  "sha256": "104799aed6340f9b8e5abe5c3305b88872dfcb5693b99a22cb18c86e2d4d597e",
+  "E120": {
+    "success": true,
+    "collision": false,
+    "peak_mm": 4.643508718240034,
+    "steps": 390
+  },
+  "switch": {
+    "success": false,
+    "collision": false,
+    "peak_mm": 22.58222454884241,
+    "steps": 668
+  },
+  "verified_rendered_states": true,
+  "components": {
+    "physical": 1902,
+    "history": 1902,
+    "motion": 208,
+    "bias": 208
+  },
+  "swap": "both"
+}

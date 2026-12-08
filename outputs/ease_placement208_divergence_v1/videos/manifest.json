@@ -1,0 +1,218 @@
+[
+  {
+    "placement": 208,
+    "physical_cal": 208,
+    "file": "p208_s208_native.mp4",
+    "frames": 183,
+    "sha256": "e1e60ee09f300fe72591191d4dacd4742666c0b97f572853626ad73d3b1816d5",
+    "E120": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 23.473889850194706,
+      "steps": 671
+    },
+    "switch": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 0.05775741930991439,
+      "steps": 370
+    },
+    "verified_rendered_states": true,
+    "components": {
+      "physical": 208,
+      "history": 208,
+      "motion": 208,
+      "bias": 208
+    },
+    "swap": "native"
+  },
+  {
+    "placement": 208,
+    "physical_cal": 208,
+    "file": "p208_s208_motion.mp4",
+    "frames": 177,
+    "sha256": "4873726ae98925156d7eca061afd0b8db7d220b6da539fb4ace81c5c08e0738f",
+    "E120": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 21.67071251660015,
+      "steps": 646
+    },
+    "switch": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 341
+    },
+    "verified_rendered_states": true,
+    "components": {
+      "physical": 208,
+      "history": 208,
+      "motion": 1902,
+      "bias": 208
+    },
+    "swap": "motion"
+  },
+  {
+    "placement": 208,
+    "physical_cal": 208,
+    "file": "p208_s208_bias.mp4",
+    "frames": 182,
+    "sha256": "b7024fe85384b3c1a117f831d73f5ca691d9d3d3325976d1ba58293c091d94a0",
+    "E120": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 24.711304867465167,
+      "steps": 664
+    },
+    "switch": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 365
+    },
+    "verified_rendered_states": true,
+    "components": {
+      "physical": 208,
+      "history": 208,
+      "motion": 208,
+      "bias": 1902
+    },
+    "swap": "bias"
+  },
+  {
+    "placement": 208,
+    "physical_cal": 208,
+    "file": "p208_s208_both.mp4",
+    "frames": 175,
+    "sha256": "c5648e7c513e78417cd066c4c347d5961f15397723fe7bca7f15eb14d17578cb",
+    "E120": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 22.973467958293053,
+      "steps": 640
+    },
+    "switch": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 338
+    },
+    "verified_rendered_states": true,
+    "components": {
+      "physical": 208,
+      "history": 208,
+      "motion": 1902,
+      "bias": 1902
+    },
+    "swap": "both"
+  },
+  {
+    "placement": 208,
+    "physical_cal": 1902,
+    "file": "p208_s1902_native.mp4",
+    "frames": 172,
+    "sha256": "11e7bf27380aaa9476279268947e65775603abad5efc7a1b03e93ddd502544da",
+    "E120": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 23.57147839368828,
+      "steps": 632
+    },
+    "switch": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 334
+    },
+    "verified_rendered_states": true,
+    "components": {
+      "physical": 1902,
+      "history": 1902,
+      "motion": 1902,
+      "bias": 1902
+    },
+    "swap": "native"
+  },
+  {
+    "placement": 208,
+    "physical_cal": 1902,
+    "file": "p208_s1902_motion.mp4",
+    "frames": 139,
+    "sha256": "b3668ba342ee1b81df990a683d77a9cc45d6973ce48cb72048b81097f12812ac",
+    "E120": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 7.375621730343565,
+      "steps": 386
+    },
+    "switch": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.0126013908704525,
+      "steps": 373
+    },
+    "verified_rendered_states": true,
+    "components": {
+      "physical": 1902,
+      "history": 1902,
+      "motion": 208,
+      "bias": 1902
+    },
+    "swap": "motion"
+  },
+  {
+    "placement": 208,
+    "physical_cal": 1902,
+    "file": "p208_s1902_bias.mp4",
+    "frames": 174,
+    "sha256": "0e239fed484a6814e326e704083b72d947cb29c0f489c4c3bf4d16f7d34aada5",
+    "E120": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 21.97916643160185,
+      "steps": 638
+    },
+    "switch": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 337
+    },
+    "verified_rendered_states": true,
+    "components": {
+      "physical": 1902,
+      "history": 1902,
+      "motion": 1902,
+      "bias": 208
+    },
+    "swap": "bias"
+  },
+  {
+    "placement": 208,
+    "physical_cal": 1902,
+    "file": "p208_s1902_both.mp4",
+    "frames": 183,
+    "sha256": "104799aed6340f9b8e5abe5c3305b88872dfcb5693b99a22cb18c86e2d4d597e",
+    "E120": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.643508718240034,
+      "steps": 390
+    },
+    "switch": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 22.58222454884241,
+      "steps": 668
+    },
+    "verified_rendered_states": true,
+    "components": {
+      "physical": 1902,
+      "history": 1902,
+      "motion": 208,
+      "bias": 208
+    },
+    "swap": "both"
+  }
+]

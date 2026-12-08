@@ -1,0 +1,27 @@
+{
+  "placement": 208,
+  "physical_cal": 208,
+  "file": "p208_s208_native.mp4",
+  "frames": 183,
+  "sha256": "e1e60ee09f300fe72591191d4dacd4742666c0b97f572853626ad73d3b1816d5",
+  "E120": {
+    "success": false,
+    "collision": false,
+    "peak_mm": 23.473889850194706,
+    "steps": 671
+  },
+  "switch": {
+    "success": true,
+    "collision": false,
+    "peak_mm": 0.05775741930991439,
+    "steps": 370
+  },
+  "verified_rendered_states": true,
+  "components": {
+    "physical": 208,
+    "history": 208,
+    "motion": 208,
+    "bias": 208
+  },
+  "swap": "native"
+}
