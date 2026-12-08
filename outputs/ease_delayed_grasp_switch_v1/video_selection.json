@@ -1,0 +1,674 @@
+[
+  {
+    "case": 25,
+    "cohort": "E185",
+    "body": 1850103,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 426,
+      "grasped": true,
+      "lifted": true
+    },
+    "a3": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 675,
+      "grasped": false,
+      "lifted": false
+    },
+    "a6": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 675,
+      "grasped": false,
+      "lifted": false
+    },
+    "k3": 14,
+    "k6": 17,
+    "tags": [
+      "late warning protects grasp"
+    ],
+    "models": {
+      "early": {
+        "score": 0.033154414807056574,
+        "q75": 0.027347714586699615,
+        "rescue_cut": 0.027347714586699615
+      },
+      "late": {
+        "score": 0.07310165460131124,
+        "q75": 0.02675075929494236,
+        "rescue_cut": 0.02675075929494236
+      },
+      "stale": {
+        "score": 0.018345815944109722,
+        "q75": 0.02861802657606652,
+        "rescue_cut": 0.02861802657606652
+      },
+      "six_history": {
+        "score": 0.057151541659365555,
+        "q75": 0.02693728971221554,
+        "rescue_cut": 0.02693728971221554
+      }
+    }
+  },
+  {
+    "case": 154,
+    "cohort": "E185",
+    "body": 1850103,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 18.191033751327744,
+      "steps": 563,
+      "grasped": true,
+      "lifted": true
+    },
+    "a3": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 672,
+      "grasped": false,
+      "lifted": false
+    },
+    "a6": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 672,
+      "grasped": false,
+      "lifted": false
+    },
+    "k3": 11,
+    "k6": 14,
+    "tags": [
+      "missed late loss"
+    ],
+    "models": {
+      "early": {
+        "score": 0.10720303236069187,
+        "q75": 0.027347714586699615,
+        "rescue_cut": 0.027347714586699615
+      },
+      "late": {
+        "score": 0.011082069369453166,
+        "q75": 0.02675075929494236,
+        "rescue_cut": 0.02675075929494236
+      },
+      "stale": {
+        "score": 0.037339392250953195,
+        "q75": 0.02861802657606652,
+        "rescue_cut": 0.02861802657606652
+      },
+      "six_history": {
+        "score": 0.012926323942846273,
+        "q75": 0.02693728971221554,
+        "rescue_cut": 0.02693728971221554
+      }
+    }
+  },
+  {
+    "case": 152,
+    "cohort": "E185",
+    "body": 1850103,
+    "baseline": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 11.481556472638268,
+      "steps": 675,
+      "grasped": false,
+      "lifted": false
+    },
+    "a3": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 11.284670067717977,
+      "steps": 675,
+      "grasped": false,
+      "lifted": false
+    },
+    "a6": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 17.111402025416663,
+      "steps": 509,
+      "grasped": true,
+      "lifted": true
+    },
+    "k3": 14,
+    "k6": 17,
+    "tags": [
+      "late warning blocks rescue"
+    ],
+    "models": {
+      "early": {
+        "score": 0.056733349888966236,
+        "q75": 0.027347714586699615,
+        "rescue_cut": 0.027347714586699615
+      },
+      "late": {
+        "score": 0.05943842212129032,
+        "q75": 0.02675075929494236,
+        "rescue_cut": 0.02675075929494236
+      },
+      "stale": {
+        "score": 0.040861016218982006,
+        "q75": 0.02861802657606652,
+        "rescue_cut": 0.02861802657606652
+      },
+      "six_history": {
+        "score": 0.07694147729575829,
+        "q75": 0.02693728971221554,
+        "rescue_cut": 0.02693728971221554
+      }
+    }
+  },
+  {
+    "case": 15,
+    "cohort": "E185",
+    "body": 1850101,
+    "baseline": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 320,
+      "grasped": true,
+      "lifted": true
+    },
+    "a3": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 280,
+      "grasped": true,
+      "lifted": true
+    },
+    "a6": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 290,
+      "grasped": true,
+      "lifted": true
+    },
+    "k3": 20,
+    "k6": 23,
+    "tags": [
+      "late rescue allowed"
+    ],
+    "models": {
+      "early": {
+        "score": 0.006693426781419739,
+        "q75": 0.037347277267163435,
+        "rescue_cut": 0.1166071828485889
+      },
+      "late": {
+        "score": 0.023036184495980303,
+        "q75": 0.045095620581678944,
+        "rescue_cut": 0.11475450566277609
+      },
+      "stale": {
+        "score": 0.008496698612149807,
+        "q75": 0.046393923285486936,
+        "rescue_cut": 0.10280775474537869
+      },
+      "six_history": {
+        "score": 0.008819142288277095,
+        "q75": 0.045045268648658446,
+        "rescue_cut": 0.11488138925333863
+      }
+    }
+  },
+  {
+    "case": 144,
+    "cohort": "E185",
+    "body": 1850102,
+    "baseline": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 74.66989598332749,
+      "steps": 735,
+      "grasped": false,
+      "lifted": false
+    },
+    "a3": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 2.7755575615628914e-13,
+      "steps": 478,
+      "grasped": true,
+      "lifted": true
+    },
+    "a6": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 73.63558833997199,
+      "steps": 720,
+      "grasped": false,
+      "lifted": false
+    },
+    "k3": 83,
+    "k6": 86,
+    "tags": [
+      "rescue lost by waiting"
+    ],
+    "models": {
+      "early": {
+        "score": 0.0019950012628458724,
+        "q75": 0.040644444971894025,
+        "rescue_cut": 0.1101497344683901
+      },
+      "late": {
+        "score": 0.0008971559747555307,
+        "q75": 0.046174742355474474,
+        "rescue_cut": 0.11554904377346098
+      },
+      "stale": {
+        "score": 0.0007130210869706831,
+        "q75": 0.0485747805059825,
+        "rescue_cut": 0.10071682086392748
+      },
+      "six_history": {
+        "score": 0.0005498265688923666,
+        "q75": 0.04578368545555473,
+        "rescue_cut": 0.11388464823253201
+      }
+    }
+  },
+  {
+    "case": 26,
+    "cohort": "E185",
+    "body": 1850103,
+    "baseline": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 16.10020698584994,
+      "steps": 674,
+      "grasped": false,
+      "lifted": false
+    },
+    "a3": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 6.698142773133176,
+      "steps": 674,
+      "grasped": false,
+      "lifted": false
+    },
+    "a6": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 25.297437445066045,
+      "steps": 483,
+      "grasped": true,
+      "lifted": true
+    },
+    "k3": 13,
+    "k6": 16,
+    "tags": [
+      "rescue gained by waiting"
+    ],
+    "models": {
+      "early": {
+        "score": 0.047766478237076256,
+        "q75": 0.027347714586699615,
+        "rescue_cut": 0.027347714586699615
+      },
+      "late": {
+        "score": 0.024997380545437202,
+        "q75": 0.02675075929494236,
+        "rescue_cut": 0.02675075929494236
+      },
+      "stale": {
+        "score": 0.03604860359047732,
+        "q75": 0.02861802657606652,
+        "rescue_cut": 0.02861802657606652
+      },
+      "six_history": {
+        "score": 0.03201780893107977,
+        "q75": 0.02693728971221554,
+        "rescue_cut": 0.02693728971221554
+      }
+    }
+  },
+  {
+    "case": 36,
+    "cohort": "E187",
+    "body": 1850103,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 10.624578707197754,
+      "steps": 492,
+      "grasped": true,
+      "lifted": true
+    },
+    "a3": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 0.5919220185191385,
+      "steps": 473,
+      "grasped": true,
+      "lifted": true
+    },
+    "a6": {
+      "success": false,
+      "collision": true,
+      "peak_mm": 1.965054987189681,
+      "steps": 672,
+      "grasped": false,
+      "lifted": false
+    },
+    "k3": 11,
+    "k6": 14,
+    "tags": [
+      "late warning protects grasp"
+    ],
+    "models": {
+      "early": {
+        "score": 0.07725090062013805,
+        "q75": 0.027347714586699615,
+        "rescue_cut": 0.027347714586699615
+      },
+      "late": {
+        "score": 0.12130725215375793,
+        "q75": 0.02675075929494236,
+        "rescue_cut": 0.02675075929494236
+      },
+      "stale": {
+        "score": 0.03602418545858178,
+        "q75": 0.02861802657606652,
+        "rescue_cut": 0.02861802657606652
+      },
+      "six_history": {
+        "score": 0.1414837422690754,
+        "q75": 0.02693728971221554,
+        "rescue_cut": 0.02693728971221554
+      }
+    }
+  },
+  {
+    "case": 0,
+    "cohort": "E187",
+    "body": 1850102,
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 3.2801644826139005,
+      "steps": 482,
+      "grasped": true,
+      "lifted": true
+    },
+    "a3": {
+      "success": false,
+      "collision": true,
+      "peak_mm": 70.52598354039893,
+      "steps": 722,
+      "grasped": false,
+      "lifted": false
+    },
+    "a6": {
+      "success": false,
+      "collision": true,
+      "peak_mm": 72.32702945015316,
+      "steps": 735,
+      "grasped": false,
+      "lifted": false
+    },
+    "k3": 83,
+    "k6": 86,
+    "tags": [
+      "missed late loss"
+    ],
+    "models": {
+      "early": {
+        "score": 0.003560297812498248,
+        "q75": 0.040644444971894025,
+        "rescue_cut": 0.1101497344683901
+      },
+      "late": {
+        "score": 0.00132412008160331,
+        "q75": 0.046174742355474474,
+        "rescue_cut": 0.11554904377346098
+      },
+      "stale": {
+        "score": 0.0007065166637303166,
+        "q75": 0.0485747805059825,
+        "rescue_cut": 0.10071682086392748
+      },
+      "six_history": {
+        "score": 0.000521161529736275,
+        "q75": 0.04578368545555473,
+        "rescue_cut": 0.11388464823253201
+      }
+    }
+  },
+  {
+    "case": 37,
+    "cohort": "E187",
+    "body": 1850103,
+    "baseline": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 672,
+      "grasped": false,
+      "lifted": false
+    },
+    "a3": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 0.12147417101084665,
+      "steps": 496,
+      "grasped": true,
+      "lifted": true
+    },
+    "a6": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 480,
+      "grasped": true,
+      "lifted": true
+    },
+    "k3": 11,
+    "k6": 14,
+    "tags": [
+      "late warning blocks rescue"
+    ],
+    "models": {
+      "early": {
+        "score": 0.10788428858108204,
+        "q75": 0.027347714586699615,
+        "rescue_cut": 0.027347714586699615
+      },
+      "late": {
+        "score": 0.05453783062313481,
+        "q75": 0.02675075929494236,
+        "rescue_cut": 0.02675075929494236
+      },
+      "stale": {
+        "score": 0.028735910148819054,
+        "q75": 0.02861802657606652,
+        "rescue_cut": 0.02861802657606652
+      },
+      "six_history": {
+        "score": 0.049825095331367725,
+        "q75": 0.02693728971221554,
+        "rescue_cut": 0.02693728971221554
+      }
+    }
+  },
+  {
+    "case": 12,
+    "cohort": "E187",
+    "body": 1850102,
+    "baseline": {
+      "success": false,
+      "collision": true,
+      "peak_mm": 24.084926592154304,
+      "steps": 743,
+      "grasped": false,
+      "lifted": false
+    },
+    "a3": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 1.1336459079267072e-09,
+      "steps": 655,
+      "grasped": true,
+      "lifted": true
+    },
+    "a6": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 1.1335823285654988e-09,
+      "steps": 596,
+      "grasped": true,
+      "lifted": true
+    },
+    "k3": 83,
+    "k6": 86,
+    "tags": [
+      "late rescue allowed"
+    ],
+    "models": {
+      "early": {
+        "score": 0.0007168620951137323,
+        "q75": 0.040644444971894025,
+        "rescue_cut": 0.1101497344683901
+      },
+      "late": {
+        "score": 0.0008022883229171254,
+        "q75": 0.046174742355474474,
+        "rescue_cut": 0.11554904377346098
+      },
+      "stale": {
+        "score": 0.00012604891532896418,
+        "q75": 0.0485747805059825,
+        "rescue_cut": 0.10071682086392748
+      },
+      "six_history": {
+        "score": 0.0002236298078034384,
+        "q75": 0.04578368545555473,
+        "rescue_cut": 0.11388464823253201
+      }
+    }
+  },
+  {
+    "case": 11,
+    "cohort": "E187",
+    "body": 1850102,
+    "baseline": {
+      "success": false,
+      "collision": true,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 501,
+      "grasped": true,
+      "lifted": true
+    },
+    "a3": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 400,
+      "grasped": true,
+      "lifted": true
+    },
+    "a6": {
+      "success": false,
+      "collision": true,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 474,
+      "grasped": true,
+      "lifted": true
+    },
+    "k3": 83,
+    "k6": 86,
+    "tags": [
+      "rescue lost by waiting"
+    ],
+    "models": {
+      "early": {
+        "score": 0.04559531513241784,
+        "q75": 0.040644444971894025,
+        "rescue_cut": 0.1101497344683901
+      },
+      "late": {
+        "score": 0.031442043728415345,
+        "q75": 0.046174742355474474,
+        "rescue_cut": 0.11554904377346098
+      },
+      "stale": {
+        "score": 0.042118599683845036,
+        "q75": 0.0485747805059825,
+        "rescue_cut": 0.10071682086392748
+      },
+      "six_history": {
+        "score": 0.0399949022409482,
+        "q75": 0.04578368545555473,
+        "rescue_cut": 0.11388464823253201
+      }
+    }
+  },
+  {
+    "case": 35,
+    "cohort": "E187",
+    "body": 1850103,
+    "baseline": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 33.403613361525096,
+      "steps": 672,
+      "grasped": false,
+      "lifted": false
+    },
+    "a3": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 8.208895266484676,
+      "steps": 786,
+      "grasped": false,
+      "lifted": false
+    },
+    "a6": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 480,
+      "grasped": true,
+      "lifted": true
+    },
+    "k3": 11,
+    "k6": 14,
+    "tags": [
+      "rescue gained by waiting"
+    ],
+    "models": {
+      "early": {
+        "score": 0.07420110590552854,
+        "q75": 0.027347714586699615,
+        "rescue_cut": 0.027347714586699615
+      },
+      "late": {
+        "score": 0.015439547995242449,
+        "q75": 0.02675075929494236,
+        "rescue_cut": 0.02675075929494236
+      },
+      "stale": {
+        "score": 0.0336705419379301,
+        "q75": 0.02861802657606652,
+        "rescue_cut": 0.02861802657606652
+      },
+      "six_history": {
+        "score": 0.017252618541012215,
+        "q75": 0.02693728971221554,
+        "rescue_cut": 0.02693728971221554
+      }
+    }
+  }
+]

@@ -1,0 +1,64 @@
+{
+  "case": 0,
+  "cohort": "E187",
+  "body": 1850102,
+  "baseline": {
+    "success": true,
+    "collision": false,
+    "peak_mm": 3.2801644826139005,
+    "steps": 482,
+    "grasped": true,
+    "lifted": true
+  },
+  "a3": {
+    "success": false,
+    "collision": true,
+    "peak_mm": 70.52598354039893,
+    "steps": 722,
+    "grasped": false,
+    "lifted": false
+  },
+  "a6": {
+    "success": false,
+    "collision": true,
+    "peak_mm": 72.32702945015316,
+    "steps": 735,
+    "grasped": false,
+    "lifted": false
+  },
+  "k3": 83,
+  "k6": 86,
+  "tags": [
+    "missed late loss"
+  ],
+  "models": {
+    "early": {
+      "score": 0.003560297812498248,
+      "q75": 0.040644444971894025,
+      "rescue_cut": 0.1101497344683901
+    },
+    "late": {
+      "score": 0.00132412008160331,
+      "q75": 0.046174742355474474,
+      "rescue_cut": 0.11554904377346098
+    },
+    "stale": {
+      "score": 0.0007065166637303166,
+      "q75": 0.0485747805059825,
+      "rescue_cut": 0.10071682086392748
+    },
+    "six_history": {
+      "score": 0.000521161529736275,
+      "q75": 0.04578368545555473,
+      "rescue_cut": 0.11388464823253201
+    }
+  },
+  "file": "E187_0.mp4",
+  "sha256": "5f20eaeac3f7cba446df317dede55a1454eb1fd434b07f1b4529afd5807384b8",
+  "frames": 134,
+  "prefix_verified": [
+    83,
+    86
+  ],
+  "displayed_states_verified": true
+}

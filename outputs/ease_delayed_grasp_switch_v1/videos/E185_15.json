@@ -1,0 +1,64 @@
+{
+  "case": 15,
+  "cohort": "E185",
+  "body": 1850101,
+  "baseline": {
+    "success": false,
+    "collision": false,
+    "peak_mm": 4.440892098500626e-13,
+    "steps": 320,
+    "grasped": true,
+    "lifted": true
+  },
+  "a3": {
+    "success": true,
+    "collision": false,
+    "peak_mm": 4.440892098500626e-13,
+    "steps": 280,
+    "grasped": true,
+    "lifted": true
+  },
+  "a6": {
+    "success": true,
+    "collision": false,
+    "peak_mm": 4.440892098500626e-13,
+    "steps": 290,
+    "grasped": true,
+    "lifted": true
+  },
+  "k3": 20,
+  "k6": 23,
+  "tags": [
+    "late rescue allowed"
+  ],
+  "models": {
+    "early": {
+      "score": 0.006693426781419739,
+      "q75": 0.037347277267163435,
+      "rescue_cut": 0.1166071828485889
+    },
+    "late": {
+      "score": 0.023036184495980303,
+      "q75": 0.045095620581678944,
+      "rescue_cut": 0.11475450566277609
+    },
+    "stale": {
+      "score": 0.008496698612149807,
+      "q75": 0.046393923285486936,
+      "rescue_cut": 0.10280775474537869
+    },
+    "six_history": {
+      "score": 0.008819142288277095,
+      "q75": 0.045045268648658446,
+      "rescue_cut": 0.11488138925333863
+    }
+  },
+  "file": "E185_15.mp4",
+  "sha256": "0dc5681254c667d9f195f25254afd6b059b08028eeed3000a9bfb3726047ccfa",
+  "frames": 84,
+  "prefix_verified": [
+    20,
+    23
+  ],
+  "displayed_states_verified": true
+}

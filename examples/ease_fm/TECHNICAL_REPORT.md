@@ -8873,3 +8873,7 @@ The arm-excluded gripper score reached AUROC 0.649 on 374 fitting placements and
 ## E193 · Held-arm prediction of grasp losses after switching
 
 The combined gripper and candidate-action score reached AUROC 0.566 and 0.631 on the two fitting cohorts. Gripper alone reached 0.696 and 0.662. The combined warning caught 4/11 and 21/39 losses, yielding 235/374 and 166/283 task completions compared with E120’s 239 and 159. Recovery stayed frozen. [Report](../../outputs/ease_grasp_loss_prediction_v1/report.md) · [Videos](../../outputs/ease_grasp_loss_prediction_v1/videos/index.html)
+
+## E194 · Delayed gripper-only grasp-loss prediction
+
+E185 retained 5/11 original analytical rescues after waiting. The six-command warning caught 9/13 grasp losses and blocked 1/10 rescues still available. E187 retained 21/42 original analytical rescues after waiting. The six-command warning caught 19/38 grasp losses and blocked 17/34 rescues still available. [Report](../../outputs/ease_delayed_grasp_switch_v1/report.md) · [Videos](../../outputs/ease_delayed_grasp_switch_v1/videos/index.html)

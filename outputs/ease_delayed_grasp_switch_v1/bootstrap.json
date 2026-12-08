@@ -1,0 +1,24 @@
+{
+  "all_other_cases": {
+    "valid": 3997,
+    "late_minus_stale": [
+      -0.0656466438589344,
+      0.39210962935136484
+    ],
+    "full_history_minus_stale": [
+      -0.01610901395561655,
+      0.275074775672981
+    ]
+  },
+  "rescues": {
+    "valid": 3995,
+    "late_minus_stale": [
+      -0.16666666666666663,
+      0.32862718089990833
+    ],
+    "full_history_minus_stale": [
+      0.0,
+      0.25
+    ]
+  }
+}

@@ -370,5 +370,11 @@
     "folder": "outputs/ease_grasp_loss_prediction_v1",
     "report_exists": true,
     "videos": 12
+  },
+  {
+    "experiment": "E194",
+    "folder": "outputs/ease_delayed_grasp_switch_v1",
+    "report_exists": true,
+    "videos": 12
   }
 ]

@@ -1,0 +1,980 @@
+{
+  "E185": {
+    "n": 374,
+    "arms": 16,
+    "E120_success": 239,
+    "eligible_six": 374,
+    "contact_during_wait": 2,
+    "early_rescues": 11,
+    "late_rescues": 10,
+    "retained_early_rescues": 5,
+    "new_late_rescues": 5,
+    "lost_early_rescues": 6,
+    "early_losses": 11,
+    "late_losses": 13,
+    "persistent_losses": 9,
+    "metrics": {
+      "early": {
+        "n": 374,
+        "events": 11,
+        "auc": 0.695717505634861,
+        "ap": 0.06340512666471458,
+        "brier": 0.028343225527690176,
+        "per_arm": {
+          "1850100": {
+            "n": 24,
+            "events": 0,
+            "auc": null,
+            "ap": null,
+            "brier": 0.00030287469722000733
+          },
+          "1850101": {
+            "n": 15,
+            "events": 0,
+            "auc": null,
+            "ap": null,
+            "brier": 0.0020590149461448565
+          },
+          "1850102": {
+            "n": 23,
+            "events": 0,
+            "auc": null,
+            "ap": null,
+            "brier": 0.0005323330653177636
+          },
+          "1850103": {
+            "n": 24,
+            "events": 3,
+            "auc": 0.5555555555555556,
+            "ap": 0.22171717171717167,
+            "brier": 0.11236738171747795
+          },
+          "1850104": {
+            "n": 24,
+            "events": 0,
+            "auc": null,
+            "ap": null,
+            "brier": 0.0003849684794815838
+          },
+          "1850105": {
+            "n": 24,
+            "events": 0,
+            "auc": null,
+            "ap": null,
+            "brier": 0.0005886009581346643
+          },
+          "1850106": {
+            "n": 24,
+            "events": 0,
+            "auc": null,
+            "ap": null,
+            "brier": 0.00030498547716514005
+          },
+          "1850107": {
+            "n": 24,
+            "events": 0,
+            "auc": null,
+            "ap": null,
+            "brier": 0.00022397279928882728
+          },
+          "1850108": {
+            "n": 24,
+            "events": 0,
+            "auc": null,
+            "ap": null,
+            "brier": 0.0004014916160436145
+          },
+          "1850109": {
+            "n": 24,
+            "events": 2,
+            "auc": 0.7954545454545454,
+            "ap": 0.5909090909090909,
+            "brier": 0.07635783699782771
+          },
+          "1850110": {
+            "n": 24,
+            "events": 0,
+            "auc": null,
+            "ap": null,
+            "brier": 0.0006467103022583809
+          },
+          "1850111": {
+            "n": 24,
+            "events": 1,
+            "auc": 0.30434782608695654,
+            "ap": 0.058823529411764705,
+            "brier": 0.04177414948943294
+          },
+          "1850112": {
+            "n": 24,
+            "events": 1,
+            "auc": 0.8260869565217391,
+            "ap": 0.2,
+            "brier": 0.03893293590014281
+          },
+          "1850113": {
+            "n": 24,
+            "events": 0,
+            "auc": null,
+            "ap": null,
+            "brier": 0.0009391206977289306
+          },
+          "1850114": {
+            "n": 24,
+            "events": 0,
+            "auc": null,
+            "ap": null,
+            "brier": 0.0068547586586002575
+          },
+          "1850115": {
+            "n": 24,
+            "events": 4,
+            "auc": 0.5125,
+            "ap": 0.19481351981351983,
+            "brier": 0.15980510648676574
+          }
+        },
+        "mean_within_arm_auc": 0.5987889767237593,
+        "loss_vs_rescue_auc": 0.6446280991735537,
+        "both_checkpoints_precontact": {
+          "n": 372,
+          "events": 11,
+          "auc": 0.6942835557794007,
+          "ap": 0.06341390583350288,
+          "brier": 0.02849535651135873
+        }
+      },
+      "late": {
+        "n": 374,
+        "events": 13,
+        "auc": 0.6562966119752823,
+        "ap": 0.07767228087582945,
+        "brier": 0.03374407738076892,
+        "per_arm": {
+          "1850100": {
+            "n": 24,
+            "events": 1,
+            "auc": 1.0,
+            "ap": 1.0,
+            "brier": 0.03765884935853626
+          },
+          "1850101": {
+            "n": 15,
+            "events": 0,
+            "auc": null,
+            "ap": null,
+            "brier": 0.0006791829955838756
+          },
+          "1850102": {
+            "n": 23,
+            "events": 0,
+            "auc": null,
+            "ap": null,
+            "brier": 0.0004564603105404385
+          },
+          "1850103": {
+            "n": 24,
+            "events": 5,
+            "auc": 0.6210526315789474,
+            "ap": 0.35181159420289854,
+            "brier": 0.1933103499766208
+          },
+          "1850104": {
+            "n": 24,
+            "events": 0,
+            "auc": null,
+            "ap": null,
+            "brier": 0.0003917454061897889
+          },
+          "1850105": {
+            "n": 24,
+            "events": 0,
+            "auc": null,
+            "ap": null,
+            "brier": 0.000883218559771799
+          },
+          "1850106": {
+            "n": 24,
+            "events": 0,
+            "auc": null,
+            "ap": null,
+            "brier": 0.00027831704425934265
+          },
+          "1850107": {
+            "n": 24,
+            "events": 1,
+            "auc": 0.5217391304347826,
+            "ap": 0.08333333333333333,
+            "brier": 0.040490650820195435
+          },
+          "1850108": {
+            "n": 24,
+            "events": 0,
+            "auc": null,
+            "ap": null,
+            "brier": 0.0007953088240466706
+          },
+          "1850109": {
+            "n": 24,
+            "events": 1,
+            "auc": 0.21739130434782608,
+            "ap": 0.05263157894736842,
+            "brier": 0.041841274458001836
+          },
+          "1850110": {
+            "n": 24,
+            "events": 0,
+            "auc": null,
+            "ap": null,
+            "brier": 0.0008822444860959429
+          },
+          "1850111": {
+            "n": 24,
+            "events": 0,
+            "auc": null,
+            "ap": null,
+            "brier": 0.0008589096202164413
+          },
+          "1850112": {
+            "n": 24,
+            "events": 1,
+            "auc": 1.0,
+            "ap": 1.0,
+            "brier": 0.0327019982400077
+          },
+          "1850113": {
+            "n": 24,
+            "events": 0,
+            "auc": null,
+            "ap": null,
+            "brier": 0.00602753560968504
+          },
+          "1850114": {
+            "n": 24,
+            "events": 0,
+            "auc": null,
+            "ap": null,
+            "brier": 0.011122808516499947
+          },
+          "1850115": {
+            "n": 24,
+            "events": 4,
+            "auc": 0.4875,
+            "ap": 0.194017094017094,
+            "brier": 0.15774006442701416
+          }
+        },
+        "mean_within_arm_auc": 0.6412805110602594,
+        "loss_vs_rescue_auc": 0.7153846153846154,
+        "both_checkpoints_precontact": {
+          "n": 372,
+          "events": 13,
+          "auc": 0.654810370687808,
+          "ap": 0.07769087117355306,
+          "brier": 0.03392437090954513
+        }
+      },
+      "stale": {
+        "n": 374,
+        "events": 13,
+        "auc": 0.4971233752397187,
+        "ap": 0.04730698462371105,
+        "brier": 0.03440364683541716,
+        "per_arm": {
+          "1850100": {
+            "n": 24,
+            "events": 1,
+            "auc": 0.043478260869565216,
+            "ap": 0.043478260869565216,
+            "brier": 0.04184554932582574
+          },
+          "1850101": {
+            "n": 15,
+            "events": 0,
+            "auc": null,
+            "ap": null,
+            "brier": 0.002151454737240036
+          },
+          "1850102": {
+            "n": 23,
+            "events": 0,
+            "auc": null,
+            "ap": null,
+            "brier": 0.001109069746292684
+          },
+          "1850103": {
+            "n": 24,
+            "events": 5,
+            "auc": 0.43157894736842106,
+            "ap": 0.345076726342711,
+            "brier": 0.19755663999325868
+          },
+          "1850104": {
+            "n": 24,
+            "events": 0,
+            "auc": null,
+            "ap": null,
+            "brier": 0.0006977027533659541
+          },
+          "1850105": {
+            "n": 24,
+            "events": 0,
+            "auc": null,
+            "ap": null,
+            "brier": 0.0011707862197662593
+          },
+          "1850106": {
+            "n": 24,
+            "events": 0,
+            "auc": null,
+            "ap": null,
+            "brier": 0.0010568946062491735
+          },
+          "1850107": {
+            "n": 24,
+            "events": 1,
+            "auc": 0.043478260869565216,
+            "ap": 0.043478260869565216,
+            "brier": 0.04178593043619341
+          },
+          "1850108": {
+            "n": 24,
+            "events": 0,
+            "auc": null,
+            "ap": null,
+            "brier": 0.00047529956916461164
+          },
+          "1850109": {
+            "n": 24,
+            "events": 1,
+            "auc": 0.9130434782608695,
+            "ap": 0.3333333333333333,
+            "brier": 0.03877802244742573
+          },
+          "1850110": {
+            "n": 24,
+            "events": 0,
+            "auc": null,
+            "ap": null,
+            "brier": 0.000829614028947432
+          },
+          "1850111": {
+            "n": 24,
+            "events": 0,
+            "auc": null,
+            "ap": null,
+            "brier": 0.006554637873612827
+          },
+          "1850112": {
+            "n": 24,
+            "events": 1,
+            "auc": 0.9565217391304348,
+            "ap": 0.5,
+            "brier": 0.036022230218527775
+          },
+          "1850113": {
+            "n": 24,
+            "events": 0,
+            "auc": null,
+            "ap": null,
+            "brier": 0.0012883815548297586
+          },
+          "1850114": {
+            "n": 24,
+            "events": 0,
+            "auc": null,
+            "ap": null,
+            "brier": 0.005900812663845657
+          },
+          "1850115": {
+            "n": 24,
+            "events": 4,
+            "auc": 0.55,
+            "ap": 0.20716089466089466,
+            "brier": 0.15975347710993223
+          }
+        },
+        "mean_within_arm_auc": 0.48968344774980926,
+        "loss_vs_rescue_auc": 0.6076923076923076,
+        "both_checkpoints_precontact": {
+          "n": 372,
+          "events": 13,
+          "auc": 0.4947503749732162,
+          "ap": 0.047322162815684826,
+          "brier": 0.034588532710284246
+        }
+      },
+      "six_history": {
+        "n": 374,
+        "events": 13,
+        "auc": 0.6311527807372683,
+        "ap": 0.1227807568193801,
+        "brier": 0.03415646006216983,
+        "per_arm": {
+          "1850100": {
+            "n": 24,
+            "events": 1,
+            "auc": 0.8695652173913043,
+            "ap": 0.25,
+            "brier": 0.04019849861592389
+          },
+          "1850101": {
+            "n": 15,
+            "events": 0,
+            "auc": null,
+            "ap": null,
+            "brier": 0.0010940174131113696
+          },
+          "1850102": {
+            "n": 23,
+            "events": 0,
+            "auc": null,
+            "ap": null,
+            "brier": 0.0007792802807306786
+          },
+          "1850103": {
+            "n": 24,
+            "events": 5,
+            "auc": 0.5473684210526316,
+            "ap": 0.3111111111111111,
+            "brier": 0.19518824807175503
+          },
+          "1850104": {
+            "n": 24,
+            "events": 0,
+            "auc": null,
+            "ap": null,
+            "brier": 0.00031915702536789006
+          },
+          "1850105": {
+            "n": 24,
+            "events": 0,
+            "auc": null,
+            "ap": null,
+            "brier": 0.0012311908069235881
+          },
+          "1850106": {
+            "n": 24,
+            "events": 0,
+            "auc": null,
+            "ap": null,
+            "brier": 0.00018893965868715243
+          },
+          "1850107": {
+            "n": 24,
+            "events": 1,
+            "auc": 0.08695652173913043,
+            "ap": 0.045454545454545456,
+            "brier": 0.041554895247257
+          },
+          "1850108": {
+            "n": 24,
+            "events": 0,
+            "auc": null,
+            "ap": null,
+            "brier": 0.00037631207851606855
+          },
+          "1850109": {
+            "n": 24,
+            "events": 1,
+            "auc": 0.391304347826087,
+            "ap": 0.06666666666666667,
+            "brier": 0.041489432964277616
+          },
+          "1850110": {
+            "n": 24,
+            "events": 0,
+            "auc": null,
+            "ap": null,
+            "brier": 0.0006465663034830888
+          },
+          "1850111": {
+            "n": 24,
+            "events": 0,
+            "auc": null,
+            "ap": null,
+            "brier": 0.002545280951144162
+          },
+          "1850112": {
+            "n": 24,
+            "events": 1,
+            "auc": 1.0,
+            "ap": 1.0,
+            "brier": 0.028765139372309925
+          },
+          "1850113": {
+            "n": 24,
+            "events": 0,
+            "auc": null,
+            "ap": null,
+            "brier": 0.004114352571615093
+          },
+          "1850114": {
+            "n": 24,
+            "events": 0,
+            "auc": null,
+            "ap": null,
+            "brier": 0.014032416911271757
+          },
+          "1850115": {
+            "n": 24,
+            "events": 4,
+            "auc": 0.55,
+            "ap": 0.20582542457542458,
+            "brier": 0.16019050090471953
+          }
+        },
+        "mean_within_arm_auc": 0.5741990846681921,
+        "loss_vs_rescue_auc": 0.6923076923076923,
+        "both_checkpoints_precontact": {
+          "n": 372,
+          "events": 13,
+          "auc": 0.6290979215770303,
+          "ap": 0.1227807568193801,
+          "brier": 0.03434005395552633
+        }
+      }
+    },
+    "policies": {
+      "early_always": {
+        "completions": 232,
+        "switches": 374,
+        "warnings": 0,
+        "caught": 0,
+        "missed": 11,
+        "blocked_rescues": 0,
+        "taken_rescues": 11,
+        "original_rescues_realized": 11,
+        "later_task_losses": 7
+      },
+      "early_q75": {
+        "completions": 236,
+        "switches": 282,
+        "warnings": 92,
+        "caught": 7,
+        "missed": 4,
+        "blocked_rescues": 4,
+        "taken_rescues": 7,
+        "original_rescues_realized": 7,
+        "later_task_losses": 6
+      },
+      "early_rescue_cut": {
+        "completions": 231,
+        "switches": 348,
+        "warnings": 26,
+        "caught": 3,
+        "missed": 8,
+        "blocked_rescues": 4,
+        "taken_rescues": 7,
+        "original_rescues_realized": 7,
+        "later_task_losses": 7
+      },
+      "late_always": {
+        "completions": 230,
+        "switches": 374,
+        "warnings": 0,
+        "caught": 0,
+        "missed": 13,
+        "blocked_rescues": 0,
+        "taken_rescues": 10,
+        "original_rescues_realized": 5,
+        "later_task_losses": 6
+      },
+      "late_q75": {
+        "completions": 239,
+        "switches": 285,
+        "warnings": 89,
+        "caught": 9,
+        "missed": 4,
+        "blocked_rescues": 1,
+        "taken_rescues": 9,
+        "original_rescues_realized": 5,
+        "later_task_losses": 5
+      },
+      "late_rescue_cut": {
+        "completions": 234,
+        "switches": 354,
+        "warnings": 20,
+        "caught": 5,
+        "missed": 8,
+        "blocked_rescues": 1,
+        "taken_rescues": 9,
+        "original_rescues_realized": 5,
+        "later_task_losses": 6
+      },
+      "stale_always": {
+        "completions": 230,
+        "switches": 374,
+        "warnings": 0,
+        "caught": 0,
+        "missed": 13,
+        "blocked_rescues": 0,
+        "taken_rescues": 10,
+        "original_rescues_realized": 5,
+        "later_task_losses": 6
+      },
+      "stale_q75": {
+        "completions": 232,
+        "switches": 276,
+        "warnings": 98,
+        "caught": 4,
+        "missed": 9,
+        "blocked_rescues": 3,
+        "taken_rescues": 7,
+        "original_rescues_realized": 4,
+        "later_task_losses": 5
+      },
+      "stale_rescue_cut": {
+        "completions": 230,
+        "switches": 351,
+        "warnings": 23,
+        "caught": 3,
+        "missed": 10,
+        "blocked_rescues": 3,
+        "taken_rescues": 7,
+        "original_rescues_realized": 4,
+        "later_task_losses": 6
+      },
+      "six_history_always": {
+        "completions": 230,
+        "switches": 374,
+        "warnings": 0,
+        "caught": 0,
+        "missed": 13,
+        "blocked_rescues": 0,
+        "taken_rescues": 10,
+        "original_rescues_realized": 5,
+        "later_task_losses": 6
+      },
+      "six_history_q75": {
+        "completions": 234,
+        "switches": 279,
+        "warnings": 95,
+        "caught": 5,
+        "missed": 8,
+        "blocked_rescues": 2,
+        "taken_rescues": 8,
+        "original_rescues_realized": 5,
+        "later_task_losses": 5
+      },
+      "six_history_rescue_cut": {
+        "completions": 232,
+        "switches": 350,
+        "warnings": 24,
+        "caught": 4,
+        "missed": 9,
+        "blocked_rescues": 2,
+        "taken_rescues": 8,
+        "original_rescues_realized": 5,
+        "later_task_losses": 6
+      }
+    }
+  },
+  "E187": {
+    "n": 283,
+    "arms": 3,
+    "E120_success": 159,
+    "eligible_six": 283,
+    "contact_during_wait": 2,
+    "early_rescues": 42,
+    "late_rescues": 34,
+    "retained_early_rescues": 21,
+    "new_late_rescues": 13,
+    "lost_early_rescues": 21,
+    "early_losses": 39,
+    "late_losses": 38,
+    "persistent_losses": 29,
+    "metrics": {
+      "early": {
+        "n": 283,
+        "events": 39,
+        "auc": 0.6617276166456494,
+        "ap": 0.30097103188287333,
+        "brier": 0.12422291197210039,
+        "per_arm": {
+          "1850102": {
+            "n": 91,
+            "events": 10,
+            "auc": 0.34814814814814815,
+            "ap": 0.09102587818453602,
+            "brier": 0.10834196040142617
+          },
+          "1850103": {
+            "n": 96,
+            "events": 26,
+            "auc": 0.6554945054945055,
+            "ap": 0.43741821017147237,
+            "brier": 0.2319093998290226
+          },
+          "1850110": {
+            "n": 96,
+            "events": 3,
+            "auc": 0.4014336917562724,
+            "ap": 0.03384447796212502,
+            "brier": 0.03159024279154645
+          }
+        },
+        "mean_within_arm_auc": 0.468358781799642,
+        "loss_vs_rescue_auc": 0.6019536019536019,
+        "both_checkpoints_precontact": {
+          "n": 281,
+          "events": 39,
+          "auc": 0.660415342233524,
+          "ap": 0.3011780616046395,
+          "brier": 0.1251062048978001
+        }
+      },
+      "late": {
+        "n": 283,
+        "events": 38,
+        "auc": 0.6021482277121375,
+        "ap": 0.24268641260519094,
+        "brier": 0.12504891216877045,
+        "per_arm": {
+          "1850102": {
+            "n": 91,
+            "events": 6,
+            "auc": 0.1980392156862745,
+            "ap": 0.04603970931419495,
+            "brier": 0.06598840421057715
+          },
+          "1850103": {
+            "n": 96,
+            "events": 29,
+            "auc": 0.5373134328358209,
+            "ap": 0.36596218366459904,
+            "brier": 0.27528569726745383
+          },
+          "1850110": {
+            "n": 96,
+            "events": 3,
+            "auc": 0.4336917562724014,
+            "ap": 0.03619016916889257,
+            "brier": 0.030796566905457786
+          }
+        },
+        "mean_within_arm_auc": 0.38968146826483224,
+        "loss_vs_rescue_auc": 0.5030959752321982,
+        "both_checkpoints_precontact": {
+          "n": 281,
+          "events": 38,
+          "auc": 0.6001732726878926,
+          "ap": 0.2428509295594655,
+          "brier": 0.1259383858372413
+        }
+      },
+      "stale": {
+        "n": 283,
+        "events": 38,
+        "auc": 0.59484425349087,
+        "ap": 0.16662480289851095,
+        "brier": 0.12742296085194468,
+        "per_arm": {
+          "1850102": {
+            "n": 91,
+            "events": 6,
+            "auc": 0.37254901960784315,
+            "ap": 0.13525278650973405,
+            "brier": 0.06348441919943594
+          },
+          "1850103": {
+            "n": 96,
+            "events": 29,
+            "auc": 0.5537828100874935,
+            "ap": 0.4337669831142058,
+            "brier": 0.2836440869701719
+          },
+          "1850110": {
+            "n": 96,
+            "events": 3,
+            "auc": 0.2867383512544803,
+            "ap": 0.029169957925620233,
+            "brier": 0.031810244008491396
+          }
+        },
+        "mean_within_arm_auc": 0.40435672698327235,
+        "loss_vs_rescue_auc": 0.5541795665634675,
+        "both_checkpoints_precontact": {
+          "n": 281,
+          "events": 38,
+          "auc": 0.5954082737708468,
+          "ap": 0.1681864636372969,
+          "brier": 0.1283234393957171
+        }
+      },
+      "six_history": {
+        "n": 283,
+        "events": 38,
+        "auc": 0.6078410311493019,
+        "ap": 0.21587305812454427,
+        "brier": 0.12488823502180074,
+        "per_arm": {
+          "1850102": {
+            "n": 91,
+            "events": 6,
+            "auc": 0.2725490196078431,
+            "ap": 0.05033569645972747,
+            "brier": 0.06645158838179112
+          },
+          "1850103": {
+            "n": 96,
+            "events": 29,
+            "auc": 0.5404014410705095,
+            "ap": 0.3570202793417195,
+            "brier": 0.27336172004012155
+          },
+          "1850110": {
+            "n": 96,
+            "events": 3,
+            "auc": 0.3010752688172043,
+            "ap": 0.02859381997313032,
+            "brier": 0.03180782129765571
+          }
+        },
+        "mean_within_arm_auc": 0.3713419098318523,
+        "loss_vs_rescue_auc": 0.48297213622291024,
+        "both_checkpoints_precontact": {
+          "n": 281,
+          "events": 38,
+          "auc": 0.6068875893437297,
+          "ap": 0.21641984127783762,
+          "brier": 0.125773542055617
+        }
+      }
+    },
+    "policies": {
+      "early_always": {
+        "completions": 160,
+        "switches": 283,
+        "warnings": 0,
+        "caught": 0,
+        "missed": 39,
+        "blocked_rescues": 0,
+        "taken_rescues": 42,
+        "original_rescues_realized": 42,
+        "later_task_losses": 2
+      },
+      "early_q75": {
+        "completions": 164,
+        "switches": 176,
+        "warnings": 107,
+        "caught": 25,
+        "missed": 14,
+        "blocked_rescues": 21,
+        "taken_rescues": 21,
+        "original_rescues_realized": 21,
+        "later_task_losses": 2
+      },
+      "early_rescue_cut": {
+        "completions": 167,
+        "switches": 193,
+        "warnings": 90,
+        "caught": 25,
+        "missed": 14,
+        "blocked_rescues": 18,
+        "taken_rescues": 24,
+        "original_rescues_realized": 24,
+        "later_task_losses": 2
+      },
+      "late_always": {
+        "completions": 150,
+        "switches": 283,
+        "warnings": 0,
+        "caught": 0,
+        "missed": 38,
+        "blocked_rescues": 0,
+        "taken_rescues": 34,
+        "original_rescues_realized": 21,
+        "later_task_losses": 5
+      },
+      "late_q75": {
+        "completions": 152,
+        "switches": 206,
+        "warnings": 77,
+        "caught": 19,
+        "missed": 19,
+        "blocked_rescues": 17,
+        "taken_rescues": 17,
+        "original_rescues_realized": 10,
+        "later_task_losses": 5
+      },
+      "late_rescue_cut": {
+        "completions": 154,
+        "switches": 218,
+        "warnings": 65,
+        "caught": 19,
+        "missed": 19,
+        "blocked_rescues": 15,
+        "taken_rescues": 19,
+        "original_rescues_realized": 12,
+        "later_task_losses": 5
+      },
+      "stale_always": {
+        "completions": 150,
+        "switches": 283,
+        "warnings": 0,
+        "caught": 0,
+        "missed": 38,
+        "blocked_rescues": 0,
+        "taken_rescues": 34,
+        "original_rescues_realized": 21,
+        "later_task_losses": 5
+      },
+      "stale_q75": {
+        "completions": 158,
+        "switches": 201,
+        "warnings": 82,
+        "caught": 19,
+        "missed": 19,
+        "blocked_rescues": 12,
+        "taken_rescues": 22,
+        "original_rescues_realized": 13,
+        "later_task_losses": 4
+      },
+      "stale_rescue_cut": {
+        "completions": 157,
+        "switches": 219,
+        "warnings": 64,
+        "caught": 19,
+        "missed": 19,
+        "blocked_rescues": 12,
+        "taken_rescues": 22,
+        "original_rescues_realized": 13,
+        "later_task_losses": 5
+      },
+      "six_history_always": {
+        "completions": 150,
+        "switches": 283,
+        "warnings": 0,
+        "caught": 0,
+        "missed": 38,
+        "blocked_rescues": 0,
+        "taken_rescues": 34,
+        "original_rescues_realized": 21,
+        "later_task_losses": 5
+      },
+      "six_history_q75": {
+        "completions": 155,
+        "switches": 197,
+        "warnings": 86,
+        "caught": 21,
+        "missed": 17,
+        "blocked_rescues": 17,
+        "taken_rescues": 17,
+        "original_rescues_realized": 10,
+        "later_task_losses": 4
+      },
+      "six_history_rescue_cut": {
+        "completions": 155,
+        "switches": 212,
+        "warnings": 71,
+        "caught": 21,
+        "missed": 17,
+        "blocked_rescues": 16,
+        "taken_rescues": 18,
+        "original_rescues_realized": 11,
+        "later_task_losses": 5
+      }
+    }
+  }
+}
