@@ -1,0 +1,1154 @@
+[
+  {
+    "case": 256,
+    "body": 1850100,
+    "scores": {
+      "history": 0.012517303091005422,
+      "history_state": 0.0078460885763007,
+      "history_actions": 0.0503690831862211
+    }
+  },
+  {
+    "case": 257,
+    "body": 1850100,
+    "scores": {
+      "history": -0.01294533894278678,
+      "history_state": -0.01754970561923973,
+      "history_actions": -0.0006491500459074075
+    }
+  },
+  {
+    "case": 258,
+    "body": 1850100,
+    "scores": {
+      "history": 0.009717291016497223,
+      "history_state": 0.012847346202321107,
+      "history_actions": 0.017059301560308552
+    }
+  },
+  {
+    "case": 259,
+    "body": 1850100,
+    "scores": {
+      "history": -0.020824997377177697,
+      "history_state": -0.02374460866736779,
+      "history_actions": -0.027525808677559504
+    }
+  },
+  {
+    "case": 260,
+    "body": 1850100,
+    "scores": {
+      "history": -0.015298262738235622,
+      "history_state": -0.03742878234072693,
+      "history_actions": -0.04278266650006067
+    }
+  },
+  {
+    "case": 261,
+    "body": 1850100,
+    "scores": {
+      "history": 0.01033365903668505,
+      "history_state": 0.009745142867723707,
+      "history_actions": 0.10586017138251747
+    }
+  },
+  {
+    "case": 262,
+    "body": 1850100,
+    "scores": {
+      "history": -0.022665401017148142,
+      "history_state": -0.012172459812899928,
+      "history_actions": 0.03979714271234276
+    }
+  },
+  {
+    "case": 263,
+    "body": 1850100,
+    "scores": {
+      "history": -0.009131798176270417,
+      "history_state": -0.010360320869547322,
+      "history_actions": -0.052932096063433465
+    }
+  },
+  {
+    "case": 264,
+    "body": 1850101,
+    "scores": {
+      "history": -0.03724360963779859,
+      "history_state": -0.04810704063946444,
+      "history_actions": -0.08456375067407246
+    }
+  },
+  {
+    "case": 265,
+    "body": 1850101,
+    "scores": {
+      "history": -0.0051926950789360875,
+      "history_state": -0.024216303214288044,
+      "history_actions": -0.023679252544112978
+    }
+  },
+  {
+    "case": 266,
+    "body": 1850101,
+    "scores": {
+      "history": -0.020660855840815805,
+      "history_state": -0.03665774853931605,
+      "history_actions": -0.06229633374346509
+    }
+  },
+  {
+    "case": 267,
+    "body": 1850101,
+    "scores": {
+      "history": -0.02195436633583089,
+      "history_state": -0.03545480864065713,
+      "history_actions": 0.024833794599365643
+    }
+  },
+  {
+    "case": 268,
+    "body": 1850101,
+    "scores": {
+      "history": -0.023504286148005645,
+      "history_state": -0.04505079481145716,
+      "history_actions": -0.04197498988137826
+    }
+  },
+  {
+    "case": 269,
+    "body": 1850101,
+    "scores": {
+      "history": -0.05600752368983358,
+      "history_state": -0.07230507007377784,
+      "history_actions": -0.07148014851086847
+    }
+  },
+  {
+    "case": 270,
+    "body": 1850101,
+    "scores": {
+      "history": 0.01139642437173351,
+      "history_state": 0.00717382841177348,
+      "history_actions": 0.008389223944335496
+    }
+  },
+  {
+    "case": 271,
+    "body": 1850101,
+    "scores": {
+      "history": 0.003789809977424532,
+      "history_state": 0.004336274391827728,
+      "history_actions": -0.015152733848341746
+    }
+  },
+  {
+    "case": 272,
+    "body": 1850102,
+    "scores": {
+      "history": -0.06882369730718871,
+      "history_state": -0.062052786713231875,
+      "history_actions": -0.05272683976562417
+    }
+  },
+  {
+    "case": 273,
+    "body": 1850102,
+    "scores": {
+      "history": -0.013087632167473252,
+      "history_state": -0.00806934315817254,
+      "history_actions": -0.059183831400116765
+    }
+  },
+  {
+    "case": 274,
+    "body": 1850102,
+    "scores": {
+      "history": -0.0725709988499869,
+      "history_state": -0.0708034812940502,
+      "history_actions": 0.0811526177550852
+    }
+  },
+  {
+    "case": 275,
+    "body": 1850102,
+    "scores": {
+      "history": 0.027940858077943668,
+      "history_state": 0.012347040898946466,
+      "history_actions": 0.019805938634110325
+    }
+  },
+  {
+    "case": 276,
+    "body": 1850102,
+    "scores": {
+      "history": -0.04182157659678194,
+      "history_state": -0.13288503418473863,
+      "history_actions": -0.117371733785692
+    }
+  },
+  {
+    "case": 277,
+    "body": 1850102,
+    "scores": {
+      "history": -0.08303797807643169,
+      "history_state": -0.15321115809036917,
+      "history_actions": -0.1879142678355474
+    }
+  },
+  {
+    "case": 278,
+    "body": 1850102,
+    "scores": {
+      "history": 0.007591533603549028,
+      "history_state": 0.0019937493925251716,
+      "history_actions": -0.0025583407792446854
+    }
+  },
+  {
+    "case": 279,
+    "body": 1850102,
+    "scores": {
+      "history": -0.10723891636889467,
+      "history_state": -0.1136481491603812,
+      "history_actions": -0.1948229212313171
+    }
+  },
+  {
+    "case": 280,
+    "body": 1850103,
+    "scores": {
+      "history": -0.045022967180249285,
+      "history_state": -0.05564252137163993,
+      "history_actions": -0.09342037002162625
+    }
+  },
+  {
+    "case": 281,
+    "body": 1850103,
+    "scores": {
+      "history": -0.05715330233837336,
+      "history_state": -0.06355530549741945,
+      "history_actions": -0.10980080022777258
+    }
+  },
+  {
+    "case": 282,
+    "body": 1850103,
+    "scores": {
+      "history": -0.029300007255854903,
+      "history_state": -0.037130435775662815,
+      "history_actions": -0.0013132088548212968
+    }
+  },
+  {
+    "case": 283,
+    "body": 1850103,
+    "scores": {
+      "history": -0.0680442341311499,
+      "history_state": -0.0758933590873926,
+      "history_actions": -0.10390421738052935
+    }
+  },
+  {
+    "case": 284,
+    "body": 1850103,
+    "scores": {
+      "history": -0.06238577695129917,
+      "history_state": -0.0725368302502999,
+      "history_actions": -0.07759408473406745
+    }
+  },
+  {
+    "case": 285,
+    "body": 1850103,
+    "scores": {
+      "history": -0.04391501448454585,
+      "history_state": -0.05347236390291178,
+      "history_actions": -0.1461100970696896
+    }
+  },
+  {
+    "case": 286,
+    "body": 1850103,
+    "scores": {
+      "history": -0.04101331653611717,
+      "history_state": -0.12229270606414447,
+      "history_actions": -0.10177757843814951
+    }
+  },
+  {
+    "case": 287,
+    "body": 1850103,
+    "scores": {
+      "history": -0.07020965601450838,
+      "history_state": -0.06385722226950433,
+      "history_actions": -0.17945535885007827
+    }
+  },
+  {
+    "case": 288,
+    "body": 1850104,
+    "scores": {
+      "history": -0.00020918097895965444,
+      "history_state": -0.0025265456778683568,
+      "history_actions": 0.014359357350958935
+    }
+  },
+  {
+    "case": 289,
+    "body": 1850104,
+    "scores": {
+      "history": -0.012247268636528318,
+      "history_state": -0.01790755970173658,
+      "history_actions": -0.019755941384855365
+    }
+  },
+  {
+    "case": 290,
+    "body": 1850104,
+    "scores": {
+      "history": -0.006474076324390798,
+      "history_state": -0.006140587939992174,
+      "history_actions": -0.008340954764832122
+    }
+  },
+  {
+    "case": 291,
+    "body": 1850104,
+    "scores": {
+      "history": 0.008551075859786431,
+      "history_state": 0.004860700428559909,
+      "history_actions": -0.021883854735924618
+    }
+  },
+  {
+    "case": 292,
+    "body": 1850104,
+    "scores": {
+      "history": 0.007706580993532785,
+      "history_state": 0.0004170149799571088,
+      "history_actions": 0.018929150219047525
+    }
+  },
+  {
+    "case": 293,
+    "body": 1850104,
+    "scores": {
+      "history": 0.010183751049982152,
+      "history_state": 0.0036430346944513296,
+      "history_actions": -0.0014952629514133342
+    }
+  },
+  {
+    "case": 294,
+    "body": 1850104,
+    "scores": {
+      "history": 0.012175210696517554,
+      "history_state": 0.035031521108421934,
+      "history_actions": 0.022912512446826443
+    }
+  },
+  {
+    "case": 295,
+    "body": 1850104,
+    "scores": {
+      "history": 0.013606577828273396,
+      "history_state": 0.016772081042858066,
+      "history_actions": -0.02423495000993953
+    }
+  },
+  {
+    "case": 296,
+    "body": 1850105,
+    "scores": {
+      "history": -0.03377669770912259,
+      "history_state": -0.03156519665943259,
+      "history_actions": -0.0027613155842496576
+    }
+  },
+  {
+    "case": 297,
+    "body": 1850105,
+    "scores": {
+      "history": -0.0007743559587073713,
+      "history_state": -0.010155819638269479,
+      "history_actions": 0.03396827627292623
+    }
+  },
+  {
+    "case": 298,
+    "body": 1850105,
+    "scores": {
+      "history": -0.015674191769226593,
+      "history_state": -0.015010708230551315,
+      "history_actions": -0.04762403754666367
+    }
+  },
+  {
+    "case": 299,
+    "body": 1850105,
+    "scores": {
+      "history": -0.0021601459036109764,
+      "history_state": -0.009700412898526866,
+      "history_actions": -0.02452978554036615
+    }
+  },
+  {
+    "case": 300,
+    "body": 1850105,
+    "scores": {
+      "history": -0.006670371263936079,
+      "history_state": -0.007865681225493974,
+      "history_actions": 0.011916421572553973
+    }
+  },
+  {
+    "case": 301,
+    "body": 1850105,
+    "scores": {
+      "history": -0.013810280241898431,
+      "history_state": -0.011701819994163191,
+      "history_actions": -0.04449547315760706
+    }
+  },
+  {
+    "case": 302,
+    "body": 1850105,
+    "scores": {
+      "history": -0.0041530601384254535,
+      "history_state": -0.0011634810750194118,
+      "history_actions": 0.00762881000561948
+    }
+  },
+  {
+    "case": 303,
+    "body": 1850105,
+    "scores": {
+      "history": -0.0021841724312859287,
+      "history_state": -0.006084988739411377,
+      "history_actions": -0.009948971355608505
+    }
+  },
+  {
+    "case": 304,
+    "body": 1850106,
+    "scores": {
+      "history": -0.029950405175897338,
+      "history_state": -0.017268078470519806,
+      "history_actions": -0.04077603569106704
+    }
+  },
+  {
+    "case": 305,
+    "body": 1850106,
+    "scores": {
+      "history": -0.050950997281325724,
+      "history_state": -0.03225792595831253,
+      "history_actions": -0.05695516703016586
+    }
+  },
+  {
+    "case": 306,
+    "body": 1850106,
+    "scores": {
+      "history": -0.032517817801202054,
+      "history_state": -0.01799464720656593,
+      "history_actions": -0.08981760816253218
+    }
+  },
+  {
+    "case": 307,
+    "body": 1850106,
+    "scores": {
+      "history": -0.026085054659327464,
+      "history_state": -0.016376382639401308,
+      "history_actions": -0.0009722144589579644
+    }
+  },
+  {
+    "case": 308,
+    "body": 1850106,
+    "scores": {
+      "history": -0.044361667905006244,
+      "history_state": -0.03741567606835362,
+      "history_actions": -0.06399314153820428
+    }
+  },
+  {
+    "case": 309,
+    "body": 1850106,
+    "scores": {
+      "history": -0.03739722835062059,
+      "history_state": -0.017218320926045243,
+      "history_actions": -0.07215396168739377
+    }
+  },
+  {
+    "case": 310,
+    "body": 1850106,
+    "scores": {
+      "history": 0.02102843634238556,
+      "history_state": 0.01606258182034413,
+      "history_actions": 0.002142501133822295
+    }
+  },
+  {
+    "case": 311,
+    "body": 1850106,
+    "scores": {
+      "history": -0.003792938504034095,
+      "history_state": -0.01045818816153329,
+      "history_actions": -0.012450552308324677
+    }
+  },
+  {
+    "case": 312,
+    "body": 1850107,
+    "scores": {
+      "history": 0.0280731131626186,
+      "history_state": 0.02419399986101432,
+      "history_actions": 0.03928963198890971
+    }
+  },
+  {
+    "case": 313,
+    "body": 1850107,
+    "scores": {
+      "history": 0.0047014530912155746,
+      "history_state": 0.004429381288766233,
+      "history_actions": -0.0046642139829017985
+    }
+  },
+  {
+    "case": 314,
+    "body": 1850107,
+    "scores": {
+      "history": 0.017203001619351743,
+      "history_state": 0.01890808332276039,
+      "history_actions": -0.0027151424355822927
+    }
+  },
+  {
+    "case": 315,
+    "body": 1850107,
+    "scores": {
+      "history": -0.002940876984470821,
+      "history_state": -0.0048315662464353745,
+      "history_actions": 0.0009014584607648576
+    }
+  },
+  {
+    "case": 316,
+    "body": 1850107,
+    "scores": {
+      "history": -0.001533668078300356,
+      "history_state": -0.011046551129462087,
+      "history_actions": 0.0012304478231012512
+    }
+  },
+  {
+    "case": 317,
+    "body": 1850107,
+    "scores": {
+      "history": 0.01210313716785371,
+      "history_state": 0.007879581736969926,
+      "history_actions": 0.04012884963156502
+    }
+  },
+  {
+    "case": 318,
+    "body": 1850107,
+    "scores": {
+      "history": 0.009356327677585749,
+      "history_state": 0.009042306690418205,
+      "history_actions": -0.012369744964478322
+    }
+  },
+  {
+    "case": 319,
+    "body": 1850107,
+    "scores": {
+      "history": 0.015328347649404304,
+      "history_state": 0.008200823457916024,
+      "history_actions": 0.016614898954028196
+    }
+  },
+  {
+    "case": 320,
+    "body": 1850108,
+    "scores": {
+      "history": -0.028298978117534082,
+      "history_state": -0.014268666824952397,
+      "history_actions": -0.02728837582108972
+    }
+  },
+  {
+    "case": 321,
+    "body": 1850108,
+    "scores": {
+      "history": -0.03943777213823382,
+      "history_state": -0.03540525803581222,
+      "history_actions": -0.05589367994933918
+    }
+  },
+  {
+    "case": 322,
+    "body": 1850108,
+    "scores": {
+      "history": -0.021717435356398092,
+      "history_state": -0.001201595251684253,
+      "history_actions": -0.0027267322520932065
+    }
+  },
+  {
+    "case": 323,
+    "body": 1850108,
+    "scores": {
+      "history": -0.05919751621236932,
+      "history_state": -0.05447881966876342,
+      "history_actions": -0.12586052123618457
+    }
+  },
+  {
+    "case": 324,
+    "body": 1850108,
+    "scores": {
+      "history": -0.02553199975548056,
+      "history_state": -0.005382748480561507,
+      "history_actions": 0.03252187930947939
+    }
+  },
+  {
+    "case": 325,
+    "body": 1850108,
+    "scores": {
+      "history": -0.01829448410025212,
+      "history_state": 0.02307308410474727,
+      "history_actions": 0.013515015013922337
+    }
+  },
+  {
+    "case": 326,
+    "body": 1850108,
+    "scores": {
+      "history": -0.02078707524589629,
+      "history_state": -0.017939350912274905,
+      "history_actions": -0.09123092288211912
+    }
+  },
+  {
+    "case": 327,
+    "body": 1850108,
+    "scores": {
+      "history": -0.01891325445051487,
+      "history_state": -0.022327618149498553,
+      "history_actions": -0.053174780096447855
+    }
+  },
+  {
+    "case": 328,
+    "body": 1850109,
+    "scores": {
+      "history": -0.0093016152163835,
+      "history_state": -0.07536694593950628,
+      "history_actions": -0.05932931388609897
+    }
+  },
+  {
+    "case": 329,
+    "body": 1850109,
+    "scores": {
+      "history": -0.028346784583488913,
+      "history_state": -0.03583371403118912,
+      "history_actions": -0.0867151616629019
+    }
+  },
+  {
+    "case": 330,
+    "body": 1850109,
+    "scores": {
+      "history": -0.010288294612821252,
+      "history_state": -0.014310539450510733,
+      "history_actions": -0.0801701132405102
+    }
+  },
+  {
+    "case": 331,
+    "body": 1850109,
+    "scores": {
+      "history": -0.017104520757583563,
+      "history_state": -0.015926986309727463,
+      "history_actions": -0.08560507648216648
+    }
+  },
+  {
+    "case": 332,
+    "body": 1850109,
+    "scores": {
+      "history": -0.010652658089295136,
+      "history_state": -0.011444877314571706,
+      "history_actions": -0.04171291898280792
+    }
+  },
+  {
+    "case": 333,
+    "body": 1850109,
+    "scores": {
+      "history": -0.02139017396277823,
+      "history_state": -0.024556429347467244,
+      "history_actions": 0.00841848318495952
+    }
+  },
+  {
+    "case": 334,
+    "body": 1850109,
+    "scores": {
+      "history": -0.002390240276703561,
+      "history_state": -0.016992789307556606,
+      "history_actions": -0.048122192485191256
+    }
+  },
+  {
+    "case": 335,
+    "body": 1850109,
+    "scores": {
+      "history": -0.007557287459060511,
+      "history_state": 0.03620374484221579,
+      "history_actions": -0.05431749382415024
+    }
+  },
+  {
+    "case": 336,
+    "body": 1850110,
+    "scores": {
+      "history": -0.042470327567131566,
+      "history_state": -0.003562354112127422,
+      "history_actions": -0.17605856755827173
+    }
+  },
+  {
+    "case": 337,
+    "body": 1850110,
+    "scores": {
+      "history": -0.008679097769063858,
+      "history_state": -0.00908220375668075,
+      "history_actions": -0.03184789870545835
+    }
+  },
+  {
+    "case": 338,
+    "body": 1850110,
+    "scores": {
+      "history": -0.050125546037084724,
+      "history_state": -0.052366389032137424,
+      "history_actions": -0.05475857993964744
+    }
+  },
+  {
+    "case": 339,
+    "body": 1850110,
+    "scores": {
+      "history": -0.04322442625910379,
+      "history_state": -0.037951436813357955,
+      "history_actions": -0.08982952405510336
+    }
+  },
+  {
+    "case": 340,
+    "body": 1850110,
+    "scores": {
+      "history": -0.0390809527003748,
+      "history_state": 0.001563004684396397,
+      "history_actions": 0.07585599433979501
+    }
+  },
+  {
+    "case": 341,
+    "body": 1850110,
+    "scores": {
+      "history": -0.0308649180060044,
+      "history_state": -0.021060837415848487,
+      "history_actions": 0.010687222814822338
+    }
+  },
+  {
+    "case": 342,
+    "body": 1850110,
+    "scores": {
+      "history": -0.030871446465976733,
+      "history_state": -0.029470723859148278,
+      "history_actions": -0.012824858757784049
+    }
+  },
+  {
+    "case": 343,
+    "body": 1850110,
+    "scores": {
+      "history": -0.051951276678560754,
+      "history_state": -0.051306447574336014,
+      "history_actions": -0.036867288076021194
+    }
+  },
+  {
+    "case": 344,
+    "body": 1850111,
+    "scores": {
+      "history": 0.023009298354588464,
+      "history_state": 0.04122206695004248,
+      "history_actions": -0.03101288641171199
+    }
+  },
+  {
+    "case": 345,
+    "body": 1850111,
+    "scores": {
+      "history": -0.03222560772488551,
+      "history_state": 0.012726052059194637,
+      "history_actions": 0.18910105416641607
+    }
+  },
+  {
+    "case": 346,
+    "body": 1850111,
+    "scores": {
+      "history": 0.003669919793583055,
+      "history_state": -0.01548976688767053,
+      "history_actions": 0.11913177959483971
+    }
+  },
+  {
+    "case": 347,
+    "body": 1850111,
+    "scores": {
+      "history": 0.013244815140664248,
+      "history_state": -0.007855672601703202,
+      "history_actions": -0.04490134969254276
+    }
+  },
+  {
+    "case": 348,
+    "body": 1850111,
+    "scores": {
+      "history": 0.029279996649180476,
+      "history_state": 0.02376563595028195,
+      "history_actions": -0.03255491823515348
+    }
+  },
+  {
+    "case": 349,
+    "body": 1850111,
+    "scores": {
+      "history": 0.030014250810673236,
+      "history_state": 0.024945966965367536,
+      "history_actions": -0.021247841788466337
+    }
+  },
+  {
+    "case": 350,
+    "body": 1850111,
+    "scores": {
+      "history": 0.000663738754031847,
+      "history_state": 0.0027757099190409964,
+      "history_actions": -0.16492489524702
+    }
+  },
+  {
+    "case": 351,
+    "body": 1850111,
+    "scores": {
+      "history": 0.03313177847899297,
+      "history_state": 0.032402585714705,
+      "history_actions": 0.07060412851158727
+    }
+  },
+  {
+    "case": 352,
+    "body": 1850112,
+    "scores": {
+      "history": -0.025513486242576336,
+      "history_state": -0.012745709139611702,
+      "history_actions": 0.014350588299977894
+    }
+  },
+  {
+    "case": 353,
+    "body": 1850112,
+    "scores": {
+      "history": -0.024186211315909496,
+      "history_state": 0.04549850812681122,
+      "history_actions": -0.04462407433178174
+    }
+  },
+  {
+    "case": 354,
+    "body": 1850112,
+    "scores": {
+      "history": -0.039912617357237626,
+      "history_state": -0.03326493098990286,
+      "history_actions": -0.06794255447453448
+    }
+  },
+  {
+    "case": 355,
+    "body": 1850112,
+    "scores": {
+      "history": -0.02216352445644224,
+      "history_state": -0.02569478263661833,
+      "history_actions": 0.15665807113693214
+    }
+  },
+  {
+    "case": 356,
+    "body": 1850112,
+    "scores": {
+      "history": -0.0733480492008973,
+      "history_state": -0.07361380990122456,
+      "history_actions": 0.07054591004827221
+    }
+  },
+  {
+    "case": 357,
+    "body": 1850112,
+    "scores": {
+      "history": -0.0300424124731841,
+      "history_state": 0.014215199195296024,
+      "history_actions": -0.35311997445853915
+    }
+  },
+  {
+    "case": 358,
+    "body": 1850112,
+    "scores": {
+      "history": -0.0024500501305322105,
+      "history_state": -0.009341725918095038,
+      "history_actions": 0.1905647328382212
+    }
+  },
+  {
+    "case": 359,
+    "body": 1850112,
+    "scores": {
+      "history": -0.04614405771976593,
+      "history_state": -0.050649571127069956,
+      "history_actions": 0.001658092153794425
+    }
+  },
+  {
+    "case": 360,
+    "body": 1850113,
+    "scores": {
+      "history": -0.044986326360633835,
+      "history_state": -0.033584904581178784,
+      "history_actions": -0.07434447643957248
+    }
+  },
+  {
+    "case": 361,
+    "body": 1850113,
+    "scores": {
+      "history": 0.02883548912757659,
+      "history_state": 0.034053941273116936,
+      "history_actions": 0.18414672522890058
+    }
+  },
+  {
+    "case": 362,
+    "body": 1850113,
+    "scores": {
+      "history": -0.006023542198060559,
+      "history_state": -0.011289538746120608,
+      "history_actions": -0.019615358913821202
+    }
+  },
+  {
+    "case": 363,
+    "body": 1850113,
+    "scores": {
+      "history": 0.014582084791740304,
+      "history_state": 0.01835355630199582,
+      "history_actions": 0.17807040322646583
+    }
+  },
+  {
+    "case": 364,
+    "body": 1850113,
+    "scores": {
+      "history": -0.008753957184631175,
+      "history_state": -0.009590953195086313,
+      "history_actions": 0.03275143702906516
+    }
+  },
+  {
+    "case": 365,
+    "body": 1850113,
+    "scores": {
+      "history": -0.028475183077193347,
+      "history_state": -0.03361484424555122,
+      "history_actions": 0.07183600199225446
+    }
+  },
+  {
+    "case": 366,
+    "body": 1850113,
+    "scores": {
+      "history": -0.05878768191301685,
+      "history_state": -0.052614860067005595,
+      "history_actions": -0.041870919931990824
+    }
+  },
+  {
+    "case": 367,
+    "body": 1850113,
+    "scores": {
+      "history": -0.01096112652361941,
+      "history_state": -0.00938869543262872,
+      "history_actions": 0.07239908801529113
+    }
+  },
+  {
+    "case": 368,
+    "body": 1850114,
+    "scores": {
+      "history": -0.020121505969119657,
+      "history_state": -0.019192769885629516,
+      "history_actions": 0.007481347466276777
+    }
+  },
+  {
+    "case": 369,
+    "body": 1850114,
+    "scores": {
+      "history": -0.018259385529422835,
+      "history_state": -0.016683027175849695,
+      "history_actions": 0.10890561510366314
+    }
+  },
+  {
+    "case": 370,
+    "body": 1850114,
+    "scores": {
+      "history": -0.010700355272530498,
+      "history_state": -0.01173494307725004,
+      "history_actions": 0.03336802293547979
+    }
+  },
+  {
+    "case": 371,
+    "body": 1850114,
+    "scores": {
+      "history": -0.026687487659723595,
+      "history_state": -0.030253800108224014,
+      "history_actions": -0.04396367388689743
+    }
+  },
+  {
+    "case": 372,
+    "body": 1850114,
+    "scores": {
+      "history": -0.03423857523302233,
+      "history_state": -0.037437181137074574,
+      "history_actions": 0.0654151991785519
+    }
+  },
+  {
+    "case": 373,
+    "body": 1850114,
+    "scores": {
+      "history": -0.04132465109047128,
+      "history_state": -0.03184243565921131,
+      "history_actions": -0.02430858062497949
+    }
+  },
+  {
+    "case": 374,
+    "body": 1850114,
+    "scores": {
+      "history": -0.003963042311411834,
+      "history_state": -0.0014309362289641522,
+      "history_actions": 0.012651084755000486
+    }
+  },
+  {
+    "case": 375,
+    "body": 1850114,
+    "scores": {
+      "history": -0.11333603561051465,
+      "history_state": 0.03462402832058481,
+      "history_actions": 0.16556351831816488
+    }
+  },
+  {
+    "case": 376,
+    "body": 1850115,
+    "scores": {
+      "history": 0.024610361972101653,
+      "history_state": 0.02608658385715838,
+      "history_actions": 0.0485443144256381
+    }
+  },
+  {
+    "case": 377,
+    "body": 1850115,
+    "scores": {
+      "history": 0.03191075638054969,
+      "history_state": 0.03831911391904575,
+      "history_actions": -0.01598937134928145
+    }
+  },
+  {
+    "case": 378,
+    "body": 1850115,
+    "scores": {
+      "history": 0.023358984929764036,
+      "history_state": 0.027244462384198823,
+      "history_actions": 0.10218698463437274
+    }
+  },
+  {
+    "case": 379,
+    "body": 1850115,
+    "scores": {
+      "history": 0.027916200208381856,
+      "history_state": 0.03446063171837916,
+      "history_actions": 0.11345432042811258
+    }
+  },
+  {
+    "case": 380,
+    "body": 1850115,
+    "scores": {
+      "history": 0.010554379530580443,
+      "history_state": 0.025272155136449093,
+      "history_actions": 0.10409572246614159
+    }
+  },
+  {
+    "case": 381,
+    "body": 1850115,
+    "scores": {
+      "history": 0.04581540471399536,
+      "history_state": 0.04970156548200604,
+      "history_actions": 0.07907072493309096
+    }
+  },
+  {
+    "case": 382,
+    "body": 1850115,
+    "scores": {
+      "history": -0.05475752596074654,
+      "history_state": -0.0371769233402439,
+      "history_actions": -0.0098502046123096
+    }
+  },
+  {
+    "case": 383,
+    "body": 1850115,
+    "scores": {
+      "history": -0.013788382749217471,
+      "history_state": -0.008846716364102412,
+      "history_actions": 0.014160629668903267
+    }
+  }
+]

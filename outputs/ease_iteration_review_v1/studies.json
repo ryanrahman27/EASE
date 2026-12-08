@@ -322,5 +322,11 @@
     "folder": "outputs/ease_push_cohort_v1",
     "report_exists": true,
     "videos": 20
+  },
+  {
+    "experiment": "E186",
+    "folder": "outputs/ease_candidate_action_v1",
+    "report_exists": true,
+    "videos": 24
   }
 ]

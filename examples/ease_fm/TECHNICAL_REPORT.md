@@ -8835,3 +8835,7 @@ The initial E184 baseline preserved the cube and succeeded on all 48 fitting cas
 16 bodies; 384 placements. E120 241 successes. Baseline pushes 77 on 13 arms; paired useful preventions possible on 11 placements on 4 arms. Held-body prevention gate caught 3 and achieved 236 successes. Frozen recovery. Report: `outputs/ease_push_cohort_v1/report.md`.
 
 The model locked after round two found 0 of 5 opportunities in the final 128 placements. It completed 69 tasks compared with 70 for E120. Keep online E120 as the reference controller.
+
+## E186 candidate commands at the early-descent switch
+
+On all 384 E185 placements, the action-aware selector completed 242 tasks versus 241 for E120. On the later 128, with fits limited to earlier placements on other bodies, it completed 69 versus 70. Among six clean rescues and eighteen lost successes the held-arm AUROC was 0.778 with candidate commands, 0.481 for motion history and tool-to-goal error, and 0.269 for history alone. Only case 144 crossed the switching threshold among the six rescues. E120 and recovery remain frozen. All 24 outcome contrasts have synchronized video pairs in `outputs/ease_candidate_action_v1/videos/index.html`. See `outputs/ease_candidate_action_v1/report.md`.

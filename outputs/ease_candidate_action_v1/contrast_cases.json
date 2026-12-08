@@ -1,0 +1,1754 @@
+[
+  {
+    "case": 25,
+    "body": 1850103,
+    "step": 14,
+    "history_pre_peak_mm": 4.440892098500626e-13,
+    "features": {
+      "online_rmse_mm": 3.1440726421367224,
+      "analytical_rmse_mm": 1.2606230013508695,
+      "model_disagreement_mm": 3.1528658867181827,
+      "lateral_travel_mm": 10.880685489427753,
+      "downward_travel_mm": 23.902518456702104,
+      "rms_joint_travel_rad": 0.03773228666472971,
+      "lateral_goal_error_mm": 6.74540669401367,
+      "vertical_goal_error_mm": -65.72262142645785,
+      "joint_gap_rad": 0.032331633272923856,
+      "cosine_distance": 0.1022996257389106,
+      "norm_difference_rad": -0.0032075690364740256,
+      "projection_difference_rad": -0.022575898234142577,
+      "xy_advantage_online_mm": -3.130430548559958,
+      "xy_advantage_analytical_mm": -1.7014867634980373,
+      "z_advantage_online_mm": -0.3053142656240482,
+      "z_advantage_analytical_mm": -3.2645365115597897
+    },
+    "online_command": [
+      -0.04,
+      0.0013392574160017937,
+      0.030865455794178653,
+      0.025852886555972954,
+      0.039999999999999994,
+      -0.021665553149692464
+    ],
+    "switch_command": [
+      -0.03396188541804554,
+      0.0013392574160018041,
+      0.00396175828267812,
+      0.02419080047616168,
+      0.039999999999999994,
+      -0.03846746412621544
+    ],
+    "online_nominal": [
+      -0.039,
+      0.04,
+      -0.04,
+      -0.008559754826002713,
+      0.04,
+      -0.04
+    ],
+    "switch_nominal": [
+      -0.01383044119557202,
+      0.04,
+      -0.04,
+      0.0015224466022950153,
+      0.02772053265581857,
+      -0.04
+    ],
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 426
+    },
+    "switched": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 675
+    },
+    "rescue": false,
+    "gain": -1,
+    "round": 0,
+    "family": "six_amb_train_0",
+    "anchor": null
+  },
+  {
+    "case": 92,
+    "body": 1850111,
+    "step": 83,
+    "history_pre_peak_mm": 2.7755575615628914e-13,
+    "features": {
+      "online_rmse_mm": 1.1951501259882955,
+      "analytical_rmse_mm": 1.4342880466030141,
+      "model_disagreement_mm": 1.4857358386129025,
+      "lateral_travel_mm": 11.684626251075063,
+      "downward_travel_mm": 17.605413663477286,
+      "rms_joint_travel_rad": 0.037322774736174,
+      "lateral_goal_error_mm": 116.41709418156246,
+      "vertical_goal_error_mm": -41.59852651647478,
+      "joint_gap_rad": 0.01526570958629173,
+      "cosine_distance": 0.020131094221057966,
+      "norm_difference_rad": 0.0030275830063067194,
+      "projection_difference_rad": 0.0,
+      "xy_advantage_online_mm": -0.27577752446524073,
+      "xy_advantage_analytical_mm": -0.12221579129591476,
+      "z_advantage_online_mm": 2.692854330731805,
+      "z_advantage_analytical_mm": 4.056939114912911
+    },
+    "online_command": [
+      -0.04,
+      -0.00993846701369561,
+      0.039252581263256286,
+      -0.016303561767067133,
+      -0.04,
+      -0.01529293673665158
+    ],
+    "switch_command": [
+      -0.04,
+      -0.024362651715057356,
+      0.04,
+      -0.011465867583789053,
+      -0.04,
+      -0.016304304669227446
+    ],
+    "online_nominal": [
+      -0.04,
+      -0.00993846701369561,
+      0.039252581263256286,
+      -0.016303561767067133,
+      -0.04,
+      -0.01529293673665158
+    ],
+    "switch_nominal": [
+      -0.04,
+      -0.024362651715057356,
+      0.04,
+      -0.011465867583789053,
+      -0.04,
+      -0.016304304669227446
+    ],
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 2.7755575615628914e-13,
+      "steps": 744
+    },
+    "switched": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 2.7755575615628914e-13,
+      "steps": 744
+    },
+    "rescue": false,
+    "gain": -1,
+    "round": 0,
+    "family": "axis_dev87_6_ZYXYXY",
+    "anchor": null
+  },
+  {
+    "case": 93,
+    "body": 1850111,
+    "step": 83,
+    "history_pre_peak_mm": 4.440892098500626e-13,
+    "features": {
+      "online_rmse_mm": 1.603610479789293,
+      "analytical_rmse_mm": 1.2103786730925439,
+      "model_disagreement_mm": 1.2361922088426291,
+      "lateral_travel_mm": 12.20671839084051,
+      "downward_travel_mm": 12.733343892718407,
+      "rms_joint_travel_rad": 0.033624123904929054,
+      "lateral_goal_error_mm": 49.02733239178114,
+      "vertical_goal_error_mm": -32.58596222744825,
+      "joint_gap_rad": 0.036389928058026516,
+      "cosine_distance": 0.10183016374649445,
+      "norm_difference_rad": 0.017456528713373,
+      "projection_difference_rad": 0.0,
+      "xy_advantage_online_mm": -2.9345445128209704,
+      "xy_advantage_analytical_mm": -5.739357011768618,
+      "z_advantage_online_mm": 4.928966582783492,
+      "z_advantage_analytical_mm": 5.907551762847021
+    },
+    "online_command": [
+      -0.04,
+      -0.00016172969264738627,
+      0.0051616302903034995,
+      0.007125400314434342,
+      -0.04,
+      -0.02522582858817575
+    ],
+    "switch_command": [
+      -0.04,
+      0.0015744529216849428,
+      0.00045025165917261974,
+      0.04,
+      -0.04,
+      -0.04
+    ],
+    "online_nominal": [
+      -0.04,
+      -0.00016172969264738627,
+      0.0051616302903034995,
+      0.007125400314434342,
+      -0.04,
+      -0.02522582858817575
+    ],
+    "switch_nominal": [
+      -0.04,
+      0.0015744529216849428,
+      0.00045025165917261974,
+      0.04,
+      -0.04,
+      -0.04
+    ],
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 674
+    },
+    "switched": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 668
+    },
+    "rescue": false,
+    "gain": -1,
+    "round": 0,
+    "family": "axis_dev87_6_ZYXYXY",
+    "anchor": null
+  },
+  {
+    "case": 144,
+    "body": 1850102,
+    "step": 83,
+    "history_pre_peak_mm": 2.7755575615628914e-13,
+    "features": {
+      "online_rmse_mm": 1.5810364259942364,
+      "analytical_rmse_mm": 0.67121885290158,
+      "model_disagreement_mm": 1.2575460552385695,
+      "lateral_travel_mm": 4.793116710702738,
+      "downward_travel_mm": 17.363756671515407,
+      "rms_joint_travel_rad": 0.03174481558659478,
+      "lateral_goal_error_mm": 130.1898333802755,
+      "vertical_goal_error_mm": -54.48076206242136,
+      "joint_gap_rad": 0.07812699029359174,
+      "cosine_distance": 0.6710861613499005,
+      "norm_difference_rad": 0.021683957313040417,
+      "projection_difference_rad": -0.08472340366160634,
+      "xy_advantage_online_mm": 20.38094602212084,
+      "xy_advantage_analytical_mm": 35.44624619414179,
+      "z_advantage_online_mm": 4.107205316180298,
+      "z_advantage_analytical_mm": 5.596686976757894
+    },
+    "online_command": [
+      -0.02716403622459667,
+      0.013175785518519478,
+      -0.012061711041740851,
+      0.008444670124831861,
+      0.04,
+      -0.016728148847193657
+    ],
+    "switch_command": [
+      0.03803074079953087,
+      0.019513855800089623,
+      0.022191830616075107,
+      0.018364970222764388,
+      0.04,
+      -0.04
+    ],
+    "online_nominal": [
+      -0.04,
+      -0.04,
+      0.04,
+      0.039,
+      0.04,
+      -0.04
+    ],
+    "switch_nominal": [
+      0.03803074079953087,
+      0.019513855800089623,
+      0.022191830616075107,
+      0.018364970222764388,
+      0.04,
+      -0.04
+    ],
+    "baseline": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 74.66989598332749,
+      "steps": 735
+    },
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 2.7755575615628914e-13,
+      "steps": 478
+    },
+    "rescue": true,
+    "gain": 1,
+    "round": 1,
+    "family": "six_amb_train_0",
+    "anchor": 22
+  },
+  {
+    "case": 153,
+    "body": 1850103,
+    "step": 10,
+    "history_pre_peak_mm": 4.440892098500626e-13,
+    "features": {
+      "online_rmse_mm": 1.541807809529169,
+      "analytical_rmse_mm": 0.2036118179018214,
+      "model_disagreement_mm": 1.4488476011000808,
+      "lateral_travel_mm": 9.1225442855461,
+      "downward_travel_mm": 6.7633331163861605,
+      "rms_joint_travel_rad": 0.036044641506570683,
+      "lateral_goal_error_mm": 7.797427736561458,
+      "vertical_goal_error_mm": -82.75165487263303,
+      "joint_gap_rad": 0.031776620011878684,
+      "cosine_distance": 0.10269709623148882,
+      "norm_difference_rad": 0.002870649804145961,
+      "projection_difference_rad": -0.005657705246288086,
+      "xy_advantage_online_mm": 1.9956239179926687,
+      "xy_advantage_analytical_mm": 3.599138130246107,
+      "z_advantage_online_mm": 2.61454017005876,
+      "z_advantage_analytical_mm": 2.761886902634515
+    },
+    "online_command": [
+      -0.04,
+      -0.008308663828753162,
+      0.02497086559401801,
+      0.011770723921080422,
+      0.04,
+      -0.025466626324971688
+    ],
+    "switch_command": [
+      -0.030726247644934937,
+      -0.00828819680556382,
+      0.00947806429648208,
+      0.0372082042008134,
+      0.04,
+      -0.03152124296935807
+    ],
+    "online_nominal": [
+      -0.039,
+      0.04,
+      -0.04,
+      -0.010914350684190676,
+      0.04,
+      -0.020493799393741036
+    ],
+    "switch_nominal": [
+      -0.00992146329594173,
+      0.04,
+      -0.04,
+      0.0074886034556075395,
+      0.03748143085091829,
+      -0.04
+    ],
+    "baseline": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 9.029250702446337,
+      "steps": 671
+    },
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 470
+    },
+    "rescue": true,
+    "gain": 1,
+    "round": 1,
+    "family": "six_amb_train_0",
+    "anchor": 26
+  },
+  {
+    "case": 154,
+    "body": 1850103,
+    "step": 11,
+    "history_pre_peak_mm": 4.440892098500626e-13,
+    "features": {
+      "online_rmse_mm": 1.138748967975615,
+      "analytical_rmse_mm": 0.1763002231556894,
+      "model_disagreement_mm": 1.0819837127237952,
+      "lateral_travel_mm": 3.689342566451272,
+      "downward_travel_mm": 8.934358000701415,
+      "rms_joint_travel_rad": 0.03184778002734612,
+      "lateral_goal_error_mm": 4.20620132489047,
+      "vertical_goal_error_mm": -79.69370878217264,
+      "joint_gap_rad": 0.015708263839968015,
+      "cosine_distance": 0.02045568773145845,
+      "norm_difference_rad": 0.007492214587887708,
+      "projection_difference_rad": -0.0026863071147427003,
+      "xy_advantage_online_mm": 0.4653082205375769,
+      "xy_advantage_analytical_mm": 1.1034145085143257,
+      "z_advantage_online_mm": 1.171410969362725,
+      "z_advantage_analytical_mm": 1.0648076199567242
+    },
+    "online_command": [
+      -0.02774041420675395,
+      -0.008556742720929303,
+      0.018687479687129964,
+      0.020329071027682864,
+      0.04,
+      -0.03114314636008845
+    ],
+    "switch_command": [
+      -0.03589089106034191,
+      -0.008556742720929308,
+      0.01179684453408969,
+      0.03168958808325895,
+      0.04,
+      -0.03308661731248882
+    ],
+    "online_nominal": [
+      -0.04,
+      0.04,
+      -0.04,
+      -0.007569152479792446,
+      0.04,
+      -0.04
+    ],
+    "switch_nominal": [
+      -0.015208359379074079,
+      0.04,
+      -0.04,
+      0.0027432944750876613,
+      0.03566473494689828,
+      -0.04
+    ],
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 18.191033751327744,
+      "steps": 563
+    },
+    "switched": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 672
+    },
+    "rescue": false,
+    "gain": -1,
+    "round": 1,
+    "family": "six_amb_train_0",
+    "anchor": 26
+  },
+  {
+    "case": 162,
+    "body": 1850104,
+    "step": 83,
+    "history_pre_peak_mm": 4.440892098500626e-13,
+    "features": {
+      "online_rmse_mm": 1.3840964426868645,
+      "analytical_rmse_mm": 0.4880169863339098,
+      "model_disagreement_mm": 1.3232839817198554,
+      "lateral_travel_mm": 15.289283615773238,
+      "downward_travel_mm": 24.011002580460072,
+      "rms_joint_travel_rad": 0.037057412126703076,
+      "lateral_goal_error_mm": 25.123801146667464,
+      "vertical_goal_error_mm": -60.27364423947829,
+      "joint_gap_rad": 0.017177435202808688,
+      "cosine_distance": 0.03641842189325151,
+      "norm_difference_rad": -0.0005274745604921666,
+      "projection_difference_rad": 0.0,
+      "xy_advantage_online_mm": 2.384884326177005,
+      "xy_advantage_analytical_mm": 2.9169929559045933,
+      "z_advantage_online_mm": -0.8638204168387915,
+      "z_advantage_analytical_mm": -0.13708313719825327
+    },
+    "online_command": [
+      0.028346392226749506,
+      0.002119170344340557,
+      0.04,
+      -0.003569279864390834,
+      -0.007756170742088609,
+      -0.04
+    ],
+    "switch_command": [
+      0.026939069881034446,
+      0.0038048068345032226,
+      0.04,
+      0.0020140349765167967,
+      0.008339448195133868,
+      -0.04
+    ],
+    "online_nominal": [
+      0.028346392226749506,
+      0.002119170344340557,
+      0.04,
+      -0.003569279864390834,
+      -0.007756170742088609,
+      -0.04
+    ],
+    "switch_nominal": [
+      0.026939069881034446,
+      0.0038048068345032226,
+      0.04,
+      0.0020140349765167967,
+      0.008339448195133868,
+      -0.04
+    ],
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 664
+    },
+    "switched": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 663
+    },
+    "rescue": false,
+    "gain": -1,
+    "round": 1,
+    "family": "six_amb_train_1",
+    "anchor": null
+  },
+  {
+    "case": 191,
+    "body": 1850107,
+    "step": 83,
+    "history_pre_peak_mm": 4.440892098500626e-13,
+    "features": {
+      "online_rmse_mm": 1.6486247470711004,
+      "analytical_rmse_mm": 1.1619714272198354,
+      "model_disagreement_mm": 1.810185182332092,
+      "lateral_travel_mm": 8.26510815664063,
+      "downward_travel_mm": 24.95126961000782,
+      "rms_joint_travel_rad": 0.041398760418791515,
+      "lateral_goal_error_mm": 6.938182572354981,
+      "vertical_goal_error_mm": -63.42240068436955,
+      "joint_gap_rad": 0.013983053969224753,
+      "cosine_distance": 0.01868420439937113,
+      "norm_difference_rad": 0.0025356542981726515,
+      "projection_difference_rad": 0.0,
+      "xy_advantage_online_mm": 0.16821174998721933,
+      "xy_advantage_analytical_mm": -0.016502314233313164,
+      "z_advantage_online_mm": 0.5888616663467943,
+      "z_advantage_analytical_mm": 0.5930513807000679
+    },
+    "online_command": [
+      0.008628556841087773,
+      0.006306447355034075,
+      0.04,
+      0.03612924373096294,
+      -0.01623540592732892,
+      -0.04
+    ],
+    "switch_command": [
+      0.016283383593104734,
+      0.0003902895029642148,
+      0.04,
+      0.03327006673204861,
+      -0.025918050651841378,
+      -0.04
+    ],
+    "online_nominal": [
+      0.008628556841087773,
+      0.006306447355034075,
+      0.04,
+      0.03612924373096294,
+      -0.01623540592732892,
+      -0.04
+    ],
+    "switch_nominal": [
+      0.016283383593104734,
+      0.0003902895029642148,
+      0.04,
+      0.03327006673204861,
+      -0.025918050651841378,
+      -0.04
+    ],
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 436
+    },
+    "switched": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 445
+    },
+    "rescue": false,
+    "gain": -1,
+    "round": 1,
+    "family": "six_amb_train_1",
+    "anchor": null
+  },
+  {
+    "case": 203,
+    "body": 1850109,
+    "step": 83,
+    "history_pre_peak_mm": 4.440892098500626e-13,
+    "features": {
+      "online_rmse_mm": 2.550681676389473,
+      "analytical_rmse_mm": 2.341144193436063,
+      "model_disagreement_mm": 2.0593516808011363,
+      "lateral_travel_mm": 10.831970352368138,
+      "downward_travel_mm": 22.408444286332152,
+      "rms_joint_travel_rad": 0.041507225894956506,
+      "lateral_goal_error_mm": 24.21523487787898,
+      "vertical_goal_error_mm": -61.53636941676688,
+      "joint_gap_rad": 0.039850246432153354,
+      "cosine_distance": 0.11462074458875926,
+      "norm_difference_rad": -0.007747800163490248,
+      "projection_difference_rad": 0.0,
+      "xy_advantage_online_mm": -6.07099186440951,
+      "xy_advantage_analytical_mm": -6.750802599584592,
+      "z_advantage_online_mm": 3.010684120048438,
+      "z_advantage_analytical_mm": 3.986538439534691
+    },
+    "online_command": [
+      -0.031709985819861085,
+      -0.04,
+      -0.012073662873003804,
+      0.04,
+      -0.03711468961726254,
+      -0.04
+    ],
+    "switch_command": [
+      -0.022160123862070814,
+      -0.019289111902481802,
+      0.020476490650164415,
+      0.04,
+      -0.04,
+      -0.039747252861485484
+    ],
+    "online_nominal": [
+      -0.031709985819861085,
+      -0.04,
+      -0.012073662873003804,
+      0.04,
+      -0.03711468961726254,
+      -0.04
+    ],
+    "switch_nominal": [
+      -0.022160123862070814,
+      -0.019289111902481802,
+      0.020476490650164415,
+      0.04,
+      -0.04,
+      -0.039747252861485484
+    ],
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 394
+    },
+    "switched": {
+      "success": false,
+      "collision": true,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 408
+    },
+    "rescue": false,
+    "gain": -1,
+    "round": 1,
+    "family": "axis_dev87_6_ZYXYXY",
+    "anchor": null
+  },
+  {
+    "case": 208,
+    "body": 1850110,
+    "step": 83,
+    "history_pre_peak_mm": 4.440892098500626e-13,
+    "features": {
+      "online_rmse_mm": 3.4066776178344096,
+      "analytical_rmse_mm": 1.2341195267781186,
+      "model_disagreement_mm": 3.543141866973546,
+      "lateral_travel_mm": 14.60821043766249,
+      "downward_travel_mm": 26.008827712005523,
+      "rms_joint_travel_rad": 0.04311103589608195,
+      "lateral_goal_error_mm": 13.781921747371964,
+      "vertical_goal_error_mm": -65.24528007524516,
+      "joint_gap_rad": 0.0516763583186044,
+      "cosine_distance": 0.23093503067664378,
+      "norm_difference_rad": -0.013438354952313936,
+      "projection_difference_rad": 0.0,
+      "xy_advantage_online_mm": -1.400231491301522,
+      "xy_advantage_analytical_mm": -0.22262283856995957,
+      "z_advantage_online_mm": 1.2792560933246335,
+      "z_advantage_analytical_mm": 2.754740278693532
+    },
+    "online_command": [
+      0.04,
+      -0.04,
+      0.008171899611694145,
+      -0.0022643512362349157,
+      -0.04,
+      0.04
+    ],
+    "switch_command": [
+      0.02882065098615759,
+      -0.014529703098745402,
+      0.04,
+      -0.010768919527683619,
+      -0.011515328959079673,
+      0.04
+    ],
+    "online_nominal": [
+      0.04,
+      -0.04,
+      0.008171899611694145,
+      -0.0022643512362349157,
+      -0.04,
+      0.04
+    ],
+    "switch_nominal": [
+      0.02882065098615759,
+      -0.014529703098745402,
+      0.04,
+      -0.010768919527683619,
+      -0.011515328959079673,
+      0.04
+    ],
+    "baseline": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 23.473889850194706,
+      "steps": 671
+    },
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 0.05775741930991439,
+      "steps": 370
+    },
+    "rescue": true,
+    "gain": 1,
+    "round": 1,
+    "family": "axis_dev87_6_ZYXYXY",
+    "anchor": 87
+  },
+  {
+    "case": 211,
+    "body": 1850110,
+    "step": 46,
+    "history_pre_peak_mm": 4.440892098500626e-13,
+    "features": {
+      "online_rmse_mm": 2.2455088136377004,
+      "analytical_rmse_mm": 0.8756495655135712,
+      "model_disagreement_mm": 1.7292648953535992,
+      "lateral_travel_mm": 13.280582495324346,
+      "downward_travel_mm": 27.975196532796286,
+      "rms_joint_travel_rad": 0.038800009612530266,
+      "lateral_goal_error_mm": 16.736967584671962,
+      "vertical_goal_error_mm": -63.36629313520731,
+      "joint_gap_rad": 0.04922798587493789,
+      "cosine_distance": 0.20657110624957653,
+      "norm_difference_rad": -0.011956731987109726,
+      "projection_difference_rad": 0.0,
+      "xy_advantage_online_mm": 1.2472532119895625,
+      "xy_advantage_analytical_mm": 1.629546177618833,
+      "z_advantage_online_mm": 1.826784895072457,
+      "z_advantage_analytical_mm": 2.5864274773684315
+    },
+    "online_command": [
+      0.04,
+      -0.035126001357176764,
+      0.011705808586945664,
+      -0.026470349893212994,
+      -0.03479740964759083,
+      0.04
+    ],
+    "switch_command": [
+      0.028929257590164514,
+      -0.024952142564094646,
+      0.04,
+      -0.0035116474235021068,
+      -0.005307367832677903,
+      0.04
+    ],
+    "online_nominal": [
+      0.04,
+      -0.035126001357176764,
+      0.011705808586945664,
+      -0.026470349893212994,
+      -0.03479740964759083,
+      0.04
+    ],
+    "switch_nominal": [
+      0.028929257590164514,
+      -0.024952142564094646,
+      0.04,
+      -0.0035116474235021068,
+      -0.005307367832677903,
+      0.04
+    ],
+    "baseline": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 23.19867870517789,
+      "steps": 631
+    },
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 342
+    },
+    "rescue": true,
+    "gain": 1,
+    "round": 1,
+    "family": "axis_dev87_6_ZYXYXY",
+    "anchor": 87
+  },
+  {
+    "case": 217,
+    "body": 1850111,
+    "step": 83,
+    "history_pre_peak_mm": 4.440892098500626e-13,
+    "features": {
+      "online_rmse_mm": 4.85181955159473,
+      "analytical_rmse_mm": 4.9899971294145375,
+      "model_disagreement_mm": 2.1160468067874816,
+      "lateral_travel_mm": 24.1326387224274,
+      "downward_travel_mm": 12.62931442464149,
+      "rms_joint_travel_rad": 0.040474227505302725,
+      "lateral_goal_error_mm": 10.431509442905213,
+      "vertical_goal_error_mm": -66.46923926012188,
+      "joint_gap_rad": 0.0917574464590307,
+      "cosine_distance": 0.8183870101562413,
+      "norm_difference_rad": -0.033413744930482776,
+      "projection_difference_rad": 0.07080896045933846,
+      "xy_advantage_online_mm": -1.1709507979981009,
+      "xy_advantage_analytical_mm": -7.237299415880569,
+      "z_advantage_online_mm": 0.008791299108104056,
+      "z_advantage_analytical_mm": -2.1994271599367963
+    },
+    "online_command": [
+      0.02861449946184643,
+      -0.04,
+      0.038030339323809774,
+      -0.01598806638046283,
+      -0.04,
+      0.04
+    ],
+    "switch_command": [
+      -0.014822086454742088,
+      -0.00778068319092282,
+      0.027278580746903567,
+      0.04,
+      -0.00865940074389703,
+      0.004473804626751913
+    ],
+    "online_nominal": [
+      0.02861449946184643,
+      -0.04,
+      0.038030339323809774,
+      -0.01598806638046283,
+      -0.04,
+      0.04
+    ],
+    "switch_nominal": [
+      0.0035576553003055992,
+      0.04,
+      0.03947516095320498,
+      0.04,
+      -0.04,
+      0.04
+    ],
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 392
+    },
+    "switched": {
+      "success": false,
+      "collision": true,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 398
+    },
+    "rescue": false,
+    "gain": -1,
+    "round": 1,
+    "family": "axis_dev87_6_ZYXYXY",
+    "anchor": null
+  },
+  {
+    "case": 250,
+    "body": 1850115,
+    "step": 33,
+    "history_pre_peak_mm": 4.440892098500626e-13,
+    "features": {
+      "online_rmse_mm": 2.479781323076842,
+      "analytical_rmse_mm": 0.4525081223814955,
+      "model_disagreement_mm": 2.282196474085343,
+      "lateral_travel_mm": 0.9961577184414768,
+      "downward_travel_mm": 21.293830573581808,
+      "rms_joint_travel_rad": 0.03995184306274615,
+      "lateral_goal_error_mm": 4.087159576439597,
+      "vertical_goal_error_mm": -70.2611309401569,
+      "joint_gap_rad": 0.024494666375137076,
+      "cosine_distance": 0.0535285676145113,
+      "norm_difference_rad": -0.006372454436545577,
+      "projection_difference_rad": 0.034538566762858304,
+      "xy_advantage_online_mm": -0.7672537924475464,
+      "xy_advantage_analytical_mm": -0.17451182493377182,
+      "z_advantage_online_mm": -0.6933427101183014,
+      "z_advantage_analytical_mm": -0.10670865549948161
+    },
+    "online_command": [
+      -0.04,
+      -0.002191776424061153,
+      -0.04,
+      -0.039999999999999994,
+      -0.008824242245559449,
+      0.02870149409830798
+    ],
+    "switch_command": [
+      -0.037911402880598015,
+      -0.0021917764240611667,
+      -0.04,
+      -0.04,
+      -0.011083583260055941,
+      0.004400839352348759
+    ],
+    "online_nominal": [
+      -0.04,
+      0.02787064434444921,
+      -0.027257458933135654,
+      -0.04,
+      -0.01133169229379395,
+      0.04
+    ],
+    "switch_nominal": [
+      -0.03616972240820805,
+      0.04,
+      -0.003867726735780979,
+      -0.037996064576694494,
+      -0.03172112081566017,
+      0.04
+    ],
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 660
+    },
+    "switched": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 22.197411572573348,
+      "steps": 894
+    },
+    "rescue": false,
+    "gain": -1,
+    "round": 1,
+    "family": "axis_dev87_6_ZYXYZY",
+    "anchor": 121
+  },
+  {
+    "case": 252,
+    "body": 1850115,
+    "step": 32,
+    "history_pre_peak_mm": 4.440892098500626e-13,
+    "features": {
+      "online_rmse_mm": 1.4632854241546585,
+      "analytical_rmse_mm": 0.584458487679306,
+      "model_disagreement_mm": 1.4671233798489753,
+      "lateral_travel_mm": 1.3871412150586593,
+      "downward_travel_mm": 19.1900250804084,
+      "rms_joint_travel_rad": 0.038746004943983545,
+      "lateral_goal_error_mm": 2.4680227490602022,
+      "vertical_goal_error_mm": -73.15010696753826,
+      "joint_gap_rad": 0.041273446107445516,
+      "cosine_distance": 0.14609192450554398,
+      "norm_difference_rad": -0.010210155405347004,
+      "projection_difference_rad": 0.03905185204711753,
+      "xy_advantage_online_mm": -2.117722583281363,
+      "xy_advantage_analytical_mm": 0.003935403704831586,
+      "z_advantage_online_mm": -1.1052369575360856,
+      "z_advantage_analytical_mm": 0.18327805404424424
+    },
+    "online_command": [
+      -0.04,
+      -0.0047182138502399554,
+      -0.04,
+      -0.04,
+      -0.00035402408790165843,
+      0.038214465162298476
+    ],
+    "switch_command": [
+      -0.039124639839898986,
+      -0.00471821385022636,
+      -0.04,
+      -0.039999999999999994,
+      0.002592718621171264,
+      -0.0029443468417042957
+    ],
+    "online_nominal": [
+      -0.04,
+      0.02910513246518854,
+      -0.03621176675722959,
+      -0.04,
+      0.0022073247221848684,
+      0.04
+    ],
+    "switch_nominal": [
+      -0.04,
+      0.04,
+      -0.001978985373940329,
+      -0.04,
+      -0.00590870427732724,
+      0.04
+    ],
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 609
+    },
+    "switched": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 21.413020661621566,
+      "steps": 893
+    },
+    "rescue": false,
+    "gain": -1,
+    "round": 1,
+    "family": "axis_dev87_6_ZYXYZY",
+    "anchor": 121
+  },
+  {
+    "case": 253,
+    "body": 1850115,
+    "step": 41,
+    "history_pre_peak_mm": 2.7755575615628914e-13,
+    "features": {
+      "online_rmse_mm": 1.57987802441729,
+      "analytical_rmse_mm": 0.7106674008141092,
+      "model_disagreement_mm": 1.8336262707079927,
+      "lateral_travel_mm": 4.1726801684791655,
+      "downward_travel_mm": 15.087320354569888,
+      "rms_joint_travel_rad": 0.03577261638891692,
+      "lateral_goal_error_mm": 7.037877959732268,
+      "vertical_goal_error_mm": -72.36847459566287,
+      "joint_gap_rad": 0.01645123983767021,
+      "cosine_distance": 0.023155801022173073,
+      "norm_difference_rad": 0.007540976297688823,
+      "projection_difference_rad": 0.030225132655697637,
+      "xy_advantage_online_mm": -0.41778450214498086,
+      "xy_advantage_analytical_mm": -0.01614588681333018,
+      "z_advantage_online_mm": 1.0741387621325416,
+      "z_advantage_analytical_mm": 1.2455647602078201
+    },
+    "online_command": [
+      -0.019685627084409036,
+      0.007683515852606167,
+      0.04,
+      -0.021673080617482063,
+      0.0038823634349046065,
+      0.04
+    ],
+    "switch_command": [
+      -0.02933126407199395,
+      0.0076835158527423205,
+      0.04,
+      -0.031879381035043494,
+      -0.00468714128163336,
+      0.04
+    ],
+    "online_nominal": [
+      -0.02243524432702097,
+      0.04,
+      -0.0024360044522957766,
+      -0.011270024501427112,
+      -0.007241925131755775,
+      0.04
+    ],
+    "switch_nominal": [
+      -0.030107502414454753,
+      0.04,
+      -0.025061218507460015,
+      -0.0030565021677724158,
+      -0.04,
+      0.04
+    ],
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 7.369393932498589,
+      "steps": 657
+    },
+    "switched": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 40.698470676855706,
+      "steps": 702
+    },
+    "rescue": false,
+    "gain": -1,
+    "round": 1,
+    "family": "axis_dev87_6_ZYXYZY",
+    "anchor": 121
+  },
+  {
+    "case": 260,
+    "body": 1850100,
+    "step": 83,
+    "history_pre_peak_mm": 2.7755575615628914e-13,
+    "features": {
+      "online_rmse_mm": 6.87572839447873,
+      "analytical_rmse_mm": 3.618558731411638,
+      "model_disagreement_mm": 5.9196029581182374,
+      "lateral_travel_mm": 21.002928597344123,
+      "downward_travel_mm": 41.831547577952264,
+      "rms_joint_travel_rad": 0.045221337274599385,
+      "lateral_goal_error_mm": 19.515454432309788,
+      "vertical_goal_error_mm": -33.703342593629614,
+      "joint_gap_rad": 0.025815037666293034,
+      "cosine_distance": 0.08202723467562789,
+      "norm_difference_rad": 0.009431019314580479,
+      "projection_difference_rad": 0.0,
+      "xy_advantage_online_mm": 1.6450298299418566,
+      "xy_advantage_analytical_mm": 1.9668959293363937,
+      "z_advantage_online_mm": 0.38769611632636725,
+      "z_advantage_analytical_mm": -0.375825832224038
+    },
+    "online_command": [
+      -0.012673416795578828,
+      0.010754247421906447,
+      -0.007897842455337752,
+      -0.006802840874693949,
+      -0.04,
+      0.031909981204115825
+    ],
+    "switch_command": [
+      -0.004363479085195034,
+      0.02045837666213609,
+      -0.028080883849939814,
+      0.0020961075966230546,
+      -0.04,
+      0.035989752866747694
+    ],
+    "online_nominal": [
+      -0.012673416795578828,
+      0.010754247421906447,
+      -0.007897842455337752,
+      -0.006802840874693949,
+      -0.04,
+      0.031909981204115825
+    ],
+    "switch_nominal": [
+      -0.004363479085195034,
+      0.02045837666213609,
+      -0.028080883849939814,
+      0.0020961075966230546,
+      -0.04,
+      0.035989752866747694
+    ],
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 6.3538086382170516,
+      "steps": 446
+    },
+    "switched": {
+      "success": false,
+      "collision": true,
+      "peak_mm": 2.7755575615628914e-13,
+      "steps": 575
+    },
+    "rescue": false,
+    "gain": -1,
+    "round": 2,
+    "family": "six_amb_train_0",
+    "anchor": null
+  },
+  {
+    "case": 282,
+    "body": 1850103,
+    "step": 12,
+    "history_pre_peak_mm": 4.440892098500626e-13,
+    "features": {
+      "online_rmse_mm": 1.4696230825960481,
+      "analytical_rmse_mm": 0.20420876430535634,
+      "model_disagreement_mm": 1.483411922601687,
+      "lateral_travel_mm": 4.302907645523865,
+      "downward_travel_mm": 18.27493479021497,
+      "rms_joint_travel_rad": 0.03992506748963637,
+      "lateral_goal_error_mm": 0.8055123912549647,
+      "vertical_goal_error_mm": -71.77473658283657,
+      "joint_gap_rad": 0.03689082612463324,
+      "cosine_distance": 0.11411804178940876,
+      "norm_difference_rad": -0.0035708530692944856,
+      "projection_difference_rad": -0.009545059748635662,
+      "xy_advantage_online_mm": -0.7691333636227982,
+      "xy_advantage_analytical_mm": -0.6017936411207949,
+      "z_advantage_online_mm": -4.15315220826561,
+      "z_advantage_analytical_mm": -3.938064408746598
+    },
+    "online_command": [
+      -0.035297245641659675,
+      -0.008943624954931857,
+      0.03966644480398081,
+      0.04,
+      0.04,
+      -0.009409876084642152
+    ],
+    "switch_command": [
+      -0.04,
+      -0.008943624954903612,
+      0.014614983257787649,
+      0.030919154727204183,
+      0.04,
+      -0.034485355683927604
+    ],
+    "online_nominal": [
+      -0.04,
+      0.04,
+      -0.03157323707305053,
+      0.04,
+      0.04,
+      -0.04
+    ],
+    "switch_nominal": [
+      -0.018865901398314285,
+      0.04,
+      -0.04,
+      0.0007261717151760879,
+      0.04,
+      -0.04
+    ],
+    "baseline": {
+      "success": false,
+      "collision": true,
+      "peak_mm": 76.67451846892753,
+      "steps": 673
+    },
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 0.8315802298959635,
+      "steps": 487
+    },
+    "rescue": true,
+    "gain": 1,
+    "round": 2,
+    "family": "six_amb_train_0",
+    "anchor": 153
+  },
+  {
+    "case": 284,
+    "body": 1850103,
+    "step": 11,
+    "history_pre_peak_mm": 4.440892098500626e-13,
+    "features": {
+      "online_rmse_mm": 1.4404986286333812,
+      "analytical_rmse_mm": 0.28246627719175765,
+      "model_disagreement_mm": 1.256455240273933,
+      "lateral_travel_mm": 3.7685552565921654,
+      "downward_travel_mm": 8.232763097204277,
+      "rms_joint_travel_rad": 0.03297037269629971,
+      "lateral_goal_error_mm": 1.6625676866503833,
+      "vertical_goal_error_mm": -81.35527031672297,
+      "joint_gap_rad": 0.004881469280954573,
+      "cosine_distance": 0.0021562610036236496,
+      "norm_difference_rad": -0.0016158794908342211,
+      "projection_difference_rad": -0.0015766833550998893,
+      "xy_advantage_online_mm": -0.23457514344359698,
+      "xy_advantage_analytical_mm": -0.38179450997730235,
+      "z_advantage_online_mm": -0.7000092533225626,
+      "z_advantage_analytical_mm": -0.7226135935158879
+    },
+    "online_command": [
+      -0.036002048556409885,
+      -0.008343949277786807,
+      0.008244161585040445,
+      0.032450623546437435,
+      0.04,
+      -0.030787869420035707
+    ],
+    "switch_command": [
+      -0.03478761479423951,
+      -0.008340138566078565,
+      0.008416474545928455,
+      0.028114477097503053,
+      0.039999999999999994,
+      -0.032664574158022985
+    ],
+    "online_nominal": [
+      -0.009080979650078435,
+      0.04,
+      -0.04,
+      0.00199943775433571,
+      0.02157256314477453,
+      -0.04
+    ],
+    "switch_nominal": [
+      -0.010042644362730467,
+      0.04,
+      -0.04,
+      -0.003576538989487902,
+      0.028454267012811438,
+      -0.04
+    ],
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 9.523325070211076,
+      "steps": 489
+    },
+    "switched": {
+      "success": false,
+      "collision": true,
+      "peak_mm": 0.16428532122597397,
+      "steps": 672
+    },
+    "rescue": false,
+    "gain": -1,
+    "round": 2,
+    "family": "six_amb_train_0",
+    "anchor": 153
+  },
+  {
+    "case": 328,
+    "body": 1850109,
+    "step": 83,
+    "history_pre_peak_mm": 4.440892098500626e-13,
+    "features": {
+      "online_rmse_mm": 2.200471268193343,
+      "analytical_rmse_mm": 0.950557740183781,
+      "model_disagreement_mm": 2.6297372920011806,
+      "lateral_travel_mm": 7.89478954594327,
+      "downward_travel_mm": 9.648727392405299,
+      "rms_joint_travel_rad": 0.045002910584968095,
+      "lateral_goal_error_mm": 3.6005377097871865,
+      "vertical_goal_error_mm": -51.40967724212375,
+      "joint_gap_rad": 0.028165877225092454,
+      "cosine_distance": 0.040565087381447595,
+      "norm_difference_rad": -0.011350728889307632,
+      "projection_difference_rad": 0.0,
+      "xy_advantage_online_mm": -0.6326878900215318,
+      "xy_advantage_analytical_mm": 1.206300812844054,
+      "z_advantage_online_mm": -1.6476511745042188,
+      "z_advantage_analytical_mm": -2.3256388090146487
+    },
+    "online_command": [
+      0.04,
+      -0.04,
+      0.04,
+      -0.04,
+      -0.04,
+      -0.035832162500703785
+    ],
+    "switch_command": [
+      0.019812372912857396,
+      -0.04,
+      0.020806108184401262,
+      -0.04,
+      -0.04,
+      -0.04
+    ],
+    "online_nominal": [
+      0.04,
+      -0.04,
+      0.04,
+      -0.04,
+      -0.04,
+      -0.035832162500703785
+    ],
+    "switch_nominal": [
+      0.019812372912857396,
+      -0.04,
+      0.020806108184401262,
+      -0.04,
+      -0.04,
+      -0.04
+    ],
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 583
+    },
+    "switched": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 590
+    },
+    "rescue": false,
+    "gain": -1,
+    "round": 2,
+    "family": "axis_dev87_6_ZYXYXY",
+    "anchor": null
+  },
+  {
+    "case": 331,
+    "body": 1850109,
+    "step": 33,
+    "history_pre_peak_mm": 4.440892098500626e-13,
+    "features": {
+      "online_rmse_mm": 3.149110293038334,
+      "analytical_rmse_mm": 1.551159584940892,
+      "model_disagreement_mm": 3.40562717275143,
+      "lateral_travel_mm": 9.128354422343364,
+      "downward_travel_mm": 22.55346062527719,
+      "rms_joint_travel_rad": 0.04004216341256184,
+      "lateral_goal_error_mm": 5.166795184449054,
+      "vertical_goal_error_mm": -69.01528343214785,
+      "joint_gap_rad": 0.022915148923238256,
+      "cosine_distance": 0.038470197733706635,
+      "norm_difference_rad": 0.001954026886016841,
+      "projection_difference_rad": 0.0,
+      "xy_advantage_online_mm": -2.861169340475888,
+      "xy_advantage_analytical_mm": -3.7034321742074106,
+      "z_advantage_online_mm": 0.23135736392534767,
+      "z_advantage_analytical_mm": -0.3320421154412472
+    },
+    "online_command": [
+      0.017970805855459626,
+      -0.04,
+      0.02888313676166305,
+      0.038668485529863204,
+      -0.02763714870113556,
+      -0.04
+    ],
+    "switch_command": [
+      -0.0004161285516035959,
+      -0.04,
+      0.023190011937585825,
+      0.04,
+      -0.04,
+      -0.04
+    ],
+    "online_nominal": [
+      0.017970805855459626,
+      -0.04,
+      0.02888313676166305,
+      0.038668485529863204,
+      -0.02763714870113556,
+      -0.04
+    ],
+    "switch_nominal": [
+      -0.0004161285516035959,
+      -0.04,
+      0.023190011937585825,
+      0.04,
+      -0.04,
+      -0.04
+    ],
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 411
+    },
+    "switched": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 694
+    },
+    "rescue": false,
+    "gain": -1,
+    "round": 2,
+    "family": "axis_dev87_6_ZYXYXY",
+    "anchor": null
+  },
+  {
+    "case": 341,
+    "body": 1850110,
+    "step": 83,
+    "history_pre_peak_mm": 4.440892098500626e-13,
+    "features": {
+      "online_rmse_mm": 4.122697092176331,
+      "analytical_rmse_mm": 1.4840003788205554,
+      "model_disagreement_mm": 3.562285718192641,
+      "lateral_travel_mm": 14.006671585670667,
+      "downward_travel_mm": 24.6639858346957,
+      "rms_joint_travel_rad": 0.040357554927906644,
+      "lateral_goal_error_mm": 22.47018699741824,
+      "vertical_goal_error_mm": -65.1290678975931,
+      "joint_gap_rad": 0.044988393771336434,
+      "cosine_distance": 0.1765036734747103,
+      "norm_difference_rad": -0.014453196005394062,
+      "projection_difference_rad": 0.0,
+      "xy_advantage_online_mm": 2.288401421224755,
+      "xy_advantage_analytical_mm": 2.7707859223339177,
+      "z_advantage_online_mm": 0.07037264385480313,
+      "z_advantage_analytical_mm": 2.47148777037291
+    },
+    "online_command": [
+      0.04,
+      -0.021281024539388984,
+      0.020102411697872836,
+      -0.025115591780326657,
+      -0.04,
+      0.04
+    ],
+    "switch_command": [
+      0.026515704848009445,
+      -0.014133550193153951,
+      0.04,
+      -0.006797027063441735,
+      -0.007449130037415437,
+      0.04
+    ],
+    "online_nominal": [
+      0.04,
+      -0.021281024539388984,
+      0.020102411697872836,
+      -0.025115591780326657,
+      -0.04,
+      0.04
+    ],
+    "switch_nominal": [
+      0.026515704848009445,
+      -0.014133550193153951,
+      0.04,
+      -0.006797027063441735,
+      -0.007449130037415437,
+      0.04
+    ],
+    "baseline": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 26.515421930951707,
+      "steps": 671
+    },
+    "switched": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 0.29578280077901636,
+      "steps": 377
+    },
+    "rescue": true,
+    "gain": 1,
+    "round": 2,
+    "family": "axis_dev87_6_ZYXYXY",
+    "anchor": 209
+  },
+  {
+    "case": 350,
+    "body": 1850111,
+    "step": 71,
+    "history_pre_peak_mm": 2.7755575615628914e-13,
+    "features": {
+      "online_rmse_mm": 5.311410643932017,
+      "analytical_rmse_mm": 4.535805986717961,
+      "model_disagreement_mm": 3.9942827283471223,
+      "lateral_travel_mm": 15.627728036640598,
+      "downward_travel_mm": 14.847943577255219,
+      "rms_joint_travel_rad": 0.05149629084793448,
+      "lateral_goal_error_mm": 10.258137565716801,
+      "vertical_goal_error_mm": -75.37034669993331,
+      "joint_gap_rad": 0.032591989112046166,
+      "cosine_distance": 0.05556170201973987,
+      "norm_difference_rad": -0.010452830986244666,
+      "projection_difference_rad": 0.0,
+      "xy_advantage_online_mm": -10.343971575700404,
+      "xy_advantage_analytical_mm": -13.131989280952297,
+      "z_advantage_online_mm": 4.938638473507282,
+      "z_advantage_analytical_mm": 6.894611379969419
+    },
+    "online_command": [
+      -0.04,
+      0.04,
+      -0.04,
+      0.04,
+      -0.04,
+      -0.04
+    ],
+    "switch_command": [
+      -0.04,
+      0.04,
+      -0.007853397207593447,
+      0.04,
+      -0.04,
+      -0.03463029952539485
+    ],
+    "online_nominal": [
+      -0.04,
+      0.04,
+      -0.04,
+      0.04,
+      -0.04,
+      -0.04
+    ],
+    "switch_nominal": [
+      -0.04,
+      0.04,
+      -0.007853397207593447,
+      0.04,
+      -0.04,
+      -0.03463029952539485
+    ],
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 2.7755575615628914e-13,
+      "steps": 379
+    },
+    "switched": {
+      "success": false,
+      "collision": true,
+      "peak_mm": 2.7755575615628914e-13,
+      "steps": 362
+    },
+    "rescue": false,
+    "gain": -1,
+    "round": 2,
+    "family": "axis_dev87_6_ZYXYXY",
+    "anchor": null
+  },
+  {
+    "case": 356,
+    "body": 1850112,
+    "step": 32,
+    "history_pre_peak_mm": 2.7755575615628914e-13,
+    "features": {
+      "online_rmse_mm": 3.1707870082875016,
+      "analytical_rmse_mm": 3.182752098995156,
+      "model_disagreement_mm": 1.342917155406136,
+      "lateral_travel_mm": 14.138478694824427,
+      "downward_travel_mm": 15.149230439949257,
+      "rms_joint_travel_rad": 0.03664763993181758,
+      "lateral_goal_error_mm": 9.049716408438444,
+      "vertical_goal_error_mm": -72.69702549840046,
+      "joint_gap_rad": 0.07584760740436366,
+      "cosine_distance": 1.287265172478416,
+      "norm_difference_rad": 0.02331347512435307,
+      "projection_difference_rad": 0.0032080195230319575,
+      "xy_advantage_online_mm": -5.751844762294704,
+      "xy_advantage_analytical_mm": -3.5727297481473332,
+      "z_advantage_online_mm": -2.187693706184703,
+      "z_advantage_analytical_mm": -1.8742463275792431
+    },
+    "online_command": [
+      0.020987904021520894,
+      0.0014325664970926645,
+      -0.004935923068397528,
+      0.00611711690716884,
+      -0.02415231867993762,
+      0.011143461762091059
+    ],
+    "switch_command": [
+      -0.0381045795400188,
+      0.0014325664970926688,
+      0.0018718883505642269,
+      -0.04,
+      -0.017263766951527256,
+      0.004791216298081102
+    ],
+    "online_nominal": [
+      0.04,
+      0.04,
+      0.018866714994271096,
+      0.04,
+      0.04,
+      0.025658842147268504
+    ],
+    "switch_nominal": [
+      -0.019272161370692056,
+      0.04,
+      0.03180602684680431,
+      -0.005172248996096324,
+      0.04,
+      0.04
+    ],
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 2.7755575615628914e-13,
+      "steps": 458
+    },
+    "switched": {
+      "success": false,
+      "collision": false,
+      "peak_mm": 32.04233860991624,
+      "steps": 693
+    },
+    "rescue": false,
+    "gain": -1,
+    "round": 2,
+    "family": "axis_dev87_6_ZYXYZY",
+    "anchor": 227
+  },
+  {
+    "case": 380,
+    "body": 1850115,
+    "step": 28,
+    "history_pre_peak_mm": 4.440892098500626e-13,
+    "features": {
+      "online_rmse_mm": 1.8186397281989404,
+      "analytical_rmse_mm": 1.4124084089785087,
+      "model_disagreement_mm": 0.5333670662739688,
+      "lateral_travel_mm": 4.232379985217696,
+      "downward_travel_mm": 10.278633481257682,
+      "rms_joint_travel_rad": 0.03899787266149247,
+      "lateral_goal_error_mm": 2.305225573017458,
+      "vertical_goal_error_mm": -81.75282005290113,
+      "joint_gap_rad": 0.09430987825255244,
+      "cosine_distance": 0.7136866852872474,
+      "norm_difference_rad": 0.008045940778029725,
+      "projection_difference_rad": 0.017524498011264336,
+      "xy_advantage_online_mm": -1.755601880623792,
+      "xy_advantage_analytical_mm": 1.463964973507581,
+      "z_advantage_online_mm": -1.7529382976140653,
+      "z_advantage_analytical_mm": 1.1037859122634899
+    },
+    "online_command": [
+      -0.023958052604188127,
+      -0.014362212227995854,
+      -0.03690677495591411,
+      -0.03265035286303295,
+      -0.04,
+      -0.027860815883528282
+    ],
+    "switch_command": [
+      -0.04,
+      -0.014362212227995864,
+      -0.03690677495599752,
+      -0.04,
+      0.024888954450397276,
+      0.038263425791198
+    ],
+    "online_nominal": [
+      -0.006911250281705489,
+      0.04,
+      -0.039,
+      0.010581257424134346,
+      -0.039,
+      0.04
+    ],
+    "switch_nominal": [
+      0.002007689854424394,
+      0.04,
+      -0.03671214134316317,
+      0.02749290297503409,
+      -0.04,
+      0.04
+    ],
+    "baseline": {
+      "success": true,
+      "collision": false,
+      "peak_mm": 4.440892098500626e-13,
+      "steps": 625
+    },
+    "switched": {
+      "success": false,
+      "collision": true,
+      "peak_mm": 2.769567198345049,
+      "steps": 889
+    },
+    "rescue": false,
+    "gain": -1,
+    "round": 2,
+    "family": "axis_dev87_6_ZYXYZY",
+    "anchor": 253
+  }
+]
