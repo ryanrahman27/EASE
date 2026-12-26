@@ -1,0 +1,7 @@
+{
+  "study": "E201",
+  "design": "Timing diagnostic chosen after E198 showed no E120 failures rescued by descent switches. Locked before simulating the new treatment and before inspecting E199 totals.",
+  "intervention": "From the first post-calibration task command use the analytical Jacobian with calibrated frozen bias, same E120 action pipeline, recovery and protections. No additional probe. Apply to all starts regardless of later descent/contact eligibility.",
+  "panels": "All 104 E198 starts and all 64 E199 starts. Same robot, initial posture, calibration seed, object placement, goal, time budget and scene.",
+  "primary": "Per panel and arm, count start-only rescues missed by both descent switches, and paired gains/losses and overall completion for unconditional immediate switching vs E120. Hindsight opportunities do not constitute an executable adaptive policy."
+}

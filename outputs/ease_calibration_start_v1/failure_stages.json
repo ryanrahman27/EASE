@@ -1,0 +1,1262 @@
+{
+  "by_panel": {
+    "E198": {
+      "no grasp": 22,
+      "lift without placement": 6
+    },
+    "E199": {
+      "lift without placement": 4,
+      "no grasp": 7
+    }
+  },
+  "all_four_failed": [
+    {
+      "panel": "E198",
+      "body": 1850104,
+      "case": 22,
+      "furthest_stage": "no grasp",
+      "outcomes": {
+        "start": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": false
+        },
+        "baseline": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": false
+        },
+        "a3": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": false
+        },
+        "a6": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": false
+        }
+      }
+    },
+    {
+      "panel": "E198",
+      "body": 1850107,
+      "case": 46,
+      "furthest_stage": "lift without placement",
+      "outcomes": {
+        "start": {
+          "grasped": true,
+          "lifted": true,
+          "success": false,
+          "collision": false
+        },
+        "baseline": {
+          "grasped": true,
+          "lifted": true,
+          "success": false,
+          "collision": false
+        },
+        "a3": {
+          "grasped": true,
+          "lifted": true,
+          "success": false,
+          "collision": false
+        },
+        "a6": {
+          "grasped": true,
+          "lifted": true,
+          "success": false,
+          "collision": false
+        }
+      }
+    },
+    {
+      "panel": "E198",
+      "body": 1850109,
+      "case": 60,
+      "furthest_stage": "lift without placement",
+      "outcomes": {
+        "start": {
+          "grasped": true,
+          "lifted": true,
+          "success": false,
+          "collision": false
+        },
+        "baseline": {
+          "grasped": true,
+          "lifted": false,
+          "success": false,
+          "collision": false
+        },
+        "a3": {
+          "grasped": true,
+          "lifted": true,
+          "success": false,
+          "collision": false
+        },
+        "a6": {
+          "grasped": true,
+          "lifted": true,
+          "success": false,
+          "collision": false
+        }
+      }
+    },
+    {
+      "panel": "E198",
+      "body": 1850109,
+      "case": 63,
+      "furthest_stage": "lift without placement",
+      "outcomes": {
+        "start": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": false
+        },
+        "baseline": {
+          "grasped": true,
+          "lifted": true,
+          "success": false,
+          "collision": true
+        },
+        "a3": {
+          "grasped": true,
+          "lifted": true,
+          "success": false,
+          "collision": true
+        },
+        "a6": {
+          "grasped": true,
+          "lifted": true,
+          "success": false,
+          "collision": true
+        }
+      }
+    },
+    {
+      "panel": "E198",
+      "body": 1850111,
+      "case": 69,
+      "furthest_stage": "no grasp",
+      "outcomes": {
+        "start": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": false
+        },
+        "baseline": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": true
+        },
+        "a3": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": false
+        },
+        "a6": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": false
+        }
+      }
+    },
+    {
+      "panel": "E198",
+      "body": 1850112,
+      "case": 73,
+      "furthest_stage": "no grasp",
+      "outcomes": {
+        "start": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": true
+        },
+        "baseline": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": false
+        },
+        "a3": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": false
+        },
+        "a6": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": false
+        }
+      }
+    },
+    {
+      "panel": "E198",
+      "body": 1850112,
+      "case": 74,
+      "furthest_stage": "no grasp",
+      "outcomes": {
+        "start": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": true
+        },
+        "baseline": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": true
+        },
+        "a3": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": false
+        },
+        "a6": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": true
+        }
+      }
+    },
+    {
+      "panel": "E198",
+      "body": 1850112,
+      "case": 78,
+      "furthest_stage": "no grasp",
+      "outcomes": {
+        "start": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": false
+        },
+        "baseline": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": true
+        },
+        "a3": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": false
+        },
+        "a6": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": true
+        }
+      }
+    },
+    {
+      "panel": "E198",
+      "body": 1850112,
+      "case": 79,
+      "furthest_stage": "no grasp",
+      "outcomes": {
+        "start": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": true
+        },
+        "baseline": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": true
+        },
+        "a3": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": false
+        },
+        "a6": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": false
+        }
+      }
+    },
+    {
+      "panel": "E198",
+      "body": 1850113,
+      "case": 80,
+      "furthest_stage": "no grasp",
+      "outcomes": {
+        "start": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": false
+        },
+        "baseline": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": false
+        },
+        "a3": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": false
+        },
+        "a6": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": false
+        }
+      }
+    },
+    {
+      "panel": "E198",
+      "body": 1850113,
+      "case": 82,
+      "furthest_stage": "no grasp",
+      "outcomes": {
+        "start": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": false
+        },
+        "baseline": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": false
+        },
+        "a3": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": false
+        },
+        "a6": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": false
+        }
+      }
+    },
+    {
+      "panel": "E198",
+      "body": 1850113,
+      "case": 83,
+      "furthest_stage": "no grasp",
+      "outcomes": {
+        "start": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": false
+        },
+        "baseline": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": true
+        },
+        "a3": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": false
+        },
+        "a6": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": false
+        }
+      }
+    },
+    {
+      "panel": "E198",
+      "body": 1850113,
+      "case": 85,
+      "furthest_stage": "no grasp",
+      "outcomes": {
+        "start": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": false
+        },
+        "baseline": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": true
+        },
+        "a3": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": true
+        },
+        "a6": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": true
+        }
+      }
+    },
+    {
+      "panel": "E198",
+      "body": 1850113,
+      "case": 86,
+      "furthest_stage": "no grasp",
+      "outcomes": {
+        "start": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": false
+        },
+        "baseline": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": false
+        },
+        "a3": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": false
+        },
+        "a6": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": false
+        }
+      }
+    },
+    {
+      "panel": "E198",
+      "body": 1850114,
+      "case": 88,
+      "furthest_stage": "lift without placement",
+      "outcomes": {
+        "start": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": true
+        },
+        "baseline": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": true
+        },
+        "a3": {
+          "grasped": true,
+          "lifted": true,
+          "success": false,
+          "collision": true
+        },
+        "a6": {
+          "grasped": true,
+          "lifted": true,
+          "success": false,
+          "collision": true
+        }
+      }
+    },
+    {
+      "panel": "E198",
+      "body": 1850114,
+      "case": 89,
+      "furthest_stage": "lift without placement",
+      "outcomes": {
+        "start": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": true
+        },
+        "baseline": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": true
+        },
+        "a3": {
+          "grasped": true,
+          "lifted": true,
+          "success": false,
+          "collision": true
+        },
+        "a6": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": true
+        }
+      }
+    },
+    {
+      "panel": "E198",
+      "body": 1850114,
+      "case": 90,
+      "furthest_stage": "no grasp",
+      "outcomes": {
+        "start": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": true
+        },
+        "baseline": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": true
+        },
+        "a3": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": true
+        },
+        "a6": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": true
+        }
+      }
+    },
+    {
+      "panel": "E198",
+      "body": 1850114,
+      "case": 91,
+      "furthest_stage": "no grasp",
+      "outcomes": {
+        "start": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": true
+        },
+        "baseline": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": true
+        },
+        "a3": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": true
+        },
+        "a6": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": true
+        }
+      }
+    },
+    {
+      "panel": "E198",
+      "body": 1850114,
+      "case": 92,
+      "furthest_stage": "no grasp",
+      "outcomes": {
+        "start": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": true
+        },
+        "baseline": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": true
+        },
+        "a3": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": true
+        },
+        "a6": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": true
+        }
+      }
+    },
+    {
+      "panel": "E198",
+      "body": 1850114,
+      "case": 93,
+      "furthest_stage": "no grasp",
+      "outcomes": {
+        "start": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": true
+        },
+        "baseline": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": true
+        },
+        "a3": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": true
+        },
+        "a6": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": true
+        }
+      }
+    },
+    {
+      "panel": "E198",
+      "body": 1850114,
+      "case": 94,
+      "furthest_stage": "lift without placement",
+      "outcomes": {
+        "start": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": true
+        },
+        "baseline": {
+          "grasped": true,
+          "lifted": true,
+          "success": false,
+          "collision": true
+        },
+        "a3": {
+          "grasped": true,
+          "lifted": true,
+          "success": false,
+          "collision": true
+        },
+        "a6": {
+          "grasped": true,
+          "lifted": true,
+          "success": false,
+          "collision": true
+        }
+      }
+    },
+    {
+      "panel": "E198",
+      "body": 1850114,
+      "case": 95,
+      "furthest_stage": "no grasp",
+      "outcomes": {
+        "start": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": true
+        },
+        "baseline": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": true
+        },
+        "a3": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": true
+        },
+        "a6": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": true
+        }
+      }
+    },
+    {
+      "panel": "E198",
+      "body": 1850115,
+      "case": 97,
+      "furthest_stage": "no grasp",
+      "outcomes": {
+        "start": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": false
+        },
+        "baseline": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": false
+        },
+        "a3": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": false
+        },
+        "a6": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": false
+        }
+      }
+    },
+    {
+      "panel": "E198",
+      "body": 1850115,
+      "case": 99,
+      "furthest_stage": "no grasp",
+      "outcomes": {
+        "start": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": true
+        },
+        "baseline": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": true
+        },
+        "a3": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": true
+        },
+        "a6": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": true
+        }
+      }
+    },
+    {
+      "panel": "E198",
+      "body": 1850115,
+      "case": 100,
+      "furthest_stage": "no grasp",
+      "outcomes": {
+        "start": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": false
+        },
+        "baseline": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": false
+        },
+        "a3": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": false
+        },
+        "a6": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": false
+        }
+      }
+    },
+    {
+      "panel": "E198",
+      "body": 1850115,
+      "case": 101,
+      "furthest_stage": "no grasp",
+      "outcomes": {
+        "start": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": false
+        },
+        "baseline": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": false
+        },
+        "a3": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": false
+        },
+        "a6": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": false
+        }
+      }
+    },
+    {
+      "panel": "E198",
+      "body": 1850115,
+      "case": 102,
+      "furthest_stage": "no grasp",
+      "outcomes": {
+        "start": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": false
+        },
+        "baseline": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": false
+        },
+        "a3": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": false
+        },
+        "a6": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": false
+        }
+      }
+    },
+    {
+      "panel": "E198",
+      "body": 1850115,
+      "case": 103,
+      "furthest_stage": "no grasp",
+      "outcomes": {
+        "start": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": false
+        },
+        "baseline": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": true
+        },
+        "a3": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": true
+        },
+        "a6": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": true
+        }
+      }
+    },
+    {
+      "panel": "E199",
+      "body": 1990101,
+      "case": 9,
+      "furthest_stage": "lift without placement",
+      "outcomes": {
+        "start": {
+          "grasped": true,
+          "lifted": true,
+          "success": false,
+          "collision": false
+        },
+        "baseline": {
+          "grasped": true,
+          "lifted": false,
+          "success": false,
+          "collision": false
+        },
+        "a3": {
+          "grasped": true,
+          "lifted": true,
+          "success": false,
+          "collision": false
+        },
+        "a6": {
+          "grasped": true,
+          "lifted": true,
+          "success": false,
+          "collision": false
+        }
+      }
+    },
+    {
+      "panel": "E199",
+      "body": 1990102,
+      "case": 16,
+      "furthest_stage": "no grasp",
+      "outcomes": {
+        "start": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": false
+        },
+        "baseline": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": false
+        },
+        "a3": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": false
+        },
+        "a6": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": false
+        }
+      }
+    },
+    {
+      "panel": "E199",
+      "body": 1990102,
+      "case": 20,
+      "furthest_stage": "no grasp",
+      "outcomes": {
+        "start": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": false
+        },
+        "baseline": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": false
+        },
+        "a3": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": false
+        },
+        "a6": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": false
+        }
+      }
+    },
+    {
+      "panel": "E199",
+      "body": 1990102,
+      "case": 23,
+      "furthest_stage": "no grasp",
+      "outcomes": {
+        "start": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": false
+        },
+        "baseline": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": true
+        },
+        "a3": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": false
+        },
+        "a6": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": false
+        }
+      }
+    },
+    {
+      "panel": "E199",
+      "body": 1990103,
+      "case": 24,
+      "furthest_stage": "no grasp",
+      "outcomes": {
+        "start": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": false
+        },
+        "baseline": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": false
+        },
+        "a3": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": false
+        },
+        "a6": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": false
+        }
+      }
+    },
+    {
+      "panel": "E199",
+      "body": 1990103,
+      "case": 25,
+      "furthest_stage": "lift without placement",
+      "outcomes": {
+        "start": {
+          "grasped": true,
+          "lifted": true,
+          "success": false,
+          "collision": true
+        },
+        "baseline": {
+          "grasped": true,
+          "lifted": true,
+          "success": false,
+          "collision": true
+        },
+        "a3": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": false
+        },
+        "a6": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": false
+        }
+      }
+    },
+    {
+      "panel": "E199",
+      "body": 1990103,
+      "case": 27,
+      "furthest_stage": "no grasp",
+      "outcomes": {
+        "start": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": false
+        },
+        "baseline": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": true
+        },
+        "a3": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": false
+        },
+        "a6": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": false
+        }
+      }
+    },
+    {
+      "panel": "E199",
+      "body": 1990103,
+      "case": 30,
+      "furthest_stage": "no grasp",
+      "outcomes": {
+        "start": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": false
+        },
+        "baseline": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": false
+        },
+        "a3": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": false
+        },
+        "a6": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": false
+        }
+      }
+    },
+    {
+      "panel": "E199",
+      "body": 1990103,
+      "case": 31,
+      "furthest_stage": "no grasp",
+      "outcomes": {
+        "start": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": false
+        },
+        "baseline": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": false
+        },
+        "a3": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": false
+        },
+        "a6": {
+          "grasped": false,
+          "lifted": false,
+          "success": false,
+          "collision": false
+        }
+      }
+    },
+    {
+      "panel": "E199",
+      "body": 1990106,
+      "case": 49,
+      "furthest_stage": "lift without placement",
+      "outcomes": {
+        "start": {
+          "grasped": true,
+          "lifted": true,
+          "success": false,
+          "collision": false
+        },
+        "baseline": {
+          "grasped": true,
+          "lifted": true,
+          "success": false,
+          "collision": false
+        },
+        "a3": {
+          "grasped": true,
+          "lifted": true,
+          "success": false,
+          "collision": false
+        },
+        "a6": {
+          "grasped": true,
+          "lifted": true,
+          "success": false,
+          "collision": false
+        }
+      }
+    },
+    {
+      "panel": "E199",
+      "body": 1990106,
+      "case": 54,
+      "furthest_stage": "lift without placement",
+      "outcomes": {
+        "start": {
+          "grasped": true,
+          "lifted": true,
+          "success": false,
+          "collision": false
+        },
+        "baseline": {
+          "grasped": true,
+          "lifted": true,
+          "success": false,
+          "collision": false
+        },
+        "a3": {
+          "grasped": true,
+          "lifted": true,
+          "success": false,
+          "collision": false
+        },
+        "a6": {
+          "grasped": true,
+          "lifted": true,
+          "success": false,
+          "collision": false
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+[
+  {
+    "panel": "E198",
+    "case": 15,
+    "body": 1850101,
+    "category": "New rescue before approach",
+    "success": true,
+    "choice": "start",
+    "file": "arm_1850101_case_15.mp4",
+    "sha256": "fdbf1a380efea783c63e9be10d2b6e3e7b7bd25a0abd45c8c37ecd4d59fc4b28",
+    "frames": 117
+  },
+  {
+    "panel": "E198",
+    "case": 19,
+    "body": 1850104,
+    "category": "New rescue before approach",
+    "success": true,
+    "choice": "start",
+    "file": "arm_1850104_case_19.mp4",
+    "sha256": "622639c60786e165d5958aa9c610d4f35109abd2df95d15ce9d8acaf9ac70887",
+    "frames": 95
+  },
+  {
+    "panel": "E198",
+    "case": 6,
+    "body": 1850100,
+    "category": "Start switch lost task",
+    "success": false,
+    "choice": "start",
+    "file": "arm_1850100_case_6.mp4",
+    "sha256": "37edd7ce26baffc148fd12cd23b393d50f8a453aa889710e9a0ec9658e5056b4",
+    "frames": 82
+  },
+  {
+    "panel": "E198",
+    "case": 25,
+    "body": 1850105,
+    "category": "Start switch lost task",
+    "success": false,
+    "choice": "start",
+    "file": "arm_1850105_case_25.mp4",
+    "sha256": "c2a67b61af275f47da0ea05506be06fb10f0c296c8b4b41c37f20494a78fd523",
+    "frames": 79
+  },
+  {
+    "panel": "E198",
+    "case": 0,
+    "body": 1850100,
+    "category": "Completed",
+    "success": true,
+    "choice": "start",
+    "file": "arm_1850100_case_0.mp4",
+    "sha256": "e670fce8b48a9d5e6fbeddcdc506cc8594f58b9cf1c2ac9a6ad387a26f6eaa6b",
+    "frames": 66
+  },
+  {
+    "panel": "E199",
+    "case": 15,
+    "body": 1990101,
+    "category": "New rescue before approach",
+    "success": true,
+    "choice": "start",
+    "file": "arm_1990101_case_15.mp4",
+    "sha256": "dd3febce265e9571041111b3db52d1af89a2e43cca7d9b5824c1817c912a4779",
+    "frames": 123
+  },
+  {
+    "panel": "E199",
+    "case": 8,
+    "body": 1990101,
+    "category": "Start switch lost task",
+    "success": false,
+    "choice": "start",
+    "file": "arm_1990101_case_8.mp4",
+    "sha256": "dbd11fe21897656517e9626c24a43ce1f4d84efa2d02ea96701fcffe06061190",
+    "frames": 121
+  },
+  {
+    "panel": "E199",
+    "case": 11,
+    "body": 1990101,
+    "category": "Start switch lost task",
+    "success": false,
+    "choice": "start",
+    "file": "arm_1990101_case_11.mp4",
+    "sha256": "96376cfa2dbb077fd5b43524053a20ac460d0c08fc6c8c2676b854e8358b1005",
+    "frames": 124
+  },
+  {
+    "panel": "E199",
+    "case": 0,
+    "body": 1990100,
+    "category": "Completed",
+    "success": true,
+    "choice": "start",
+    "file": "arm_1990100_case_0.mp4",
+    "sha256": "04b697b11e1719f256a728825c6d67f45eeae0160b8cca3d2a134b343f73e526",
+    "frames": 74
+  }
+]

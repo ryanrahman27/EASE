@@ -8901,3 +8901,7 @@ The frozen calibration rule completed 49/64 tasks versus 49/64 for E120. It resc
 ## E200 · Is the calibration rule too conservative?
 
 E198: 71/104 with zero margin, 72 with the original rule and 72 with E120. E199: 49/64 with zero margin, 49 with the original rule and 49 with E120. [Report](../../outputs/ease_calibration_margin_v1/report.md) · [Videos](../../outputs/ease_calibration_margin_v1/videos/index.html)
+
+## E201 · Switching before approach
+
+On E198 the immediate switch completed 69/104 versus 72 for E120, including 4 rescues unavailable at both descent checkpoints. On E199 the immediate switch completed 46/64 versus 49 for E120, including 1 rescues unavailable at both descent checkpoints. [Report](../../outputs/ease_calibration_start_v1/report.md) · [Videos](../../outputs/ease_calibration_start_v1/videos/index.html)
