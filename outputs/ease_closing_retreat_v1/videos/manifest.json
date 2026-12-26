@@ -1,0 +1,188 @@
+[
+  {
+    "file": "fresh_00_align.mp4",
+    "frames": 130,
+    "sha256": "5e74b746b7e15d21cb37225c22efc21967b5394c19ef551ddbbf834cd1c87501",
+    "caption": "Fresh 0 \u00b7 Pre-close alignment \u00b7 native missed grasp / intervention missed grasp"
+  },
+  {
+    "file": "fresh_00_descent_align.mp4",
+    "frames": 137,
+    "sha256": "86f3558be7f93728c27e89f3f8ea364025a669962aad3d26732e71d310bd7a8f",
+    "caption": "Fresh 0 \u00b7 Descent + pre-close \u00b7 native missed grasp / intervention missed grasp"
+  },
+  {
+    "file": "fresh_01_align.mp4",
+    "frames": 130,
+    "sha256": "e3f386f57d51f11997498d90ace9cf6d8b4361285bb7cf4b01e82de7b7b31324",
+    "caption": "Fresh 1 \u00b7 Pre-close alignment \u00b7 native missed grasp / intervention missed grasp"
+  },
+  {
+    "file": "fresh_01_descent_align.mp4",
+    "frames": 137,
+    "sha256": "e8caf10d6fcb7a8d1f1b5846c0488d2279936fc7b2ff1e59de8f6fbc0cef47e3",
+    "caption": "Fresh 1 \u00b7 Descent + pre-close \u00b7 native missed grasp / intervention missed grasp"
+  },
+  {
+    "file": "fresh_02_align.mp4",
+    "frames": 137,
+    "sha256": "cfe84ecaa4016268e445e2d331800c810da02a26e8418cf9b4f22bfdd08daa1c",
+    "caption": "Fresh 2 \u00b7 Pre-close alignment \u00b7 native missed grasp / intervention missed grasp"
+  },
+  {
+    "file": "fresh_02_descent_align.mp4",
+    "frames": 144,
+    "sha256": "a45b728f7e1b49a4631f2a84896fff9f4863a80c0c899d8eefed8edb8720ef7c",
+    "caption": "Fresh 2 \u00b7 Descent + pre-close \u00b7 native missed grasp / intervention missed grasp"
+  },
+  {
+    "file": "fresh_03_align.mp4",
+    "frames": 75,
+    "sha256": "d50ce92a8e12a084495d1a5b72e25137b2e53389bca80cb3cb2de3e20b7dc89d",
+    "caption": "Fresh 3 \u00b7 Pre-close alignment \u00b7 native lifted, task failed / intervention lifted, task failed"
+  },
+  {
+    "file": "fresh_03_descent_align.mp4",
+    "frames": 82,
+    "sha256": "03a733c594c1fa28cce3eb366efd633e8893e9ae9002b53426d68b04544a94f0",
+    "caption": "Fresh 3 \u00b7 Descent + pre-close \u00b7 native lifted, task failed / intervention lifted, task failed"
+  },
+  {
+    "file": "fresh_03_retreat.mp4",
+    "frames": 77,
+    "sha256": "14c67413e9586005114a2f3e0d95c89c32e44eeceea160c468bb8bf4acffcd36",
+    "caption": "Fresh 3 \u00b7 Retreat clearance \u00b7 native lifted, task failed / intervention placed"
+  },
+  {
+    "file": "fresh_04_align.mp4",
+    "frames": 130,
+    "sha256": "366dbd8e2aeb3f60fcf94564a86625d493c236dbc365137bd355b0b05aa68feb",
+    "caption": "Fresh 4 \u00b7 Pre-close alignment \u00b7 native missed grasp / intervention missed grasp"
+  },
+  {
+    "file": "fresh_04_descent_align.mp4",
+    "frames": 137,
+    "sha256": "e6c5864b43b0b8d451eb69e3ece554ac96edd2850978be651a0c9b793cace9a2",
+    "caption": "Fresh 4 \u00b7 Descent + pre-close \u00b7 native missed grasp / intervention missed grasp"
+  },
+  {
+    "file": "fresh_05_align.mp4",
+    "frames": 137,
+    "sha256": "172aabbfdde1e0e1c13de390ec05c49b6a52e679d84512653f9f131cd1d02c2c",
+    "caption": "Fresh 5 \u00b7 Pre-close alignment \u00b7 native missed grasp / intervention missed grasp"
+  },
+  {
+    "file": "fresh_05_descent_align.mp4",
+    "frames": 144,
+    "sha256": "71b34d2cb61284029febeada65ddce197d87a7d8166d26028e1e12f16fd982bb",
+    "caption": "Fresh 5 \u00b7 Descent + pre-close \u00b7 native missed grasp / intervention missed grasp"
+  },
+  {
+    "file": "fresh_06_align.mp4",
+    "frames": 137,
+    "sha256": "9ad9a869c23088c69487abb0ce296bc32aa7f3de436de00a545dc9e140241f1e",
+    "caption": "Fresh 6 \u00b7 Pre-close alignment \u00b7 native missed grasp / intervention missed grasp"
+  },
+  {
+    "file": "fresh_06_descent_align.mp4",
+    "frames": 144,
+    "sha256": "314dca37c66e99536b258230bf67458768b994d25f7a463f114fbf7d869772db",
+    "caption": "Fresh 6 \u00b7 Descent + pre-close \u00b7 native missed grasp / intervention placed"
+  },
+  {
+    "file": "fresh_07_align.mp4",
+    "frames": 133,
+    "sha256": "1ccb0c818c211471d06879bc05883a2e5bed4c5ed22a9d62bc66f7768d9f1c3d",
+    "caption": "Fresh 7 \u00b7 Pre-close alignment \u00b7 native missed grasp / intervention missed grasp"
+  },
+  {
+    "file": "fresh_07_descent_align.mp4",
+    "frames": 140,
+    "sha256": "040bbcbff978358ae31bd72ad1ed6363d5c08fc9d3219f119324d3c665016bf7",
+    "caption": "Fresh 7 \u00b7 Descent + pre-close \u00b7 native missed grasp / intervention lifted, task failed"
+  },
+  {
+    "file": "fresh_08_align.mp4",
+    "frames": 130,
+    "sha256": "7c85a0097815c7f0b60dbf38acf7f4d21b14d3c72147bb41a6a5036fd262ddb7",
+    "caption": "Fresh 8 \u00b7 Pre-close alignment \u00b7 native missed grasp / intervention missed grasp"
+  },
+  {
+    "file": "fresh_08_descent_align.mp4",
+    "frames": 137,
+    "sha256": "d71e2e84f217c30d87487470533b9ea45bd0fc18da62a2d4fca622299f6e5408",
+    "caption": "Fresh 8 \u00b7 Descent + pre-close \u00b7 native missed grasp / intervention missed grasp"
+  },
+  {
+    "file": "fresh_09_align.mp4",
+    "frames": 129,
+    "sha256": "868c3e7c68dea4c05554e453145fd80c325619556a3978a19f2631b15c46609f",
+    "caption": "Fresh 9 \u00b7 Pre-close alignment \u00b7 native missed grasp / intervention missed grasp"
+  },
+  {
+    "file": "fresh_09_descent_align.mp4",
+    "frames": 136,
+    "sha256": "8af1f916e58f9ac0bb514b7bcc632910d3ff12ae7b96c561b05b775ada65d463",
+    "caption": "Fresh 9 \u00b7 Descent + pre-close \u00b7 native missed grasp / intervention missed grasp"
+  },
+  {
+    "file": "fresh_10_align.mp4",
+    "frames": 130,
+    "sha256": "7e0400a79e20e7c7720bd58cb94435019623c2a892f9d7e6fd370958a08150da",
+    "caption": "Fresh 10 \u00b7 Pre-close alignment \u00b7 native missed grasp / intervention placed"
+  },
+  {
+    "file": "fresh_10_descent_align.mp4",
+    "frames": 137,
+    "sha256": "da341b18b7748b09cfd679c0e375102c3f777f9dbd9f952e51f1218a2aca2249",
+    "caption": "Fresh 10 \u00b7 Descent + pre-close \u00b7 native missed grasp / intervention placed"
+  },
+  {
+    "file": "fresh_11_align.mp4",
+    "frames": 137,
+    "sha256": "321d074b59916af3ccdc34b37e7ed275d5400d05b85b2e786a5814244c0d6634",
+    "caption": "Fresh 11 \u00b7 Pre-close alignment \u00b7 native missed grasp / intervention missed grasp"
+  },
+  {
+    "file": "fresh_11_descent_align.mp4",
+    "frames": 144,
+    "sha256": "8ddcbc8aa8dbe676c551c15d91872b2c14b841a8e61b0933581a82465b9df523",
+    "caption": "Fresh 11 \u00b7 Descent + pre-close \u00b7 native missed grasp / intervention missed grasp"
+  },
+  {
+    "file": "old_00_align.mp4",
+    "frames": 74,
+    "sha256": "57456b45c8e4b09730be56290397955cb0150b42e6b66eadc770888e42c6818b",
+    "caption": "Old 0 \u00b7 Pre-close alignment \u00b7 native placed / intervention placed"
+  },
+  {
+    "file": "old_00_descent_align.mp4",
+    "frames": 81,
+    "sha256": "28de7b8eee69082f0fd16e8c884504ca56bb85684db4cf2dc506913e8fceb443",
+    "caption": "Old 0 \u00b7 Descent + pre-close \u00b7 native placed / intervention placed"
+  },
+  {
+    "file": "old_02_align.mp4",
+    "frames": 86,
+    "sha256": "c13cbe67d83c322fdabe1ac76f2dbaada33954edb4f57b3055dcb2f17f820655",
+    "caption": "Old 2 \u00b7 Pre-close alignment \u00b7 native placed / intervention placed"
+  },
+  {
+    "file": "old_02_descent_align.mp4",
+    "frames": 93,
+    "sha256": "6018bbe90ae0b3b186b0a75def6ac0bab2c3e3077a57c3cc29f71022a20aa5c3",
+    "caption": "Old 2 \u00b7 Descent + pre-close \u00b7 native placed / intervention placed"
+  },
+  {
+    "file": "old_04_align.mp4",
+    "frames": 101,
+    "sha256": "a52dc72a2089eb06986db85c03471e8c634d49b8c6a63776fed7579a7e639944",
+    "caption": "Old 4 \u00b7 Pre-close alignment \u00b7 native placed / intervention placed"
+  },
+  {
+    "file": "old_04_descent_align.mp4",
+    "frames": 120,
+    "sha256": "ca9fe1e8e902fd0c0364ce15b4788f8b30bf9c4aeb76a128cfc0fff04c0e9a57",
+    "caption": "Old 4 \u00b7 Descent + pre-close \u00b7 native placed / intervention placed"
+  }
+]

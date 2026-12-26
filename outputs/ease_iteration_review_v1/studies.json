@@ -496,5 +496,11 @@
     "folder": "outputs/ease_fresh_failure_audit_v1",
     "report_exists": true,
     "videos": 32
+  },
+  {
+    "experiment": "E215",
+    "folder": "outputs/ease_closing_retreat_v1",
+    "report_exists": true,
+    "videos": 31
   }
 ]
