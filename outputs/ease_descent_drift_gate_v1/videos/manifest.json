@@ -1,0 +1,38 @@
+[
+  {
+    "file": "E212_04_native_excitation.mp4",
+    "frames": 141,
+    "sha256": "7fc74e19e3d486246881878f896962c224db084a783b9f0b0171da3c763af808",
+    "caption": "Placement 4  /  first motion divergence"
+  },
+  {
+    "file": "E212_04_excitation_gate.mp4",
+    "frames": 133,
+    "sha256": "c6f1e5536506dc6ca24673e570e0095cb044dfd4860e9a50543b8ed74a6023f2",
+    "caption": "Placement 4  /  live history decision"
+  },
+  {
+    "file": "E212_06_native_excitation.mp4",
+    "frames": 187,
+    "sha256": "c2448452edad5f6a075e9a48ee0a1186515cdb04d9e926f54e1e3181e2e1e9ad",
+    "caption": "Placement 6  /  first motion divergence"
+  },
+  {
+    "file": "E212_06_native_gate.mp4",
+    "frames": 179,
+    "sha256": "6c0a6b8f1d94d8e4d0adbb36fd779061c6fc32cff4b0aefcad4c1b0509b81b8e",
+    "caption": "Placement 6  /  live history decision"
+  },
+  {
+    "file": "fresh_00_native_gate.mp4",
+    "frames": 180,
+    "sha256": "d11a762e4b2b7ecadb702fe1f5c9cb1c97d6daea92ac7f33bd05c18f4dccf172",
+    "caption": "Fresh placement 0  /  scale"
+  },
+  {
+    "file": "fresh_01_excitation_gate.mp4",
+    "frames": 130,
+    "sha256": "26cf4bbfd8a098d5b7081037e466111b97c93096a9176656c4e685434d2e0584",
+    "caption": "Fresh placement 1  /  keep native"
+  }
+]

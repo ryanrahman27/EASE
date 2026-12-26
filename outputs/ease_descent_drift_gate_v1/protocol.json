@@ -1,0 +1,8 @@
+{
+  "study": "E213",
+  "design": "Exploratory gate motivated by the known E212 discordances on placements 4 and 6. Also apply to every archived E212 case; these cases are development evidence. Prospectively run all three conditions on 12 new same-arm placements, with no exclusions or changes after seeing outcomes.",
+  "gate": "At the start of descent command 9 compare gripper position to its position at descent entry. If three times net horizontal travel exceeds max(1 mm, downward travel), enable frozen E211 excitation scaling for the rest of descent, including routes. Otherwise keep native E120. Only gripper history, phase clock and the existing E211 features enter the gate. No cube position, case ID, other trajectory, oracle dynamics or outcome. Short descents stay native.",
+  "conditions": "Native, unconditional E211 own-history scaling, latched gate. E120, recovery, original protections, phase budgets and scoring are frozen.",
+  "replay": "Compare native vs both E212 scaling variants on cases 4 and 6 at all shared descent commands. Report first command delta >1e-6 mrad, first gripper displacement difference >1e-6 mm and first cumulative gripper separation >=1 mm. Intervene with the live gate on both cases.",
+  "evaluation": "Full placements, grasp/lift/collision, gains/losses by placement, and retrospective E212 branch selection separate from the fresh comparison. Each live gate must match its selected native or excitation trajectory throughout. Save matched success and failure replays, including both diagnostic cases."
+}

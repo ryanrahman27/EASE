@@ -8949,3 +8949,7 @@ On the case 100 fitting pair, scaling the native coefficient according to how in
 ## E212 · Frozen joint-5-to-world-X scaling on prospective placements
 
 We locked 16 new placements and calibration seeds before evaluation and retained every case. On the original case 100 arm all three methods completed 3/8. On two further fitting arms all three completed 4/4 and 3/4, respectively. Relative to native E120, both scaling rules rescued case 6 and lost case 4. Own-history and fixed 50% scaling agreed on all placement outcomes. All 48 complete episodes used frozen recovery and were collision-free. [Report](../../outputs/ease_joint5_fresh_placements_v1/report.md) · [Videos](../../outputs/ease_joint5_fresh_placements_v1/videos/index.html)
+
+## E213 · Gate scaling on pre-intervention gripper motion
+
+At descent command 9, own-history scaling changed the gripper step by 0.262 mm on placement 4 and 0.213 mm on placement 6. The first eight native commands had lateral-to-downward net travel ratios of 0.100 and 0.466. Enabling scaling above one-third retained both successful branches in live full-episode replays. Retrospective branch selection on E212 gave 11/16 placements versus 10/16 per unconditional method. On 12 fresh same-arm placements, each of the three methods achieved one grasp and lift and zero completed placements. Native E120 had two collision episodes, unconditional scaling and the gate each had three. [Report](../../outputs/ease_descent_drift_gate_v1/report.md) · [Videos](../../outputs/ease_descent_drift_gate_v1/videos/index.html)

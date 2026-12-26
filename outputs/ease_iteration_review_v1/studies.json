@@ -484,5 +484,11 @@
     "folder": "outputs/ease_joint5_fresh_placements_v1",
     "report_exists": true,
     "videos": 10
+  },
+  {
+    "experiment": "E213",
+    "folder": "outputs/ease_descent_drift_gate_v1",
+    "report_exists": true,
+    "videos": 6
   }
 ]

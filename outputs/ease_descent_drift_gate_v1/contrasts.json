@@ -1,0 +1,64 @@
+[
+  {
+    "group": "E212",
+    "first": "native",
+    "second": "excitation",
+    "first_placed": 10,
+    "second_placed": 10,
+    "gains": [
+      6
+    ],
+    "losses": [
+      4
+    ]
+  },
+  {
+    "group": "E212",
+    "first": "native",
+    "second": "gate",
+    "first_placed": 10,
+    "second_placed": 11,
+    "gains": [
+      6
+    ],
+    "losses": []
+  },
+  {
+    "group": "E212",
+    "first": "excitation",
+    "second": "gate",
+    "first_placed": 10,
+    "second_placed": 11,
+    "gains": [
+      4
+    ],
+    "losses": []
+  },
+  {
+    "group": "fresh",
+    "first": "native",
+    "second": "excitation",
+    "first_placed": 0,
+    "second_placed": 0,
+    "gains": [],
+    "losses": []
+  },
+  {
+    "group": "fresh",
+    "first": "native",
+    "second": "gate",
+    "first_placed": 0,
+    "second_placed": 0,
+    "gains": [],
+    "losses": []
+  },
+  {
+    "group": "fresh",
+    "first": "excitation",
+    "second": "gate",
+    "first_placed": 0,
+    "second_placed": 0,
+    "gains": [],
+    "losses": []
+  }
+]
