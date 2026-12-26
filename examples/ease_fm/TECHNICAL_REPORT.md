@@ -8981,3 +8981,7 @@ One controller retained all nine earlier successes on arm 1850115 with E120 weig
 ## E220 · Calibration efficiency on fresh six-joint arms
 
 After eight clean calibration commands, frozen E120 predicted gripper translation with 2.630 mm error on 48 new simulated arms, compared with 2.481 mm for native analytical estimation and 0.394 mm for a fitted motion map retrieved from a separate library of 24 arms. Neither prospective neural-superiority test passed. [Report](../../outputs/ease_commissioning_frontier_v1/report.md)
+
+## E221 · Transferring a prior over joint-to-gripper motion
+
+A full covariance prior estimated across 24 library arms reduced error from 1.780 to 1.005 mm relative to a diagonal prior, but the retrieved map remained more accurate. The measurements isolate local kinematic prediction at one posture and condition on measured joint movement. [Report](../../outputs/ease_commissioning_prior_v1/report.md)

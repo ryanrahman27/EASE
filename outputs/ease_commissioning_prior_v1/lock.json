@@ -1,0 +1,33 @@
+{
+  "source": "80f7266ab2ad252e97da2320ed7f9d218cb2a97daa762c69a57917f616ececb2",
+  "e220_selection": "bde2eaa9c468746cc4903018425a806d645338abd4ebd86f54472ae54285ed3e",
+  "condition": "held4_0_8",
+  "rules": {
+    "full": "full/0.02/1e-06",
+    "diagonal": "diagonal/0.02/1e-06",
+    "classical": "prototype/0.0001"
+  },
+  "dev_mm": {
+    "full/0.02/1e-07": 1.5624856241861824,
+    "full/0.02/1e-06": 0.9414499665171846,
+    "full/0.02/1e-05": 1.0272214429928295,
+    "full/0.02/0.0001": 1.5968549895673017,
+    "full/0.02/0.001": 2.470533261624501,
+    "full/0.2/1e-07": 2.282875114290135,
+    "full/0.2/1e-06": 1.4632176304204247,
+    "full/0.2/1e-05": 1.2131043242809285,
+    "full/0.2/0.0001": 1.6940824726289403,
+    "full/0.2/0.001": 2.530223225496472,
+    "diagonal/0.02/1e-07": 2.1385731113026227,
+    "diagonal/0.02/1e-06": 1.8944534494887713,
+    "diagonal/0.02/1e-05": 1.955409561437535,
+    "diagonal/0.02/0.0001": 2.297207520845746,
+    "diagonal/0.02/0.001": 2.790671902957211,
+    "diagonal/0.2/1e-07": 2.4431851799014797,
+    "diagonal/0.2/1e-06": 2.012923815470711,
+    "diagonal/0.2/1e-05": 1.9999960455447452,
+    "diagonal/0.2/0.0001": 2.326744495775967,
+    "diagonal/0.2/0.001": 2.8074785034789334
+  },
+  "protocol": "Secondary mechanism test locked before any E220 confirmation simulation. On the same 48 arms compare full covariance, estimated only from 24 library bodies, with both the E220 development-selected non-neural estimator and a diagonal covariance fitted on the identical data. Hyperparameters fixed on 24 separate development arms. Center and scaling from library only. Require both paired differences positive at the lower 2.5th bootstrap percentile plus 0.1 mm and 10% mean improvement over each. Report native and E120 alongside. An eight-command versus 32-command comparison is descriptive. No extra target measurements, family labels or neural network used by the new estimator."
+}

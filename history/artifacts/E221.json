@@ -1,0 +1,19 @@
+{
+  "experiment": "E221",
+  "output": "outputs/ease_commissioning_prior_v1",
+  "file_count": 3,
+  "videos": 0,
+  "archive_parts": [
+    {
+      "file": "E221-results.zip",
+      "bytes": 7104,
+      "sha256": "af25a6e71656a77ef0c7156cf92e6c2cab90a156bc40a94d0abc8703d66a4073",
+      "files": {
+        "outputs/ease_commissioning_prior_v1/lock.json": "ee657a5d8ff3deb6a15c041c131a416327b31c9bada13dbc7daccb620f92e364",
+        "outputs/ease_commissioning_prior_v1/report.md": "a9f654a6094729ae04887e82066238ed35e5d720f9cf9fcc835db7263f0d5e74",
+        "outputs/ease_commissioning_prior_v1/results.json": "9e70c463f1b01b55aab3262aa9bb63a2a94007aff394d95bd05ab8d57f042f10"
+      },
+      "download": "https://github.com/ryanrahman27/EASE/releases/download/e196-e233-artifacts/E221-results.zip"
+    }
+  ]
+}
