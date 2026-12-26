@@ -1,0 +1,164 @@
+{
+  "experiment": "E232",
+  "splits": {
+    "development": 16,
+    "test": 32
+  },
+  "methods": [
+    "adaptive",
+    "measured"
+  ],
+  "scenarios": [
+    "moderate",
+    "exact"
+  ],
+  "task": "Each fixed E231 robot supplies 16 development and 32 new test poses. One 120-command nonrepeating Cartesian path per pose, generated from three random orthogonal joint directions with randomized frequencies and bounded true FK. No filters. 25 Hz free space as E231. Eight identical calibration commands and same starting state per comparison. Both use external tool measurements with matched 0.5 mm coordinate noise. Limits and gravity compensation as E231.",
+  "models": "E231 adaptive incremental ridge unchanged. Conventional DLS with Jacobian evaluated at measured angles. Moderate static model errors (2 deg joint zero magnitudes with random signs, 4 deg signed base yaw, 20 mm tool offset in random direction). Also test accurate model using the same selected settings.",
+  "grid": [
+    [
+      0.5,
+      0.02
+    ],
+    [
+      0.5,
+      0.045
+    ],
+    [
+      0.5,
+      0.08
+    ],
+    [
+      0.5,
+      0.13
+    ],
+    [
+      0.5,
+      0.2
+    ],
+    [
+      0.7,
+      0.02
+    ],
+    [
+      0.7,
+      0.045
+    ],
+    [
+      0.7,
+      0.08
+    ],
+    [
+      0.7,
+      0.13
+    ],
+    [
+      0.7,
+      0.2
+    ],
+    [
+      0.85,
+      0.02
+    ],
+    [
+      0.85,
+      0.045
+    ],
+    [
+      0.85,
+      0.08
+    ],
+    [
+      0.85,
+      0.13
+    ],
+    [
+      0.85,
+      0.2
+    ],
+    [
+      1.1,
+      0.02
+    ],
+    [
+      1.1,
+      0.045
+    ],
+    [
+      1.1,
+      0.08
+    ],
+    [
+      1.1,
+      0.13
+    ],
+    [
+      1.1,
+      0.2
+    ],
+    [
+      1.45,
+      0.02
+    ],
+    [
+      1.45,
+      0.045
+    ],
+    [
+      1.45,
+      0.08
+    ],
+    [
+      1.45,
+      0.13
+    ],
+    [
+      1.45,
+      0.2
+    ],
+    [
+      1.85,
+      0.02
+    ],
+    [
+      1.85,
+      0.045
+    ],
+    [
+      1.85,
+      0.08
+    ],
+    [
+      1.85,
+      0.13
+    ],
+    [
+      1.85,
+      0.2
+    ],
+    [
+      2.3,
+      0.02
+    ],
+    [
+      2.3,
+      0.045
+    ],
+    [
+      2.3,
+      0.08
+    ],
+    [
+      2.3,
+      0.13
+    ],
+    [
+      2.3,
+      0.2
+    ]
+  ],
+  "selection": "For each arm, evaluate both methods on the same moderate development cases with every gain and damping pair. Tracking travel is total absolute measured joint displacement at command boundaries, excluding probes. Shared per-arm development ceiling = 110% of mean travel with E231 conventional moderate default (0.85,0.045). For each method separately minimize mean RMSE among feasible pairs, breaking ties by travel then grid order. If none feasible choose least travel then error. Freeze before test. All use initial step cap 0.04 rad.",
+  "primary": "Offline matched-travel adaptive minus measured full-trajectory XYZ RMSE (mm), moderate errors. Equal weight to four fixed designs. 20000 paired pose bootstrap draws within design seed 232. Percentile 95% intervals conditional on selected settings and fixed designs. A lower error is better.",
+  "matching": "Run both frozen settings first. Use the smaller realized tracking travel as the common reference. If the other exceeds it by over 0.5%, bisect that controller's per-joint step cap between 0 and 0.04 for at most 20 steps. At each trial compare only travel with the reference. Take first within 0.5%, otherwise closest travel. Use identical initial state and measurements noise on every rerun. No exclusions. Flag any tolerance misses. This is an offline resource comparison, never a deployable travel oracle.",
+  "secondary": "Report both frozen and matched outcomes for moderate and exact, travel differences, per-arm effects and E231 absolute <=10 mm trajectory pass rates. No repeated loops. All secondary intervals descriptive.",
+  "videos": "First occurrence of every observed paired pass/fail outcome per arm and model accuracy in matched test runs. Verify full-mesh command replay."
+}

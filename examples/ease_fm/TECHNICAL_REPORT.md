@@ -9031,3 +9031,7 @@ On 432 paired simulated disturbances across PiperX, OpenArm v1, Franka Panda and
 ## E231 · Compare adaptive and model-based IK with calibration errors
 
 Across 128 paths with moderate controller-model errors, adaptive IK averaged 7.32 mm compared with 7.72 mm for model IK using the same tool measurements. Adaptive IK used 51% more joint travel. [Report](../../outputs/ease_calibration_ik_v1/report.md) · [Videos](../../outputs/ease_calibration_ik_v1/videos/index.html)
+
+## E232 · Compare tracking at matched joint travel on fresh paths
+
+On 128 fresh non-repeating paths, fully matching travel in offline replays gave 35.08 mm tracking RMSE for adaptive IK and 11.42 mm for model IK. With settings chosen for accuracy and the original step limit, errors were 3.90 and 1.49 mm respectively. Step clipping strongly affected the matched comparison. [Report](../../outputs/ease_travel_ik_v1/report.md) · [Videos](../../outputs/ease_travel_ik_v1/videos/index.html)

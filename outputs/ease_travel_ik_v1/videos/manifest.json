@@ -1,0 +1,326 @@
+[
+  {
+    "arm": "PiperX",
+    "pose": 0,
+    "scenario": "exact",
+    "seed": 2321000,
+    "file": "PiperX_exact_pose01.webm",
+    "sha256": "a5c1889f2c80333c96823f24b81f362f1b594a46d2d61dfc659e7c1f6765cc9c",
+    "frames": 160,
+    "max_replay_error_m": 0.0,
+    "passed": [
+      false,
+      false
+    ],
+    "rmse_mm": [
+      33.25451314851709,
+      29.795815087465005
+    ]
+  },
+  {
+    "arm": "PiperX",
+    "pose": 1,
+    "scenario": "exact",
+    "seed": 2321001,
+    "file": "PiperX_exact_pose02.webm",
+    "sha256": "8474791896f698f6f9104b14b8571523a9966e135f9bb21963cee32c1e720682",
+    "frames": 160,
+    "max_replay_error_m": 0.0,
+    "passed": [
+      false,
+      true
+    ],
+    "rmse_mm": [
+      50.280111568782935,
+      1.0499840450453441
+    ]
+  },
+  {
+    "arm": "PiperX",
+    "pose": 0,
+    "scenario": "moderate",
+    "seed": 2321000,
+    "file": "PiperX_moderate_pose01.webm",
+    "sha256": "56f7e888c95e331935facc336b6716d773efbed3d7004b5fd107f2b33473cdb6",
+    "frames": 160,
+    "max_replay_error_m": 0.0,
+    "passed": [
+      false,
+      false
+    ],
+    "rmse_mm": [
+      33.25451314851709,
+      37.81074277647905
+    ]
+  },
+  {
+    "arm": "PiperX",
+    "pose": 1,
+    "scenario": "moderate",
+    "seed": 2321001,
+    "file": "PiperX_moderate_pose02.webm",
+    "sha256": "2d9cb1c118c556be91a4791cc0d53a330a69ef5cf56e6a9821c8fbf40d7a973e",
+    "frames": 160,
+    "max_replay_error_m": 0.0,
+    "passed": [
+      false,
+      true
+    ],
+    "rmse_mm": [
+      50.15642212990913,
+      1.0347472713090602
+    ]
+  },
+  {
+    "arm": "OpenArm",
+    "pose": 0,
+    "scenario": "exact",
+    "seed": 2321100,
+    "file": "OpenArm_exact_pose01.webm",
+    "sha256": "d5f3b3fa20cf8d3df6f9a619155415b4ab104a4988e0cf40ae22ee47ec022992",
+    "frames": 160,
+    "max_replay_error_m": 0.0,
+    "passed": [
+      true,
+      true
+    ],
+    "rmse_mm": [
+      3.59345625148232,
+      1.856363460009226
+    ]
+  },
+  {
+    "arm": "OpenArm",
+    "pose": 1,
+    "scenario": "exact",
+    "seed": 2321101,
+    "file": "OpenArm_exact_pose02.webm",
+    "sha256": "b9f690719417556c96d5a8ca48297b60d9a66312ffd380075282151a9cd66238",
+    "frames": 160,
+    "max_replay_error_m": 0.0,
+    "passed": [
+      true,
+      false
+    ],
+    "rmse_mm": [
+      3.7679623714166386,
+      24.90264108432953
+    ]
+  },
+  {
+    "arm": "OpenArm",
+    "pose": 2,
+    "scenario": "exact",
+    "seed": 2321102,
+    "file": "OpenArm_exact_pose03.webm",
+    "sha256": "36950756f576bfd98bda6098d30482b3b3aed632d6cb808d37146f36a892a59f",
+    "frames": 160,
+    "max_replay_error_m": 0.0,
+    "passed": [
+      false,
+      true
+    ],
+    "rmse_mm": [
+      39.37077333415631,
+      1.1044173002934459
+    ]
+  },
+  {
+    "arm": "OpenArm",
+    "pose": 0,
+    "scenario": "moderate",
+    "seed": 2321100,
+    "file": "OpenArm_moderate_pose01.webm",
+    "sha256": "3d929e52ad897d761dd701743dedf3b9ecb9df49931b41210b5077aeb76de90c",
+    "frames": 160,
+    "max_replay_error_m": 0.0,
+    "passed": [
+      true,
+      true
+    ],
+    "rmse_mm": [
+      3.59345625148232,
+      1.8461492507763557
+    ]
+  },
+  {
+    "arm": "OpenArm",
+    "pose": 1,
+    "scenario": "moderate",
+    "seed": 2321101,
+    "file": "OpenArm_moderate_pose02.webm",
+    "sha256": "c7d5179dad6797989080b8b71473fab95b5d7db579b98dfdd0b35ca57124a305",
+    "frames": 160,
+    "max_replay_error_m": 0.0,
+    "passed": [
+      true,
+      false
+    ],
+    "rmse_mm": [
+      3.7679623714166386,
+      27.88381284160783
+    ]
+  },
+  {
+    "arm": "OpenArm",
+    "pose": 2,
+    "scenario": "moderate",
+    "seed": 2321102,
+    "file": "OpenArm_moderate_pose03.webm",
+    "sha256": "85d23b5007c4a22aa047a0f782f38fd20ddc6ba807208ce86898d782e6c67763",
+    "frames": 160,
+    "max_replay_error_m": 0.0,
+    "passed": [
+      false,
+      true
+    ],
+    "rmse_mm": [
+      38.766265138192715,
+      1.2039593973909781
+    ]
+  },
+  {
+    "arm": "Panda",
+    "pose": 0,
+    "scenario": "exact",
+    "seed": 2321200,
+    "file": "Panda_exact_pose01.webm",
+    "sha256": "6252fbb18829c9c23603276aef4e0220f7d26a9b06fcc72a406f1e544ba6391e",
+    "frames": 160,
+    "max_replay_error_m": 0.0,
+    "passed": [
+      false,
+      true
+    ],
+    "rmse_mm": [
+      55.15365129725661,
+      2.6499362356700606
+    ]
+  },
+  {
+    "arm": "Panda",
+    "pose": 4,
+    "scenario": "exact",
+    "seed": 2321204,
+    "file": "Panda_exact_pose05.webm",
+    "sha256": "9cbd384acc62be4e0bc3db5b5e72d2e00f011214b0678ae9bb02aa420c2265f2",
+    "frames": 160,
+    "max_replay_error_m": 0.0,
+    "passed": [
+      false,
+      false
+    ],
+    "rmse_mm": [
+      58.533128828787056,
+      32.82545407446192
+    ]
+  },
+  {
+    "arm": "Panda",
+    "pose": 0,
+    "scenario": "moderate",
+    "seed": 2321200,
+    "file": "Panda_moderate_pose01.webm",
+    "sha256": "fc2eb7fd81ac7c093b6fbe5db92d02b38521437f9fe804d047fceaf484d5a819",
+    "frames": 160,
+    "max_replay_error_m": 0.0,
+    "passed": [
+      false,
+      true
+    ],
+    "rmse_mm": [
+      55.15365129725661,
+      2.622430970014581
+    ]
+  },
+  {
+    "arm": "Panda",
+    "pose": 2,
+    "scenario": "moderate",
+    "seed": 2321202,
+    "file": "Panda_moderate_pose03.webm",
+    "sha256": "31129ce4534fb449f1dbbd1ddcf259c96b795d96248d01637c6f5885f2d8f0d5",
+    "frames": 160,
+    "max_replay_error_m": 0.0,
+    "passed": [
+      false,
+      false
+    ],
+    "rmse_mm": [
+      29.4805417737695,
+      25.471481265342135
+    ]
+  },
+  {
+    "arm": "Kinova",
+    "pose": 0,
+    "scenario": "exact",
+    "seed": 2321300,
+    "file": "Kinova_exact_pose01.webm",
+    "sha256": "d3dd67c6cb4b8cd4640ec36f3ef87aaafba0f5f85d92650295b189e0757ee924",
+    "frames": 160,
+    "max_replay_error_m": 0.0,
+    "passed": [
+      false,
+      false
+    ],
+    "rmse_mm": [
+      21.31248534786459,
+      20.573131005578013
+    ]
+  },
+  {
+    "arm": "Kinova",
+    "pose": 1,
+    "scenario": "exact",
+    "seed": 2321301,
+    "file": "Kinova_exact_pose02.webm",
+    "sha256": "5ecfaff853aa17ddde83af833a68e097fa4d50f92e2fc669beaa4b3f4d07e9bf",
+    "frames": 160,
+    "max_replay_error_m": 0.0,
+    "passed": [
+      false,
+      true
+    ],
+    "rmse_mm": [
+      33.407146599942095,
+      0.9682066668306291
+    ]
+  },
+  {
+    "arm": "Kinova",
+    "pose": 0,
+    "scenario": "moderate",
+    "seed": 2321300,
+    "file": "Kinova_moderate_pose01.webm",
+    "sha256": "e55646bd878665c79e331b9939f70c36c4c8311ff849aca6cc00b6babdc9b4e0",
+    "frames": 160,
+    "max_replay_error_m": 0.0,
+    "passed": [
+      false,
+      false
+    ],
+    "rmse_mm": [
+      21.31248534786459,
+      21.135952745476807
+    ]
+  },
+  {
+    "arm": "Kinova",
+    "pose": 1,
+    "scenario": "moderate",
+    "seed": 2321301,
+    "file": "Kinova_moderate_pose02.webm",
+    "sha256": "db3b6f3d3e5d41ee6bdc8c25f391c24c8153076748b732eaf1ae210203ef9b2d",
+    "frames": 160,
+    "max_replay_error_m": 0.0,
+    "passed": [
+      false,
+      true
+    ],
+    "rmse_mm": [
+      31.845772781661204,
+      1.0438020491912492
+    ]
+  }
+]

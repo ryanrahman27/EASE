@@ -1,0 +1,5 @@
+{
+  "label": "E232 supplementary sensitivity analysis",
+  "reason": "The locked development ceiling was infeasible for adaptive Panda and forced high-error settings for two more arms.",
+  "rule": "Minimize mean development RMSE on the same 35 settings independently per arm and method, then travel and grid index. Freeze choices. Use the original test cohort, frozen evaluation and offline matched-travel algorithm unchanged. Same test set, no independent replication."
+}

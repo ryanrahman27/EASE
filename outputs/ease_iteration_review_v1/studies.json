@@ -598,5 +598,11 @@
     "folder": "outputs/ease_calibration_ik_v1",
     "report_exists": true,
     "videos": 22
+  },
+  {
+    "experiment": "E232",
+    "folder": "outputs/ease_travel_ik_v1",
+    "report_exists": true,
+    "videos": 23
   }
 ]
