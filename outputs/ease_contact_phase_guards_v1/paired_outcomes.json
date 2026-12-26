@@ -1,0 +1,3853 @@
+[
+  {
+    "mode": "pads",
+    "parent": "sustained",
+    "group": "fresh",
+    "case": 2,
+    "control": false,
+    "prefix_commands": 379,
+    "identical_complete_trajectory": false,
+    "guard_events": 40,
+    "baseline": {
+      "group": "fresh",
+      "case": 2,
+      "mode": "sustained",
+      "arm": 1850115,
+      "readiness_on_entry": {
+        "command": 1,
+        "xy_mm": 7.646746768874466,
+        "height_mm": 10.856411355096935,
+        "axis": 0.049447428243470176,
+        "cube_drift_mm": 4.440892098500626e-13,
+        "ratio": 0.9558433461093082
+      },
+      "best_gate": {
+        "command": 1,
+        "xy_mm": 7.646746768874466,
+        "height_mm": 10.856411355096935,
+        "axis": 0.049447428243470176,
+        "cube_drift_mm": 4.440892098500626e-13,
+        "ratio": 0.9558433461093082
+      },
+      "commanded_close": true,
+      "success": false,
+      "grasped": true,
+      "lifted": true,
+      "collision": true,
+      "forbidden": [
+        {
+          "index": 379,
+          "phase": "close",
+          "pairs": [
+            [
+              "gripper_left_pad",
+              "table"
+            ]
+          ]
+        },
+        {
+          "index": 380,
+          "phase": "close",
+          "pairs": [
+            [
+              "gripper_left_pad",
+              "table"
+            ],
+            [
+              "gripper_right_pad",
+              "table"
+            ]
+          ]
+        },
+        {
+          "index": 381,
+          "phase": "close",
+          "pairs": [
+            [
+              "gripper_left_pad",
+              "table"
+            ],
+            [
+              "gripper_right_pad",
+              "table"
+            ]
+          ]
+        },
+        {
+          "index": 382,
+          "phase": "close",
+          "pairs": [
+            [
+              "gripper_left_pad",
+              "table"
+            ],
+            [
+              "gripper_right_pad",
+              "table"
+            ]
+          ]
+        },
+        {
+          "index": 383,
+          "phase": "close",
+          "pairs": [
+            [
+              "gripper_left_pad",
+              "table"
+            ],
+            [
+              "gripper_right_pad",
+              "table"
+            ]
+          ]
+        },
+        {
+          "index": 384,
+          "phase": "close",
+          "pairs": [
+            [
+              "gripper_left_pad",
+              "table"
+            ],
+            [
+              "gripper_right_pad",
+              "table"
+            ]
+          ]
+        },
+        {
+          "index": 385,
+          "phase": "close",
+          "pairs": [
+            [
+              "gripper_left_pad",
+              "table"
+            ],
+            [
+              "gripper_right_pad",
+              "table"
+            ]
+          ]
+        },
+        {
+          "index": 386,
+          "phase": "close",
+          "pairs": [
+            [
+              "gripper_left_pad",
+              "table"
+            ],
+            [
+              "gripper_right_pad",
+              "table"
+            ]
+          ]
+        },
+        {
+          "index": 387,
+          "phase": "close",
+          "pairs": [
+            [
+              "gripper_left_pad",
+              "table"
+            ],
+            [
+              "gripper_right_pad",
+              "table"
+            ]
+          ]
+        },
+        {
+          "index": 388,
+          "phase": "close",
+          "pairs": [
+            [
+              "gripper_left_pad",
+              "table"
+            ],
+            [
+              "gripper_right_pad",
+              "table"
+            ]
+          ]
+        },
+        {
+          "index": 389,
+          "phase": "close",
+          "pairs": [
+            [
+              "gripper_left_pad",
+              "table"
+            ],
+            [
+              "gripper_right_pad",
+              "table"
+            ]
+          ]
+        },
+        {
+          "index": 390,
+          "phase": "close",
+          "pairs": [
+            [
+              "gripper_left_pad",
+              "table"
+            ],
+            [
+              "gripper_right_pad",
+              "table"
+            ]
+          ]
+        },
+        {
+          "index": 391,
+          "phase": "close",
+          "pairs": [
+            [
+              "gripper_left_pad",
+              "table"
+            ],
+            [
+              "gripper_right_pad",
+              "table"
+            ]
+          ]
+        },
+        {
+          "index": 392,
+          "phase": "close",
+          "pairs": [
+            [
+              "gripper_left_pad",
+              "table"
+            ],
+            [
+              "gripper_right_pad",
+              "table"
+            ]
+          ]
+        },
+        {
+          "index": 393,
+          "phase": "close",
+          "pairs": [
+            [
+              "gripper_left_pad",
+              "table"
+            ],
+            [
+              "gripper_right_pad",
+              "table"
+            ]
+          ]
+        },
+        {
+          "index": 394,
+          "phase": "close",
+          "pairs": [
+            [
+              "gripper_left_pad",
+              "table"
+            ],
+            [
+              "gripper_right_pad",
+              "table"
+            ]
+          ]
+        },
+        {
+          "index": 395,
+          "phase": "close",
+          "pairs": [
+            [
+              "gripper_left_pad",
+              "table"
+            ],
+            [
+              "gripper_right_pad",
+              "table"
+            ]
+          ]
+        },
+        {
+          "index": 396,
+          "phase": "close",
+          "pairs": [
+            [
+              "gripper_left_pad",
+              "table"
+            ],
+            [
+              "gripper_right_pad",
+              "table"
+            ]
+          ]
+        },
+        {
+          "index": 397,
+          "phase": "close",
+          "pairs": [
+            [
+              "gripper_left_pad",
+              "table"
+            ],
+            [
+              "gripper_right_pad",
+              "table"
+            ]
+          ]
+        },
+        {
+          "index": 398,
+          "phase": "close",
+          "pairs": [
+            [
+              "gripper_left_pad",
+              "table"
+            ],
+            [
+              "gripper_right_pad",
+              "table"
+            ]
+          ]
+        },
+        {
+          "index": 399,
+          "phase": "close",
+          "pairs": [
+            [
+              "gripper_left_pad",
+              "table"
+            ],
+            [
+              "gripper_right_pad",
+              "table"
+            ]
+          ]
+        },
+        {
+          "index": 400,
+          "phase": "close",
+          "pairs": [
+            [
+              "gripper_left_pad",
+              "table"
+            ],
+            [
+              "gripper_right_pad",
+              "table"
+            ]
+          ]
+        },
+        {
+          "index": 401,
+          "phase": "close",
+          "pairs": [
+            [
+              "gripper_left_pad",
+              "table"
+            ],
+            [
+              "gripper_right_pad",
+              "table"
+            ]
+          ]
+        },
+        {
+          "index": 402,
+          "phase": "close",
+          "pairs": [
+            [
+              "gripper_left_pad",
+              "table"
+            ],
+            [
+              "gripper_right_pad",
+              "table"
+            ]
+          ]
+        },
+        {
+          "index": 403,
+          "phase": "close",
+          "pairs": [
+            [
+              "gripper_left_pad",
+              "table"
+            ],
+            [
+              "gripper_right_pad",
+              "table"
+            ]
+          ]
+        },
+        {
+          "index": 404,
+          "phase": "close",
+          "pairs": [
+            [
+              "gripper_left_pad",
+              "table"
+            ],
+            [
+              "gripper_right_pad",
+              "table"
+            ]
+          ]
+        },
+        {
+          "index": 405,
+          "phase": "close",
+          "pairs": [
+            [
+              "gripper_left_pad",
+              "table"
+            ],
+            [
+              "gripper_right_pad",
+              "table"
+            ]
+          ]
+        },
+        {
+          "index": 406,
+          "phase": "close",
+          "pairs": [
+            [
+              "gripper_left_pad",
+              "table"
+            ],
+            [
+              "gripper_right_pad",
+              "table"
+            ]
+          ]
+        },
+        {
+          "index": 407,
+          "phase": "close",
+          "pairs": [
+            [
+              "gripper_left_pad",
+              "table"
+            ],
+            [
+              "gripper_right_pad",
+              "table"
+            ]
+          ]
+        },
+        {
+          "index": 408,
+          "phase": "close",
+          "pairs": [
+            [
+              "gripper_left_pad",
+              "table"
+            ],
+            [
+              "gripper_right_pad",
+              "table"
+            ]
+          ]
+        },
+        {
+          "index": 409,
+          "phase": "close",
+          "pairs": [
+            [
+              "gripper_left_pad",
+              "table"
+            ],
+            [
+              "gripper_right_pad",
+              "table"
+            ]
+          ]
+        },
+        {
+          "index": 410,
+          "phase": "close",
+          "pairs": [
+            [
+              "gripper_left_pad",
+              "table"
+            ],
+            [
+              "gripper_right_pad",
+              "table"
+            ]
+          ]
+        },
+        {
+          "index": 411,
+          "phase": "close",
+          "pairs": [
+            [
+              "gripper_left_pad",
+              "table"
+            ],
+            [
+              "gripper_right_pad",
+              "table"
+            ]
+          ]
+        },
+        {
+          "index": 412,
+          "phase": "close",
+          "pairs": [
+            [
+              "gripper_left_pad",
+              "table"
+            ],
+            [
+              "gripper_right_pad",
+              "table"
+            ]
+          ]
+        },
+        {
+          "index": 413,
+          "phase": "close",
+          "pairs": [
+            [
+              "gripper_left_pad",
+              "table"
+            ],
+            [
+              "gripper_right_pad",
+              "table"
+            ]
+          ]
+        },
+        {
+          "index": 414,
+          "phase": "close",
+          "pairs": [
+            [
+              "gripper_left_pad",
+              "table"
+            ],
+            [
+              "gripper_right_pad",
+              "table"
+            ]
+          ]
+        },
+        {
+          "index": 415,
+          "phase": "close",
+          "pairs": [
+            [
+              "gripper_left_pad",
+              "table"
+            ],
+            [
+              "gripper_right_pad",
+              "table"
+            ]
+          ]
+        },
+        {
+          "index": 416,
+          "phase": "close",
+          "pairs": [
+            [
+              "gripper_left_pad",
+              "table"
+            ],
+            [
+              "gripper_right_pad",
+              "table"
+            ]
+          ]
+        },
+        {
+          "index": 417,
+          "phase": "close",
+          "pairs": [
+            [
+              "gripper_left_pad",
+              "table"
+            ],
+            [
+              "gripper_right_pad",
+              "table"
+            ]
+          ]
+        },
+        {
+          "index": 418,
+          "phase": "close",
+          "pairs": [
+            [
+              "gripper_left_pad",
+              "table"
+            ],
+            [
+              "gripper_right_pad",
+              "table"
+            ]
+          ]
+        },
+        {
+          "index": 419,
+          "phase": "lift",
+          "pairs": [
+            [
+              "gripper_left_pad",
+              "table"
+            ],
+            [
+              "gripper_right_pad",
+              "table"
+            ]
+          ]
+        },
+        {
+          "index": 420,
+          "phase": "lift",
+          "pairs": [
+            [
+              "gripper_left_pad",
+              "table"
+            ]
+          ]
+        },
+        {
+          "index": 421,
+          "phase": "lift",
+          "pairs": [
+            [
+              "gripper_left_pad",
+              "table"
+            ],
+            [
+              "gripper_right_pad",
+              "table"
+            ]
+          ]
+        },
+        {
+          "index": 422,
+          "phase": "lift",
+          "pairs": [
+            [
+              "gripper_left_pad",
+              "table"
+            ],
+            [
+              "gripper_right_pad",
+              "table"
+            ]
+          ]
+        },
+        {
+          "index": 423,
+          "phase": "lift",
+          "pairs": [
+            [
+              "gripper_left_pad",
+              "table"
+            ],
+            [
+              "gripper_right_pad",
+              "table"
+            ]
+          ]
+        }
+      ],
+      "released": true,
+      "xy_mm": 11.44243811184527,
+      "height_mm": 214.9275978299051,
+      "speed": 2.51449344407333e-11,
+      "phases": [
+        {
+          "phase": "approach",
+          "reached": false,
+          "steps": 80
+        },
+        {
+          "phase": "descend",
+          "reached": true,
+          "steps": 267
+        },
+        {
+          "phase": "probe",
+          "reached": true,
+          "steps": 32
+        },
+        {
+          "phase": "close",
+          "reached": false,
+          "steps": 40
+        },
+        {
+          "phase": "lift",
+          "reached": false,
+          "steps": 100
+        },
+        {
+          "phase": "transport",
+          "reached": false,
+          "steps": 100
+        },
+        {
+          "phase": "lower",
+          "reached": false,
+          "steps": 100
+        },
+        {
+          "phase": "release",
+          "reached": false,
+          "steps": 40
+        },
+        {
+          "phase": "retreat",
+          "reached": false,
+          "steps": 80
+        },
+        {
+          "phase": "settle",
+          "reached": false,
+          "steps": 40
+        }
+      ],
+      "final_tool_error_mm": 14.829505546354772,
+      "calibration_contacts": [],
+      "contact_commands": {
+        "close": 40,
+        "lift": 5
+      }
+    },
+    "treatment": {
+      "group": "fresh",
+      "case": 2,
+      "mode": "pads",
+      "arm": 1850115,
+      "readiness_on_entry": {
+        "command": 1,
+        "xy_mm": 7.646746768874466,
+        "height_mm": 10.856411355096935,
+        "axis": 0.049447428243470176,
+        "cube_drift_mm": 4.440892098500626e-13,
+        "ratio": 0.9558433461093082
+      },
+      "best_gate": {
+        "command": 1,
+        "xy_mm": 7.646746768874466,
+        "height_mm": 10.856411355096935,
+        "axis": 0.049447428243470176,
+        "cube_drift_mm": 4.440892098500626e-13,
+        "ratio": 0.9558433461093082
+      },
+      "commanded_close": true,
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false,
+      "forbidden": [],
+      "released": true,
+      "xy_mm": 6.622134041402885,
+      "height_mm": 214.9275978299051,
+      "speed": 1.0077976365105163e-11,
+      "phases": [
+        {
+          "phase": "approach",
+          "reached": false,
+          "steps": 80
+        },
+        {
+          "phase": "descend",
+          "reached": true,
+          "steps": 267
+        },
+        {
+          "phase": "probe",
+          "reached": true,
+          "steps": 32
+        },
+        {
+          "phase": "close",
+          "reached": false,
+          "steps": 40
+        },
+        {
+          "phase": "lift",
+          "reached": true,
+          "steps": 48
+        },
+        {
+          "phase": "transport",
+          "reached": true,
+          "steps": 45
+        },
+        {
+          "phase": "lower",
+          "reached": true,
+          "steps": 16
+        },
+        {
+          "phase": "release",
+          "reached": false,
+          "steps": 40
+        },
+        {
+          "phase": "retreat",
+          "reached": true,
+          "steps": 42
+        },
+        {
+          "phase": "settle",
+          "reached": false,
+          "steps": 40
+        }
+      ],
+      "final_tool_error_mm": 16.077014223037548,
+      "calibration_contacts": [],
+      "contact_commands": {}
+    }
+  },
+  {
+    "mode": "pads",
+    "parent": "sustained",
+    "group": "fresh",
+    "case": 5,
+    "control": false,
+    "prefix_commands": 259,
+    "identical_complete_trajectory": false,
+    "guard_events": 4,
+    "baseline": {
+      "group": "fresh",
+      "case": 5,
+      "mode": "sustained",
+      "arm": 1850115,
+      "readiness_on_entry": {
+        "command": 1,
+        "xy_mm": 12.141977370786757,
+        "height_mm": 4.196162206678955,
+        "axis": 0.15781051418793232,
+        "cube_drift_mm": 4.440892098500626e-13,
+        "ratio": 1.972631427349154
+      },
+      "best_gate": {
+        "command": 8,
+        "xy_mm": 4.671641708631003,
+        "height_mm": 1.4912621515096869,
+        "axis": 0.07289763640768636,
+        "cube_drift_mm": 4.440892098500626e-13,
+        "ratio": 0.9112204550960795
+      },
+      "commanded_close": true,
+      "success": false,
+      "grasped": true,
+      "lifted": true,
+      "collision": true,
+      "forbidden": [
+        {
+          "index": 260,
+          "phase": "lift",
+          "pairs": [
+            [
+              "gripper_left_pad",
+              "table"
+            ],
+            [
+              "gripper_right_pad",
+              "table"
+            ]
+          ]
+        },
+        {
+          "index": 261,
+          "phase": "lift",
+          "pairs": [
+            [
+              "gripper_left_pad",
+              "table"
+            ],
+            [
+              "gripper_right_pad",
+              "table"
+            ]
+          ]
+        },
+        {
+          "index": 262,
+          "phase": "lift",
+          "pairs": [
+            [
+              "gripper_left_pad",
+              "table"
+            ],
+            [
+              "gripper_right_pad",
+              "table"
+            ]
+          ]
+        },
+        {
+          "index": 263,
+          "phase": "lift",
+          "pairs": [
+            [
+              "gripper_left_pad",
+              "table"
+            ],
+            [
+              "gripper_right_pad",
+              "table"
+            ]
+          ]
+        },
+        {
+          "index": 264,
+          "phase": "lift",
+          "pairs": [
+            [
+              "gripper_left_pad",
+              "table"
+            ],
+            [
+              "gripper_right_pad",
+              "table"
+            ]
+          ]
+        },
+        {
+          "index": 265,
+          "phase": "lift",
+          "pairs": [
+            [
+              "gripper_left_pad",
+              "table"
+            ],
+            [
+              "gripper_right_pad",
+              "table"
+            ]
+          ]
+        },
+        {
+          "index": 266,
+          "phase": "lift",
+          "pairs": [
+            [
+              "gripper_left_pad",
+              "table"
+            ],
+            [
+              "gripper_right_pad",
+              "table"
+            ]
+          ]
+        },
+        {
+          "index": 267,
+          "phase": "lift",
+          "pairs": [
+            [
+              "gripper_left_pad",
+              "table"
+            ],
+            [
+              "gripper_right_pad",
+              "table"
+            ]
+          ]
+        },
+        {
+          "index": 268,
+          "phase": "lift",
+          "pairs": [
+            [
+              "gripper_left_pad",
+              "table"
+            ],
+            [
+              "gripper_right_pad",
+              "table"
+            ]
+          ]
+        },
+        {
+          "index": 269,
+          "phase": "lift",
+          "pairs": [
+            [
+              "gripper_left_pad",
+              "table"
+            ],
+            [
+              "gripper_right_pad",
+              "table"
+            ]
+          ]
+        },
+        {
+          "index": 270,
+          "phase": "lift",
+          "pairs": [
+            [
+              "gripper_left_pad",
+              "table"
+            ],
+            [
+              "gripper_right_pad",
+              "table"
+            ]
+          ]
+        },
+        {
+          "index": 271,
+          "phase": "lift",
+          "pairs": [
+            [
+              "gripper_left_pad",
+              "table"
+            ],
+            [
+              "gripper_right_pad",
+              "table"
+            ]
+          ]
+        },
+        {
+          "index": 272,
+          "phase": "lift",
+          "pairs": [
+            [
+              "gripper_left_pad",
+              "table"
+            ],
+            [
+              "gripper_right_pad",
+              "table"
+            ]
+          ]
+        },
+        {
+          "index": 273,
+          "phase": "lift",
+          "pairs": [
+            [
+              "gripper_left_pad",
+              "table"
+            ],
+            [
+              "gripper_right_pad",
+              "table"
+            ]
+          ]
+        },
+        {
+          "index": 274,
+          "phase": "lift",
+          "pairs": [
+            [
+              "gripper_left_pad",
+              "table"
+            ],
+            [
+              "gripper_right_pad",
+              "table"
+            ]
+          ]
+        },
+        {
+          "index": 275,
+          "phase": "lift",
+          "pairs": [
+            [
+              "gripper_left_pad",
+              "table"
+            ],
+            [
+              "gripper_right_pad",
+              "table"
+            ]
+          ]
+        },
+        {
+          "index": 276,
+          "phase": "lift",
+          "pairs": [
+            [
+              "gripper_left_pad",
+              "table"
+            ],
+            [
+              "gripper_right_pad",
+              "table"
+            ]
+          ]
+        },
+        {
+          "index": 277,
+          "phase": "lift",
+          "pairs": [
+            [
+              "gripper_left_pad",
+              "table"
+            ],
+            [
+              "gripper_right_pad",
+              "table"
+            ]
+          ]
+        },
+        {
+          "index": 278,
+          "phase": "lift",
+          "pairs": [
+            [
+              "gripper_left_pad",
+              "table"
+            ],
+            [
+              "gripper_right_pad",
+              "table"
+            ]
+          ]
+        },
+        {
+          "index": 279,
+          "phase": "lift",
+          "pairs": [
+            [
+              "gripper_left_pad",
+              "table"
+            ],
+            [
+              "gripper_right_pad",
+              "table"
+            ]
+          ]
+        },
+        {
+          "index": 280,
+          "phase": "lift",
+          "pairs": [
+            [
+              "gripper_left_pad",
+              "table"
+            ],
+            [
+              "gripper_right_pad",
+              "table"
+            ]
+          ]
+        },
+        {
+          "index": 281,
+          "phase": "lift",
+          "pairs": [
+            [
+              "gripper_left_pad",
+              "table"
+            ],
+            [
+              "gripper_right_pad",
+              "table"
+            ]
+          ]
+        }
+      ],
+      "released": true,
+      "xy_mm": 1.2744134179362228,
+      "height_mm": 214.92759782990512,
+      "speed": 5.096348873554798e-12,
+      "phases": [
+        {
+          "phase": "approach",
+          "reached": false,
+          "steps": 80
+        },
+        {
+          "phase": "descend",
+          "reached": false,
+          "steps": 100
+        },
+        {
+          "phase": "probe",
+          "reached": false,
+          "steps": 32
+        },
+        {
+          "phase": "close",
+          "reached": true,
+          "steps": 40
+        },
+        {
+          "phase": "lift",
+          "reached": true,
+          "steps": 67
+        },
+        {
+          "phase": "transport",
+          "reached": true,
+          "steps": 15
+        },
+        {
+          "phase": "lower",
+          "reached": true,
+          "steps": 48
+        },
+        {
+          "phase": "release",
+          "reached": false,
+          "steps": 40
+        },
+        {
+          "phase": "retreat",
+          "reached": true,
+          "steps": 73
+        },
+        {
+          "phase": "settle",
+          "reached": true,
+          "steps": 40
+        }
+      ],
+      "final_tool_error_mm": 3.8264730384229266,
+      "calibration_contacts": [],
+      "contact_commands": {
+        "lift": 22
+      }
+    },
+    "treatment": {
+      "group": "fresh",
+      "case": 5,
+      "mode": "pads",
+      "arm": 1850115,
+      "readiness_on_entry": {
+        "command": 1,
+        "xy_mm": 12.141977370786757,
+        "height_mm": 4.196162206678955,
+        "axis": 0.15781051418793232,
+        "cube_drift_mm": 4.440892098500626e-13,
+        "ratio": 1.972631427349154
+      },
+      "best_gate": {
+        "command": 8,
+        "xy_mm": 4.671641708631003,
+        "height_mm": 1.4912621515096869,
+        "axis": 0.07289763640768636,
+        "cube_drift_mm": 4.440892098500626e-13,
+        "ratio": 0.9112204550960795
+      },
+      "commanded_close": true,
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false,
+      "forbidden": [],
+      "released": true,
+      "xy_mm": 4.159647884488322,
+      "height_mm": 214.92759782990512,
+      "speed": 9.756336320636572e-12,
+      "phases": [
+        {
+          "phase": "approach",
+          "reached": false,
+          "steps": 80
+        },
+        {
+          "phase": "descend",
+          "reached": false,
+          "steps": 100
+        },
+        {
+          "phase": "probe",
+          "reached": false,
+          "steps": 32
+        },
+        {
+          "phase": "close",
+          "reached": true,
+          "steps": 40
+        },
+        {
+          "phase": "lift",
+          "reached": true,
+          "steps": 51
+        },
+        {
+          "phase": "transport",
+          "reached": true,
+          "steps": 14
+        },
+        {
+          "phase": "lower",
+          "reached": true,
+          "steps": 42
+        },
+        {
+          "phase": "release",
+          "reached": false,
+          "steps": 40
+        },
+        {
+          "phase": "retreat",
+          "reached": true,
+          "steps": 48
+        },
+        {
+          "phase": "settle",
+          "reached": true,
+          "steps": 40
+        }
+      ],
+      "final_tool_error_mm": 3.917410309194143,
+      "calibration_contacts": [],
+      "contact_commands": {}
+    }
+  },
+  {
+    "mode": "pads",
+    "parent": "sustained",
+    "group": "fresh",
+    "case": 3,
+    "control": true,
+    "prefix_commands": 297,
+    "identical_complete_trajectory": true,
+    "guard_events": 0,
+    "baseline": {
+      "group": "fresh",
+      "case": 3,
+      "mode": "sustained",
+      "arm": 1850115,
+      "readiness_on_entry": {
+        "command": 1,
+        "xy_mm": 3.1938682417297626,
+        "height_mm": 5.4030957992676765,
+        "axis": 0.056979920543303156,
+        "cube_drift_mm": 4.440892098500626e-13,
+        "ratio": 0.7122490067912894
+      },
+      "best_gate": {
+        "command": 1,
+        "xy_mm": 3.1938682417297626,
+        "height_mm": 5.4030957992676765,
+        "axis": 0.056979920543303156,
+        "cube_drift_mm": 4.440892098500626e-13,
+        "ratio": 0.7122490067912894
+      },
+      "commanded_close": true,
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false,
+      "forbidden": [],
+      "released": true,
+      "xy_mm": 0.5760662830609363,
+      "height_mm": 214.92759782990512,
+      "speed": 9.800826212720197e-12,
+      "phases": [
+        {
+          "phase": "approach",
+          "reached": true,
+          "steps": 32
+        },
+        {
+          "phase": "descend",
+          "reached": true,
+          "steps": 22
+        },
+        {
+          "phase": "probe",
+          "reached": true,
+          "steps": 32
+        },
+        {
+          "phase": "close",
+          "reached": true,
+          "steps": 40
+        },
+        {
+          "phase": "lift",
+          "reached": true,
+          "steps": 26
+        },
+        {
+          "phase": "transport",
+          "reached": true,
+          "steps": 15
+        },
+        {
+          "phase": "lower",
+          "reached": true,
+          "steps": 20
+        },
+        {
+          "phase": "release",
+          "reached": true,
+          "steps": 40
+        },
+        {
+          "phase": "retreat",
+          "reached": true,
+          "steps": 30
+        },
+        {
+          "phase": "settle",
+          "reached": true,
+          "steps": 40
+        }
+      ],
+      "final_tool_error_mm": 2.7856218829603696,
+      "calibration_contacts": [],
+      "contact_commands": {}
+    },
+    "treatment": {
+      "group": "fresh",
+      "case": 3,
+      "mode": "pads",
+      "arm": 1850115,
+      "readiness_on_entry": {
+        "command": 1,
+        "xy_mm": 3.1938682417297626,
+        "height_mm": 5.4030957992676765,
+        "axis": 0.056979920543303156,
+        "cube_drift_mm": 4.440892098500626e-13,
+        "ratio": 0.7122490067912894
+      },
+      "best_gate": {
+        "command": 1,
+        "xy_mm": 3.1938682417297626,
+        "height_mm": 5.4030957992676765,
+        "axis": 0.056979920543303156,
+        "cube_drift_mm": 4.440892098500626e-13,
+        "ratio": 0.7122490067912894
+      },
+      "commanded_close": true,
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false,
+      "forbidden": [],
+      "released": true,
+      "xy_mm": 0.5760662830609363,
+      "height_mm": 214.92759782990512,
+      "speed": 9.800826212720197e-12,
+      "phases": [
+        {
+          "phase": "approach",
+          "reached": true,
+          "steps": 32
+        },
+        {
+          "phase": "descend",
+          "reached": true,
+          "steps": 22
+        },
+        {
+          "phase": "probe",
+          "reached": true,
+          "steps": 32
+        },
+        {
+          "phase": "close",
+          "reached": true,
+          "steps": 40
+        },
+        {
+          "phase": "lift",
+          "reached": true,
+          "steps": 26
+        },
+        {
+          "phase": "transport",
+          "reached": true,
+          "steps": 15
+        },
+        {
+          "phase": "lower",
+          "reached": true,
+          "steps": 20
+        },
+        {
+          "phase": "release",
+          "reached": true,
+          "steps": 40
+        },
+        {
+          "phase": "retreat",
+          "reached": true,
+          "steps": 30
+        },
+        {
+          "phase": "settle",
+          "reached": true,
+          "steps": 40
+        }
+      ],
+      "final_tool_error_mm": 2.7856218829603696,
+      "calibration_contacts": [],
+      "contact_commands": {}
+    }
+  },
+  {
+    "mode": "pads",
+    "parent": "sustained",
+    "group": "fresh",
+    "case": 6,
+    "control": true,
+    "prefix_commands": 480,
+    "identical_complete_trajectory": true,
+    "guard_events": 0,
+    "baseline": {
+      "group": "fresh",
+      "case": 6,
+      "mode": "sustained",
+      "arm": 1850115,
+      "readiness_on_entry": {
+        "command": 1,
+        "xy_mm": 9.7891824567726,
+        "height_mm": 5.4947750079385465,
+        "axis": 0.07233392754629053,
+        "cube_drift_mm": 2.7755575615628914e-13,
+        "ratio": 1.223647807096575
+      },
+      "best_gate": {
+        "command": 2,
+        "xy_mm": 5.630911986701311,
+        "height_mm": 2.4420472468801857,
+        "axis": 0.054560134029096666,
+        "cube_drift_mm": 2.7755575615628914e-13,
+        "ratio": 0.7038639983376639
+      },
+      "commanded_close": true,
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false,
+      "forbidden": [],
+      "released": true,
+      "xy_mm": 7.56200636687581,
+      "height_mm": 214.92759782990512,
+      "speed": 3.554494378492143e-12,
+      "phases": [
+        {
+          "phase": "approach",
+          "reached": false,
+          "steps": 80
+        },
+        {
+          "phase": "descend",
+          "reached": true,
+          "steps": 99
+        },
+        {
+          "phase": "probe",
+          "reached": true,
+          "steps": 32
+        },
+        {
+          "phase": "close",
+          "reached": false,
+          "steps": 40
+        },
+        {
+          "phase": "lift",
+          "reached": true,
+          "steps": 51
+        },
+        {
+          "phase": "transport",
+          "reached": true,
+          "steps": 14
+        },
+        {
+          "phase": "lower",
+          "reached": true,
+          "steps": 28
+        },
+        {
+          "phase": "release",
+          "reached": false,
+          "steps": 40
+        },
+        {
+          "phase": "retreat",
+          "reached": true,
+          "steps": 56
+        },
+        {
+          "phase": "settle",
+          "reached": true,
+          "steps": 40
+        }
+      ],
+      "final_tool_error_mm": 3.521364533502082,
+      "calibration_contacts": [],
+      "contact_commands": {}
+    },
+    "treatment": {
+      "group": "fresh",
+      "case": 6,
+      "mode": "pads",
+      "arm": 1850115,
+      "readiness_on_entry": {
+        "command": 1,
+        "xy_mm": 9.7891824567726,
+        "height_mm": 5.4947750079385465,
+        "axis": 0.07233392754629053,
+        "cube_drift_mm": 2.7755575615628914e-13,
+        "ratio": 1.223647807096575
+      },
+      "best_gate": {
+        "command": 2,
+        "xy_mm": 5.630911986701311,
+        "height_mm": 2.4420472468801857,
+        "axis": 0.054560134029096666,
+        "cube_drift_mm": 2.7755575615628914e-13,
+        "ratio": 0.7038639983376639
+      },
+      "commanded_close": true,
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false,
+      "forbidden": [],
+      "released": true,
+      "xy_mm": 7.56200636687581,
+      "height_mm": 214.92759782990512,
+      "speed": 3.554494378492143e-12,
+      "phases": [
+        {
+          "phase": "approach",
+          "reached": false,
+          "steps": 80
+        },
+        {
+          "phase": "descend",
+          "reached": true,
+          "steps": 99
+        },
+        {
+          "phase": "probe",
+          "reached": true,
+          "steps": 32
+        },
+        {
+          "phase": "close",
+          "reached": false,
+          "steps": 40
+        },
+        {
+          "phase": "lift",
+          "reached": true,
+          "steps": 51
+        },
+        {
+          "phase": "transport",
+          "reached": true,
+          "steps": 14
+        },
+        {
+          "phase": "lower",
+          "reached": true,
+          "steps": 28
+        },
+        {
+          "phase": "release",
+          "reached": false,
+          "steps": 40
+        },
+        {
+          "phase": "retreat",
+          "reached": true,
+          "steps": 56
+        },
+        {
+          "phase": "settle",
+          "reached": true,
+          "steps": 40
+        }
+      ],
+      "final_tool_error_mm": 3.521364533502082,
+      "calibration_contacts": [],
+      "contact_commands": {}
+    }
+  },
+  {
+    "mode": "pads",
+    "parent": "sustained",
+    "group": "fresh",
+    "case": 10,
+    "control": true,
+    "prefix_commands": 371,
+    "identical_complete_trajectory": true,
+    "guard_events": 0,
+    "baseline": {
+      "group": "fresh",
+      "case": 10,
+      "mode": "sustained",
+      "arm": 1850115,
+      "readiness_on_entry": {
+        "command": 1,
+        "xy_mm": 6.730056030708813,
+        "height_mm": 1.1389805574670842,
+        "axis": 0.076185340852099,
+        "cube_drift_mm": 4.440892098500626e-13,
+        "ratio": 0.9523167606512376
+      },
+      "best_gate": {
+        "command": 1,
+        "xy_mm": 6.730056030708813,
+        "height_mm": 1.1389805574670842,
+        "axis": 0.076185340852099,
+        "cube_drift_mm": 4.440892098500626e-13,
+        "ratio": 0.9523167606512376
+      },
+      "commanded_close": true,
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false,
+      "forbidden": [],
+      "released": true,
+      "xy_mm": 6.489677521783973,
+      "height_mm": 214.92759782990512,
+      "speed": 7.391370908734969e-12,
+      "phases": [
+        {
+          "phase": "approach",
+          "reached": true,
+          "steps": 24
+        },
+        {
+          "phase": "descend",
+          "reached": true,
+          "steps": 60
+        },
+        {
+          "phase": "probe",
+          "reached": true,
+          "steps": 32
+        },
+        {
+          "phase": "close",
+          "reached": true,
+          "steps": 40
+        },
+        {
+          "phase": "lift",
+          "reached": true,
+          "steps": 65
+        },
+        {
+          "phase": "transport",
+          "reached": true,
+          "steps": 18
+        },
+        {
+          "phase": "lower",
+          "reached": true,
+          "steps": 21
+        },
+        {
+          "phase": "release",
+          "reached": true,
+          "steps": 40
+        },
+        {
+          "phase": "retreat",
+          "reached": true,
+          "steps": 31
+        },
+        {
+          "phase": "settle",
+          "reached": true,
+          "steps": 40
+        }
+      ],
+      "final_tool_error_mm": 7.093151572927341,
+      "calibration_contacts": [],
+      "contact_commands": {}
+    },
+    "treatment": {
+      "group": "fresh",
+      "case": 10,
+      "mode": "pads",
+      "arm": 1850115,
+      "readiness_on_entry": {
+        "command": 1,
+        "xy_mm": 6.730056030708813,
+        "height_mm": 1.1389805574670842,
+        "axis": 0.076185340852099,
+        "cube_drift_mm": 4.440892098500626e-13,
+        "ratio": 0.9523167606512376
+      },
+      "best_gate": {
+        "command": 1,
+        "xy_mm": 6.730056030708813,
+        "height_mm": 1.1389805574670842,
+        "axis": 0.076185340852099,
+        "cube_drift_mm": 4.440892098500626e-13,
+        "ratio": 0.9523167606512376
+      },
+      "commanded_close": true,
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false,
+      "forbidden": [],
+      "released": true,
+      "xy_mm": 6.489677521783973,
+      "height_mm": 214.92759782990512,
+      "speed": 7.391370908734969e-12,
+      "phases": [
+        {
+          "phase": "approach",
+          "reached": true,
+          "steps": 24
+        },
+        {
+          "phase": "descend",
+          "reached": true,
+          "steps": 60
+        },
+        {
+          "phase": "probe",
+          "reached": true,
+          "steps": 32
+        },
+        {
+          "phase": "close",
+          "reached": true,
+          "steps": 40
+        },
+        {
+          "phase": "lift",
+          "reached": true,
+          "steps": 65
+        },
+        {
+          "phase": "transport",
+          "reached": true,
+          "steps": 18
+        },
+        {
+          "phase": "lower",
+          "reached": true,
+          "steps": 21
+        },
+        {
+          "phase": "release",
+          "reached": true,
+          "steps": 40
+        },
+        {
+          "phase": "retreat",
+          "reached": true,
+          "steps": 31
+        },
+        {
+          "phase": "settle",
+          "reached": true,
+          "steps": 40
+        }
+      ],
+      "final_tool_error_mm": 7.093151572927341,
+      "calibration_contacts": [],
+      "contact_commands": {}
+    }
+  },
+  {
+    "mode": "pads",
+    "parent": "sustained",
+    "group": "old",
+    "case": 0,
+    "control": true,
+    "prefix_commands": 292,
+    "identical_complete_trajectory": true,
+    "guard_events": 0,
+    "baseline": {
+      "group": "old",
+      "case": 0,
+      "mode": "sustained",
+      "arm": 1850115,
+      "readiness_on_entry": {
+        "command": 1,
+        "xy_mm": 1.5791921716291581,
+        "height_mm": 3.472436637596638,
+        "axis": 0.0077005743752918895,
+        "cube_drift_mm": 4.440892098500626e-13,
+        "ratio": 0.2893697197997198
+      },
+      "best_gate": {
+        "command": 1,
+        "xy_mm": 1.5791921716291581,
+        "height_mm": 3.472436637596638,
+        "axis": 0.0077005743752918895,
+        "cube_drift_mm": 4.440892098500626e-13,
+        "ratio": 0.2893697197997198
+      },
+      "commanded_close": true,
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false,
+      "forbidden": [],
+      "released": true,
+      "xy_mm": 3.2550618285410375,
+      "height_mm": 214.92759782990512,
+      "speed": 2.858543209726337e-11,
+      "phases": [
+        {
+          "phase": "approach",
+          "reached": true,
+          "steps": 24
+        },
+        {
+          "phase": "descend",
+          "reached": true,
+          "steps": 20
+        },
+        {
+          "phase": "probe",
+          "reached": true,
+          "steps": 32
+        },
+        {
+          "phase": "close",
+          "reached": true,
+          "steps": 40
+        },
+        {
+          "phase": "lift",
+          "reached": true,
+          "steps": 25
+        },
+        {
+          "phase": "transport",
+          "reached": true,
+          "steps": 21
+        },
+        {
+          "phase": "lower",
+          "reached": true,
+          "steps": 26
+        },
+        {
+          "phase": "release",
+          "reached": true,
+          "steps": 40
+        },
+        {
+          "phase": "retreat",
+          "reached": true,
+          "steps": 24
+        },
+        {
+          "phase": "settle",
+          "reached": true,
+          "steps": 40
+        }
+      ],
+      "final_tool_error_mm": 1.7251317954984513,
+      "calibration_contacts": [],
+      "contact_commands": {}
+    },
+    "treatment": {
+      "group": "old",
+      "case": 0,
+      "mode": "pads",
+      "arm": 1850115,
+      "readiness_on_entry": {
+        "command": 1,
+        "xy_mm": 1.5791921716291581,
+        "height_mm": 3.472436637596638,
+        "axis": 0.0077005743752918895,
+        "cube_drift_mm": 4.440892098500626e-13,
+        "ratio": 0.2893697197997198
+      },
+      "best_gate": {
+        "command": 1,
+        "xy_mm": 1.5791921716291581,
+        "height_mm": 3.472436637596638,
+        "axis": 0.0077005743752918895,
+        "cube_drift_mm": 4.440892098500626e-13,
+        "ratio": 0.2893697197997198
+      },
+      "commanded_close": true,
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false,
+      "forbidden": [],
+      "released": true,
+      "xy_mm": 3.2550618285410375,
+      "height_mm": 214.92759782990512,
+      "speed": 2.858543209726337e-11,
+      "phases": [
+        {
+          "phase": "approach",
+          "reached": true,
+          "steps": 24
+        },
+        {
+          "phase": "descend",
+          "reached": true,
+          "steps": 20
+        },
+        {
+          "phase": "probe",
+          "reached": true,
+          "steps": 32
+        },
+        {
+          "phase": "close",
+          "reached": true,
+          "steps": 40
+        },
+        {
+          "phase": "lift",
+          "reached": true,
+          "steps": 25
+        },
+        {
+          "phase": "transport",
+          "reached": true,
+          "steps": 21
+        },
+        {
+          "phase": "lower",
+          "reached": true,
+          "steps": 26
+        },
+        {
+          "phase": "release",
+          "reached": true,
+          "steps": 40
+        },
+        {
+          "phase": "retreat",
+          "reached": true,
+          "steps": 24
+        },
+        {
+          "phase": "settle",
+          "reached": true,
+          "steps": 40
+        }
+      ],
+      "final_tool_error_mm": 1.7251317954984513,
+      "calibration_contacts": [],
+      "contact_commands": {}
+    }
+  },
+  {
+    "mode": "pads",
+    "parent": "sustained",
+    "group": "old",
+    "case": 2,
+    "control": true,
+    "prefix_commands": 367,
+    "identical_complete_trajectory": true,
+    "guard_events": 0,
+    "baseline": {
+      "group": "old",
+      "case": 2,
+      "mode": "sustained",
+      "arm": 1850115,
+      "readiness_on_entry": {
+        "command": 1,
+        "xy_mm": 6.444420125269393,
+        "height_mm": 3.0321925396320504,
+        "axis": 0.042496561815634805,
+        "cube_drift_mm": 4.440892098500626e-13,
+        "ratio": 0.8055525156586741
+      },
+      "best_gate": {
+        "command": 1,
+        "xy_mm": 6.444420125269393,
+        "height_mm": 3.0321925396320504,
+        "axis": 0.042496561815634805,
+        "cube_drift_mm": 4.440892098500626e-13,
+        "ratio": 0.8055525156586741
+      },
+      "commanded_close": true,
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false,
+      "forbidden": [],
+      "released": true,
+      "xy_mm": 2.1766030391694495,
+      "height_mm": 214.9275978299051,
+      "speed": 2.0797475343093827e-11,
+      "phases": [
+        {
+          "phase": "approach",
+          "reached": true,
+          "steps": 18
+        },
+        {
+          "phase": "descend",
+          "reached": true,
+          "steps": 26
+        },
+        {
+          "phase": "probe",
+          "reached": true,
+          "steps": 32
+        },
+        {
+          "phase": "close",
+          "reached": true,
+          "steps": 40
+        },
+        {
+          "phase": "lift",
+          "reached": true,
+          "steps": 63
+        },
+        {
+          "phase": "transport",
+          "reached": true,
+          "steps": 16
+        },
+        {
+          "phase": "lower",
+          "reached": true,
+          "steps": 26
+        },
+        {
+          "phase": "release",
+          "reached": true,
+          "steps": 40
+        },
+        {
+          "phase": "retreat",
+          "reached": true,
+          "steps": 66
+        },
+        {
+          "phase": "settle",
+          "reached": true,
+          "steps": 40
+        }
+      ],
+      "final_tool_error_mm": 0.7585788932110145,
+      "calibration_contacts": [],
+      "contact_commands": {}
+    },
+    "treatment": {
+      "group": "old",
+      "case": 2,
+      "mode": "pads",
+      "arm": 1850115,
+      "readiness_on_entry": {
+        "command": 1,
+        "xy_mm": 6.444420125269393,
+        "height_mm": 3.0321925396320504,
+        "axis": 0.042496561815634805,
+        "cube_drift_mm": 4.440892098500626e-13,
+        "ratio": 0.8055525156586741
+      },
+      "best_gate": {
+        "command": 1,
+        "xy_mm": 6.444420125269393,
+        "height_mm": 3.0321925396320504,
+        "axis": 0.042496561815634805,
+        "cube_drift_mm": 4.440892098500626e-13,
+        "ratio": 0.8055525156586741
+      },
+      "commanded_close": true,
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false,
+      "forbidden": [],
+      "released": true,
+      "xy_mm": 2.1766030391694495,
+      "height_mm": 214.9275978299051,
+      "speed": 2.0797475343093827e-11,
+      "phases": [
+        {
+          "phase": "approach",
+          "reached": true,
+          "steps": 18
+        },
+        {
+          "phase": "descend",
+          "reached": true,
+          "steps": 26
+        },
+        {
+          "phase": "probe",
+          "reached": true,
+          "steps": 32
+        },
+        {
+          "phase": "close",
+          "reached": true,
+          "steps": 40
+        },
+        {
+          "phase": "lift",
+          "reached": true,
+          "steps": 63
+        },
+        {
+          "phase": "transport",
+          "reached": true,
+          "steps": 16
+        },
+        {
+          "phase": "lower",
+          "reached": true,
+          "steps": 26
+        },
+        {
+          "phase": "release",
+          "reached": true,
+          "steps": 40
+        },
+        {
+          "phase": "retreat",
+          "reached": true,
+          "steps": 66
+        },
+        {
+          "phase": "settle",
+          "reached": true,
+          "steps": 40
+        }
+      ],
+      "final_tool_error_mm": 0.7585788932110145,
+      "calibration_contacts": [],
+      "contact_commands": {}
+    }
+  },
+  {
+    "mode": "pads",
+    "parent": "sustained",
+    "group": "old",
+    "case": 4,
+    "control": true,
+    "prefix_commands": 476,
+    "identical_complete_trajectory": true,
+    "guard_events": 0,
+    "baseline": {
+      "group": "old",
+      "case": 4,
+      "mode": "sustained",
+      "arm": 1850115,
+      "readiness_on_entry": {
+        "command": 1,
+        "xy_mm": 4.539103267625579,
+        "height_mm": 4.493491529128201,
+        "axis": 0.07862691755065176,
+        "cube_drift_mm": 6.263462996768263e-10,
+        "ratio": 0.9828364693831471
+      },
+      "best_gate": {
+        "command": 1,
+        "xy_mm": 4.539103267625579,
+        "height_mm": 4.493491529128201,
+        "axis": 0.07862691755065176,
+        "cube_drift_mm": 6.263462996768263e-10,
+        "ratio": 0.9828364693831471
+      },
+      "commanded_close": true,
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false,
+      "forbidden": [],
+      "released": true,
+      "xy_mm": 24.02741705291666,
+      "height_mm": 214.9275978299051,
+      "speed": 2.074482269612222e-11,
+      "phases": [
+        {
+          "phase": "approach",
+          "reached": true,
+          "steps": 48
+        },
+        {
+          "phase": "descend",
+          "reached": true,
+          "steps": 51
+        },
+        {
+          "phase": "probe",
+          "reached": true,
+          "steps": 32
+        },
+        {
+          "phase": "close",
+          "reached": true,
+          "steps": 40
+        },
+        {
+          "phase": "lift",
+          "reached": false,
+          "steps": 100
+        },
+        {
+          "phase": "transport",
+          "reached": true,
+          "steps": 17
+        },
+        {
+          "phase": "lower",
+          "reached": true,
+          "steps": 86
+        },
+        {
+          "phase": "release",
+          "reached": true,
+          "steps": 40
+        },
+        {
+          "phase": "retreat",
+          "reached": true,
+          "steps": 22
+        },
+        {
+          "phase": "settle",
+          "reached": true,
+          "steps": 40
+        }
+      ],
+      "final_tool_error_mm": 0.40348726919743033,
+      "calibration_contacts": [],
+      "contact_commands": {}
+    },
+    "treatment": {
+      "group": "old",
+      "case": 4,
+      "mode": "pads",
+      "arm": 1850115,
+      "readiness_on_entry": {
+        "command": 1,
+        "xy_mm": 4.539103267625579,
+        "height_mm": 4.493491529128201,
+        "axis": 0.07862691755065176,
+        "cube_drift_mm": 6.263462996768263e-10,
+        "ratio": 0.9828364693831471
+      },
+      "best_gate": {
+        "command": 1,
+        "xy_mm": 4.539103267625579,
+        "height_mm": 4.493491529128201,
+        "axis": 0.07862691755065176,
+        "cube_drift_mm": 6.263462996768263e-10,
+        "ratio": 0.9828364693831471
+      },
+      "commanded_close": true,
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false,
+      "forbidden": [],
+      "released": true,
+      "xy_mm": 24.02741705291666,
+      "height_mm": 214.9275978299051,
+      "speed": 2.074482269612222e-11,
+      "phases": [
+        {
+          "phase": "approach",
+          "reached": true,
+          "steps": 48
+        },
+        {
+          "phase": "descend",
+          "reached": true,
+          "steps": 51
+        },
+        {
+          "phase": "probe",
+          "reached": true,
+          "steps": 32
+        },
+        {
+          "phase": "close",
+          "reached": true,
+          "steps": 40
+        },
+        {
+          "phase": "lift",
+          "reached": false,
+          "steps": 100
+        },
+        {
+          "phase": "transport",
+          "reached": true,
+          "steps": 17
+        },
+        {
+          "phase": "lower",
+          "reached": true,
+          "steps": 86
+        },
+        {
+          "phase": "release",
+          "reached": true,
+          "steps": 40
+        },
+        {
+          "phase": "retreat",
+          "reached": true,
+          "steps": 22
+        },
+        {
+          "phase": "settle",
+          "reached": true,
+          "steps": 40
+        }
+      ],
+      "final_tool_error_mm": 0.40348726919743033,
+      "calibration_contacts": [],
+      "contact_commands": {}
+    }
+  },
+  {
+    "mode": "release",
+    "parent": "clearance",
+    "group": "fresh",
+    "case": 7,
+    "control": false,
+    "prefix_commands": 228,
+    "identical_complete_trajectory": false,
+    "guard_events": 40,
+    "baseline": {
+      "group": "fresh",
+      "case": 7,
+      "mode": "clearance",
+      "arm": 1850115,
+      "readiness_on_entry": {
+        "command": 1,
+        "xy_mm": 6.358078349709068,
+        "height_mm": 1.277300721559127,
+        "axis": 0.07849645862494223,
+        "cube_drift_mm": 4.440892098500626e-13,
+        "ratio": 0.9812057328117778
+      },
+      "best_gate": {
+        "command": 1,
+        "xy_mm": 6.358078349709068,
+        "height_mm": 1.277300721559127,
+        "axis": 0.07849645862494223,
+        "cube_drift_mm": 4.440892098500626e-13,
+        "ratio": 0.9812057328117778
+      },
+      "commanded_close": true,
+      "success": false,
+      "grasped": true,
+      "lifted": true,
+      "collision": true,
+      "forbidden": [
+        {
+          "index": 257,
+          "phase": "release",
+          "pairs": [
+            [
+              "3",
+              "gripper_left_pad"
+            ],
+            [
+              "4",
+              "gripper_left_pad"
+            ]
+          ]
+        },
+        {
+          "index": 258,
+          "phase": "release",
+          "pairs": [
+            [
+              "3",
+              "gripper_left_pad"
+            ],
+            [
+              "4",
+              "gripper_left_pad"
+            ]
+          ]
+        },
+        {
+          "index": 259,
+          "phase": "release",
+          "pairs": [
+            [
+              "3",
+              "gripper_left_pad"
+            ],
+            [
+              "4",
+              "gripper_left_pad"
+            ]
+          ]
+        }
+      ],
+      "released": true,
+      "xy_mm": 4.377399403819521,
+      "height_mm": 214.9275978299051,
+      "speed": 3.921704299577729e-12,
+      "phases": [
+        {
+          "phase": "approach",
+          "reached": true,
+          "steps": 42
+        },
+        {
+          "phase": "descend",
+          "reached": true,
+          "steps": 43
+        },
+        {
+          "phase": "probe",
+          "reached": true,
+          "steps": 32
+        },
+        {
+          "phase": "close",
+          "reached": true,
+          "steps": 40
+        },
+        {
+          "phase": "lift",
+          "reached": true,
+          "steps": 34
+        },
+        {
+          "phase": "transport",
+          "reached": true,
+          "steps": 17
+        },
+        {
+          "phase": "lower",
+          "reached": true,
+          "steps": 19
+        },
+        {
+          "phase": "release",
+          "reached": true,
+          "steps": 40
+        },
+        {
+          "phase": "retreat",
+          "reached": true,
+          "steps": 32
+        },
+        {
+          "phase": "settle",
+          "reached": true,
+          "steps": 40
+        }
+      ],
+      "final_tool_error_mm": 3.1684081361761307,
+      "calibration_contacts": [
+        {
+          "command": 14,
+          "pairs": [
+            [
+              "3",
+              "table"
+            ],
+            [
+              "4",
+              "table"
+            ]
+          ]
+        },
+        {
+          "command": 15,
+          "pairs": [
+            [
+              "3",
+              "table"
+            ],
+            [
+              "4",
+              "table"
+            ]
+          ]
+        },
+        {
+          "command": 16,
+          "pairs": [
+            [
+              "3",
+              "table"
+            ],
+            [
+              "4",
+              "table"
+            ]
+          ]
+        },
+        {
+          "command": 17,
+          "pairs": [
+            [
+              "3",
+              "table"
+            ],
+            [
+              "4",
+              "table"
+            ]
+          ]
+        }
+      ],
+      "contact_commands": {
+        "release": 3,
+        "calibration": 4
+      }
+    },
+    "treatment": {
+      "group": "fresh",
+      "case": 7,
+      "mode": "release",
+      "arm": 1850115,
+      "readiness_on_entry": {
+        "command": 1,
+        "xy_mm": 6.358078349709068,
+        "height_mm": 1.277300721559127,
+        "axis": 0.07849645862494223,
+        "cube_drift_mm": 4.440892098500626e-13,
+        "ratio": 0.9812057328117778
+      },
+      "best_gate": {
+        "command": 1,
+        "xy_mm": 6.358078349709068,
+        "height_mm": 1.277300721559127,
+        "axis": 0.07849645862494223,
+        "cube_drift_mm": 4.440892098500626e-13,
+        "ratio": 0.9812057328117778
+      },
+      "commanded_close": true,
+      "success": false,
+      "grasped": true,
+      "lifted": true,
+      "collision": true,
+      "forbidden": [],
+      "released": true,
+      "xy_mm": 4.377399403945918,
+      "height_mm": 214.9275978299051,
+      "speed": 2.9823760695272026e-11,
+      "phases": [
+        {
+          "phase": "approach",
+          "reached": true,
+          "steps": 42
+        },
+        {
+          "phase": "descend",
+          "reached": true,
+          "steps": 43
+        },
+        {
+          "phase": "probe",
+          "reached": true,
+          "steps": 32
+        },
+        {
+          "phase": "close",
+          "reached": true,
+          "steps": 40
+        },
+        {
+          "phase": "lift",
+          "reached": true,
+          "steps": 34
+        },
+        {
+          "phase": "transport",
+          "reached": true,
+          "steps": 17
+        },
+        {
+          "phase": "lower",
+          "reached": true,
+          "steps": 19
+        },
+        {
+          "phase": "release",
+          "reached": true,
+          "steps": 40
+        },
+        {
+          "phase": "retreat",
+          "reached": true,
+          "steps": 51
+        },
+        {
+          "phase": "settle",
+          "reached": true,
+          "steps": 40
+        }
+      ],
+      "final_tool_error_mm": 1.1279041981404077,
+      "calibration_contacts": [
+        {
+          "command": 14,
+          "pairs": [
+            [
+              "3",
+              "table"
+            ],
+            [
+              "4",
+              "table"
+            ]
+          ]
+        },
+        {
+          "command": 15,
+          "pairs": [
+            [
+              "3",
+              "table"
+            ],
+            [
+              "4",
+              "table"
+            ]
+          ]
+        },
+        {
+          "command": 16,
+          "pairs": [
+            [
+              "3",
+              "table"
+            ],
+            [
+              "4",
+              "table"
+            ]
+          ]
+        },
+        {
+          "command": 17,
+          "pairs": [
+            [
+              "3",
+              "table"
+            ],
+            [
+              "4",
+              "table"
+            ]
+          ]
+        }
+      ],
+      "contact_commands": {
+        "calibration": 4
+      }
+    }
+  },
+  {
+    "mode": "release",
+    "parent": "clearance",
+    "group": "fresh",
+    "case": 3,
+    "control": true,
+    "prefix_commands": 222,
+    "identical_complete_trajectory": false,
+    "guard_events": 40,
+    "baseline": {
+      "group": "fresh",
+      "case": 3,
+      "mode": "clearance",
+      "arm": 1850115,
+      "readiness_on_entry": {
+        "command": 1,
+        "xy_mm": 4.095226748936669,
+        "height_mm": 6.21139407230506,
+        "axis": 0.07564065486832953,
+        "cube_drift_mm": 4.440892098500626e-13,
+        "ratio": 0.9455081858541192
+      },
+      "best_gate": {
+        "command": 1,
+        "xy_mm": 4.095226748936669,
+        "height_mm": 6.21139407230506,
+        "axis": 0.07564065486832953,
+        "cube_drift_mm": 4.440892098500626e-13,
+        "ratio": 0.9455081858541192
+      },
+      "commanded_close": true,
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false,
+      "forbidden": [],
+      "released": true,
+      "xy_mm": 2.8624337276316307,
+      "height_mm": 214.9275978299051,
+      "speed": 1.3934071840326551e-11,
+      "phases": [
+        {
+          "phase": "approach",
+          "reached": true,
+          "steps": 32
+        },
+        {
+          "phase": "descend",
+          "reached": true,
+          "steps": 27
+        },
+        {
+          "phase": "probe",
+          "reached": true,
+          "steps": 32
+        },
+        {
+          "phase": "close",
+          "reached": true,
+          "steps": 40
+        },
+        {
+          "phase": "lift",
+          "reached": true,
+          "steps": 25
+        },
+        {
+          "phase": "transport",
+          "reached": true,
+          "steps": 17
+        },
+        {
+          "phase": "lower",
+          "reached": true,
+          "steps": 47
+        },
+        {
+          "phase": "release",
+          "reached": true,
+          "steps": 40
+        },
+        {
+          "phase": "retreat",
+          "reached": true,
+          "steps": 32
+        },
+        {
+          "phase": "settle",
+          "reached": true,
+          "steps": 40
+        }
+      ],
+      "final_tool_error_mm": 1.796703891449774,
+      "calibration_contacts": [],
+      "contact_commands": {}
+    },
+    "treatment": {
+      "group": "fresh",
+      "case": 3,
+      "mode": "release",
+      "arm": 1850115,
+      "readiness_on_entry": {
+        "command": 1,
+        "xy_mm": 4.095226748936669,
+        "height_mm": 6.21139407230506,
+        "axis": 0.07564065486832953,
+        "cube_drift_mm": 4.440892098500626e-13,
+        "ratio": 0.9455081858541192
+      },
+      "best_gate": {
+        "command": 1,
+        "xy_mm": 4.095226748936669,
+        "height_mm": 6.21139407230506,
+        "axis": 0.07564065486832953,
+        "cube_drift_mm": 4.440892098500626e-13,
+        "ratio": 0.9455081858541192
+      },
+      "commanded_close": true,
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false,
+      "forbidden": [],
+      "released": true,
+      "xy_mm": 2.8624337276080785,
+      "height_mm": 214.9275978299051,
+      "speed": 1.3974824606593307e-11,
+      "phases": [
+        {
+          "phase": "approach",
+          "reached": true,
+          "steps": 32
+        },
+        {
+          "phase": "descend",
+          "reached": true,
+          "steps": 27
+        },
+        {
+          "phase": "probe",
+          "reached": true,
+          "steps": 32
+        },
+        {
+          "phase": "close",
+          "reached": true,
+          "steps": 40
+        },
+        {
+          "phase": "lift",
+          "reached": true,
+          "steps": 25
+        },
+        {
+          "phase": "transport",
+          "reached": true,
+          "steps": 17
+        },
+        {
+          "phase": "lower",
+          "reached": true,
+          "steps": 47
+        },
+        {
+          "phase": "release",
+          "reached": true,
+          "steps": 40
+        },
+        {
+          "phase": "retreat",
+          "reached": true,
+          "steps": 59
+        },
+        {
+          "phase": "settle",
+          "reached": true,
+          "steps": 40
+        }
+      ],
+      "final_tool_error_mm": 1.262317149056909,
+      "calibration_contacts": [],
+      "contact_commands": {}
+    }
+  },
+  {
+    "mode": "release",
+    "parent": "clearance",
+    "group": "fresh",
+    "case": 6,
+    "control": true,
+    "prefix_commands": 484,
+    "identical_complete_trajectory": true,
+    "guard_events": 0,
+    "baseline": {
+      "group": "fresh",
+      "case": 6,
+      "mode": "clearance",
+      "arm": 1850115,
+      "readiness_on_entry": {
+        "command": 1,
+        "xy_mm": 9.44773480164935,
+        "height_mm": 3.243587921999691,
+        "axis": 0.061453294206385144,
+        "cube_drift_mm": 2.7755575615628914e-13,
+        "ratio": 1.1809668502061688
+      },
+      "best_gate": {
+        "command": 2,
+        "xy_mm": 5.244097751532768,
+        "height_mm": 1.4740663206816995,
+        "axis": 0.043605152697961884,
+        "cube_drift_mm": 2.7755575615628914e-13,
+        "ratio": 0.655512218941596
+      },
+      "commanded_close": true,
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false,
+      "forbidden": [],
+      "released": true,
+      "xy_mm": 3.474661546920843,
+      "height_mm": 214.9275978299051,
+      "speed": 8.07464926263722e-12,
+      "phases": [
+        {
+          "phase": "approach",
+          "reached": false,
+          "steps": 80
+        },
+        {
+          "phase": "descend",
+          "reached": true,
+          "steps": 94
+        },
+        {
+          "phase": "probe",
+          "reached": true,
+          "steps": 32
+        },
+        {
+          "phase": "close",
+          "reached": true,
+          "steps": 40
+        },
+        {
+          "phase": "lift",
+          "reached": true,
+          "steps": 66
+        },
+        {
+          "phase": "transport",
+          "reached": true,
+          "steps": 14
+        },
+        {
+          "phase": "lower",
+          "reached": true,
+          "steps": 29
+        },
+        {
+          "phase": "release",
+          "reached": false,
+          "steps": 40
+        },
+        {
+          "phase": "retreat",
+          "reached": true,
+          "steps": 49
+        },
+        {
+          "phase": "settle",
+          "reached": true,
+          "steps": 40
+        }
+      ],
+      "final_tool_error_mm": 3.873610263266612,
+      "calibration_contacts": [],
+      "contact_commands": {}
+    },
+    "treatment": {
+      "group": "fresh",
+      "case": 6,
+      "mode": "release",
+      "arm": 1850115,
+      "readiness_on_entry": {
+        "command": 1,
+        "xy_mm": 9.44773480164935,
+        "height_mm": 3.243587921999691,
+        "axis": 0.061453294206385144,
+        "cube_drift_mm": 2.7755575615628914e-13,
+        "ratio": 1.1809668502061688
+      },
+      "best_gate": {
+        "command": 2,
+        "xy_mm": 5.244097751532768,
+        "height_mm": 1.4740663206816995,
+        "axis": 0.043605152697961884,
+        "cube_drift_mm": 2.7755575615628914e-13,
+        "ratio": 0.655512218941596
+      },
+      "commanded_close": true,
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false,
+      "forbidden": [],
+      "released": true,
+      "xy_mm": 3.474661546920843,
+      "height_mm": 214.9275978299051,
+      "speed": 8.07464926263722e-12,
+      "phases": [
+        {
+          "phase": "approach",
+          "reached": false,
+          "steps": 80
+        },
+        {
+          "phase": "descend",
+          "reached": true,
+          "steps": 94
+        },
+        {
+          "phase": "probe",
+          "reached": true,
+          "steps": 32
+        },
+        {
+          "phase": "close",
+          "reached": true,
+          "steps": 40
+        },
+        {
+          "phase": "lift",
+          "reached": true,
+          "steps": 66
+        },
+        {
+          "phase": "transport",
+          "reached": true,
+          "steps": 14
+        },
+        {
+          "phase": "lower",
+          "reached": true,
+          "steps": 29
+        },
+        {
+          "phase": "release",
+          "reached": false,
+          "steps": 40
+        },
+        {
+          "phase": "retreat",
+          "reached": true,
+          "steps": 49
+        },
+        {
+          "phase": "settle",
+          "reached": true,
+          "steps": 40
+        }
+      ],
+      "final_tool_error_mm": 3.873610263266612,
+      "calibration_contacts": [],
+      "contact_commands": {}
+    }
+  },
+  {
+    "mode": "release",
+    "parent": "clearance",
+    "group": "fresh",
+    "case": 10,
+    "control": true,
+    "prefix_commands": 371,
+    "identical_complete_trajectory": true,
+    "guard_events": 39,
+    "baseline": {
+      "group": "fresh",
+      "case": 10,
+      "mode": "clearance",
+      "arm": 1850115,
+      "readiness_on_entry": {
+        "command": 1,
+        "xy_mm": 6.730056030708813,
+        "height_mm": 1.1389805574670842,
+        "axis": 0.076185340852099,
+        "cube_drift_mm": 4.440892098500626e-13,
+        "ratio": 0.9523167606512376
+      },
+      "best_gate": {
+        "command": 1,
+        "xy_mm": 6.730056030708813,
+        "height_mm": 1.1389805574670842,
+        "axis": 0.076185340852099,
+        "cube_drift_mm": 4.440892098500626e-13,
+        "ratio": 0.9523167606512376
+      },
+      "commanded_close": true,
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false,
+      "forbidden": [],
+      "released": true,
+      "xy_mm": 6.489677521783973,
+      "height_mm": 214.92759782990512,
+      "speed": 7.391370908734969e-12,
+      "phases": [
+        {
+          "phase": "approach",
+          "reached": true,
+          "steps": 24
+        },
+        {
+          "phase": "descend",
+          "reached": true,
+          "steps": 60
+        },
+        {
+          "phase": "probe",
+          "reached": true,
+          "steps": 32
+        },
+        {
+          "phase": "close",
+          "reached": true,
+          "steps": 40
+        },
+        {
+          "phase": "lift",
+          "reached": true,
+          "steps": 65
+        },
+        {
+          "phase": "transport",
+          "reached": true,
+          "steps": 18
+        },
+        {
+          "phase": "lower",
+          "reached": true,
+          "steps": 21
+        },
+        {
+          "phase": "release",
+          "reached": true,
+          "steps": 40
+        },
+        {
+          "phase": "retreat",
+          "reached": true,
+          "steps": 31
+        },
+        {
+          "phase": "settle",
+          "reached": true,
+          "steps": 40
+        }
+      ],
+      "final_tool_error_mm": 7.093151572927341,
+      "calibration_contacts": [],
+      "contact_commands": {}
+    },
+    "treatment": {
+      "group": "fresh",
+      "case": 10,
+      "mode": "release",
+      "arm": 1850115,
+      "readiness_on_entry": {
+        "command": 1,
+        "xy_mm": 6.730056030708813,
+        "height_mm": 1.1389805574670842,
+        "axis": 0.076185340852099,
+        "cube_drift_mm": 4.440892098500626e-13,
+        "ratio": 0.9523167606512376
+      },
+      "best_gate": {
+        "command": 1,
+        "xy_mm": 6.730056030708813,
+        "height_mm": 1.1389805574670842,
+        "axis": 0.076185340852099,
+        "cube_drift_mm": 4.440892098500626e-13,
+        "ratio": 0.9523167606512376
+      },
+      "commanded_close": true,
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false,
+      "forbidden": [],
+      "released": true,
+      "xy_mm": 6.489677521783973,
+      "height_mm": 214.92759782990512,
+      "speed": 7.391370908734969e-12,
+      "phases": [
+        {
+          "phase": "approach",
+          "reached": true,
+          "steps": 24
+        },
+        {
+          "phase": "descend",
+          "reached": true,
+          "steps": 60
+        },
+        {
+          "phase": "probe",
+          "reached": true,
+          "steps": 32
+        },
+        {
+          "phase": "close",
+          "reached": true,
+          "steps": 40
+        },
+        {
+          "phase": "lift",
+          "reached": true,
+          "steps": 65
+        },
+        {
+          "phase": "transport",
+          "reached": true,
+          "steps": 18
+        },
+        {
+          "phase": "lower",
+          "reached": true,
+          "steps": 21
+        },
+        {
+          "phase": "release",
+          "reached": true,
+          "steps": 40
+        },
+        {
+          "phase": "retreat",
+          "reached": true,
+          "steps": 31
+        },
+        {
+          "phase": "settle",
+          "reached": true,
+          "steps": 40
+        }
+      ],
+      "final_tool_error_mm": 7.093151572927341,
+      "calibration_contacts": [],
+      "contact_commands": {}
+    }
+  },
+  {
+    "mode": "release",
+    "parent": "clearance",
+    "group": "old",
+    "case": 0,
+    "control": true,
+    "prefix_commands": 292,
+    "identical_complete_trajectory": true,
+    "guard_events": 0,
+    "baseline": {
+      "group": "old",
+      "case": 0,
+      "mode": "clearance",
+      "arm": 1850115,
+      "readiness_on_entry": {
+        "command": 1,
+        "xy_mm": 1.5791921716291581,
+        "height_mm": 3.472436637596638,
+        "axis": 0.0077005743752918895,
+        "cube_drift_mm": 4.440892098500626e-13,
+        "ratio": 0.2893697197997198
+      },
+      "best_gate": {
+        "command": 1,
+        "xy_mm": 1.5791921716291581,
+        "height_mm": 3.472436637596638,
+        "axis": 0.0077005743752918895,
+        "cube_drift_mm": 4.440892098500626e-13,
+        "ratio": 0.2893697197997198
+      },
+      "commanded_close": true,
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false,
+      "forbidden": [],
+      "released": true,
+      "xy_mm": 3.2550618285410375,
+      "height_mm": 214.92759782990512,
+      "speed": 2.858543209726337e-11,
+      "phases": [
+        {
+          "phase": "approach",
+          "reached": true,
+          "steps": 24
+        },
+        {
+          "phase": "descend",
+          "reached": true,
+          "steps": 20
+        },
+        {
+          "phase": "probe",
+          "reached": true,
+          "steps": 32
+        },
+        {
+          "phase": "close",
+          "reached": true,
+          "steps": 40
+        },
+        {
+          "phase": "lift",
+          "reached": true,
+          "steps": 25
+        },
+        {
+          "phase": "transport",
+          "reached": true,
+          "steps": 21
+        },
+        {
+          "phase": "lower",
+          "reached": true,
+          "steps": 26
+        },
+        {
+          "phase": "release",
+          "reached": true,
+          "steps": 40
+        },
+        {
+          "phase": "retreat",
+          "reached": true,
+          "steps": 24
+        },
+        {
+          "phase": "settle",
+          "reached": true,
+          "steps": 40
+        }
+      ],
+      "final_tool_error_mm": 1.7251317954984513,
+      "calibration_contacts": [],
+      "contact_commands": {}
+    },
+    "treatment": {
+      "group": "old",
+      "case": 0,
+      "mode": "release",
+      "arm": 1850115,
+      "readiness_on_entry": {
+        "command": 1,
+        "xy_mm": 1.5791921716291581,
+        "height_mm": 3.472436637596638,
+        "axis": 0.0077005743752918895,
+        "cube_drift_mm": 4.440892098500626e-13,
+        "ratio": 0.2893697197997198
+      },
+      "best_gate": {
+        "command": 1,
+        "xy_mm": 1.5791921716291581,
+        "height_mm": 3.472436637596638,
+        "axis": 0.0077005743752918895,
+        "cube_drift_mm": 4.440892098500626e-13,
+        "ratio": 0.2893697197997198
+      },
+      "commanded_close": true,
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false,
+      "forbidden": [],
+      "released": true,
+      "xy_mm": 3.2550618285410375,
+      "height_mm": 214.92759782990512,
+      "speed": 2.858543209726337e-11,
+      "phases": [
+        {
+          "phase": "approach",
+          "reached": true,
+          "steps": 24
+        },
+        {
+          "phase": "descend",
+          "reached": true,
+          "steps": 20
+        },
+        {
+          "phase": "probe",
+          "reached": true,
+          "steps": 32
+        },
+        {
+          "phase": "close",
+          "reached": true,
+          "steps": 40
+        },
+        {
+          "phase": "lift",
+          "reached": true,
+          "steps": 25
+        },
+        {
+          "phase": "transport",
+          "reached": true,
+          "steps": 21
+        },
+        {
+          "phase": "lower",
+          "reached": true,
+          "steps": 26
+        },
+        {
+          "phase": "release",
+          "reached": true,
+          "steps": 40
+        },
+        {
+          "phase": "retreat",
+          "reached": true,
+          "steps": 24
+        },
+        {
+          "phase": "settle",
+          "reached": true,
+          "steps": 40
+        }
+      ],
+      "final_tool_error_mm": 1.7251317954984513,
+      "calibration_contacts": [],
+      "contact_commands": {}
+    }
+  },
+  {
+    "mode": "release",
+    "parent": "clearance",
+    "group": "old",
+    "case": 2,
+    "control": true,
+    "prefix_commands": 367,
+    "identical_complete_trajectory": true,
+    "guard_events": 0,
+    "baseline": {
+      "group": "old",
+      "case": 2,
+      "mode": "clearance",
+      "arm": 1850115,
+      "readiness_on_entry": {
+        "command": 1,
+        "xy_mm": 6.444420125269393,
+        "height_mm": 3.0321925396320504,
+        "axis": 0.042496561815634805,
+        "cube_drift_mm": 4.440892098500626e-13,
+        "ratio": 0.8055525156586741
+      },
+      "best_gate": {
+        "command": 1,
+        "xy_mm": 6.444420125269393,
+        "height_mm": 3.0321925396320504,
+        "axis": 0.042496561815634805,
+        "cube_drift_mm": 4.440892098500626e-13,
+        "ratio": 0.8055525156586741
+      },
+      "commanded_close": true,
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false,
+      "forbidden": [],
+      "released": true,
+      "xy_mm": 2.1766030391694495,
+      "height_mm": 214.9275978299051,
+      "speed": 2.0797475343093827e-11,
+      "phases": [
+        {
+          "phase": "approach",
+          "reached": true,
+          "steps": 18
+        },
+        {
+          "phase": "descend",
+          "reached": true,
+          "steps": 26
+        },
+        {
+          "phase": "probe",
+          "reached": true,
+          "steps": 32
+        },
+        {
+          "phase": "close",
+          "reached": true,
+          "steps": 40
+        },
+        {
+          "phase": "lift",
+          "reached": true,
+          "steps": 63
+        },
+        {
+          "phase": "transport",
+          "reached": true,
+          "steps": 16
+        },
+        {
+          "phase": "lower",
+          "reached": true,
+          "steps": 26
+        },
+        {
+          "phase": "release",
+          "reached": true,
+          "steps": 40
+        },
+        {
+          "phase": "retreat",
+          "reached": true,
+          "steps": 66
+        },
+        {
+          "phase": "settle",
+          "reached": true,
+          "steps": 40
+        }
+      ],
+      "final_tool_error_mm": 0.7585788932110145,
+      "calibration_contacts": [],
+      "contact_commands": {}
+    },
+    "treatment": {
+      "group": "old",
+      "case": 2,
+      "mode": "release",
+      "arm": 1850115,
+      "readiness_on_entry": {
+        "command": 1,
+        "xy_mm": 6.444420125269393,
+        "height_mm": 3.0321925396320504,
+        "axis": 0.042496561815634805,
+        "cube_drift_mm": 4.440892098500626e-13,
+        "ratio": 0.8055525156586741
+      },
+      "best_gate": {
+        "command": 1,
+        "xy_mm": 6.444420125269393,
+        "height_mm": 3.0321925396320504,
+        "axis": 0.042496561815634805,
+        "cube_drift_mm": 4.440892098500626e-13,
+        "ratio": 0.8055525156586741
+      },
+      "commanded_close": true,
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false,
+      "forbidden": [],
+      "released": true,
+      "xy_mm": 2.1766030391694495,
+      "height_mm": 214.9275978299051,
+      "speed": 2.0797475343093827e-11,
+      "phases": [
+        {
+          "phase": "approach",
+          "reached": true,
+          "steps": 18
+        },
+        {
+          "phase": "descend",
+          "reached": true,
+          "steps": 26
+        },
+        {
+          "phase": "probe",
+          "reached": true,
+          "steps": 32
+        },
+        {
+          "phase": "close",
+          "reached": true,
+          "steps": 40
+        },
+        {
+          "phase": "lift",
+          "reached": true,
+          "steps": 63
+        },
+        {
+          "phase": "transport",
+          "reached": true,
+          "steps": 16
+        },
+        {
+          "phase": "lower",
+          "reached": true,
+          "steps": 26
+        },
+        {
+          "phase": "release",
+          "reached": true,
+          "steps": 40
+        },
+        {
+          "phase": "retreat",
+          "reached": true,
+          "steps": 66
+        },
+        {
+          "phase": "settle",
+          "reached": true,
+          "steps": 40
+        }
+      ],
+      "final_tool_error_mm": 0.7585788932110145,
+      "calibration_contacts": [],
+      "contact_commands": {}
+    }
+  },
+  {
+    "mode": "release",
+    "parent": "clearance",
+    "group": "old",
+    "case": 4,
+    "control": true,
+    "prefix_commands": 374,
+    "identical_complete_trajectory": false,
+    "guard_events": 40,
+    "baseline": {
+      "group": "old",
+      "case": 4,
+      "mode": "clearance",
+      "arm": 1850115,
+      "readiness_on_entry": {
+        "command": 1,
+        "xy_mm": 4.539103267625579,
+        "height_mm": 4.493491529128201,
+        "axis": 0.07862691755065176,
+        "cube_drift_mm": 6.263462996768263e-10,
+        "ratio": 0.9828364693831471
+      },
+      "best_gate": {
+        "command": 1,
+        "xy_mm": 4.539103267625579,
+        "height_mm": 4.493491529128201,
+        "axis": 0.07862691755065176,
+        "cube_drift_mm": 6.263462996768263e-10,
+        "ratio": 0.9828364693831471
+      },
+      "commanded_close": true,
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false,
+      "forbidden": [],
+      "released": true,
+      "xy_mm": 24.02741705291666,
+      "height_mm": 214.9275978299051,
+      "speed": 2.074482269612222e-11,
+      "phases": [
+        {
+          "phase": "approach",
+          "reached": true,
+          "steps": 48
+        },
+        {
+          "phase": "descend",
+          "reached": true,
+          "steps": 51
+        },
+        {
+          "phase": "probe",
+          "reached": true,
+          "steps": 32
+        },
+        {
+          "phase": "close",
+          "reached": true,
+          "steps": 40
+        },
+        {
+          "phase": "lift",
+          "reached": false,
+          "steps": 100
+        },
+        {
+          "phase": "transport",
+          "reached": true,
+          "steps": 17
+        },
+        {
+          "phase": "lower",
+          "reached": true,
+          "steps": 86
+        },
+        {
+          "phase": "release",
+          "reached": true,
+          "steps": 40
+        },
+        {
+          "phase": "retreat",
+          "reached": true,
+          "steps": 22
+        },
+        {
+          "phase": "settle",
+          "reached": true,
+          "steps": 40
+        }
+      ],
+      "final_tool_error_mm": 0.40348726919743033,
+      "calibration_contacts": [],
+      "contact_commands": {}
+    },
+    "treatment": {
+      "group": "old",
+      "case": 4,
+      "mode": "release",
+      "arm": 1850115,
+      "readiness_on_entry": {
+        "command": 1,
+        "xy_mm": 4.539103267625579,
+        "height_mm": 4.493491529128201,
+        "axis": 0.07862691755065176,
+        "cube_drift_mm": 6.263462996768263e-10,
+        "ratio": 0.9828364693831471
+      },
+      "best_gate": {
+        "command": 1,
+        "xy_mm": 4.539103267625579,
+        "height_mm": 4.493491529128201,
+        "axis": 0.07862691755065176,
+        "cube_drift_mm": 6.263462996768263e-10,
+        "ratio": 0.9828364693831471
+      },
+      "commanded_close": true,
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false,
+      "forbidden": [],
+      "released": true,
+      "xy_mm": 24.02741705286702,
+      "height_mm": 214.9275978299051,
+      "speed": 2.0760054333172932e-11,
+      "phases": [
+        {
+          "phase": "approach",
+          "reached": true,
+          "steps": 48
+        },
+        {
+          "phase": "descend",
+          "reached": true,
+          "steps": 51
+        },
+        {
+          "phase": "probe",
+          "reached": true,
+          "steps": 32
+        },
+        {
+          "phase": "close",
+          "reached": true,
+          "steps": 40
+        },
+        {
+          "phase": "lift",
+          "reached": false,
+          "steps": 100
+        },
+        {
+          "phase": "transport",
+          "reached": true,
+          "steps": 17
+        },
+        {
+          "phase": "lower",
+          "reached": true,
+          "steps": 86
+        },
+        {
+          "phase": "release",
+          "reached": true,
+          "steps": 40
+        },
+        {
+          "phase": "retreat",
+          "reached": true,
+          "steps": 24
+        },
+        {
+          "phase": "settle",
+          "reached": true,
+          "steps": 40
+        }
+      ],
+      "final_tool_error_mm": 1.889209040508423,
+      "calibration_contacts": [],
+      "contact_commands": {}
+    }
+  }
+]

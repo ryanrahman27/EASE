@@ -1,0 +1,98 @@
+[
+  {
+    "file": "pads_fresh_02.mp4",
+    "frames": 179,
+    "sha256": "b25de78485ffecd87fa0f7235030a528a88df3a677b16ad93dfe0c9f8fb27588",
+    "caption": "Fresh 2 \u00b7 pads \u00b7 E216 fail / E217 pass"
+  },
+  {
+    "file": "pads_fresh_05.mp4",
+    "frames": 122,
+    "sha256": "a9b0c7a357f104586958b63712c120e4bac8f9299e6999f4d96343a7c706f683",
+    "caption": "Fresh 5 \u00b7 pads \u00b7 E216 fail / E217 pass"
+  },
+  {
+    "file": "pads_fresh_03.mp4",
+    "frames": 69,
+    "sha256": "fc10c29e6694e2435775aa67f360bc3d0ab5b3eb437f51d79776b8c5f0c25648",
+    "caption": "Fresh 3 \u00b7 pads \u00b7 E216 pass / E217 pass"
+  },
+  {
+    "file": "pads_fresh_06.mp4",
+    "frames": 101,
+    "sha256": "5a31134fc4fe4d3eca72a0b96a07ca97c91280c02a885f5700fd34bfc499fa76",
+    "caption": "Fresh 6 \u00b7 pads \u00b7 E216 pass / E217 pass"
+  },
+  {
+    "file": "pads_fresh_10.mp4",
+    "frames": 82,
+    "sha256": "30c04f487eb9cf48360b0457d615b0e9ce1a63ff522cda4f49cecf918e3ba575",
+    "caption": "Fresh 10 \u00b7 pads \u00b7 E216 pass / E217 pass"
+  },
+  {
+    "file": "pads_old_00.mp4",
+    "frames": 67,
+    "sha256": "fc3b4f788fbfb5e1967d19e35b376da00f470bca14b49a20e865e1b96c10843c",
+    "caption": "Old 0 \u00b7 pads \u00b7 E216 pass / E217 pass"
+  },
+  {
+    "file": "pads_old_02.mp4",
+    "frames": 79,
+    "sha256": "d558f69ad7e3275055ffdf5945cc3aab8e826c6a81510744ac8c4df04791cdb0",
+    "caption": "Old 2 \u00b7 pads \u00b7 E216 pass / E217 pass"
+  },
+  {
+    "file": "pads_old_04.mp4",
+    "frames": 94,
+    "sha256": "3030b6dc61064d78857d703ec0c65d2d18ca3a55e61c5b27f1dced22765490a1",
+    "caption": "Old 4 \u00b7 pads \u00b7 E216 pass / E217 pass"
+  },
+  {
+    "file": "release_fresh_07.mp4",
+    "frames": 96,
+    "sha256": "992c2aba29d5136d65b9d0cf1dc2b2ef21991fd1bc0606f1f3331f46e92b123f",
+    "caption": "Fresh 7 \u00b7 release \u00b7 E216 fail / E217 fail"
+  },
+  {
+    "file": "release_fresh_03.mp4",
+    "frames": 84,
+    "sha256": "95c15704fe4bb1ccab2a17d8c94000e95ce5c74a7ae6dcc0d2288e2eee68f7e3",
+    "caption": "Fresh 3 \u00b7 release \u00b7 E216 pass / E217 pass"
+  },
+  {
+    "file": "release_fresh_06.mp4",
+    "frames": 101,
+    "sha256": "71ceee048d16b4eeb06d6bccbc23168cd6d9b15934bd353669a9274781b9cff5",
+    "caption": "Fresh 6 \u00b7 release \u00b7 E216 pass / E217 pass"
+  },
+  {
+    "file": "release_fresh_10.mp4",
+    "frames": 82,
+    "sha256": "45b0077532a612eba734ed526558c56b8e4ffac9f7ba1bf989c0182b5bab323f",
+    "caption": "Fresh 10 \u00b7 release \u00b7 E216 pass / E217 pass"
+  },
+  {
+    "file": "release_old_00.mp4",
+    "frames": 67,
+    "sha256": "dba6190c879c6bc641da3b9db220257a40512291bb97bd653fd1df6dcc586e12",
+    "caption": "Old 0 \u00b7 release \u00b7 E216 pass / E217 pass"
+  },
+  {
+    "file": "release_old_02.mp4",
+    "frames": 79,
+    "sha256": "89538e983a9d4dbc8253eb3a4b72cbfb922b636f940003dee3cb64b5e60fe9b9",
+    "caption": "Old 2 \u00b7 release \u00b7 E216 pass / E217 pass"
+  },
+  {
+    "file": "release_old_04.mp4",
+    "frames": 101,
+    "sha256": "8e1b78757d97a1cefcfed0adaa12cf310579569b98c39557370039f97fcc6aa1",
+    "caption": "Old 4 \u00b7 release \u00b7 E216 pass / E217 pass"
+  },
+  {
+    "file": "release_fresh_07_calibration.mp4",
+    "frames": 128,
+    "sha256": "460074e53b8b9f3b0658a0efdc9c69b5667bde712a89de3cf6884e68e44cb53c",
+    "caption": "Fresh 7 \u00b7 Calibration commands 14\u201317 \u00b7 Arm links contact the table before approach"
+  }
+]

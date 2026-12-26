@@ -1,0 +1,8 @@
+{
+  "experiment": "E217",
+  "selection": "Fresh placements 2 and 5 under E216 sustained height correction, fresh placement 7 under E216 descent clearance. The six paired positive controls are fresh 3, 6, 10 and historical E212 0, 2, 4 under each corresponding parent.",
+  "parents": "Exact E216 task, calibration seed, E120 weights, calibrated bias, normal online motion update, frozen recovery, fixed probe, aperture/readiness logic, guarded retreat, original task budgets and success criteria.",
+  "pads": "During close and lift, when the native table projection is active and a pad is within 25 mm, preview the actual 40 ms command on a copy of the simulator with the live commanded aperture. If minimum pad clearance is below 1 mm or terminal gap below 1.5 mm, try constrained projections with pad margins of 6, 9, 13, 20 and 30 mm. Retain the best predicted pair (minimum gap, terminal gap), stopping once the thresholds are met. Keep the native command if no feasible candidate improves the preview. Gripper geometry and table constraints remain active.",
+  "release": "During release apply the existing E216 descent self-clearance rule to both pads and the palm against four proximal links. The activation band is 40 mm, target clearance 7 mm and incoming velocity allowance 20 ms. Preserve the original opening command and joint command budget.",
+  "outcomes": "Paired full episodes. Compare forbidden contacts per phase, bilateral grasp, lift, final cube XY, height, speed, final pad contact, and strict task success. Verify matched states, commands and calibration up to each intervention. All tests use a single previously evaluated fitting arm and privileged simulator information."
+}
