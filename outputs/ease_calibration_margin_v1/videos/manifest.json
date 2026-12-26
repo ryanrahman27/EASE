@@ -1,0 +1,57 @@
+[
+  {
+    "cohort": "E198",
+    "case": 96,
+    "body": 1850115,
+    "category": "Lost success at zero margin",
+    "success": false,
+    "choice": "a3",
+    "file": "arm_1850115_case_96.mp4",
+    "sha256": "eb6d46bc2beea82d23258407e78a589cda3af7a25b5abc5cf315b50399919065",
+    "frames": 132
+  },
+  {
+    "cohort": "E198",
+    "case": 0,
+    "body": 1850100,
+    "category": "Task completed",
+    "success": true,
+    "choice": "baseline",
+    "file": "arm_1850100_case_0.mp4",
+    "sha256": "cf98f418330f8c76d7962d584a9fd4863af048599c687eaa4427f615eff933c7",
+    "frames": 66
+  },
+  {
+    "cohort": "E198",
+    "case": 15,
+    "body": 1850101,
+    "category": "Task failed",
+    "success": false,
+    "choice": "baseline",
+    "file": "arm_1850101_case_15.mp4",
+    "sha256": "b648cadb74e232e67d31fc4eb7410e7c33af2f7b3ffad8f5abdf5138360c979f",
+    "frames": 117
+  },
+  {
+    "cohort": "E199",
+    "case": 0,
+    "body": 1990100,
+    "category": "Task completed",
+    "success": true,
+    "choice": "a3",
+    "file": "arm_1990100_case_0.mp4",
+    "sha256": "1e9314ca64acde5f1e1438635d85ab551e46b381a0a415404536cca3d9d803b1",
+    "frames": 74
+  },
+  {
+    "cohort": "E199",
+    "case": 9,
+    "body": 1990101,
+    "category": "Task failed",
+    "success": false,
+    "choice": "baseline",
+    "file": "arm_1990101_case_9.mp4",
+    "sha256": "37895ad71cfb1c310b4f90434273a751e3de76065703d8ab3d82b300c93bbd30",
+    "frames": 110
+  }
+]

@@ -1,0 +1,8 @@
+{
+  "study": "E200",
+  "design": "Single decision-margin ablation locked while the E198 and E199 simulations were running, before their aggregate results were inspected.",
+  "hypothesis": "E197 often abstained on later placements. Does allowing any strictly positive estimated success gain recover additional placements?",
+  "handling": "Keep all E198/E199 placements, frozen model coefficients and recorded continuations. Compare original margin 0.05 with strict margin zero. Use the larger of the two positive scores; exact ties favor command 3. Retain original matching, eligibility, contact screen, E120 and recovery.",
+  "primary": "Paired full-task gains and losses versus E120 and versus the original frozen five-point rule. Report each panel separately, including all arms. Consider the lower margin supported only if it exceeds E120 and the original rule on both panels. No further cutoff search.",
+  "videos": "Save paired state replays of up to two new rescues and regressions per panel, plus a selected-rule success and failure when present."
+}

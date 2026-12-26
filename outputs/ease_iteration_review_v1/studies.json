@@ -406,5 +406,11 @@
     "folder": "outputs/ease_calibration_variants_v1",
     "report_exists": true,
     "videos": 13
+  },
+  {
+    "experiment": "E200",
+    "folder": "outputs/ease_calibration_margin_v1",
+    "report_exists": true,
+    "videos": 5
   }
 ]

@@ -1,0 +1,34 @@
+{
+  "experiment": "E200",
+  "output": "outputs/ease_calibration_margin_v1",
+  "file_count": 18,
+  "videos": 5,
+  "archive_parts": [
+    {
+      "file": "E200-results.zip",
+      "bytes": 1307690,
+      "sha256": "c84aa26855f1e51fb76439a2a4438d4c6a15683f41b5164688cc47f61666c9b8",
+      "files": {
+        "outputs/ease_calibration_margin_v1/lock.json": "8a301943e280ce8fe657c0d5c416ad080ff194491e812166e3539dc9c8ccf598",
+        "outputs/ease_calibration_margin_v1/paired.json": "461f9a8ac20cc07a96699e124db9bfdee13e6ffcd5c562c4f08ee1c75accd065",
+        "outputs/ease_calibration_margin_v1/per_arm.csv": "2f480d2aeab051588d1b199ba3251d6d1c3fcaaefe95a7c1f3ba68c81246fd82",
+        "outputs/ease_calibration_margin_v1/protocol.json": "c26e2959ccfb8ebb0e416dd4c0100907c0bf3c8f8762d4bd3f8d0d13939a1c36",
+        "outputs/ease_calibration_margin_v1/report.md": "c3e47ce4e64c468a7cef15c7db41ea474382b32abebd0e1924c4d6c97c13e5a2",
+        "outputs/ease_calibration_margin_v1/result_hashes.json": "7cb6326866feb3401bc26179f61e853b5dc4498ce6d055b6039eafbfba5edc4c",
+        "outputs/ease_calibration_margin_v1/source/calibration_margin_followup.py": "e5cfc0b3809e28045cdb3e9ca4d6f657344aed3c0d409c1588d5797b121c4ad6",
+        "outputs/ease_calibration_margin_v1/source/prospective_calibration_panel.py": "6b99515a90968232714be6cf449af3f70d4ed9e6a812c2cb3f6b8b6556da3cee",
+        "outputs/ease_calibration_margin_v1/source/prospective_calibration_report.py": "951a1b5bd36831f81b478032c90f906904fca4a2079b6863bb9941a8d8e12b6b",
+        "outputs/ease_calibration_margin_v1/source/prospective_calibration_videos.py": "2df2cf811bd4292937a472fc541fdf2cac7a5bf7115798fbc7fdd241eb73e81b",
+        "outputs/ease_calibration_margin_v1/summary.json": "3025a109b7227a75cd923524754473c9200a5e2a1b1844861d91236a75f34f03",
+        "outputs/ease_calibration_margin_v1/videos/arm_1850100_case_0.mp4": "cf98f418330f8c76d7962d584a9fd4863af048599c687eaa4427f615eff933c7",
+        "outputs/ease_calibration_margin_v1/videos/arm_1850101_case_15.mp4": "b648cadb74e232e67d31fc4eb7410e7c33af2f7b3ffad8f5abdf5138360c979f",
+        "outputs/ease_calibration_margin_v1/videos/arm_1850115_case_96.mp4": "eb6d46bc2beea82d23258407e78a589cda3af7a25b5abc5cf315b50399919065",
+        "outputs/ease_calibration_margin_v1/videos/arm_1990100_case_0.mp4": "1e9314ca64acde5f1e1438635d85ab551e46b381a0a415404536cca3d9d803b1",
+        "outputs/ease_calibration_margin_v1/videos/arm_1990101_case_9.mp4": "37895ad71cfb1c310b4f90434273a751e3de76065703d8ab3d82b300c93bbd30",
+        "outputs/ease_calibration_margin_v1/videos/index.html": "0cfcf0d675c56230a51b41cd346cf44469616f2ec9c537e7775efadd15466b27",
+        "outputs/ease_calibration_margin_v1/videos/manifest.json": "64c7886ad38d785586200b62a7758751f3707949b95e32000c193e455a4cd0ce"
+      },
+      "download": "https://github.com/ryanrahman27/EASE/releases/download/e196-e233-artifacts/E200-results.zip"
+    }
+  ]
+}

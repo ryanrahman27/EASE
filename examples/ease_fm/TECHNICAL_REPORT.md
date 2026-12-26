@@ -8897,3 +8897,7 @@ The frozen calibration rule completed 72/104 tasks versus 72/104 for E120. It re
 ## E199 · Prospective calibration-based switching
 
 The frozen calibration rule completed 49/64 tasks versus 49/64 for E120. It rescued 0 E120 failures and lost 0 E120 successes. Arm-level paired improvements and regressions occurred on 0 and 0 arms respectively. [Report](../../outputs/ease_calibration_variants_v1/report.md) · [Videos](../../outputs/ease_calibration_variants_v1/videos/index.html)
+
+## E200 · Is the calibration rule too conservative?
+
+E198: 71/104 with zero margin, 72 with the original rule and 72 with E120. E199: 49/64 with zero margin, 49 with the original rule and 49 with E120. [Report](../../outputs/ease_calibration_margin_v1/report.md) · [Videos](../../outputs/ease_calibration_margin_v1/videos/index.html)
