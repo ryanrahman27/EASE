@@ -1,0 +1,227 @@
+{
+  "original": {
+    "means_mm": {
+      "E120": 3.3434210303820815,
+      "native": 5.38745850377468,
+      "ridge": 3.108540524977249,
+      "prototype": 0.5157916775482616,
+      "ridge_fallback": 0.6891089456936622,
+      "E120_fallback": 0.7166146521286582
+    },
+    "comparisons": {
+      "ridge_fallback vs prototype": {
+        "gain_mm": -0.1733172681454007,
+        "percent": -33.60218392224518,
+        "interval": [
+          -0.3231189020830249,
+          -0.04533780709949655
+        ],
+        "wins": 0,
+        "passed": false
+      },
+      "ridge_fallback vs ridge": {
+        "gain_mm": 2.4194315792835868,
+        "percent": 77.83175287062711,
+        "interval": [
+          2.239726529690429,
+          2.591147562707461
+        ],
+        "wins": 47,
+        "passed": true
+      },
+      "E120 vs ridge": {
+        "gain_mm": -0.23488050540483232,
+        "percent": -7.5559737284284365,
+        "interval": [
+          -0.3654445113174451,
+          -0.11457483279396466
+        ],
+        "wins": 16,
+        "passed": false
+      },
+      "E120 vs native": {
+        "gain_mm": 2.0440374733925983,
+        "percent": 37.94066296678591,
+        "interval": [
+          1.7122656654652684,
+          2.4233765236413887
+        ],
+        "wins": 48,
+        "passed": true
+      },
+      "E120 vs prototype": {
+        "gain_mm": -2.8276293528338194,
+        "percent": -548.2115117239834,
+        "interval": [
+          -2.968763585399358,
+          -2.6838110282948584
+        ],
+        "wins": 0,
+        "passed": false
+      },
+      "E120_fallback vs ridge_fallback": {
+        "gain_mm": -0.027505706434995978,
+        "percent": -3.9914888069416263,
+        "interval": [
+          -0.07911662958603659,
+          1.988311595316668e-05
+        ],
+        "wins": 1,
+        "passed": false
+      }
+    },
+    "abstentions": 6,
+    "contact_reps": 8,
+    "repetitions": 96
+  },
+  "shift": {
+    "means_mm": {
+      "E120": 4.6020497954122375,
+      "native": 5.09348650124917,
+      "ridge": 2.973661084211521,
+      "prototype": 4.476442615321152,
+      "ridge_fallback": 2.973661084211521,
+      "E120_fallback": 4.6020497954122375
+    },
+    "comparisons": {
+      "ridge_fallback vs prototype": {
+        "gain_mm": 1.50278153110963,
+        "percent": 33.570887873468614,
+        "interval": [
+          1.2366758695005544,
+          1.7769527464366213
+        ],
+        "wins": 39,
+        "passed": true
+      },
+      "ridge_fallback vs ridge": {
+        "gain_mm": 0.0,
+        "percent": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "wins": 0,
+        "passed": false
+      },
+      "E120 vs ridge": {
+        "gain_mm": -1.6283887112007163,
+        "percent": -54.7604002300918,
+        "interval": [
+          -2.2251041638920737,
+          -1.121805405174407
+        ],
+        "wins": 9,
+        "passed": false
+      },
+      "E120 vs native": {
+        "gain_mm": 0.4914367058369314,
+        "percent": 9.648336276466175,
+        "interval": [
+          -0.2345139696435685,
+          1.108511600388394
+        ],
+        "wins": 35,
+        "passed": false
+      },
+      "E120 vs prototype": {
+        "gain_mm": -0.12560718009108626,
+        "percent": -2.8059597963164076,
+        "interval": [
+          -0.7890021696872412,
+          0.4344799965663869
+        ],
+        "wins": 25,
+        "passed": false
+      },
+      "E120_fallback vs ridge_fallback": {
+        "gain_mm": -1.6283887112007163,
+        "percent": -54.7604002300918,
+        "interval": [
+          -2.2251041638920737,
+          -1.121805405174407
+        ],
+        "wins": 9,
+        "passed": false
+      }
+    },
+    "abstentions": 96,
+    "contact_reps": 48,
+    "repetitions": 96
+  },
+  "both": {
+    "means_mm": {
+      "E120": 3.9727354128971597,
+      "native": 5.240472502511924,
+      "ridge": 3.0411008045943846,
+      "prototype": 2.4961171464347065,
+      "ridge_fallback": 1.8313850149525919,
+      "E120_fallback": 2.659332223770448
+    },
+    "comparisons": {
+      "ridge_fallback vs prototype": {
+        "gain_mm": 0.6647321314821145,
+        "percent": 26.630646419442904,
+        "interval": [
+          0.506750467233934,
+          0.825990664766257
+        ],
+        "wins": 39,
+        "passed": true
+      },
+      "ridge_fallback vs ridge": {
+        "gain_mm": 1.2097157896417932,
+        "percent": 39.778878352674084,
+        "interval": [
+          1.1198632648452143,
+          1.2955737813537305
+        ],
+        "wins": 47,
+        "passed": true
+      },
+      "E120 vs ridge": {
+        "gain_mm": -0.9316346083027746,
+        "percent": -30.634782210944632,
+        "interval": [
+          -1.2316722304168317,
+          -0.6686761810869877
+        ],
+        "wins": 8,
+        "passed": false
+      },
+      "E120 vs native": {
+        "gain_mm": 1.2677370896147648,
+        "percent": 24.191274527384667,
+        "interval": [
+          0.831683513026112,
+          1.6636566097435543
+        ],
+        "wins": 42,
+        "passed": true
+      },
+      "E120 vs prototype": {
+        "gain_mm": -1.476618266462453,
+        "percent": -59.156609238935744,
+        "interval": [
+          -1.8171823562580385,
+          -1.1757322084558013
+        ],
+        "wins": 3,
+        "passed": false
+      },
+      "E120_fallback vs ridge_fallback": {
+        "gain_mm": -0.827947208817856,
+        "percent": -45.20880110178736,
+        "interval": [
+          -1.1265086619867206,
+          -0.5718016283374493
+        ],
+        "wins": 9,
+        "passed": false
+      }
+    },
+    "abstentions": 102,
+    "contact_reps": 56,
+    "repetitions": 192
+  }
+}

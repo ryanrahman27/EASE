@@ -1,0 +1,58 @@
+{
+  "original": [
+    {
+      "mm": {
+        "E120": 4.12038578449083,
+        "native": 6.75786427503606,
+        "ridge": 4.240416426275572,
+        "prototype": 0.866466162008024,
+        "ridge_fallback": 0.866466162008024,
+        "E120_fallback": 0.866466162008024
+      },
+      "abstained": false,
+      "calibration_contact": false,
+      "mismatch": 26.87115729870769
+    },
+    {
+      "mm": {
+        "E120": 5.271580510867675,
+        "native": 6.469168841295441,
+        "ridge": 5.145380360180003,
+        "prototype": 0.7929508786283352,
+        "ridge_fallback": 5.145380360180003,
+        "E120_fallback": 5.271580510867675
+      },
+      "abstained": true,
+      "calibration_contact": false,
+      "mismatch": 45.262002859499866
+    }
+  ],
+  "shift": [
+    {
+      "mm": {
+        "E120": 5.931009995249653,
+        "native": 8.343796781168557,
+        "ridge": 4.863066604336958,
+        "prototype": 4.465431974447773,
+        "ridge_fallback": 4.863066604336958,
+        "E120_fallback": 5.931009995249653
+      },
+      "abstained": true,
+      "calibration_contact": false,
+      "mismatch": 72.87724542575465
+    },
+    {
+      "mm": {
+        "E120": 5.951195549030293,
+        "native": 6.871357658307714,
+        "ridge": 5.527707221052609,
+        "prototype": 4.477191408710007,
+        "ridge_fallback": 5.527707221052609,
+        "E120_fallback": 5.951195549030293
+      },
+      "abstained": true,
+      "calibration_contact": false,
+      "mismatch": 113.5739143232462
+    }
+  ]
+}

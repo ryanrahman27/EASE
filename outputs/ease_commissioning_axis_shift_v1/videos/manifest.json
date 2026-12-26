@@ -1,0 +1,12 @@
+{
+  "videos": [
+    {
+      "file": "matched_layouts.webm",
+      "pair": 3,
+      "rep": 0,
+      "frames": 96,
+      "sha256": "69e4d83f88f16efa2ebd6251a0906f488c687556aa7eddc69a60832cd2e2bb34",
+      "selection": "first pair and repeat where rejection costs on the familiar layout and helps on the shifted layout"
+    }
+  ]
+}

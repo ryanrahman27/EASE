@@ -1,0 +1,7 @@
+{
+  "source": "e3d508cf0856204a8994480f42a73c408e77ce37d54d18f6c6472b129c72765e",
+  "pairs": "2d4ff30b5991681fc014dd5e0b4ac051d9330a91dbe0f922668798009309e0f9",
+  "axes": "ae255df4230d3622ec1fb719c4eddf643b9854aacd5f95bb513566a8df588d22",
+  "base": "aaaa10a11a64cb0cec46e7c17ebfa961d92364dddabd7f0eae1747f5dc4610a1",
+  "protocol": "48 new paired designs from four familiar families. Each is evaluated with original axes and again with joint 3 changed to local Z. All other body parameters, home, sensor noise, directions and target inputs paired across layouts. Four altered layouts absent from E181 axis catalog and E220 library. Eight standard commands, 0.5 mm noise, same E222 parameters, no tuning. Compare E120 to native, absolute-position ridge and absolute-position prototype. Also test a fixed fallback if the best library prototype leaves more than 42.98 normalized squared residual on nine absolute XYZ observations centered by their mean (nominal chi-square 99th percentile, 24 df, heuristic). Fallback to E120 or absolute-position ridge. For the ridge fallback to advance require >=0.10 mm and >=10% gain over both fixed parents and positive lower 2.5th percentile on equally weighted twin pairs. Report original and shifted layouts separately, adverse contacts retained, conditional single-posture simulation inference."
+}
