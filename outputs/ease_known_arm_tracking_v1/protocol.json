@@ -1,0 +1,15 @@
+{
+  "experiment": "E230",
+  "arms": [
+    "PiperX",
+    "OpenArm",
+    "Panda",
+    "Kinova"
+  ],
+  "poses": 16,
+  "cohort": "16 preselected poses per model, uniform +/-0.35 rad around home with 0.15 rad margin. One loop and noise seed per pose. No outcome filtering. Each pose has unchanged and all joint sites, yielding 432 paired disturbed trials.",
+  "task": "E229 autonomous free-space position tracking at 25 Hz. Joint limits replace generic bounds. Same two-offset eight-command calibration within each pair. Independently replay and compare all calibration substeps and integration states. Gravity compensation and no arm contacts. Retain native servos except PiperX which uses project simulation servos. Tilt one local axis +60 degrees after 60 commands while preserving poses. Another 60 commands follow with the same targets and noise draws.",
+  "methods": "E229 frozen three-reference E120 ensemble, 32-transition discounted statistics with active-joint mask. Frozen incremental ridge with 12 transitions, 0.98 discount, 1e-4 penalty. Both update on measured motion, with identical DLS servo. No new training or selection.",
+  "primary": "Mean post-change absolute XYZ trajectory RMSE in mm. Average sites within pose, then poses within model, then give each of four named designs equal weight. Report ridge minus E120. Paired 95% percentile intervals resample poses within each fixed model, 20000 draws seed 230. No inference to other robot designs.",
+  "secondary": "Unchanged RMSE, disturbance-specific increase, per-joint scores and uninterrupted relative 3 mm band (own unchanged five-command rolling RMSE, four prefix samples at onset). Save first occurrence of each observed paired pass/fail outcome per model."
+}

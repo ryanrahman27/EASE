@@ -1,0 +1,274 @@
+[
+  {
+    "arm": "PiperX",
+    "seed": 2300000,
+    "joint": 1,
+    "file": "PiperX_pose01_J1.webm",
+    "frames": 168,
+    "sha256": "785b6d720410ce4a8beda419f3ab1d9828b60f8a6c3736e3c24340863394c308",
+    "max_replay_error_m": 2.3511103476751525e-16,
+    "passes": [
+      false,
+      false
+    ],
+    "rmse_mm": [
+      18.631331305593154,
+      8.843685683963827
+    ]
+  },
+  {
+    "arm": "PiperX",
+    "seed": 2300000,
+    "joint": 3,
+    "file": "PiperX_pose01_J3.webm",
+    "frames": 168,
+    "sha256": "db557973fd332cf9ec7be608d057c7e07513700813023d41dff454b4931440e3",
+    "max_replay_error_m": 2.830524433501838e-16,
+    "passes": [
+      false,
+      true
+    ],
+    "rmse_mm": [
+      7.786520689738325,
+      5.8951532472319785
+    ]
+  },
+  {
+    "arm": "PiperX",
+    "seed": 2300000,
+    "joint": 4,
+    "file": "PiperX_pose01_J4.webm",
+    "frames": 168,
+    "sha256": "042b818bf24e4fc956e39d3e2d01d6120619d787befe362227962e775b28db02",
+    "max_replay_error_m": 1.6782945342419286e-16,
+    "passes": [
+      true,
+      true
+    ],
+    "rmse_mm": [
+      6.87070030737758,
+      5.552492987555841
+    ]
+  },
+  {
+    "arm": "PiperX",
+    "seed": 2300003,
+    "joint": 3,
+    "file": "PiperX_pose04_J3.webm",
+    "frames": 168,
+    "sha256": "2af4594d35d694bc243d4eb584855c260b1ec0c093625df6f3d66f72cc7d4fa1",
+    "max_replay_error_m": 1.5700924586837752e-16,
+    "passes": [
+      true,
+      false
+    ],
+    "rmse_mm": [
+      8.641220434408268,
+      10.15697488937064
+    ]
+  },
+  {
+    "arm": "OpenArm",
+    "seed": 2300100,
+    "joint": 1,
+    "file": "OpenArm_pose01_J1.webm",
+    "frames": 168,
+    "sha256": "d6c525f1aa53de16a40ebe19016b5c0fa8908fe6f8be42f9ebf21180b30e15b0",
+    "max_replay_error_m": 2.7755575615628914e-17,
+    "passes": [
+      false,
+      false
+    ],
+    "rmse_mm": [
+      7.615737142307645,
+      14.550905409867756
+    ]
+  },
+  {
+    "arm": "OpenArm",
+    "seed": 2300100,
+    "joint": 2,
+    "file": "OpenArm_pose01_J2.webm",
+    "frames": 168,
+    "sha256": "89672e060d6b445327b97d951ec5c822897c2f42776ffbb1d2f449616e1a3623",
+    "max_replay_error_m": 5.721958498152797e-17,
+    "passes": [
+      true,
+      true
+    ],
+    "rmse_mm": [
+      2.528660976584241,
+      1.8960775082056212
+    ]
+  },
+  {
+    "arm": "OpenArm",
+    "seed": 2300100,
+    "joint": 3,
+    "file": "OpenArm_pose01_J3.webm",
+    "frames": 168,
+    "sha256": "29671c53ec9e37725f4e6f98bc83fe7dc83ae8cae3c0555ac439759110f28a2a",
+    "max_replay_error_m": 8.326672684688674e-17,
+    "passes": [
+      true,
+      false
+    ],
+    "rmse_mm": [
+      3.5041118564299114,
+      6.842973857522154
+    ]
+  },
+  {
+    "arm": "OpenArm",
+    "seed": 2300101,
+    "joint": 4,
+    "file": "OpenArm_pose02_J4.webm",
+    "frames": 168,
+    "sha256": "91b4ed9586070fd7f522de7e3f028442e4b5286864691bfeec01622d6cbde8ea",
+    "max_replay_error_m": 1.0477500027681816e-16,
+    "passes": [
+      false,
+      true
+    ],
+    "rmse_mm": [
+      4.15452539054,
+      1.8683048776736715
+    ]
+  },
+  {
+    "arm": "Panda",
+    "seed": 2300200,
+    "joint": 1,
+    "file": "Panda_pose01_J1.webm",
+    "frames": 168,
+    "sha256": "9932a0359f265d2a28aec3241adb60743f45ea9bc94bf225bfd2cd9ed3fb0b1c",
+    "max_replay_error_m": 3.5354328361705813e-16,
+    "passes": [
+      true,
+      false
+    ],
+    "rmse_mm": [
+      10.215583356582806,
+      8.731415602962958
+    ]
+  },
+  {
+    "arm": "Panda",
+    "seed": 2300200,
+    "joint": 2,
+    "file": "Panda_pose01_J2.webm",
+    "frames": 168,
+    "sha256": "0d535e525caade164723226f55e985584a0f6a740211130fdf862da4291d5fb9",
+    "max_replay_error_m": 4.08865160135725e-16,
+    "passes": [
+      false,
+      false
+    ],
+    "rmse_mm": [
+      10.464731731264536,
+      7.98491234803659
+    ]
+  },
+  {
+    "arm": "Panda",
+    "seed": 2300200,
+    "joint": 3,
+    "file": "Panda_pose01_J3.webm",
+    "frames": 168,
+    "sha256": "96cef54772ba87ab1830d7305598fa9f9735d7f59ef4f6943bff30e17b040f62",
+    "max_replay_error_m": 1.6653345369377348e-16,
+    "passes": [
+      true,
+      true
+    ],
+    "rmse_mm": [
+      9.101760324462195,
+      6.695274744609502
+    ]
+  },
+  {
+    "arm": "Panda",
+    "seed": 2300201,
+    "joint": 4,
+    "file": "Panda_pose02_J4.webm",
+    "frames": 168,
+    "sha256": "a55da9ad4a52507953d87791de4527ab9c70084054bf2f8f46591c4c7dc50389",
+    "max_replay_error_m": 2.7194799110210365e-16,
+    "passes": [
+      false,
+      true
+    ],
+    "rmse_mm": [
+      15.79382893527863,
+      11.552073835988395
+    ]
+  },
+  {
+    "arm": "Kinova",
+    "seed": 2300300,
+    "joint": 1,
+    "file": "Kinova_pose01_J1.webm",
+    "frames": 168,
+    "sha256": "1434911d1edfff60ddf4b22bd61c797b5c24dd75f96a1c0ab46aef82d437af52",
+    "max_replay_error_m": 3.2375721956934847e-16,
+    "passes": [
+      false,
+      true
+    ],
+    "rmse_mm": [
+      6.861774691589748,
+      10.613755201077595
+    ]
+  },
+  {
+    "arm": "Kinova",
+    "seed": 2300300,
+    "joint": 2,
+    "file": "Kinova_pose01_J2.webm",
+    "frames": 168,
+    "sha256": "affcf0d6d194fecb7e96c2092d8deef442ca634a711aeaffb4c16c614167a7b5",
+    "max_replay_error_m": 3.3422138886441676e-16,
+    "passes": [
+      false,
+      false
+    ],
+    "rmse_mm": [
+      11.941036720984838,
+      12.373505069551195
+    ]
+  },
+  {
+    "arm": "Kinova",
+    "seed": 2300300,
+    "joint": 3,
+    "file": "Kinova_pose01_J3.webm",
+    "frames": 168,
+    "sha256": "82ecac4888afb2a75f5437a1b992884880cafc86bfe20b57010cac2551dee419",
+    "max_replay_error_m": 1.7772239894833365e-16,
+    "passes": [
+      true,
+      false
+    ],
+    "rmse_mm": [
+      6.436996670603963,
+      11.2198076626358
+    ]
+  },
+  {
+    "arm": "Kinova",
+    "seed": 2300300,
+    "joint": 5,
+    "file": "Kinova_pose01_J5.webm",
+    "frames": 168,
+    "sha256": "5723e6f8496a739715352638ae293a00fb5cc0754f4211a1e429cb0458f7e657",
+    "max_replay_error_m": 1.8410966031475738e-16,
+    "passes": [
+      true,
+      true
+    ],
+    "rmse_mm": [
+      6.200667268785121,
+      10.951882667627707
+    ]
+  }
+]

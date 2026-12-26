@@ -1,0 +1,380 @@
+[
+  {
+    "arm": "PiperX",
+    "joint": 1,
+    "method": "E120",
+    "max_difference_mm": 0.0,
+    "matched_weight_difference_mm": 0.0
+  },
+  {
+    "arm": "PiperX",
+    "joint": 1,
+    "method": "ridge",
+    "max_difference_mm": 0.0,
+    "matched_weight_difference_mm": 0.0
+  },
+  {
+    "arm": "PiperX",
+    "joint": 2,
+    "method": "E120",
+    "max_difference_mm": 0.0,
+    "matched_weight_difference_mm": 0.0
+  },
+  {
+    "arm": "PiperX",
+    "joint": 2,
+    "method": "ridge",
+    "max_difference_mm": 0.0,
+    "matched_weight_difference_mm": 0.0
+  },
+  {
+    "arm": "PiperX",
+    "joint": 3,
+    "method": "E120",
+    "max_difference_mm": 0.0,
+    "matched_weight_difference_mm": 0.0
+  },
+  {
+    "arm": "PiperX",
+    "joint": 3,
+    "method": "ridge",
+    "max_difference_mm": 0.0,
+    "matched_weight_difference_mm": 0.0
+  },
+  {
+    "arm": "PiperX",
+    "joint": 4,
+    "method": "E120",
+    "max_difference_mm": 0.0,
+    "matched_weight_difference_mm": 0.0
+  },
+  {
+    "arm": "PiperX",
+    "joint": 4,
+    "method": "ridge",
+    "max_difference_mm": 0.0,
+    "matched_weight_difference_mm": 0.0
+  },
+  {
+    "arm": "PiperX",
+    "joint": 5,
+    "method": "E120",
+    "max_difference_mm": 0.0,
+    "matched_weight_difference_mm": 0.0
+  },
+  {
+    "arm": "PiperX",
+    "joint": 5,
+    "method": "ridge",
+    "max_difference_mm": 0.0,
+    "matched_weight_difference_mm": 0.0
+  },
+  {
+    "arm": "PiperX",
+    "joint": 6,
+    "method": "E120",
+    "max_difference_mm": 0.0,
+    "matched_weight_difference_mm": 0.0
+  },
+  {
+    "arm": "PiperX",
+    "joint": 6,
+    "method": "ridge",
+    "max_difference_mm": 0.0,
+    "matched_weight_difference_mm": 0.0
+  },
+  {
+    "arm": "OpenArm",
+    "joint": 1,
+    "method": "E120",
+    "max_difference_mm": 0.009697153197364175,
+    "matched_weight_difference_mm": 0.0
+  },
+  {
+    "arm": "OpenArm",
+    "joint": 1,
+    "method": "ridge",
+    "max_difference_mm": 0.001367898446097731,
+    "matched_weight_difference_mm": 0.0
+  },
+  {
+    "arm": "OpenArm",
+    "joint": 2,
+    "method": "E120",
+    "max_difference_mm": 0.010297801750324347,
+    "matched_weight_difference_mm": 0.0
+  },
+  {
+    "arm": "OpenArm",
+    "joint": 2,
+    "method": "ridge",
+    "max_difference_mm": 0.01580404771155792,
+    "matched_weight_difference_mm": 0.0
+  },
+  {
+    "arm": "OpenArm",
+    "joint": 3,
+    "method": "E120",
+    "max_difference_mm": 0.0018564319942757051,
+    "matched_weight_difference_mm": 0.0
+  },
+  {
+    "arm": "OpenArm",
+    "joint": 3,
+    "method": "ridge",
+    "max_difference_mm": 0.0008204364758325664,
+    "matched_weight_difference_mm": 0.0
+  },
+  {
+    "arm": "OpenArm",
+    "joint": 4,
+    "method": "E120",
+    "max_difference_mm": 0.01703321742283985,
+    "matched_weight_difference_mm": 0.0
+  },
+  {
+    "arm": "OpenArm",
+    "joint": 4,
+    "method": "ridge",
+    "max_difference_mm": 0.024413316146123052,
+    "matched_weight_difference_mm": 0.0
+  },
+  {
+    "arm": "OpenArm",
+    "joint": 5,
+    "method": "E120",
+    "max_difference_mm": 0.12491635155468495,
+    "matched_weight_difference_mm": 0.0
+  },
+  {
+    "arm": "OpenArm",
+    "joint": 5,
+    "method": "ridge",
+    "max_difference_mm": 0.0858511369987836,
+    "matched_weight_difference_mm": 0.0
+  },
+  {
+    "arm": "OpenArm",
+    "joint": 6,
+    "method": "E120",
+    "max_difference_mm": 0.0377127264338896,
+    "matched_weight_difference_mm": 0.0
+  },
+  {
+    "arm": "OpenArm",
+    "joint": 6,
+    "method": "ridge",
+    "max_difference_mm": 0.030504850038613144,
+    "matched_weight_difference_mm": 0.0
+  },
+  {
+    "arm": "OpenArm",
+    "joint": 7,
+    "method": "E120",
+    "max_difference_mm": 0.059318159358072955,
+    "matched_weight_difference_mm": 0.0
+  },
+  {
+    "arm": "OpenArm",
+    "joint": 7,
+    "method": "ridge",
+    "max_difference_mm": 0.048998271677307054,
+    "matched_weight_difference_mm": 0.0
+  },
+  {
+    "arm": "Panda",
+    "joint": 1,
+    "method": "E120",
+    "max_difference_mm": 1.5834604969455842e-10,
+    "matched_weight_difference_mm": 0.0
+  },
+  {
+    "arm": "Panda",
+    "joint": 1,
+    "method": "ridge",
+    "max_difference_mm": 2.12516125531199e-10,
+    "matched_weight_difference_mm": 0.0
+  },
+  {
+    "arm": "Panda",
+    "joint": 2,
+    "method": "E120",
+    "max_difference_mm": 3.959365820722299e-10,
+    "matched_weight_difference_mm": 0.0
+  },
+  {
+    "arm": "Panda",
+    "joint": 2,
+    "method": "ridge",
+    "max_difference_mm": 1.9273849853640473e-10,
+    "matched_weight_difference_mm": 0.0
+  },
+  {
+    "arm": "Panda",
+    "joint": 3,
+    "method": "E120",
+    "max_difference_mm": 1.603638030250479e-10,
+    "matched_weight_difference_mm": 0.0
+  },
+  {
+    "arm": "Panda",
+    "joint": 3,
+    "method": "ridge",
+    "max_difference_mm": 7.334751162877527e-11,
+    "matched_weight_difference_mm": 0.0
+  },
+  {
+    "arm": "Panda",
+    "joint": 4,
+    "method": "E120",
+    "max_difference_mm": 3.384894317655969e-10,
+    "matched_weight_difference_mm": 0.0
+  },
+  {
+    "arm": "Panda",
+    "joint": 4,
+    "method": "ridge",
+    "max_difference_mm": 3.5567998595521203e-10,
+    "matched_weight_difference_mm": 0.0
+  },
+  {
+    "arm": "Panda",
+    "joint": 5,
+    "method": "E120",
+    "max_difference_mm": 4.865177217790646e-10,
+    "matched_weight_difference_mm": 0.0
+  },
+  {
+    "arm": "Panda",
+    "joint": 5,
+    "method": "ridge",
+    "max_difference_mm": 6.166192631266932e-10,
+    "matched_weight_difference_mm": 0.0
+  },
+  {
+    "arm": "Panda",
+    "joint": 6,
+    "method": "E120",
+    "max_difference_mm": 8.512571179338795e-10,
+    "matched_weight_difference_mm": 0.0
+  },
+  {
+    "arm": "Panda",
+    "joint": 6,
+    "method": "ridge",
+    "max_difference_mm": 1.0959801060726617e-09,
+    "matched_weight_difference_mm": 0.0
+  },
+  {
+    "arm": "Panda",
+    "joint": 7,
+    "method": "E120",
+    "max_difference_mm": 8.416930575870554e-10,
+    "matched_weight_difference_mm": 0.0
+  },
+  {
+    "arm": "Panda",
+    "joint": 7,
+    "method": "ridge",
+    "max_difference_mm": 1.3584209857505755e-09,
+    "matched_weight_difference_mm": 0.0
+  },
+  {
+    "arm": "Kinova",
+    "joint": 1,
+    "method": "E120",
+    "max_difference_mm": 0.0,
+    "matched_weight_difference_mm": 0.0
+  },
+  {
+    "arm": "Kinova",
+    "joint": 1,
+    "method": "ridge",
+    "max_difference_mm": 0.0,
+    "matched_weight_difference_mm": 0.0
+  },
+  {
+    "arm": "Kinova",
+    "joint": 2,
+    "method": "E120",
+    "max_difference_mm": 3.881799176114574e-05,
+    "matched_weight_difference_mm": 0.0
+  },
+  {
+    "arm": "Kinova",
+    "joint": 2,
+    "method": "ridge",
+    "max_difference_mm": 0.0,
+    "matched_weight_difference_mm": 0.0
+  },
+  {
+    "arm": "Kinova",
+    "joint": 3,
+    "method": "E120",
+    "max_difference_mm": 0.0,
+    "matched_weight_difference_mm": 0.0
+  },
+  {
+    "arm": "Kinova",
+    "joint": 3,
+    "method": "ridge",
+    "max_difference_mm": 0.00013852842703652218,
+    "matched_weight_difference_mm": 0.0
+  },
+  {
+    "arm": "Kinova",
+    "joint": 4,
+    "method": "E120",
+    "max_difference_mm": 0.00043176912193704074,
+    "matched_weight_difference_mm": 0.0
+  },
+  {
+    "arm": "Kinova",
+    "joint": 4,
+    "method": "ridge",
+    "max_difference_mm": 0.004875336349338227,
+    "matched_weight_difference_mm": 0.0
+  },
+  {
+    "arm": "Kinova",
+    "joint": 5,
+    "method": "E120",
+    "max_difference_mm": 0.0,
+    "matched_weight_difference_mm": 0.0
+  },
+  {
+    "arm": "Kinova",
+    "joint": 5,
+    "method": "ridge",
+    "max_difference_mm": 0.0,
+    "matched_weight_difference_mm": 0.0
+  },
+  {
+    "arm": "Kinova",
+    "joint": 6,
+    "method": "E120",
+    "max_difference_mm": 0.0,
+    "matched_weight_difference_mm": 0.0
+  },
+  {
+    "arm": "Kinova",
+    "joint": 6,
+    "method": "ridge",
+    "max_difference_mm": 0.0,
+    "matched_weight_difference_mm": 0.0
+  },
+  {
+    "arm": "Kinova",
+    "joint": 7,
+    "method": "E120",
+    "max_difference_mm": 0.0,
+    "matched_weight_difference_mm": 0.0
+  },
+  {
+    "arm": "Kinova",
+    "joint": 7,
+    "method": "ridge",
+    "max_difference_mm": 1.980749612721352e-06,
+    "matched_weight_difference_mm": 0.0
+  }
+]

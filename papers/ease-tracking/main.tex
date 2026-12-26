@@ -1,0 +1,201 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=0.92in,headheight=14pt,headsep=12pt,footskip=26pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,booktabs,graphicx,xcolor,mathptmx}
+\usepackage{hyperref}
+\definecolor{ink}{HTML}{16304B}
+\definecolor{accent}{HTML}{006D65}
+\hypersetup{colorlinks=true,linkcolor=accent,citecolor=accent,urlcolor=accent,
+pdftitle={When Does a Learned Motion Estimator Beat Ridge Regression?},pdfauthor={Ryan Rahman}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{.42em}
+\setlength{\abovedisplayskip}{6pt}
+\setlength{\belowdisplayskip}{6pt}
+\renewcommand{\arraystretch}{1.16}
+\raggedbottom
+\pagestyle{myheadings}
+\markright{\small\color{ink} EASE \quad / \quad Cross-embodiment tracking \hfill Research draft \quad}
+\newcommand{\sect}[1]{\section[#1]{\color{ink}#1}}
+\newcommand{\lead}[1]{\textbf{\color{ink}#1}\enspace}
+\newcommand{\captionline}[2]{\par{\small\lead{#1.}#2\par}}
+\newcommand{\R}{\mathbb{R}}
+\begin{document}
+\thispagestyle{plain}
+\begin{center}
+{\LARGE\bfseries\color{ink}When Does a Learned Motion Estimator\\[3pt]Beat Ridge Regression?\par}
+\vspace{4pt}
+{\large Baseline sensitivity in cross-embodiment Cartesian tracking\par}
+\vspace{6pt}
+Ryan Rahman \quad $\cdot$ \quad University of Waterloo
+\end{center}
+
+\lead{Abstract}
+Can a controller infer how an unfamiliar arm moves its tool from a short history of measured motion? We compare a frozen neural estimator with online ridge regression inside the same differential inverse kinematics controller. Both receive eight calibration commands and continue estimating a local translation map during tracking. In MuJoCo, we change one hinge axis without moving the links, then measure tracking error for 2.4 seconds. Across 20 held-out six-joint layouts, the neural estimator averaged 8.30\,mm root mean square error (RMSE), ahead of the original ridge baseline at 10.24\,mm. An incremental ridge fit selected on separate development layouts reversed the ordering at 7.02\,mm. Its paired advantage was 1.28\,mm (95\% interval 1.01--1.54). On four named six- and seven-joint simulations the selected fit retained a 1.94\,mm advantage (1.45--2.45). Most of this gap was also present without the hinge change. These experiments show how estimator selection and the definition of recovery affect conclusions about online adaptation.
+
+\sect{The question behind the comparison}
+A policy that requests a 5\,mm movement to the left leaves a controller to decide which joints to move and by how much. A conventional differential inverse kinematics (IK) controller can obtain the local joint-to-tool map from a calibrated robot model. An alternative is to estimate this map from motion as the arm operates. We ask whether a learned prior improves that estimate enough to lower closed-loop tracking error on unfamiliar arms.
+
+Our initial hypothesis favored the learned estimator. Its early advantage over one analytical implementation motivated a stronger test. We selected the analytical estimator on separate development data, retained the original comparison, and evaluated both against the same learned checkpoint ensemble on new layouts. Figure~1 shows why the choice of comparator matters.
+
+\begin{center}
+\includegraphics[width=.94\linewidth]{comparison.pdf}
+\end{center}
+\captionline{Figure 1}{Mean paired differences in post-change tracking error. The first three rows share 480 trials on 20 procedural families. The last row tests the selected pair on 432 trials across four fixed robot designs. Bars show 95\% bootstrap intervals.}
+\newpage
+\sect{From a Cartesian target to a joint command}
+\lead{Related work.}
+Online estimation of a local Jacobian has a long history in uncalibrated visual servoing \cite{piepmeier}. Przystupa et al.\ compared neural and locally estimated Jacobians for visual servoing and kinematic control \cite{przystupa}. Li et al.\ inferred Jacobian fields from visual observations of diverse robots \cite{li}. We study a narrower interface with joint measurements and observed tool positions. This lets us hold the downstream servo constant and vary the estimator, history length and regularization. We focus on performance after a controlled kinematic change and compare it with a synchronized unchanged trajectory.
+
+\lead{The common servo.}
+Let $q_t\in\R^n$ denote measured joint angles, $x_t\in\R^3$ the measured tool position, and $g_t$ the requested position in the same frame. The estimator outputs $B_t\in\R^{n\times3}$ such that $\Delta x\simeq B_t^\top\Delta q$. Its transpose approximates the translational Jacobian. Both controllers take one damped least-squares IK step \cite{wampler} every 40\,ms,
+\begin{equation}
+  \delta q_t = B_t(B_t^\top B_t + 0.045^2 I_3)^{-1}\,0.85(g_t-x_t).
+\end{equation}
+We cap each component at $\pm0.04$ rad and enforce joint and actuator limits. The estimated map replaces the model-derived Jacobian in this computation. The numerical solve, joint servos and feedback loop remain. Only translations enter the objective.
+
+\lead{Incremental ridge.}
+For the most recent $H$ observed transitions, define $u_i=\Delta q_i$, $v_i=\Delta x_i$ and $w_i=0.98^{\mathrm{age}(i)}$, with age zero for the latest transition. Each update solves
+\begin{equation}
+  \underbrace{\left(\sum_i w_i u_i u_i^\top+\lambda I_n\right)}_{G_t} B_t
+  =\underbrace{\sum_i w_i u_i v_i^\top}_{C_t}.
+\end{equation}
+The estimate fits a linear map locally, with a penalty on its squared norm. Calibration transitions leave the window as new measurements arrive. A short window can discard stale observations but may also contain little motion in some joint directions. Limited excitation is a known issue in online identification \cite{goel}. The penalty in (2) regularizes estimation, while the damping in (1) controls inversion of the estimate.
+
+\lead{Learned reference ensemble (E120).}
+A network predicts each joint's contribution to tool translation from the statistics in (2), with $H=32$ and $\lambda=10^{-6}$. Each active joint supplies a token containing a row of $G_t$ and $C_t$ normalized by the mean Gram diagonal. The model uses joint position encodings, a seven-slot mask and three Transformer layers with width 96, four heads and feed-forward width 192. An output network predicts three values per joint. We average three frozen reference networks. Their inputs change online while their weights stay fixed.
+
+The reference networks were trained on earlier manipulation histories from four bodies with shifted placements and synthetic replay. Training combined map, action, response and preservation losses. The tracking studies use the reference networks alone, excluding the separate manipulation correction and grasp logic. We did not retrain the ensemble on the tracking development grid.
+
+\lead{Original ridge.}
+The initial comparator fits centered joint and tool positions over up to 33 samples. Its penalty of $10^{-4}$ shrinks the solution toward an eight-command calibration map fitted with penalty $10^{-5}$. It differs from (2) in the observations and the prior. A separate comparison solves (2) directly with the learned model's history and penalty settings.
+\newpage
+\sect{A disturbance with an unchanged control}
+All six studies use gravity-compensated free-space simulation in MuJoCo \cite{mujoco} with arm collisions disabled. A procedural family specifies an ordered sequence of six local hinge axes. We vary body parameters within each layout and sample two starting poses per body. We exclude prior layouts using the project's axis registry. These are held-out layouts within a common generator.
+
+\lead{Paired calibration and targets.}
+Each method receives the same eight calibration commands, consisting of two random joint offsets held for four steps each. Each offset component is sampled within $\pm0.012$ rad. We match actual tool travel within pairs. Joint encoders and tool positions with independent 0.5\,mm standard deviation noise per coordinate supply the measurements. The simulator generates a smooth target loop using the original arm's forward kinematics along a bounded path in two orthogonal joint-space directions. Only Cartesian targets reach the tracking controller.
+
+\lead{Intervention.}
+After 60 commands, the simulator tilts one local hinge axis by $60^\circ$ and adjusts its rest frame so all link poses are continuous. The target loop repeats for 60 more commands. No estimator receives a change cue. Each intervention starts at the same saved state as its unchanged control with matched sensor noise. Estimators normally drive their own first loop, so their states can differ at intervention. E228 instead uses a shared prefix. The tilt can change reachability. It is a simulation stress test.
+
+\lead{Two endpoints.}
+Let $d_t$ be the Euclidean distance between true tool position and target. Absolute error is the mean across trials of $R=(\sum_{t=1}^{60}d_t^2/60)^{1/2}$. Separately, let $r_t$ be the trailing five-command RMS distance, using the last four prefix samples at the first step. A relative pass requires $r_t^{\mathrm{changed}}\leq r_t^{\mathrm{unchanged}}+3$\,mm at every step. A controller can pass with a large absolute error if its unchanged trajectory also tracks poorly.
+
+\sect{What prompted the stronger baseline?}
+\captionline{Table 1}{Successive studies against original position ridge. Counts are paired arm--pose--site trials. E228 reports online conditions here. Each cohort had a distinct primary question.}
+\begin{center}\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrl@{}}
+\toprule
+Study & Primary question & E120 & Ridge & Paired effect [95\% interval]\\
+\midrule
+E225 & Settling at joint 3 & 0.362\,s & 0.448\,s & $0.086$\,s $[-0.056,0.222]$\\
+E226 & In band at joint 3 & 116/160 & 91/160 & $+15.62$ pp $[6.88,23.75]$\\
+E227 & In band at five other joints & 391/600 & 336/600 & $+9.17$ pp $[4.00,14.67]$\\
+E228 & Gain from updating & 330/480 & 282/480 & $+8.13$ pp $[2.29,13.75]$\\
+\bottomrule
+\end{tabular*}
+\end{center}
+E225 tested 72 cases from 12 families. Settling began at the first sustained return to band through the end with five confirming samples. Uninterrupted cases scored zero and unresolved cases 2.4\,s. The estimated time saved missed the prespecified 0.12\,s target and the interval included zero. E226 and E227 then tested uninterrupted tracking on separate cohorts of 20 families each. Their effects are E120 minus ridge in percentage points (pp).
+
+E228 gave four branches the same history and state using a simulator-Jacobian servo for the prefix. Freezing each map at handoff while retaining tool feedback yielded 245 and 236 passes for E120 and ridge. The difference between their gains from updating was $(85-46)/480$. Using a common reference averaged over the four unchanged curves reduced it to $2.71$ pp $[-5.21,10.42]$. We therefore chose absolute RMSE for the following studies.
+\newpage
+\sect{Changing the analytical baseline reverses the ranking}
+\lead{Development and confirmation (E229).}
+From each E228 family we used the first body and pose at all six sites for development, rerunning autonomous approaches. We crossed position versus increment fitting, 12 versus 32 transitions and penalties $10^{-6},10^{-5},10^{-4},10^{-3}$. The lowest mean development error among 16 settings was 5.18\,mm for incremental ridge with $H=12$ and $\lambda=10^{-4}$. Original ridge averaged 7.66\,mm. We fixed the selected estimator before running 20 new layouts whose first two axes were Z and X. Each supplied two bodies, two poses per body and six intervention sites. All 480 pairs entered the analysis. Matched calibration travel averaged 12.27\,mm.
+
+\captionline{Table 2}{Held-out mean RMSE in mm. The last column gives changed RMSE minus E120 with paired 95\% intervals. The selected fit versus E120 was the primary comparison.}
+\begin{center}\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrl@{}}
+\toprule
+Estimator & Changed & Unchanged & In band & Difference (mm)\\
+\midrule
+Learned E120 & 8.30 & 6.72 & 312/480 & Reference\\
+Original position ridge & 10.24 & 7.16 & 260/480 & $+1.94$ $[1.26,2.66]$\\
+Incremental, $32,\ 10^{-6}$ & 8.83 & 7.26 & 339/480 & $+0.53$ $[0.19,0.81]$\\
+\textbf{Selected}, $12,\ 10^{-4}$ & \textbf{7.02} & \textbf{5.64} & 321/480 & $-1.28$ $[-1.54,-1.01]$\\
+\bottomrule
+\end{tabular*}
+\end{center}
+E120 had lower error than original ridge on 19 of 20 family means. It also outperformed a direct solve with the same statistics on 17 of 20. The controllers accumulated their own histories. With the selected settings, ridge had lower error on 19 of 20 and reduced average RMSE by 15.4\% relative to E120. The planned test for a learned advantage failed, including its separate 10\% improvement benchmark. Relative passes also rank the methods differently. The direct solve at $32,\ 10^{-6}$ has the most passes despite higher absolute error than E120.
+
+\lead{History and regularization interact.}
+We specified an exploratory factorial analysis during confirmation and evaluated the two additional crossed incremental fits. Shortening history increased mean RMSE from 8.83 to 10.03\,mm with the weaker penalty and reduced it from 7.94 to 7.02\,mm with the stronger penalty. The difference between the two effects was 2.12\,mm [1.75, 2.52]. The direction held within every family mean (Figure~2). We did not isolate a physical mechanism for this interaction.
+
+\begin{center}
+\includegraphics[width=.91\linewidth]{interaction.pdf}
+\end{center}
+\captionline{Figure 2}{Each circle is the mean effect of shortening history within one family, averaged over 24 paired trials. Vertical offsets separate points. Diamonds mark across-family means in mm.}
+\newpage
+\sect{Does the selected estimator transfer to named designs?}
+\lead{A second fixed comparison (E230).}
+We carried the selected ridge settings and frozen E120 ensemble into four robot simulations outside the selection cohort. For each design we fixed 16 initial poses, target paths and noise realizations before evaluation. Every arm joint received a separate tilt from the same within-method saved state. PiperX contributed 96 trials and the three seven-joint arms 112 each. We averaged sites within pose, poses within design and the four designs equally. Calibration paths matched at each physics step within pairs and averaged 15.35\,mm across the suite.
+
+\captionline{Table 3}{Post-change tracking on four fixed simulations. Values in mm. Differences use unrounded means and follow the sign convention of Table 2.}
+\begin{center}
+\begin{tabular*}{.97\linewidth}{@{\extracolsep{\fill}}lrrrrl@{}}
+\toprule
+Design & Joints & Pairs & E120 & Ridge & Ridge minus E120 [95\%]\\
+\midrule
+PiperX & 6 & 96 & 10.53 & 8.03 & $-2.50$ $[-3.39,-1.84]$\\
+OpenArm v1 & 7 & 112 & 3.78 & 3.21 & $-0.58$ $[-1.37,+0.22]$\\
+Franka Panda & 7 & 112 & 15.96 & 12.82 & $-3.14$ $[-4.67,-1.87]$\\
+Kinova Gen3 & 7 & 112 & 7.64 & 6.11 & $-1.53$ $[-2.31,-0.64]$\\
+\midrule
+\textbf{Equal-design mean} & & 432 & \textbf{9.48} & \textbf{7.54} & $\mathbf{-1.94}$ $[-2.45,-1.45]$\\
+\bottomrule
+\end{tabular*}
+\end{center}
+The selected fit reduced mean error by 20.4\% relative to E120. All four point estimates favored ridge. OpenArm's interval includes zero. Only the selected pair ran on these designs, so E230 repeats the final ordering and leaves the original ridge comparison specific to E229. Ridge passed the relative criterion in 300 of 432 trials and E120 in 275. These are unweighted counts.
+
+\lead{How much error did the tilt add?}
+We computed the secondary contrast $(R_\mathrm{changed}-R_\mathrm{unchanged})$ for each method. In E229, ridge reduced this increase by 0.20\,mm $[-0.04,0.43]$. In E230, the average increase was 1.61\,mm for E120 and 1.23\,mm for ridge, a difference of 0.38\,mm $[0.08,0.68]$. The remaining 1.56\,mm of the 1.94\,mm absolute gap was already present on unchanged continuations (7.87 versus 6.31\,mm). On Panda the increase was smaller for E120 (0.84 versus 0.96\,mm) even though its absolute error was higher. The post-change ranking alone cannot tell us which estimator recovers faster.
+
+\lead{Uncertainty.}
+We report paired percentile intervals from 20,000 bootstrap draws. In E225--E229 we resample entire families, preserving repeated bodies, poses, sites and estimator pairs. In E230 we resample 16 complete pose and trajectory pairs within each fixed design. Inference is conditional on these designs, checkpoints and the selected configuration. It excludes variation from training and model selection \cite{bouthillier}. Primary outcomes were specified in local protocols. Secondary and per-design intervals are descriptive, without multiplicity adjustment.
+
+\lead{Model checks.}
+PiperX uses project position servos. The other arms use their source actuators. Kinova tracks the bracelet interface and the others track gripper points. OpenArm integrates at 1\,ms and the others at 2\,ms. Recompiling 54 intervention branches yielded at most 0.125\,mm trace deviation. Matching the simulator's reference-pose solver weights reproduced all 54 traces exactly.
+
+\lead{What transfers across joint counts?}
+The ridge solve automatically changes dimension with the number of measured joints. The same Cartesian request therefore produces a six- or seven-component command using the same estimation rule. Each arm still needs a joint interface, motion limits and measured tool coordinates. The trials evaluate this interface with target loops generated separately for each arm. They leave open whether a single learned policy can issue useful targets across different workspaces.
+\newpage
+\sect{Implications for learned manipulation}
+\lead{Where this layer would sit.}
+A learned manipulation policy could output short Cartesian waypoints and separate gripper commands. The controller would measure tool motion independently of the uncertain kinematic model, fit (2) and execute (1) for the next waypoint. This architecture lets the same policy request a displacement without naming the downstream joints. Both estimators in this study share that interface.
+\begin{center}
+{\small\color{ink}
+\textbf{Proposed policy} $\longrightarrow$ XYZ target $\longrightarrow$
+\textbf{Differential IK} $\longrightarrow$ joint servos\\[4pt]
+Measured joint and tool motion $\longrightarrow$ \textbf{online ridge} $\longrightarrow$ Jacobian for IK}
+\end{center}
+On physical robots, Diffusion Policy used a controller to convert learned end-effector targets into joint commands \cite{chi}. Grace et al.\ estimated inverse Jacobians from measured motion on a UR5e and two hands \cite{grace}. These studies support the feasibility of the components separately. Our target generator supplies an idealized path. We have yet to test the combined learned policy and ridge controller on hardware.
+
+\lead{Scope.}
+The experiments compare a fixed neural ensemble with an analytical estimator selected for tracking. They do not establish a general ranking of estimator classes or measure a training-to-test transfer gap. The named models are external to the selection set, though some appeared in earlier project work. A local translation map requires sufficiently informative motion and synchronized joint and tool measurements. For hardware, a tracked tool marker could provide position independently of the nominal arm model. Orientation, collision avoidance, contact forces, joint redundancy and large movements require additional control decisions. No full-pose IK or manipulation success claim follows from these trials.
+
+\lead{A decisive next test.}
+Freeze one learned policy and run identical tasks on six- and seven-joint arms with three controllers using a calibrated model Jacobian, incremental ridge and E120. Match servo settings, travel and sensing. Compare task completion first, then pose error, intervention rate and calibration cost under nominal and deliberately miscalibrated models. This would test whether estimating the map online adds practical value over a calibrated controller.
+
+\lead{Conclusion.}
+Tuning the analytical baseline reversed a learned tracking advantage on held-out layouts. The selected estimator also tracked more accurately across four named simulations. Reporting unchanged continuations alongside absolute error showed how much of that advantage existed before accounting for the disturbance.
+
+\begingroup
+\small
+\begin{thebibliography}{9}
+\setlength{\itemsep}{1.5pt}\setlength{\parskip}{0pt}
+\bibitem{piepmeier} J. A. Piepmeier, G. V. McMurray, and H. Lipkin.
+\href{https://doi.org/10.1109/TRA.2003.820923}{Uncalibrated dynamic visual servoing}. IEEE Trans. Robotics and Automation, 20(1), 143--147, 2004.
+\bibitem{przystupa} M. Przystupa, M. Dehghan, M. Jagersand, and A. R. Mahmood.
+\href{https://arxiv.org/abs/2106.06083}{Analyzing neural Jacobian methods in applications of visual servoing and kinematic control}. ICRA, 2021.
+\bibitem{li} S. L. Li et al. \href{https://doi.org/10.1038/s41586-025-09170-0}{Controlling diverse robots by inferring Jacobian fields with deep networks}. Nature 643, 89--95, 2025.
+\bibitem{wampler} C. W. Wampler. \href{https://doi.org/10.1109/TSMC.1986.289285}{Manipulator inverse kinematic solutions based on vector formulations and damped least-squares methods}. IEEE Trans. Systems, Man, and Cybernetics, 16(1), 1986.
+\bibitem{goel} A. Goel, A. L. Bruce, and D. S. Bernstein.
+\href{https://arxiv.org/abs/2003.03523}{Recursive least squares with variable-direction forgetting---compensating for the loss of persistency}. arXiv:2003.03523, 2020.
+\bibitem{mujoco} E. Todorov, T. Erez, and Y. Tassa. \href{https://doi.org/10.1109/IROS.2012.6386109}{MuJoCo: A physics engine for model-based control}. IROS, 2012.
+\bibitem{bouthillier} X. Bouthillier et al. \href{https://arxiv.org/abs/2103.03098}{Accounting for variance in machine learning benchmarks}. MLSys, 2021.
+\bibitem{chi} C. Chi et al. \href{https://doi.org/10.1177/02783649241273668}{Diffusion policy: Visuomotor policy learning via action diffusion}. International Journal of Robotics Research, online 2024.
+\bibitem{grace} J. T. Grace, P. Chanrungmaneekul, K. Hang, and A. M. Dollar.
+\href{https://www.eng.yale.edu/grablab/pubs/Grace_IROS2025.pdf}{On the role of Jacobians in robust manipulation}. IROS, 2025.
+\end{thebibliography}
+\endgroup
+\end{document}

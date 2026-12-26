@@ -586,5 +586,11 @@
     "folder": "outputs/ease_absolute_tracking_v1",
     "report_exists": true,
     "videos": 4
+  },
+  {
+    "experiment": "E230",
+    "folder": "outputs/ease_known_arm_tracking_v1",
+    "report_exists": true,
+    "videos": 16
   }
 ]
