@@ -1,0 +1,86 @@
+{
+  "primary": "held4_0_8",
+  "selected": "orthogonal_0_32",
+  "rules": {
+    "held4_0_4": {
+      "classical": "prototype/0.0001",
+      "learned": "E120-prior/1e-06",
+      "dev_gain": -2.7171146512408675
+    },
+    "held4_0_8": {
+      "classical": "prototype/0.0001",
+      "learned": "E120-prior/1e-06",
+      "dev_gain": -2.2635305785864936
+    },
+    "held4_0_16": {
+      "classical": "prototype/1e-05",
+      "learned": "E120-prior/1e-06",
+      "dev_gain": -1.3412905914304787
+    },
+    "held4_0_32": {
+      "classical": "prototype/1e-05",
+      "learned": "E120-prior/1e-06",
+      "dev_gain": -0.18096772933853492
+    },
+    "held4_0.0005_4": {
+      "classical": "prototype/0.001",
+      "learned": "E120-prior/0.001",
+      "dev_gain": -2.8692095585225785
+    },
+    "held4_0.0005_8": {
+      "classical": "prototype/0.001",
+      "learned": "E120-prior/0.001",
+      "dev_gain": -2.68835055864824
+    },
+    "held4_0.0005_16": {
+      "classical": "prototype/0.001",
+      "learned": "E120-prior/0.001",
+      "dev_gain": -2.1646551907997154
+    },
+    "held4_0.0005_32": {
+      "classical": "prototype/0.001",
+      "learned": "E120-prior/0.0001",
+      "dev_gain": -1.2534145888634443
+    },
+    "orthogonal_0_4": {
+      "classical": "prototype/0.0001",
+      "learned": "E120-prior/1e-05",
+      "dev_gain": -1.7733802405728074
+    },
+    "orthogonal_0_8": {
+      "classical": "prototype/1e-05",
+      "learned": "E120-prior/1e-06",
+      "dev_gain": -0.051246642285249853
+    },
+    "orthogonal_0_16": {
+      "classical": "prototype/1e-06",
+      "learned": "E120-prior/1e-06",
+      "dev_gain": -0.004055544250942958
+    },
+    "orthogonal_0_32": {
+      "classical": "native",
+      "learned": "E120-prior/1e-06",
+      "dev_gain": -0.0015608804511049214
+    },
+    "orthogonal_0.0005_4": {
+      "classical": "prototype/0.01",
+      "learned": "E120",
+      "dev_gain": -2.416171748438948
+    },
+    "orthogonal_0.0005_8": {
+      "classical": "prototype/0.01",
+      "learned": "E120",
+      "dev_gain": -1.5389139333665856
+    },
+    "orthogonal_0.0005_16": {
+      "classical": "prototype/0.01",
+      "learned": "E120-prior/0.001",
+      "dev_gain": -0.9024784071705397
+    },
+    "orthogonal_0.0005_32": {
+      "classical": "prototype/0.01",
+      "learned": "E120-prior/0.0001",
+      "dev_gain": -0.5903154795652074
+    }
+  }
+}

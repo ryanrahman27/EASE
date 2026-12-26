@@ -526,5 +526,11 @@
     "folder": "outputs/ease_combined_pick_place_v1",
     "report_exists": true,
     "videos": 41
+  },
+  {
+    "experiment": "E220",
+    "folder": "outputs/ease_commissioning_frontier_v1",
+    "report_exists": true,
+    "videos": 0
   }
 ]

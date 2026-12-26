@@ -8977,3 +8977,7 @@ Four privileged calibration guards eliminated link/table contact on the same six
 ## E219 · Combined controller and prospective placement test
 
 One controller retained all nine earlier successes on arm 1850115 with E120 weights and recovery frozen. Sixteen new placements and calibration seeds were locked before running the regression panel. The combined controller completed 5/16 fresh tasks, the pad branch 4/16 and the release branch 5/16. The combined controller recovered fresh placement 1 relative to the pad branch and matched the release branch’s success set. One combined episode incurred forbidden contact, compared with two for each parent. All eleven combined failures ended without a close command. At their closest recorded readiness check, ten missed both horizontal and angular alignment. This comparison tests placement generalization on a known fitting arm. [Report](../../outputs/ease_combined_pick_place_v1/report.md) · [Videos](../../outputs/ease_combined_pick_place_v1/videos/index.html)
+
+## E220 · Calibration efficiency on fresh six-joint arms
+
+After eight clean calibration commands, frozen E120 predicted gripper translation with 2.630 mm error on 48 new simulated arms, compared with 2.481 mm for native analytical estimation and 0.394 mm for a fitted motion map retrieved from a separate library of 24 arms. Neither prospective neural-superiority test passed. [Report](../../outputs/ease_commissioning_frontier_v1/report.md)
