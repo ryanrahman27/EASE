@@ -12,8 +12,9 @@ from .lower_approach_panel import ROOT as LOWER
 PHASES=("approach","descend","probe","close","lift","transport","lower","release","retreat","settle")
 
 
-def render(file,title,specs,markers=()):
+def render(file,title,specs,markers=(),show_motion=False):
     tracks=[]
+    actions=[]
     for label,folder,name in specs:
         t=read(folder/"trials"/(name+".json"))
         with np.load(folder/"states"/(name+".npz")) as pack: states=pack["states"]
@@ -24,8 +25,13 @@ def render(file,title,specs,markers=()):
         indices={p:np.flatnonzero(phase==p) for p in PHASES}
         assert len(states)==len(phase) and all(len(idx) for idx in indices.values())
         tracks.append((label,t,states,m,mujoco.MjData(m),mujoco.Renderer(m,height=176,width=320),camera,indices,m.body("object").id,m.site("grasp_center").id))
+        if show_motion:
+            actions.append(read(folder/"actions"/(name+".json")))
     frames=0
     height=528 if len(tracks)==4 else 304
+    if show_motion:
+        assert len(tracks)==2
+        height=368
     try:
         with imageio.get_writer(file,fps=15,codec="libx264",quality=6,macro_block_size=16) as writer:
             for phase in PHASES:
@@ -53,6 +59,14 @@ def render(file,title,specs,markers=()):
                         else:
                             msg=f"pad count {entry['pads']}"+("  /  phase end held" if k>=len(arr) else "")
                         draw(msg,x+6,y+215,.44)
+                        if show_motion:
+                            a=actions[j][h]
+                            issued=1000*np.array(a["executed_command"])
+                            measured=1000*(states[h,:len(issued)]-a["q_before"])
+                            travel=1000*(np.array(entry["position"])-a["position_before"])
+                            for line,(prefix,values) in enumerate([("cmd mrad",issued),("dq   mrad",measured),("XYZ    mm",travel)]):
+                                draw(prefix+"   "+"  ".join(f"{v:+.1f}" for v in values),x+6,y+239+20*line,.37)
+                            draw(f"At {phase} command {min(k+1,len(arr))}",x+6,y+300,.4)
                     repeat=8 if k in events else 1
                     for _ in range(repeat):writer.append_data(im);frames+=1
             for _ in range(12):writer.append_data(im);frames+=1

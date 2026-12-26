@@ -1,0 +1,22 @@
+{
+  "pairs": 23,
+  "arms": 8,
+  "matched_events": 21,
+  "unequal_endpoints": 2,
+  "grasp_side_placed": 14,
+  "paired_steps": 568,
+  "native_replays": 1136,
+  "command_larger": 20,
+  "median_matched": {
+    "cmd_difference_mrad": 25.49764117604524,
+    "measured_joint_difference_mrad": 12.597842529528776,
+    "gripper_motion_difference_mm": 2.5181868402332923,
+    "command_component_norm_mm": 2.18257900619565,
+    "state_component_norm_mm": 0.3506737885045781
+  },
+  "max_native_errors": {
+    "native_error_mm": 2.992947128756792e-13,
+    "native_error_mrad": 4.443059973708342e-13,
+    "native_axis_error": 5.412337245047638e-16
+  }
+}

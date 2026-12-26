@@ -1,0 +1,17 @@
+{
+  "source": "outputs/ease_grasp_boundary_v1/paired_results.json",
+  "source_sha256": "1597829363b46677cb188b73c907faf9668a2fe5f5afe2511662f5513d2f4274",
+  "inclusion": "All 23 E204 fixed-calibration brackets whose first event is in descent. Case 100 first.",
+  "outcome": "No-grasp versus grasp endpoint. Full placement is recorded separately.",
+  "baseline": "Archived E120 frozen-bias trajectories with original bounded recovery and protections.",
+  "step_ms": 40,
+  "physics_substeps": 20,
+  "aperture": 0,
+  "mujoco": "3.8.0",
+  "native_tolerance_mm": 0.05,
+  "native_tolerance_mrad": 0.1,
+  "native_axis_tolerance": 0.0001,
+  "intervention": "One 40 ms step from each recipient's saved qpos and qvel using each side's issued joint offset, with original actuator target limits. No policy retraining or multi-step switch.",
+  "coverage": "All simultaneous phase-matched descent commands through first event, plus both final descent commands separately when E204 used unequal phase endpoints.",
+  "difference": "No-grasp minus grasp. Components average the two orders of exchanging command and state (including scene)."
+}

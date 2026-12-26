@@ -448,5 +448,11 @@
     "folder": "outputs/ease_entry_pose_guidance_v1",
     "report_exists": true,
     "videos": 19
+  },
+  {
+    "experiment": "E207",
+    "folder": "outputs/ease_descent_command_motion_v1",
+    "report_exists": true,
+    "videos": 23
   }
 ]

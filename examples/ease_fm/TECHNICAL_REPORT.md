@@ -8925,3 +8925,7 @@ Exact-model joint guidance issued commands on 1/168 placements, rescued 0 comple
 ## E206 · Model-assisted posture guidance at descent command 1
 
 Exact-model joint guidance issued commands on 131/168 placements, rescued 7 complete tasks and lost 8 relative to E120. Of the 29 original no-grasp cases, 0 grasped and 0 completed. [Report](../../outputs/ease_entry_pose_guidance_v1/report.md) · [Videos](../../outputs/ease_entry_pose_guidance_v1/videos/index.html)
+
+## E207 · Joint commands at the first descent divergence
+
+Across 23 fixed-calibration pairs on eight fitting arms, 21 reached a first divergence at the same descent command. In 20 of those 21, exchanging the issued joint commands had a larger effect on the next gripper displacement than exchanging starting states. In case 100 the successful command improved downward travel from the failed state by 1.23 mm over 40 ms, while increasing horizontal error. Joint 4 accounted for 0.98 mm of the 1.25 mm command contribution to differential descent across the two states. E120 and recovery remained frozen. [Report](../../outputs/ease_descent_command_motion_v1/report.md) · [Videos](../../outputs/ease_descent_command_motion_v1/videos/index.html)
