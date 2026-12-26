@@ -8941,3 +8941,7 @@ On the same two frozen case 100 trajectories, the world-X gripper-motion estimat
 ## E210 · Bidirectional joint-5-to-world-X estimate swap
 
 Starting at descent command 9, exchanging only the joint-5-to-world-X entry in the clearance solver's reference Jacobian reversed the two case 100 outcomes. The original miss grasped, lifted and placed the cube. The original success lost the grasp and reached close 39.92 mm above the target height. Resuming native estimates or holding the final donor value after donor exhaustion produced the same reverse-swap failure. The original E120 and recovery code remained frozen. All episodes were collision-free. [Report](../../outputs/ease_joint5_x_swap_v1/report.md) · [Videos](../../outputs/ease_joint5_x_swap_v1/videos/index.html)
+
+## E211 · Recipient-only history for joint-5-to-world-X selection
+
+On the case 100 fitting pair, scaling the native coefficient according to how independently joint 5 moved in the recipient's recent history rescued the missed grasp and retained the neighboring placement success. A fixed 50% scale matched those two full-task completions. Selecting by recent X-displacement prediction error completed one of two. All six complete intervention episodes were collision-free, with E120 and recovery frozen. [Report](../../outputs/ease_joint5_own_history_v1/report.md) · [Videos](../../outputs/ease_joint5_own_history_v1/videos/index.html)

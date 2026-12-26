@@ -1,0 +1,7 @@
+rule,placement,native_placed,rule_placed,rule_grasped,rule_lifted,native_collision,rule_collision,command9_native,command9_used,preclose_z_mm,preclose_xy_mm
+prediction,failed_endpoint,False,False,False,False,False,False,-0.06966135650873184,-0.06966135650873184,266.0153931816848,40.13483715295514
+excitation,failed_endpoint,False,True,True,True,False,False,-0.06966135650873184,-0.03599570087751181,237.87538582479755,7.734106702694964
+half,failed_endpoint,False,True,True,True,False,False,-0.06966135650873184,-0.03483067825436592,237.91725703667888,7.71979723379374
+prediction,grasp_endpoint,True,True,True,True,False,False,-0.037900660187006,-0.06898488512654541,238.3242476674034,7.302922731939323
+excitation,grasp_endpoint,True,True,True,True,False,False,-0.037900660187006,-0.020624775315164642,238.3245711912175,7.3088006325990325
+half,grasp_endpoint,True,True,True,True,False,False,-0.037900660187006,-0.018950330093503,238.32495300430983,7.307865344808976

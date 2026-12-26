@@ -472,5 +472,11 @@
     "folder": "outputs/ease_joint5_x_swap_v1",
     "report_exists": true,
     "videos": 3
+  },
+  {
+    "experiment": "E211",
+    "folder": "outputs/ease_joint5_own_history_v1",
+    "report_exists": true,
+    "videos": 6
   }
 ]

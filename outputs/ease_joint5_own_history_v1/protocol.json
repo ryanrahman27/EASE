@@ -1,0 +1,10 @@
+{
+  "study": "E211",
+  "population": "The two previously studied fixed-calibration E198 case 100 fitting placements. The previous donor result motivated testing attenuated sensitivity. The same rules apply to both placements.",
+  "endpoint": "Full grasp, lift and placement of the original miss plus retention of its neighboring native success, and collision outcomes.",
+  "intervention": "Only J[world X,joint 5] in the clearance metric can change from descent command 9 to the end of descent. The recipient's policy, calibration, bias, online updates, constraints and recovery execute normally. No donor, case label, prospective outcome or future transition enters selection.",
+  "prediction": "Primary: choose the estimator with smallest mean squared X-prediction error over the last eight completed recipient transitions (approach and descent). Score each candidate prequentially with its then-current X row and subsequently measured joint travel. Candidates: native E120, analytical ridge from the recipient's running Gram/cross restricted to +/-0.05 m/rad around E120, and half the current E120 coefficient. Ties prefer native.",
+  "excitation": "Secondary: compute the fraction of joint-5 travel energy independent of the other five joints using at most 32 past measured motion vectors and ridge 1e-6. Multiply the native entry by 0.5 plus 0.5 times this fraction. This is task-metric regularization, not a claim of accurate physical parameter identification.",
+  "half": "Control: always halve the native coefficient in the same window. No explicit history-based choice. Native E120 itself uses own history in all conditions.",
+  "controls": "Use E209 native state-verified baselines. Verify state and action equality through descent command 8, first incoming nominal command, causal selection from saved earlier measurements and original scoring. This is exploratory on two known simulator placements."
+}
