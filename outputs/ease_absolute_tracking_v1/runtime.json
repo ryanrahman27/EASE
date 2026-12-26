@@ -1,0 +1,7 @@
+{
+  "python": "3.10.11",
+  "numpy": "2.2.6",
+  "torch": "2.11.0+cu128",
+  "mujoco": "3.8.0",
+  "platform": "Windows-10-10.0.26300-SP0"
+}

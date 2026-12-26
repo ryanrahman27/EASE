@@ -580,5 +580,11 @@
     "folder": "outputs/ease_matched_update_v1",
     "report_exists": true,
     "videos": 6
+  },
+  {
+    "experiment": "E229",
+    "folder": "outputs/ease_absolute_tracking_v1",
+    "report_exists": true,
+    "videos": 4
   }
 ]

@@ -1,0 +1,11 @@
+{
+  "source": "bd95f6645f26f08411fd0fd584a7cffe5b15cf6b20b05f0f6d920897f7dbbf53",
+  "selection": "8ed85c9fedd9a02603a99d4c9dc3424e59de5afeacae5a6a6e639f5d4d89945d",
+  "grid": [
+    "increment_32_1e-06",
+    "increment_12_1e-06",
+    "increment_32_0.0001",
+    "increment_12_0.0001"
+  ],
+  "question": "Secondary analysis of the two incremental-ridge factors on the same E229 cases. Contrast shortening the window (32 to 12) at each penalty and raising regularization (1e-6 to 1e-4) at each window. Mean paired reduction in absolute post-change RMSE with family bootstrap. No new primary comparison or model selection."
+}

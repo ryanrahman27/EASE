@@ -1,0 +1,402 @@
+[
+  {
+    "seed": 22910000,
+    "travel_mm": 7.040708884143216,
+    "calibration_hash": "a28d26dbd57b00fca4773cc747bfe782fbbf3642226329a924988d3654fea9cd"
+  },
+  {
+    "seed": 22910001,
+    "travel_mm": 9.55117366432628,
+    "calibration_hash": "79777989da81da5cdfb2a21067d66814d36b25d74e66bc4b4a72d2e08843d010"
+  },
+  {
+    "seed": 22910010,
+    "travel_mm": 13.189898300936902,
+    "calibration_hash": "99fc87a64636da979fa7491c5b2c45a6aa713bb41e9f9d22b64078f377604586"
+  },
+  {
+    "seed": 22910011,
+    "travel_mm": 11.838102756271937,
+    "calibration_hash": "2f12731e708521ef1514c1a9881308e48f551f9950e0c5361f8b1c6b56d78790"
+  },
+  {
+    "seed": 22910020,
+    "travel_mm": 8.488625496435054,
+    "calibration_hash": "6f321603ccf0cfa1b8870fdffa3528dc5ef2984519d55e5769c13369955fb53c"
+  },
+  {
+    "seed": 22910021,
+    "travel_mm": 6.087216714306179,
+    "calibration_hash": "9b5e87a6e4ac1ba61bebeae2b1b1f3e7b4663a1dd8139f9307b0c4f80f1c8aa7"
+  },
+  {
+    "seed": 22910030,
+    "travel_mm": 7.170309117291713,
+    "calibration_hash": "a7d4eda0b8f59e30c189f771dfd189886e19fcb15129b46569adfa76b5424d0a"
+  },
+  {
+    "seed": 22910031,
+    "travel_mm": 16.078692358992953,
+    "calibration_hash": "f2ff84914ddeae35b644db3d4a38c557f73dada4c85096af9c9ccd5b0cf3cb5a"
+  },
+  {
+    "seed": 22910040,
+    "travel_mm": 13.360236666334249,
+    "calibration_hash": "09e98593a973e7dac1219a8fe2d2bcbcb41ed800bdcf32a1a647ad85dd288e67"
+  },
+  {
+    "seed": 22910041,
+    "travel_mm": 10.312088123433053,
+    "calibration_hash": "b294818bf0c73cb3172cabde40642bed4716c9d6e3a6f3465d701d438a62f1bd"
+  },
+  {
+    "seed": 22910050,
+    "travel_mm": 6.236141822380829,
+    "calibration_hash": "94bea01e6eb9fe9f57f1922ad995c73b9269af1b8992047c636b87a6fab186a4"
+  },
+  {
+    "seed": 22910051,
+    "travel_mm": 12.309629506901176,
+    "calibration_hash": "24e427c49b10dd41a60f82b72c5944345b7873791465f4f60d0a58df2651ff84"
+  },
+  {
+    "seed": 22910060,
+    "travel_mm": 13.445859486590326,
+    "calibration_hash": "8159629db6cfe985f52bc01bc970ca428c54c53e63d13a66d5e1153dd1e727c4"
+  },
+  {
+    "seed": 22910061,
+    "travel_mm": 10.28298379696339,
+    "calibration_hash": "f8271188df7d414e06ecb507e8c68a0bd082e4ea46e7f66ed34eda8744aa6ed4"
+  },
+  {
+    "seed": 22910070,
+    "travel_mm": 8.897948173817634,
+    "calibration_hash": "3c2d52536e5016e92ce0ba580dc2f4612c548dfd30fec355841aa98ee6f2a512"
+  },
+  {
+    "seed": 22910071,
+    "travel_mm": 38.64406219717894,
+    "calibration_hash": "4fa74bf28624712011b22fd01678b1faa5faad21a252f9d545a767acf77f8fd3"
+  },
+  {
+    "seed": 22910080,
+    "travel_mm": 18.2498050775398,
+    "calibration_hash": "45208086dd20fc971bbb81ddf418cca9aad3e0884793e38ed39d875013a7a02c"
+  },
+  {
+    "seed": 22910081,
+    "travel_mm": 12.364090806758528,
+    "calibration_hash": "061ec0a1908a89e8187f4194ec5e79b75ab30cf91200f8b4317c3e878ac8cd11"
+  },
+  {
+    "seed": 22910090,
+    "travel_mm": 11.87642951358024,
+    "calibration_hash": "b8e9cd9ff5f6a60b1c587a809841426edf5458a61830cb7a03fbb9fdc5fb3e71"
+  },
+  {
+    "seed": 22910091,
+    "travel_mm": 14.347414819492766,
+    "calibration_hash": "d0e26e79ff98aabb10416abc4835fe61fbb85963728408d8d3bde592948e1055"
+  },
+  {
+    "seed": 22910100,
+    "travel_mm": 7.503460673434145,
+    "calibration_hash": "b806d377f7666295a55287ec3598c65ceeae48fe7eb4420611807f756ca142e5"
+  },
+  {
+    "seed": 22910101,
+    "travel_mm": 7.811600517206323,
+    "calibration_hash": "773ee02eff7c08a3de88cf74cc4237b361e29f77e32f052eac94e8cc11f6601d"
+  },
+  {
+    "seed": 22910110,
+    "travel_mm": 8.197184326783555,
+    "calibration_hash": "f52f6f11235635e2af442858c1a12f50870b870004a28a5785ae2ac2bc869b79"
+  },
+  {
+    "seed": 22910111,
+    "travel_mm": 8.889009778276366,
+    "calibration_hash": "49d73772b52c9028d0d466f567cbaca7567f08ecd1486530299a6389c8829e63"
+  },
+  {
+    "seed": 22910120,
+    "travel_mm": 36.335829129518594,
+    "calibration_hash": "8872226570aa4b6127777f1ae1beb753017e1879d0cbca9464357e599224dc7d"
+  },
+  {
+    "seed": 22910121,
+    "travel_mm": 9.431161093900865,
+    "calibration_hash": "f195484232a0a19fcd19964398b71ee6617bff6c74e7c79e2657663b2441f488"
+  },
+  {
+    "seed": 22910130,
+    "travel_mm": 30.25220062105252,
+    "calibration_hash": "b3845ed3f6d9ae9fd5518e5a29a2d6fb8ec6e85c1ce1d89f6aa34b54bba0c82b"
+  },
+  {
+    "seed": 22910131,
+    "travel_mm": 10.788492471675248,
+    "calibration_hash": "cd0edcff47170e1f1012d67769a220c3d1cb81904e920cbf93cdc29a4cd29b10"
+  },
+  {
+    "seed": 22910140,
+    "travel_mm": 9.921769189455548,
+    "calibration_hash": "39d690ee8a2619b0fd23d46c8324c5ffc886aaab8743086f9174e5373c22526d"
+  },
+  {
+    "seed": 22910141,
+    "travel_mm": 4.779134489862878,
+    "calibration_hash": "6d4ee4f1ea84b25edafb620c048c2e04a61864eca8fa00566cc2d49c8eb1886a"
+  },
+  {
+    "seed": 22910150,
+    "travel_mm": 16.807724431477908,
+    "calibration_hash": "4745d6ccfed7ed6f754182163c40314d323d5e0303122bbfd1e41c728bb2a4a6"
+  },
+  {
+    "seed": 22910151,
+    "travel_mm": 8.269953639660985,
+    "calibration_hash": "6402e4a7c025632689df4f9469985ed0e7bf4bbd6a0a6d00947e93749ff15ee1"
+  },
+  {
+    "seed": 22910160,
+    "travel_mm": 7.6306572795965,
+    "calibration_hash": "aa53b0b57efde92655d31155431b8c086d3415d489887cc909874b37d57cf32f"
+  },
+  {
+    "seed": 22910161,
+    "travel_mm": 5.153450687085613,
+    "calibration_hash": "3de4e8c96513efd9940f5118438488b62649da903451dea63880fccc06e43a66"
+  },
+  {
+    "seed": 22910170,
+    "travel_mm": 7.931668996652161,
+    "calibration_hash": "c210281b56b571f48e31f4bcab738ae4cd2829b45bb41feee7d7b5f306b0a74e"
+  },
+  {
+    "seed": 22910171,
+    "travel_mm": 22.61696628613861,
+    "calibration_hash": "bf76efcc673f8c5935131446023200a320a323f71e7ce8e91953ac033438f839"
+  },
+  {
+    "seed": 22910180,
+    "travel_mm": 17.207930506003308,
+    "calibration_hash": "8098bf77ad7f1695f25d500ff265fad2bd7fbe543b1fa104df3e206e2d8ee010"
+  },
+  {
+    "seed": 22910181,
+    "travel_mm": 11.5191296754484,
+    "calibration_hash": "527e22bb1bed12cef6a4847267d8c3e732ee994e73dd4411fb35896baf33c238"
+  },
+  {
+    "seed": 22910190,
+    "travel_mm": 18.770108320873987,
+    "calibration_hash": "eacb5a05ea7703c2156d29ee92a3f5de6446f6b0d69e0aa89c949da6e46a50b4"
+  },
+  {
+    "seed": 22910191,
+    "travel_mm": 14.53575464600448,
+    "calibration_hash": "d66085e056c1417f02d22bc0c9367bc6b8bb40740ec62c625c4276e2a0b36bbc"
+  },
+  {
+    "seed": 22910200,
+    "travel_mm": 7.358911420721551,
+    "calibration_hash": "d767b995a55a8f6f748823d97a8dbbd194d28898f561d03f24d4ade692cc62bb"
+  },
+  {
+    "seed": 22910201,
+    "travel_mm": 21.509926120964877,
+    "calibration_hash": "7cd4d2492f9695acf0a35a1bfe3866b9e3c0e5adeffbcc5b83654684b384e339"
+  },
+  {
+    "seed": 22910210,
+    "travel_mm": 12.785543299123406,
+    "calibration_hash": "328603697ddf7bafc6daa67c34412573a120ac437c608651d3c532bc09c12626"
+  },
+  {
+    "seed": 22910211,
+    "travel_mm": 12.029078151873037,
+    "calibration_hash": "4e550fc12dfa7499444e1b72a808a867f8cef417c794af329f6f23c876860cae"
+  },
+  {
+    "seed": 22910220,
+    "travel_mm": 10.16063636366327,
+    "calibration_hash": "aa24564097f6ff0399dc1c41d354b5e3895a1749e1a988f5c6b7f8e55faa5b69"
+  },
+  {
+    "seed": 22910221,
+    "travel_mm": 9.201698951299578,
+    "calibration_hash": "4a77688f9cb6178ea7d32efb9618e29ca02e90ed1531c610f11f7e754dbc430e"
+  },
+  {
+    "seed": 22910230,
+    "travel_mm": 9.510116826552002,
+    "calibration_hash": "f9ca1df75253ccf3a058122b22d89b82f18d1fc4f16647c92c34aef5105c3ef0"
+  },
+  {
+    "seed": 22910231,
+    "travel_mm": 6.949693842018182,
+    "calibration_hash": "957160af1b6b05e6b377f018c3734a0d3c2eda838159b40c4904ec67334de443"
+  },
+  {
+    "seed": 22910240,
+    "travel_mm": 3.9530250890631273,
+    "calibration_hash": "027774b13606a491178d2ba6581f5298015d5d40329e2f327fa87fe247991587"
+  },
+  {
+    "seed": 22910241,
+    "travel_mm": 18.41871370187885,
+    "calibration_hash": "2048d3a4e8ad58b7c4f0067aefa2c5347b2d25bc30f80677f29c682446e87b1a"
+  },
+  {
+    "seed": 22910250,
+    "travel_mm": 17.646256463515734,
+    "calibration_hash": "be6a658ca1be616c297e9a1d5485b0856548f3c96893b5ec3290cdfb8f62365d"
+  },
+  {
+    "seed": 22910251,
+    "travel_mm": 12.316974417781672,
+    "calibration_hash": "3c0c2e514de033de61ee23573b1345a27f83097b9fd1fdd403436c6772f3316d"
+  },
+  {
+    "seed": 22910260,
+    "travel_mm": 4.1417943468612695,
+    "calibration_hash": "1a3431daef3e6c7c7952bbd31fa45191119d0eb68d6201687a61f86902ee923e"
+  },
+  {
+    "seed": 22910261,
+    "travel_mm": 3.793346585432877,
+    "calibration_hash": "292b043e71f430d12d7906d310d6ecd49f8dd6af63c304dca0de39f67403f459"
+  },
+  {
+    "seed": 22910270,
+    "travel_mm": 14.254804253654719,
+    "calibration_hash": "1315d13eac140d5711b3236b614616836ea56b50a28ff73644c26d69632d1f62"
+  },
+  {
+    "seed": 22910271,
+    "travel_mm": 10.564620276198966,
+    "calibration_hash": "007404e32660dd8d4ddd91046f0a468ae021b4160c0e84acfbaef2805c71c8f9"
+  },
+  {
+    "seed": 22910280,
+    "travel_mm": 20.55457093093373,
+    "calibration_hash": "abe43ce524084c00c01e9daea139deb003d2c8372e67e7232bc097f05bf63b26"
+  },
+  {
+    "seed": 22910281,
+    "travel_mm": 20.282459928829898,
+    "calibration_hash": "f90a72b0d390b540bd4d4661ac675ceda9d56d52768364d2b542b2e81dbdbab0"
+  },
+  {
+    "seed": 22910290,
+    "travel_mm": 12.222353273630786,
+    "calibration_hash": "6d26ced03ef46548f78c87652a1665e84900798f4c95bbde0d23c85b8a09cf5a"
+  },
+  {
+    "seed": 22910291,
+    "travel_mm": 21.55581257436298,
+    "calibration_hash": "c16198912facd04b66ae895663b0125d9083c559a61ecb348bdc58a68bd9c384"
+  },
+  {
+    "seed": 22910300,
+    "travel_mm": 10.53780870512577,
+    "calibration_hash": "d68d67af1988080611ebbb45339e200ca888157ba60de27522108912c52dbf14"
+  },
+  {
+    "seed": 22910301,
+    "travel_mm": 13.90444622746402,
+    "calibration_hash": "382b6f359a19b74520b89acb0efc2d32de5e9187f96e15f522d644fab407922d"
+  },
+  {
+    "seed": 22910310,
+    "travel_mm": 5.747106286013913,
+    "calibration_hash": "e13c42b7cca5e0625d9b43f27b1bbd8f3575f539b2102f84e85444533c9880be"
+  },
+  {
+    "seed": 22910311,
+    "travel_mm": 30.859856566642453,
+    "calibration_hash": "ea0d01e5b51cbd8ad814951ca6a8681c06966a17900ead79046322be150dc472"
+  },
+  {
+    "seed": 22910320,
+    "travel_mm": 9.539825153990117,
+    "calibration_hash": "aec9a7614e95868a8bde13bbd8303bdd6b74c33f955f092b41fea8b68adc5f24"
+  },
+  {
+    "seed": 22910321,
+    "travel_mm": 7.88708205149718,
+    "calibration_hash": "eb98dc9e90b562007ee7dd0b0452e243e075ee565719534650058a111b80af7a"
+  },
+  {
+    "seed": 22910330,
+    "travel_mm": 11.340007075722877,
+    "calibration_hash": "e2c5bd4169c9e910991c5d2fbc734caf0ce495f0fda0a12b6edea75666fb9bfd"
+  },
+  {
+    "seed": 22910331,
+    "travel_mm": 7.136861631702961,
+    "calibration_hash": "ccf5d31c5bdef7287be9b15d1eaafb95da798539db9938275cad842834a0bb64"
+  },
+  {
+    "seed": 22910340,
+    "travel_mm": 14.34130912273267,
+    "calibration_hash": "c609ebe77dcb3bd9460e5032a87a4d440efa1cf055627ddf7bc95e45a803cd8a"
+  },
+  {
+    "seed": 22910341,
+    "travel_mm": 13.893570317092124,
+    "calibration_hash": "3779e9550b82b1329379162adafb55111e0de30b6f7a222571ccc79110a3dd70"
+  },
+  {
+    "seed": 22910350,
+    "travel_mm": 10.838049969900545,
+    "calibration_hash": "b017992ef2af21ee0bfae661b77703504cea5f7be5de5e0d6161be4eb1622d38"
+  },
+  {
+    "seed": 22910351,
+    "travel_mm": 10.418030165203586,
+    "calibration_hash": "6c124198efceeaa60f6b71602c393aeccdb3db6c586e03fe3d159dbf1e2956e8"
+  },
+  {
+    "seed": 22910360,
+    "travel_mm": 11.982023527152332,
+    "calibration_hash": "ee589b27539540779c5c5c83382aef97f753620bf6e8c9dc9a5b0b831bcd19dd"
+  },
+  {
+    "seed": 22910361,
+    "travel_mm": 7.999144384716116,
+    "calibration_hash": "7f6359cfe6cfcb99b638653799cda0b0b0c11f5830008315a7188375ba9d170e"
+  },
+  {
+    "seed": 22910370,
+    "travel_mm": 4.602185521043377,
+    "calibration_hash": "732f105fbe92ed278a223d8f87f69ce65624d8be13af9b638b1a1908bb5a2fe4"
+  },
+  {
+    "seed": 22910371,
+    "travel_mm": 9.822236188968585,
+    "calibration_hash": "8748c9cdbfab6aa0bc7381e2b97e386ed77ee922851a3bb9aee40f1893fdcf19"
+  },
+  {
+    "seed": 22910380,
+    "travel_mm": 2.5142804762028708,
+    "calibration_hash": "6f90f9898bcf14a0e575091b311981ce1285fd2fd8bef206431eb136c0615fb9"
+  },
+  {
+    "seed": 22910381,
+    "travel_mm": 7.710390513965218,
+    "calibration_hash": "6c97ab2ff38452fab4139dbdca7b2a6c970e67b843c05a838e2d58717816bacb"
+  },
+  {
+    "seed": 22910390,
+    "travel_mm": 19.165253507360966,
+    "calibration_hash": "6eb78d4d1a8a685ad941d53ab7ed9d50bcdfa0f16c198a3be7ef21e959e6acbc"
+  },
+  {
+    "seed": 22910391,
+    "travel_mm": 8.08267186244967,
+    "calibration_hash": "6946e31c35b8e98161c18f347b995adc4e8a50e165a114f11e79c2cb00b63db1"
+  }
+]

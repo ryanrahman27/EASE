@@ -1,0 +1,66 @@
+[
+  {
+    "file": "joint1_22910000.webm",
+    "episode": 22910000,
+    "site": 1,
+    "label": "J1   pass / pass",
+    "frames": 165,
+    "sha256": "7ae93833b4e302117bb89d5ff07a1e62d47b870ea0d06880041ba38bad3af424",
+    "passes": [
+      true,
+      true
+    ],
+    "rmse_mm": [
+      3.6863275680143546,
+      3.871890837058314
+    ]
+  },
+  {
+    "file": "joint2_22910000.webm",
+    "episode": 22910000,
+    "site": 2,
+    "label": "J2   fail / fail",
+    "frames": 165,
+    "sha256": "3dbd461f9c0a607f897bb8c921de6486c5a436f0039e78ea7d817e6f3207c07a",
+    "passes": [
+      false,
+      false
+    ],
+    "rmse_mm": [
+      5.788111199859218,
+      4.795286229273411
+    ]
+  },
+  {
+    "file": "joint1_22910010.webm",
+    "episode": 22910010,
+    "site": 1,
+    "label": "J1   fail / pass",
+    "frames": 165,
+    "sha256": "d535304caf4972d7821042f1d661f830a42f2460020c4f146256fe8ace2c3017",
+    "passes": [
+      false,
+      true
+    ],
+    "rmse_mm": [
+      19.666289332491203,
+      11.08302905177849
+    ]
+  },
+  {
+    "file": "joint3_22910011.webm",
+    "episode": 22910011,
+    "site": 3,
+    "label": "J3   pass / fail",
+    "frames": 165,
+    "sha256": "f76a5a35884a6ef96b5f13fbc036a6188ddaf34736089ce40cae7f601d56601a",
+    "passes": [
+      true,
+      false
+    ],
+    "rmse_mm": [
+      4.745488239305274,
+      4.3084845620536845
+    ]
+  }
+]
