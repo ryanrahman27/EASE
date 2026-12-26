@@ -1,0 +1,20 @@
+[
+  {
+    "file": "failed_endpoint_matched.mp4",
+    "frames": 172,
+    "sha256": "77916cc828979342eae692f79185899ea5c045ba3b40c687012908f8e9208747",
+    "caption": "Original miss  /  matched"
+  },
+  {
+    "file": "grasp_endpoint_matched.mp4",
+    "frames": 186,
+    "sha256": "ab640cc80ac4820e8e27900e545043b9d85fff5459899322edede34ea48eb60a",
+    "caption": "Original success  /  matched"
+  },
+  {
+    "file": "grasp_endpoint_hold_last.mp4",
+    "frames": 186,
+    "sha256": "e398bdf1049c67f0cdb18547bc9f24ea485c0c2617dc8474b8a588679a641ba9",
+    "caption": "Original success  /  hold last"
+  }
+]

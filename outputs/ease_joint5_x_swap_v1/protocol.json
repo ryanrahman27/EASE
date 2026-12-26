@@ -1,0 +1,9 @@
+{
+  "experiment": "E210",
+  "source": "outputs/ease_joint4_motion_estimates_v1",
+  "pair": "E198 case 100, both E204 fixed-calibration placements",
+  "intervention": "At clearance projections from descent command 9 inclusive, replace only J[0,4] in the recipient's reference Jacobian with the opposite archived native trajectory's value at the same descent command. Rebuild H=J.T@J+0.015^2 I. The raw E120 action, remaining entries, history, bias, constraints, projection solver, recovery, probe and scoring use the recipient's frozen baseline code.",
+  "timing": "Descent only, including active route descent. Stop applying after descent; donor is an archived unmodified episode. Closed-loop history and recovery can diverge downstream of a changed action.",
+  "exhaustion": "Primary: return to native estimates for unmatched descent commands. For endpoints that reach unmatched commands, independently rerun holding the last donor value as a sensitivity analysis.",
+  "outcomes": "Full task placement, bilateral grasp, lift, forbidden collision, preclose cube alignment, early descent progress, route onset and actual changes in issued commands. Both native archives are the controls. Verify exact phase-aligned state and action prefixes and the independently predicted command-9 intervention."
+}

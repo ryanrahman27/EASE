@@ -466,5 +466,11 @@
     "folder": "outputs/ease_joint4_motion_estimates_v1",
     "report_exists": true,
     "videos": 2
+  },
+  {
+    "experiment": "E210",
+    "folder": "outputs/ease_joint5_x_swap_v1",
+    "report_exists": true,
+    "videos": 3
   }
 ]
