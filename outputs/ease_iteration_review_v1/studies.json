@@ -436,5 +436,11 @@
     "folder": "outputs/ease_grasp_boundary_v1",
     "report_exists": true,
     "videos": 28
+  },
+  {
+    "experiment": "E205",
+    "folder": "outputs/ease_stall_pose_guidance_v1",
+    "report_exists": true,
+    "videos": 5
   }
 ]

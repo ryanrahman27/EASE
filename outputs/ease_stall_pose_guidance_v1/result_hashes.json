@@ -1,0 +1,13 @@
+{
+  "lock.json": "2665f20ae2ff3fa1b3e99f69c6c9aff462ff50f032464738e5e6efa3ae8bb861",
+  "paired.json": "bef2e076a9ad3649a64720ab34bf5549592d54f678695109e0f58a4c8b2bd6ab",
+  "protocol.json": "0d379d198d3e401d0a7e829c8b56eb0cfb15d2600334ce4dc9ca1b9df845c750",
+  "summary.json": "2dee715368360709ae81084210db972acf15b8834528990206e1b2e06d1cd479",
+  "report.md": "d3adc425642746e31ca624c18e6b26743a45755e8fbdb0e8373998dedc7c8894",
+  "per_arm.csv": "ace4c2265429e29e69838a53128d2fa2bf07c8db7e0cbddc88b9ae27ca3bb8cd",
+  "videos/manifest.json": "213830b510cc122705c6565394dc08692f03f646631606f37f787aa4c813f7dc",
+  "source/grasp_comparison_report.py": "88961e1dcf2d9211c04942a1784d81fda0947fff71a584ba86fb110c242df6ba",
+  "source/grasp_comparison_videos.py": "b6c38ffea7debf51c61e18abf5d0e5ae07d53b9700b7c55e13a6f5509d175949",
+  "source/stall_pose_guidance.py": "09067b32b06cc5ccf1317683e51b1652b9cf25b1a4f1d962c4fb7f8b8d47d95e",
+  "source/stall_pose_report.py": "51df056c7759dc8818fd0d5c36ffea67f738a485abd0559f689e1c0b5fab99ce"
+}

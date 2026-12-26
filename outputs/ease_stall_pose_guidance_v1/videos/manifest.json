@@ -1,0 +1,47 @@
+[
+  {
+    "file": "E198_88.mp4",
+    "frames": 134,
+    "sha256": "3c2675ae8deb30493c0bc5b7938ac7ff81324c9c968cbe850b8208547e376890",
+    "caption": "E198 / arm 1850114 / case 88 / Recovered grasp",
+    "panel": "E198",
+    "case": 88,
+    "success": false
+  },
+  {
+    "file": "E198_0.mp4",
+    "frames": 70,
+    "sha256": "15779d53648e51cd9d408bc0af9a063d3677eff4cb8424c3b3fef835e5dae336",
+    "caption": "E198 / arm 1850100 / case 0 / Completed",
+    "panel": "E198",
+    "case": 0,
+    "success": true
+  },
+  {
+    "file": "E198_15.mp4",
+    "frames": 108,
+    "sha256": "cb1e893d1fbfc31ddde8e3b9bd987063ba22ac92c9a4ea27ddcd4dabec0353eb",
+    "caption": "E198 / arm 1850101 / case 15 / Failed",
+    "panel": "E198",
+    "case": 15,
+    "success": false
+  },
+  {
+    "file": "E199_0.mp4",
+    "frames": 78,
+    "sha256": "9bd1a5e26336ac687997c6f5f1a0a9486b325e427bbe83042664c6d4f5c6fb3c",
+    "caption": "E199 / arm 1990100 / case 0 / Completed",
+    "panel": "E199",
+    "case": 0,
+    "success": true
+  },
+  {
+    "file": "E199_9.mp4",
+    "frames": 105,
+    "sha256": "ab8e330fcb70955e7048f4d69ae60614afb1b05f3972f38c10f33d79728b71da",
+    "caption": "E199 / arm 1990101 / case 9 / Failed",
+    "panel": "E199",
+    "case": 9,
+    "success": false
+  }
+]

@@ -8917,3 +8917,7 @@ Lowering only the approach waypoint by 30 mm rescued 3 complete tasks and lost 1
 ## E204 · Fixed-seed local grasp boundaries
 
 28/29 original pairs yielded opposite grasps at fixed calibration within 10 mm. Median final separation was 6.7 mm across 116 new midpoint rollouts. [Report](../../outputs/ease_grasp_boundary_v1/report.md) · [Videos](../../outputs/ease_grasp_boundary_v1/videos/index.html)
+
+## E205 · Model-assisted guidance for a stalled descent
+
+Exact-model joint guidance issued commands on 1/168 placements, rescued 0 complete tasks and lost 0 relative to E120. Of the 29 original no-grasp cases, 0 grasped and 0 completed. [Report](../../outputs/ease_stall_pose_guidance_v1/report.md) · [Videos](../../outputs/ease_stall_pose_guidance_v1/videos/index.html)
