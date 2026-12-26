@@ -1,0 +1,398 @@
+[
+  {
+    "arm": "PiperX",
+    "pose": 0,
+    "scenario": "exact",
+    "seed": 2310000,
+    "file": "PiperX_exact_pose01.webm",
+    "sha256": "af900f412b13d8a4b1cd69138e996bd35e8be3b273120b585dfb7952a384e4b6",
+    "frames": 160,
+    "max_replay_error_m": 0.0,
+    "passed": [
+      true,
+      true
+    ],
+    "rmse_mm": [
+      9.267424457641715,
+      9.146552014922621
+    ]
+  },
+  {
+    "arm": "PiperX",
+    "pose": 5,
+    "scenario": "exact",
+    "seed": 2310005,
+    "file": "PiperX_exact_pose06.webm",
+    "sha256": "716c7d8b5923d7465262adea4853613c95d5ad9562ae85cc3a54805c6f39b2fe",
+    "frames": 160,
+    "max_replay_error_m": 0.0,
+    "passed": [
+      false,
+      true
+    ],
+    "rmse_mm": [
+      10.157593027098544,
+      9.912101813976056
+    ]
+  },
+  {
+    "arm": "PiperX",
+    "pose": 13,
+    "scenario": "exact",
+    "seed": 2310013,
+    "file": "PiperX_exact_pose14.webm",
+    "sha256": "1d634f3918f7fcdd40e5890a685a5b6780f241fc9cdabd42403fbfe10d8151a4",
+    "frames": 160,
+    "max_replay_error_m": 0.0,
+    "passed": [
+      true,
+      false
+    ],
+    "rmse_mm": [
+      8.860594017640787,
+      10.737838076693194
+    ]
+  },
+  {
+    "arm": "PiperX",
+    "pose": 29,
+    "scenario": "exact",
+    "seed": 2310029,
+    "file": "PiperX_exact_pose30.webm",
+    "sha256": "86963819a64be1d356938c600d62aaf1a3653053f4fa6cb83c5a5e79935228b4",
+    "frames": 160,
+    "max_replay_error_m": 0.0,
+    "passed": [
+      false,
+      false
+    ],
+    "rmse_mm": [
+      11.298476321889467,
+      13.294620832683846
+    ]
+  },
+  {
+    "arm": "PiperX",
+    "pose": 0,
+    "scenario": "moderate",
+    "seed": 2310000,
+    "file": "PiperX_moderate_pose01.webm",
+    "sha256": "398d3ec82580b39f4b1204a8e19e72c2da52734ebc6751edc4926576db07c487",
+    "frames": 160,
+    "max_replay_error_m": 0.0,
+    "passed": [
+      true,
+      true
+    ],
+    "rmse_mm": [
+      9.267424457641715,
+      8.827300093063476
+    ]
+  },
+  {
+    "arm": "PiperX",
+    "pose": 3,
+    "scenario": "moderate",
+    "seed": 2310003,
+    "file": "PiperX_moderate_pose04.webm",
+    "sha256": "80cd8e2b00e501a78b4f98b6c5dc00aecb116fe93590ca097054eb22d90f1d20",
+    "frames": 160,
+    "max_replay_error_m": 0.0,
+    "passed": [
+      true,
+      false
+    ],
+    "rmse_mm": [
+      8.771638130346505,
+      10.211996481067901
+    ]
+  },
+  {
+    "arm": "PiperX",
+    "pose": 5,
+    "scenario": "moderate",
+    "seed": 2310005,
+    "file": "PiperX_moderate_pose06.webm",
+    "sha256": "431dd18e0613a642aaeb9d61beb4c97f3348878a57cf381a7139a731b9950822",
+    "frames": 160,
+    "max_replay_error_m": 0.0,
+    "passed": [
+      false,
+      false
+    ],
+    "rmse_mm": [
+      10.157593027098544,
+      10.461662462612088
+    ]
+  },
+  {
+    "arm": "PiperX",
+    "pose": 20,
+    "scenario": "moderate",
+    "seed": 2310020,
+    "file": "PiperX_moderate_pose21.webm",
+    "sha256": "9ba6a01f3a64144b16acd017e232c1da8fe34215eabe4efe1f69cb98a7be470d",
+    "frames": 160,
+    "max_replay_error_m": 0.0,
+    "passed": [
+      false,
+      true
+    ],
+    "rmse_mm": [
+      14.658013309840328,
+      8.886257338595327
+    ]
+  },
+  {
+    "arm": "PiperX",
+    "pose": 0,
+    "scenario": "large",
+    "seed": 2310000,
+    "file": "PiperX_large_pose01.webm",
+    "sha256": "f4769fd4d13033417f779032f226c4d3721e3ee679327f058247c3d4abc4bd5b",
+    "frames": 160,
+    "max_replay_error_m": 0.0,
+    "passed": [
+      true,
+      true
+    ],
+    "rmse_mm": [
+      9.267424457641715,
+      8.391210368562444
+    ]
+  },
+  {
+    "arm": "OpenArm",
+    "pose": 0,
+    "scenario": "exact",
+    "seed": 2310100,
+    "file": "OpenArm_exact_pose01.webm",
+    "sha256": "9a44c160ef0285ee1308ffe36d816532258585809b01e090ff94467602c6b25e",
+    "frames": 160,
+    "max_replay_error_m": 0.0,
+    "passed": [
+      true,
+      true
+    ],
+    "rmse_mm": [
+      2.456120216042883,
+      1.6223183710191291
+    ]
+  },
+  {
+    "arm": "OpenArm",
+    "pose": 0,
+    "scenario": "moderate",
+    "seed": 2310100,
+    "file": "OpenArm_moderate_pose01.webm",
+    "sha256": "74baf9314f447934c7444ea34a197f991a7bc47e8679ef8f8745d2cb29282a31",
+    "frames": 160,
+    "max_replay_error_m": 0.0,
+    "passed": [
+      true,
+      true
+    ],
+    "rmse_mm": [
+      2.456120216042883,
+      1.660523339709711
+    ]
+  },
+  {
+    "arm": "OpenArm",
+    "pose": 0,
+    "scenario": "large",
+    "seed": 2310100,
+    "file": "OpenArm_large_pose01.webm",
+    "sha256": "e6c9347ad33ac528e57df58749261475423be40aeb3ed25a4c20a15ad77ec288",
+    "frames": 160,
+    "max_replay_error_m": 0.0,
+    "passed": [
+      true,
+      true
+    ],
+    "rmse_mm": [
+      2.456120216042883,
+      1.95161147069878
+    ]
+  },
+  {
+    "arm": "Panda",
+    "pose": 0,
+    "scenario": "exact",
+    "seed": 2310200,
+    "file": "Panda_exact_pose01.webm",
+    "sha256": "d3e9c26d280efc2dd5a6ecd4a038e2dcbf655bd7374b9560f1011876bb6b39fe",
+    "frames": 160,
+    "max_replay_error_m": 0.0,
+    "passed": [
+      false,
+      false
+    ],
+    "rmse_mm": [
+      15.825315505239969,
+      17.481687251693177
+    ]
+  },
+  {
+    "arm": "Panda",
+    "pose": 1,
+    "scenario": "exact",
+    "seed": 2310201,
+    "file": "Panda_exact_pose02.webm",
+    "sha256": "443d07cdcfdd5d90e98de9305ff83ae798adcd290635eca0240055bd5b9f6252",
+    "frames": 160,
+    "max_replay_error_m": 0.0,
+    "passed": [
+      true,
+      true
+    ],
+    "rmse_mm": [
+      8.88071332528902,
+      8.886990516528344
+    ]
+  },
+  {
+    "arm": "Panda",
+    "pose": 6,
+    "scenario": "exact",
+    "seed": 2310206,
+    "file": "Panda_exact_pose07.webm",
+    "sha256": "fc986cb3e4b979fa57b2ab9c5be6d12fbc305e617283e98946b381cfad8c63a5",
+    "frames": 160,
+    "max_replay_error_m": 0.0,
+    "passed": [
+      true,
+      false
+    ],
+    "rmse_mm": [
+      9.742398374668719,
+      11.031881336462723
+    ]
+  },
+  {
+    "arm": "Panda",
+    "pose": 0,
+    "scenario": "moderate",
+    "seed": 2310200,
+    "file": "Panda_moderate_pose01.webm",
+    "sha256": "a941dbdd8965cdab1aed918b56f13f544a43e68fdfcd7d70166ef32eb3ba6755",
+    "frames": 160,
+    "max_replay_error_m": 0.0,
+    "passed": [
+      false,
+      false
+    ],
+    "rmse_mm": [
+      15.825315505239969,
+      18.235211800841647
+    ]
+  },
+  {
+    "arm": "Panda",
+    "pose": 1,
+    "scenario": "moderate",
+    "seed": 2310201,
+    "file": "Panda_moderate_pose02.webm",
+    "sha256": "a0ed0e1761bb609ba3447f17a9059936475210651a9283d33225709d2036a112",
+    "frames": 160,
+    "max_replay_error_m": 0.0,
+    "passed": [
+      true,
+      true
+    ],
+    "rmse_mm": [
+      8.88071332528902,
+      8.620218085521001
+    ]
+  },
+  {
+    "arm": "Panda",
+    "pose": 6,
+    "scenario": "moderate",
+    "seed": 2310206,
+    "file": "Panda_moderate_pose07.webm",
+    "sha256": "0102c42ed618e9e92b186926c8ab91bcc6af29eda63ed73bc4ddcbfcdd6378ad",
+    "frames": 160,
+    "max_replay_error_m": 0.0,
+    "passed": [
+      true,
+      false
+    ],
+    "rmse_mm": [
+      9.742398374668719,
+      10.744421082554721
+    ]
+  },
+  {
+    "arm": "Panda",
+    "pose": 0,
+    "scenario": "large",
+    "seed": 2310200,
+    "file": "Panda_large_pose01.webm",
+    "sha256": "3e2d3737122879d9db28e225b1fb3cc2c17df9014a757c5cf3802d5f6d577f9f",
+    "frames": 160,
+    "max_replay_error_m": 0.0,
+    "passed": [
+      false,
+      false
+    ],
+    "rmse_mm": [
+      15.825315505239969,
+      19.713421785502565
+    ]
+  },
+  {
+    "arm": "Kinova",
+    "pose": 0,
+    "scenario": "exact",
+    "seed": 2310300,
+    "file": "Kinova_exact_pose01.webm",
+    "sha256": "2b5e6ccc871fcf890e4fd61e09fe7006572cacfd8d940244508eb60434240dea",
+    "frames": 160,
+    "max_replay_error_m": 0.0,
+    "passed": [
+      true,
+      true
+    ],
+    "rmse_mm": [
+      2.8988744433672595,
+      4.232669019327557
+    ]
+  },
+  {
+    "arm": "Kinova",
+    "pose": 0,
+    "scenario": "moderate",
+    "seed": 2310300,
+    "file": "Kinova_moderate_pose01.webm",
+    "sha256": "7b17ce7595087221d7cc2aebd8bac5e831bf1193fd03ff868ca0e6da35cd6f13",
+    "frames": 160,
+    "max_replay_error_m": 0.0,
+    "passed": [
+      true,
+      true
+    ],
+    "rmse_mm": [
+      2.8988744433672595,
+      4.07703392548164
+    ]
+  },
+  {
+    "arm": "Kinova",
+    "pose": 0,
+    "scenario": "large",
+    "seed": 2310300,
+    "file": "Kinova_large_pose01.webm",
+    "sha256": "eb61aa669e0db7744e644a37aaf1ffca49dd3e68bb94f4069afc690386d6a09c",
+    "frames": 160,
+    "max_replay_error_m": 0.0,
+    "passed": [
+      true,
+      true
+    ],
+    "rmse_mm": [
+      2.8988744433672595,
+      3.897387110405901
+    ]
+  }
+]

@@ -592,5 +592,11 @@
     "folder": "outputs/ease_known_arm_tracking_v1",
     "report_exists": true,
     "videos": 16
+  },
+  {
+    "experiment": "E231",
+    "folder": "outputs/ease_calibration_ik_v1",
+    "report_exists": true,
+    "videos": 22
   }
 ]

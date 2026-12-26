@@ -1,0 +1,52 @@
+{
+  "study": "E231",
+  "scenarios": {
+    "exact": [
+      0,
+      0,
+      0
+    ],
+    "small": [
+      0.5,
+      1,
+      5
+    ],
+    "moderate": [
+      2,
+      4,
+      20
+    ],
+    "large": [
+      5,
+      10,
+      50
+    ],
+    "zeros": [
+      2,
+      0,
+      0
+    ],
+    "yaw": [
+      0,
+      4,
+      0
+    ],
+    "tool": [
+      0,
+      0,
+      20
+    ]
+  },
+  "order": [
+    "adaptive",
+    "measured",
+    "fk"
+  ],
+  "cases": "32 new seeds per fixed E230 design. Uniform +/-0.35 rad around home with 0.15 rad margin. No exclusions. One target, noise stream and set of static model-error directions per pose.",
+  "task": "Same eight probe commands and identical simulator snapshot per pose. Two repeated 60-command XYZ loops at 25 Hz, no midpoint change. Same E230 free-space plant, gravity compensation, collisions off. Shared DLS gain 0.85, damping 0.045, per-joint step cap 0.04 rad and actuator limits.",
+  "inputs": "Adaptive uses E229/E230 incremental ridge (12 transitions, discount .98, lambda .0001). Measured IK uses a model Jacobian at measured q. Both get external XYZ with paired 0.5 mm SD per coordinate. Secondary FK IK uses that model for position too, without sensor noise. Only controller model is perturbed. Adaptive runs once per pose and is reused across scenarios.",
+  "errors": "Per joint model zero angle magnitude (deg) with independent random signs, world yaw magnitude (deg) random sign, tool-center offset norm (mm) in random local direction. Draws fixed across severity. Controller FK and Jacobian use this model from step 1. No change to encoders, targets, physical tool, limits or sensors. Synthetic magnitudes.",
+  "primary": "Adaptive minus measured IK mean absolute XYZ trajectory RMSE in mm over all 120 tracking commands at moderate combined error (2 deg, 4 deg, 20 mm). Equal design means. Negative favors adaptive. Paired 95% percentile bootstrap resampling 32 complete pose bundles within each design 20000 times seed 231.",
+  "secondary": "Report exact models, smaller and larger combined errors, individual moderate components, FK-only IK, paired degradation from exact, second-loop RMSE and absolute pass counts at <=10 mm full-path RMSE. This engineering threshold differs from the relative band in E230. Intervals descriptive outside primary.",
+  "videos": "For exact and moderate, first pose per observed pass/fail combination of adaptive and measured IK within arm. For large, first pose per arm. Both results side by side. Save all underlying command traces including FK-only."
+}

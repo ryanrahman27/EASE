@@ -1,0 +1,1162 @@
+{
+  "maximum_rad": {
+    "measured_exact": 1.2490009027033011e-15,
+    "fk_exact": 1.3322676295501878e-15,
+    "adaptive": 1.7763568394002505e-15
+  },
+  "commands": 46080,
+  "poses": [
+    {
+      "seed": 2310000,
+      "arm": "PiperX",
+      "difference_rad": {
+        "measured_exact": 2.220446049250313e-16,
+        "fk_exact": 2.220446049250313e-16,
+        "adaptive": 8.534839501805891e-16
+      }
+    },
+    {
+      "seed": 2310001,
+      "arm": "PiperX",
+      "difference_rad": {
+        "measured_exact": 2.220446049250313e-16,
+        "fk_exact": 2.220446049250313e-16,
+        "adaptive": 4.718447854656915e-16
+      }
+    },
+    {
+      "seed": 2310002,
+      "arm": "PiperX",
+      "difference_rad": {
+        "measured_exact": 1.1102230246251565e-16,
+        "fk_exact": 2.220446049250313e-16,
+        "adaptive": 5.377642775528102e-16
+      }
+    },
+    {
+      "seed": 2310003,
+      "arm": "PiperX",
+      "difference_rad": {
+        "measured_exact": 7.936359902593892e-16,
+        "fk_exact": 4.2500725161431774e-16,
+        "adaptive": 2.983724378680108e-16
+      }
+    },
+    {
+      "seed": 2310004,
+      "arm": "PiperX",
+      "difference_rad": {
+        "measured_exact": 2.220446049250313e-16,
+        "fk_exact": 2.220446049250313e-16,
+        "adaptive": 1.1102230246251565e-15
+      }
+    },
+    {
+      "seed": 2310005,
+      "arm": "PiperX",
+      "difference_rad": {
+        "measured_exact": 2.220446049250313e-16,
+        "fk_exact": 2.220446049250313e-16,
+        "adaptive": 4.996003610813204e-16
+      }
+    },
+    {
+      "seed": 2310006,
+      "arm": "PiperX",
+      "difference_rad": {
+        "measured_exact": 2.220446049250313e-16,
+        "fk_exact": 2.220446049250313e-16,
+        "adaptive": 5.551115123125783e-16
+      }
+    },
+    {
+      "seed": 2310007,
+      "arm": "PiperX",
+      "difference_rad": {
+        "measured_exact": 2.220446049250313e-16,
+        "fk_exact": 2.220446049250313e-16,
+        "adaptive": 4.996003610813204e-16
+      }
+    },
+    {
+      "seed": 2310008,
+      "arm": "PiperX",
+      "difference_rad": {
+        "measured_exact": 2.220446049250313e-16,
+        "fk_exact": 2.220446049250313e-16,
+        "adaptive": 4.440892098500626e-16
+      }
+    },
+    {
+      "seed": 2310009,
+      "arm": "PiperX",
+      "difference_rad": {
+        "measured_exact": 2.220446049250313e-16,
+        "fk_exact": 2.220446049250313e-16,
+        "adaptive": 4.440892098500626e-16
+      }
+    },
+    {
+      "seed": 2310010,
+      "arm": "PiperX",
+      "difference_rad": {
+        "measured_exact": 1.1102230246251565e-16,
+        "fk_exact": 1.1102230246251565e-16,
+        "adaptive": 2.220446049250313e-16
+      }
+    },
+    {
+      "seed": 2310011,
+      "arm": "PiperX",
+      "difference_rad": {
+        "measured_exact": 2.220446049250313e-16,
+        "fk_exact": 2.220446049250313e-16,
+        "adaptive": 4.440892098500626e-16
+      }
+    },
+    {
+      "seed": 2310012,
+      "arm": "PiperX",
+      "difference_rad": {
+        "measured_exact": 2.220446049250313e-16,
+        "fk_exact": 2.220446049250313e-16,
+        "adaptive": 4.3021142204224816e-16
+      }
+    },
+    {
+      "seed": 2310013,
+      "arm": "PiperX",
+      "difference_rad": {
+        "measured_exact": 2.220446049250313e-16,
+        "fk_exact": 2.220446049250313e-16,
+        "adaptive": 6.245004513516506e-16
+      }
+    },
+    {
+      "seed": 2310014,
+      "arm": "PiperX",
+      "difference_rad": {
+        "measured_exact": 5.620504062164855e-16,
+        "fk_exact": 5.2562121322097255e-16,
+        "adaptive": 8.881784197001252e-16
+      }
+    },
+    {
+      "seed": 2310015,
+      "arm": "PiperX",
+      "difference_rad": {
+        "measured_exact": 1.1102230246251565e-16,
+        "fk_exact": 1.1102230246251565e-16,
+        "adaptive": 6.938893903907228e-16
+      }
+    },
+    {
+      "seed": 2310016,
+      "arm": "PiperX",
+      "difference_rad": {
+        "measured_exact": 2.220446049250313e-16,
+        "fk_exact": 2.220446049250313e-16,
+        "adaptive": 4.440892098500626e-16
+      }
+    },
+    {
+      "seed": 2310017,
+      "arm": "PiperX",
+      "difference_rad": {
+        "measured_exact": 2.220446049250313e-16,
+        "fk_exact": 2.220446049250313e-16,
+        "adaptive": 4.961309141293668e-16
+      }
+    },
+    {
+      "seed": 2310018,
+      "arm": "PiperX",
+      "difference_rad": {
+        "measured_exact": 2.220446049250313e-16,
+        "fk_exact": 2.220446049250313e-16,
+        "adaptive": 4.163336342344337e-16
+      }
+    },
+    {
+      "seed": 2310019,
+      "arm": "PiperX",
+      "difference_rad": {
+        "measured_exact": 2.220446049250313e-16,
+        "fk_exact": 2.220446049250313e-16,
+        "adaptive": 4.440892098500626e-16
+      }
+    },
+    {
+      "seed": 2310020,
+      "arm": "PiperX",
+      "difference_rad": {
+        "measured_exact": 2.220446049250313e-16,
+        "fk_exact": 2.220446049250313e-16,
+        "adaptive": 1.7763568394002505e-15
+      }
+    },
+    {
+      "seed": 2310021,
+      "arm": "PiperX",
+      "difference_rad": {
+        "measured_exact": 1.1188966420050406e-15,
+        "fk_exact": 9.896597430447684e-16,
+        "adaptive": 3.0531133177191805e-16
+      }
+    },
+    {
+      "seed": 2310022,
+      "arm": "PiperX",
+      "difference_rad": {
+        "measured_exact": 4.996003610813204e-16,
+        "fk_exact": 4.996003610813204e-16,
+        "adaptive": 4.163336342344337e-16
+      }
+    },
+    {
+      "seed": 2310023,
+      "arm": "PiperX",
+      "difference_rad": {
+        "measured_exact": 2.220446049250313e-16,
+        "fk_exact": 2.220446049250313e-16,
+        "adaptive": 1.5543122344752192e-15
+      }
+    },
+    {
+      "seed": 2310024,
+      "arm": "PiperX",
+      "difference_rad": {
+        "measured_exact": 2.220446049250313e-16,
+        "fk_exact": 2.220446049250313e-16,
+        "adaptive": 3.3306690738754696e-16
+      }
+    },
+    {
+      "seed": 2310025,
+      "arm": "PiperX",
+      "difference_rad": {
+        "measured_exact": 2.220446049250313e-16,
+        "fk_exact": 2.220446049250313e-16,
+        "adaptive": 2.498001805406602e-16
+      }
+    },
+    {
+      "seed": 2310026,
+      "arm": "PiperX",
+      "difference_rad": {
+        "measured_exact": 2.220446049250313e-16,
+        "fk_exact": 2.220446049250313e-16,
+        "adaptive": 7.632783294297951e-16
+      }
+    },
+    {
+      "seed": 2310027,
+      "arm": "PiperX",
+      "difference_rad": {
+        "measured_exact": 2.220446049250313e-16,
+        "fk_exact": 2.220446049250313e-16,
+        "adaptive": 4.163336342344337e-16
+      }
+    },
+    {
+      "seed": 2310028,
+      "arm": "PiperX",
+      "difference_rad": {
+        "measured_exact": 2.220446049250313e-16,
+        "fk_exact": 2.220446049250313e-16,
+        "adaptive": 3.3306690738754696e-16
+      }
+    },
+    {
+      "seed": 2310029,
+      "arm": "PiperX",
+      "difference_rad": {
+        "measured_exact": 2.220446049250313e-16,
+        "fk_exact": 2.220446049250313e-16,
+        "adaptive": 1.1102230246251565e-15
+      }
+    },
+    {
+      "seed": 2310030,
+      "arm": "PiperX",
+      "difference_rad": {
+        "measured_exact": 2.220446049250313e-16,
+        "fk_exact": 2.220446049250313e-16,
+        "adaptive": 1.096345236817342e-15
+      }
+    },
+    {
+      "seed": 2310031,
+      "arm": "PiperX",
+      "difference_rad": {
+        "measured_exact": 2.220446049250313e-16,
+        "fk_exact": 2.220446049250313e-16,
+        "adaptive": 1.0547118733938987e-15
+      }
+    },
+    {
+      "seed": 2310100,
+      "arm": "OpenArm",
+      "difference_rad": {
+        "measured_exact": 2.220446049250313e-16,
+        "fk_exact": 2.220446049250313e-16,
+        "adaptive": 2.220446049250313e-16
+      }
+    },
+    {
+      "seed": 2310101,
+      "arm": "OpenArm",
+      "difference_rad": {
+        "measured_exact": 2.220446049250313e-16,
+        "fk_exact": 2.220446049250313e-16,
+        "adaptive": 2.220446049250313e-16
+      }
+    },
+    {
+      "seed": 2310102,
+      "arm": "OpenArm",
+      "difference_rad": {
+        "measured_exact": 2.220446049250313e-16,
+        "fk_exact": 2.220446049250313e-16,
+        "adaptive": 3.885780586188048e-16
+      }
+    },
+    {
+      "seed": 2310103,
+      "arm": "OpenArm",
+      "difference_rad": {
+        "measured_exact": 2.220446049250313e-16,
+        "fk_exact": 2.220446049250313e-16,
+        "adaptive": 2.220446049250313e-16
+      }
+    },
+    {
+      "seed": 2310104,
+      "arm": "OpenArm",
+      "difference_rad": {
+        "measured_exact": 2.220446049250313e-16,
+        "fk_exact": 2.220446049250313e-16,
+        "adaptive": 4.440892098500626e-16
+      }
+    },
+    {
+      "seed": 2310105,
+      "arm": "OpenArm",
+      "difference_rad": {
+        "measured_exact": 2.220446049250313e-16,
+        "fk_exact": 2.220446049250313e-16,
+        "adaptive": 2.220446049250313e-16
+      }
+    },
+    {
+      "seed": 2310106,
+      "arm": "OpenArm",
+      "difference_rad": {
+        "measured_exact": 5.551115123125783e-17,
+        "fk_exact": 5.551115123125783e-17,
+        "adaptive": 2.220446049250313e-16
+      }
+    },
+    {
+      "seed": 2310107,
+      "arm": "OpenArm",
+      "difference_rad": {
+        "measured_exact": 2.220446049250313e-16,
+        "fk_exact": 2.220446049250313e-16,
+        "adaptive": 2.220446049250313e-16
+      }
+    },
+    {
+      "seed": 2310108,
+      "arm": "OpenArm",
+      "difference_rad": {
+        "measured_exact": 2.220446049250313e-16,
+        "fk_exact": 2.220446049250313e-16,
+        "adaptive": 2.220446049250313e-16
+      }
+    },
+    {
+      "seed": 2310109,
+      "arm": "OpenArm",
+      "difference_rad": {
+        "measured_exact": 2.220446049250313e-16,
+        "fk_exact": 2.220446049250313e-16,
+        "adaptive": 4.163336342344337e-16
+      }
+    },
+    {
+      "seed": 2310110,
+      "arm": "OpenArm",
+      "difference_rad": {
+        "measured_exact": 2.220446049250313e-16,
+        "fk_exact": 2.220446049250313e-16,
+        "adaptive": 2.220446049250313e-16
+      }
+    },
+    {
+      "seed": 2310111,
+      "arm": "OpenArm",
+      "difference_rad": {
+        "measured_exact": 6.938893903907228e-17,
+        "fk_exact": 2.220446049250313e-16,
+        "adaptive": 2.220446049250313e-16
+      }
+    },
+    {
+      "seed": 2310112,
+      "arm": "OpenArm",
+      "difference_rad": {
+        "measured_exact": 2.220446049250313e-16,
+        "fk_exact": 2.7755575615628914e-17,
+        "adaptive": 2.220446049250313e-16
+      }
+    },
+    {
+      "seed": 2310113,
+      "arm": "OpenArm",
+      "difference_rad": {
+        "measured_exact": 2.220446049250313e-16,
+        "fk_exact": 2.220446049250313e-16,
+        "adaptive": 2.220446049250313e-16
+      }
+    },
+    {
+      "seed": 2310114,
+      "arm": "OpenArm",
+      "difference_rad": {
+        "measured_exact": 2.220446049250313e-16,
+        "fk_exact": 2.220446049250313e-16,
+        "adaptive": 2.220446049250313e-16
+      }
+    },
+    {
+      "seed": 2310115,
+      "arm": "OpenArm",
+      "difference_rad": {
+        "measured_exact": 2.220446049250313e-16,
+        "fk_exact": 2.220446049250313e-16,
+        "adaptive": 2.220446049250313e-16
+      }
+    },
+    {
+      "seed": 2310116,
+      "arm": "OpenArm",
+      "difference_rad": {
+        "measured_exact": 2.220446049250313e-16,
+        "fk_exact": 2.220446049250313e-16,
+        "adaptive": 2.220446049250313e-16
+      }
+    },
+    {
+      "seed": 2310117,
+      "arm": "OpenArm",
+      "difference_rad": {
+        "measured_exact": 2.220446049250313e-16,
+        "fk_exact": 2.220446049250313e-16,
+        "adaptive": 4.440892098500626e-16
+      }
+    },
+    {
+      "seed": 2310118,
+      "arm": "OpenArm",
+      "difference_rad": {
+        "measured_exact": 2.220446049250313e-16,
+        "fk_exact": 2.220446049250313e-16,
+        "adaptive": 2.220446049250313e-16
+      }
+    },
+    {
+      "seed": 2310119,
+      "arm": "OpenArm",
+      "difference_rad": {
+        "measured_exact": 2.220446049250313e-16,
+        "fk_exact": 2.220446049250313e-16,
+        "adaptive": 2.220446049250313e-16
+      }
+    },
+    {
+      "seed": 2310120,
+      "arm": "OpenArm",
+      "difference_rad": {
+        "measured_exact": 2.220446049250313e-16,
+        "fk_exact": 2.220446049250313e-16,
+        "adaptive": 5.551115123125783e-16
+      }
+    },
+    {
+      "seed": 2310121,
+      "arm": "OpenArm",
+      "difference_rad": {
+        "measured_exact": 5.551115123125783e-17,
+        "fk_exact": 5.551115123125783e-17,
+        "adaptive": 2.220446049250313e-16
+      }
+    },
+    {
+      "seed": 2310122,
+      "arm": "OpenArm",
+      "difference_rad": {
+        "measured_exact": 2.220446049250313e-16,
+        "fk_exact": 2.220446049250313e-16,
+        "adaptive": 2.220446049250313e-16
+      }
+    },
+    {
+      "seed": 2310123,
+      "arm": "OpenArm",
+      "difference_rad": {
+        "measured_exact": 2.220446049250313e-16,
+        "fk_exact": 2.220446049250313e-16,
+        "adaptive": 2.220446049250313e-16
+      }
+    },
+    {
+      "seed": 2310124,
+      "arm": "OpenArm",
+      "difference_rad": {
+        "measured_exact": 2.220446049250313e-16,
+        "fk_exact": 2.220446049250313e-16,
+        "adaptive": 2.220446049250313e-16
+      }
+    },
+    {
+      "seed": 2310125,
+      "arm": "OpenArm",
+      "difference_rad": {
+        "measured_exact": 2.220446049250313e-16,
+        "fk_exact": 6.071532165918825e-17,
+        "adaptive": 2.220446049250313e-16
+      }
+    },
+    {
+      "seed": 2310126,
+      "arm": "OpenArm",
+      "difference_rad": {
+        "measured_exact": 2.220446049250313e-16,
+        "fk_exact": 2.220446049250313e-16,
+        "adaptive": 3.608224830031759e-16
+      }
+    },
+    {
+      "seed": 2310127,
+      "arm": "OpenArm",
+      "difference_rad": {
+        "measured_exact": 2.220446049250313e-16,
+        "fk_exact": 2.220446049250313e-16,
+        "adaptive": 4.996003610813204e-16
+      }
+    },
+    {
+      "seed": 2310128,
+      "arm": "OpenArm",
+      "difference_rad": {
+        "measured_exact": 2.220446049250313e-16,
+        "fk_exact": 2.220446049250313e-16,
+        "adaptive": 2.220446049250313e-16
+      }
+    },
+    {
+      "seed": 2310129,
+      "arm": "OpenArm",
+      "difference_rad": {
+        "measured_exact": 2.220446049250313e-16,
+        "fk_exact": 2.220446049250313e-16,
+        "adaptive": 2.220446049250313e-16
+      }
+    },
+    {
+      "seed": 2310130,
+      "arm": "OpenArm",
+      "difference_rad": {
+        "measured_exact": 2.220446049250313e-16,
+        "fk_exact": 5.551115123125783e-17,
+        "adaptive": 2.7755575615628914e-16
+      }
+    },
+    {
+      "seed": 2310131,
+      "arm": "OpenArm",
+      "difference_rad": {
+        "measured_exact": 2.220446049250313e-16,
+        "fk_exact": 7.632783294297951e-17,
+        "adaptive": 2.220446049250313e-16
+      }
+    },
+    {
+      "seed": 2310200,
+      "arm": "Panda",
+      "difference_rad": {
+        "measured_exact": 2.220446049250313e-16,
+        "fk_exact": 2.220446049250313e-16,
+        "adaptive": 2.96637714392034e-16
+      }
+    },
+    {
+      "seed": 2310201,
+      "arm": "Panda",
+      "difference_rad": {
+        "measured_exact": 2.220446049250313e-16,
+        "fk_exact": 2.220446049250313e-16,
+        "adaptive": 2.7755575615628914e-16
+      }
+    },
+    {
+      "seed": 2310202,
+      "arm": "Panda",
+      "difference_rad": {
+        "measured_exact": 2.220446049250313e-16,
+        "fk_exact": 2.220446049250313e-16,
+        "adaptive": 9.43689570931383e-16
+      }
+    },
+    {
+      "seed": 2310203,
+      "arm": "Panda",
+      "difference_rad": {
+        "measured_exact": 2.220446049250313e-16,
+        "fk_exact": 2.220446049250313e-16,
+        "adaptive": 6.323067069935462e-16
+      }
+    },
+    {
+      "seed": 2310204,
+      "arm": "Panda",
+      "difference_rad": {
+        "measured_exact": 2.220446049250313e-16,
+        "fk_exact": 2.220446049250313e-16,
+        "adaptive": 1.4432899320127035e-15
+      }
+    },
+    {
+      "seed": 2310205,
+      "arm": "Panda",
+      "difference_rad": {
+        "measured_exact": 2.220446049250313e-16,
+        "fk_exact": 2.220446049250313e-16,
+        "adaptive": 8.881784197001252e-16
+      }
+    },
+    {
+      "seed": 2310206,
+      "arm": "Panda",
+      "difference_rad": {
+        "measured_exact": 1.2212453270876722e-15,
+        "fk_exact": 1.1657341758564144e-15,
+        "adaptive": 4.440892098500626e-16
+      }
+    },
+    {
+      "seed": 2310207,
+      "arm": "Panda",
+      "difference_rad": {
+        "measured_exact": 2.220446049250313e-16,
+        "fk_exact": 2.220446049250313e-16,
+        "adaptive": 4.996003610813204e-16
+      }
+    },
+    {
+      "seed": 2310208,
+      "arm": "Panda",
+      "difference_rad": {
+        "measured_exact": 2.220446049250313e-16,
+        "fk_exact": 2.220446049250313e-16,
+        "adaptive": 2.7755575615628914e-16
+      }
+    },
+    {
+      "seed": 2310209,
+      "arm": "Panda",
+      "difference_rad": {
+        "measured_exact": 4.85722573273506e-16,
+        "fk_exact": 7.355227538141662e-16,
+        "adaptive": 7.806255641895632e-16
+      }
+    },
+    {
+      "seed": 2310210,
+      "arm": "Panda",
+      "difference_rad": {
+        "measured_exact": 2.220446049250313e-16,
+        "fk_exact": 2.220446049250313e-16,
+        "adaptive": 9.43689570931383e-16
+      }
+    },
+    {
+      "seed": 2310211,
+      "arm": "Panda",
+      "difference_rad": {
+        "measured_exact": 2.220446049250313e-16,
+        "fk_exact": 2.220446049250313e-16,
+        "adaptive": 2.220446049250313e-16
+      }
+    },
+    {
+      "seed": 2310212,
+      "arm": "Panda",
+      "difference_rad": {
+        "measured_exact": 2.220446049250313e-16,
+        "fk_exact": 2.220446049250313e-16,
+        "adaptive": 4.891920202254596e-16
+      }
+    },
+    {
+      "seed": 2310213,
+      "arm": "Panda",
+      "difference_rad": {
+        "measured_exact": 2.220446049250313e-16,
+        "fk_exact": 2.220446049250313e-16,
+        "adaptive": 5.238864897449957e-16
+      }
+    },
+    {
+      "seed": 2310214,
+      "arm": "Panda",
+      "difference_rad": {
+        "measured_exact": 2.220446049250313e-16,
+        "fk_exact": 2.220446049250313e-16,
+        "adaptive": 7.216449660063518e-16
+      }
+    },
+    {
+      "seed": 2310215,
+      "arm": "Panda",
+      "difference_rad": {
+        "measured_exact": 2.220446049250313e-16,
+        "fk_exact": 2.220446049250313e-16,
+        "adaptive": 6.106226635438361e-16
+      }
+    },
+    {
+      "seed": 2310216,
+      "arm": "Panda",
+      "difference_rad": {
+        "measured_exact": 2.220446049250313e-16,
+        "fk_exact": 2.220446049250313e-16,
+        "adaptive": 2.220446049250313e-16
+      }
+    },
+    {
+      "seed": 2310217,
+      "arm": "Panda",
+      "difference_rad": {
+        "measured_exact": 7.494005416219807e-16,
+        "fk_exact": 7.494005416219807e-16,
+        "adaptive": 8.881784197001252e-16
+      }
+    },
+    {
+      "seed": 2310218,
+      "arm": "Panda",
+      "difference_rad": {
+        "measured_exact": 2.220446049250313e-16,
+        "fk_exact": 2.220446049250313e-16,
+        "adaptive": 4.440892098500626e-16
+      }
+    },
+    {
+      "seed": 2310219,
+      "arm": "Panda",
+      "difference_rad": {
+        "measured_exact": 2.220446049250313e-16,
+        "fk_exact": 2.220446049250313e-16,
+        "adaptive": 2.220446049250313e-16
+      }
+    },
+    {
+      "seed": 2310220,
+      "arm": "Panda",
+      "difference_rad": {
+        "measured_exact": 2.220446049250313e-16,
+        "fk_exact": 2.220446049250313e-16,
+        "adaptive": 8.465450562766819e-16
+      }
+    },
+    {
+      "seed": 2310221,
+      "arm": "Panda",
+      "difference_rad": {
+        "measured_exact": 4.996003610813204e-16,
+        "fk_exact": 5.273559366969494e-16,
+        "adaptive": 6.661338147750939e-16
+      }
+    },
+    {
+      "seed": 2310222,
+      "arm": "Panda",
+      "difference_rad": {
+        "measured_exact": 2.220446049250313e-16,
+        "fk_exact": 2.220446049250313e-16,
+        "adaptive": 4.440892098500626e-16
+      }
+    },
+    {
+      "seed": 2310223,
+      "arm": "Panda",
+      "difference_rad": {
+        "measured_exact": 2.220446049250313e-16,
+        "fk_exact": 2.220446049250313e-16,
+        "adaptive": 1.3322676295501878e-15
+      }
+    },
+    {
+      "seed": 2310224,
+      "arm": "Panda",
+      "difference_rad": {
+        "measured_exact": 5.898059818321144e-16,
+        "fk_exact": 7.91033905045424e-16,
+        "adaptive": 1.1379786002407855e-15
+      }
+    },
+    {
+      "seed": 2310225,
+      "arm": "Panda",
+      "difference_rad": {
+        "measured_exact": 4.440892098500626e-16,
+        "fk_exact": 5.967448757360216e-16,
+        "adaptive": 6.869504964868156e-16
+      }
+    },
+    {
+      "seed": 2310226,
+      "arm": "Panda",
+      "difference_rad": {
+        "measured_exact": 1.2490009027033011e-15,
+        "fk_exact": 1.3322676295501878e-15,
+        "adaptive": 6.661338147750939e-16
+      }
+    },
+    {
+      "seed": 2310227,
+      "arm": "Panda",
+      "difference_rad": {
+        "measured_exact": 6.106226635438361e-16,
+        "fk_exact": 4.996003610813204e-16,
+        "adaptive": 8.881784197001252e-16
+      }
+    },
+    {
+      "seed": 2310228,
+      "arm": "Panda",
+      "difference_rad": {
+        "measured_exact": 2.220446049250313e-16,
+        "fk_exact": 2.220446049250313e-16,
+        "adaptive": 2.636779683484747e-16
+      }
+    },
+    {
+      "seed": 2310229,
+      "arm": "Panda",
+      "difference_rad": {
+        "measured_exact": 2.220446049250313e-16,
+        "fk_exact": 2.220446049250313e-16,
+        "adaptive": 4.440892098500626e-16
+      }
+    },
+    {
+      "seed": 2310230,
+      "arm": "Panda",
+      "difference_rad": {
+        "measured_exact": 2.220446049250313e-16,
+        "fk_exact": 2.220446049250313e-16,
+        "adaptive": 4.996003610813204e-16
+      }
+    },
+    {
+      "seed": 2310231,
+      "arm": "Panda",
+      "difference_rad": {
+        "measured_exact": 2.220446049250313e-16,
+        "fk_exact": 2.220446049250313e-16,
+        "adaptive": 6.661338147750939e-16
+      }
+    },
+    {
+      "seed": 2310300,
+      "arm": "Kinova",
+      "difference_rad": {
+        "measured_exact": 4.440892098500626e-16,
+        "fk_exact": 2.220446049250313e-16,
+        "adaptive": 2.220446049250313e-16
+      }
+    },
+    {
+      "seed": 2310301,
+      "arm": "Kinova",
+      "difference_rad": {
+        "measured_exact": 4.440892098500626e-16,
+        "fk_exact": 4.440892098500626e-16,
+        "adaptive": 4.440892098500626e-16
+      }
+    },
+    {
+      "seed": 2310302,
+      "arm": "Kinova",
+      "difference_rad": {
+        "measured_exact": 4.440892098500626e-16,
+        "fk_exact": 4.440892098500626e-16,
+        "adaptive": 6.661338147750939e-16
+      }
+    },
+    {
+      "seed": 2310303,
+      "arm": "Kinova",
+      "difference_rad": {
+        "measured_exact": 4.996003610813204e-16,
+        "fk_exact": 4.440892098500626e-16,
+        "adaptive": 4.440892098500626e-16
+      }
+    },
+    {
+      "seed": 2310304,
+      "arm": "Kinova",
+      "difference_rad": {
+        "measured_exact": 4.440892098500626e-16,
+        "fk_exact": 4.440892098500626e-16,
+        "adaptive": 4.440892098500626e-16
+      }
+    },
+    {
+      "seed": 2310305,
+      "arm": "Kinova",
+      "difference_rad": {
+        "measured_exact": 4.440892098500626e-16,
+        "fk_exact": 4.440892098500626e-16,
+        "adaptive": 4.440892098500626e-16
+      }
+    },
+    {
+      "seed": 2310306,
+      "arm": "Kinova",
+      "difference_rad": {
+        "measured_exact": 4.440892098500626e-16,
+        "fk_exact": 4.440892098500626e-16,
+        "adaptive": 9.159339953157541e-16
+      }
+    },
+    {
+      "seed": 2310307,
+      "arm": "Kinova",
+      "difference_rad": {
+        "measured_exact": 8.881784197001252e-16,
+        "fk_exact": 8.881784197001252e-16,
+        "adaptive": 4.440892098500626e-16
+      }
+    },
+    {
+      "seed": 2310308,
+      "arm": "Kinova",
+      "difference_rad": {
+        "measured_exact": 4.440892098500626e-16,
+        "fk_exact": 4.440892098500626e-16,
+        "adaptive": 4.440892098500626e-16
+      }
+    },
+    {
+      "seed": 2310309,
+      "arm": "Kinova",
+      "difference_rad": {
+        "measured_exact": 4.440892098500626e-16,
+        "fk_exact": 4.440892098500626e-16,
+        "adaptive": 4.440892098500626e-16
+      }
+    },
+    {
+      "seed": 2310310,
+      "arm": "Kinova",
+      "difference_rad": {
+        "measured_exact": 4.440892098500626e-16,
+        "fk_exact": 4.440892098500626e-16,
+        "adaptive": 4.440892098500626e-16
+      }
+    },
+    {
+      "seed": 2310311,
+      "arm": "Kinova",
+      "difference_rad": {
+        "measured_exact": 4.440892098500626e-16,
+        "fk_exact": 4.440892098500626e-16,
+        "adaptive": 4.440892098500626e-16
+      }
+    },
+    {
+      "seed": 2310312,
+      "arm": "Kinova",
+      "difference_rad": {
+        "measured_exact": 4.440892098500626e-16,
+        "fk_exact": 4.440892098500626e-16,
+        "adaptive": 4.440892098500626e-16
+      }
+    },
+    {
+      "seed": 2310313,
+      "arm": "Kinova",
+      "difference_rad": {
+        "measured_exact": 4.440892098500626e-16,
+        "fk_exact": 4.440892098500626e-16,
+        "adaptive": 4.440892098500626e-16
+      }
+    },
+    {
+      "seed": 2310314,
+      "arm": "Kinova",
+      "difference_rad": {
+        "measured_exact": 4.440892098500626e-16,
+        "fk_exact": 4.440892098500626e-16,
+        "adaptive": 4.440892098500626e-16
+      }
+    },
+    {
+      "seed": 2310315,
+      "arm": "Kinova",
+      "difference_rad": {
+        "measured_exact": 4.440892098500626e-16,
+        "fk_exact": 4.440892098500626e-16,
+        "adaptive": 4.440892098500626e-16
+      }
+    },
+    {
+      "seed": 2310316,
+      "arm": "Kinova",
+      "difference_rad": {
+        "measured_exact": 9.506284648352903e-16,
+        "fk_exact": 8.881784197001252e-16,
+        "adaptive": 4.440892098500626e-16
+      }
+    },
+    {
+      "seed": 2310317,
+      "arm": "Kinova",
+      "difference_rad": {
+        "measured_exact": 4.440892098500626e-16,
+        "fk_exact": 4.440892098500626e-16,
+        "adaptive": 5.273559366969494e-16
+      }
+    },
+    {
+      "seed": 2310318,
+      "arm": "Kinova",
+      "difference_rad": {
+        "measured_exact": 4.440892098500626e-16,
+        "fk_exact": 4.440892098500626e-16,
+        "adaptive": 4.440892098500626e-16
+      }
+    },
+    {
+      "seed": 2310319,
+      "arm": "Kinova",
+      "difference_rad": {
+        "measured_exact": 4.440892098500626e-16,
+        "fk_exact": 4.440892098500626e-16,
+        "adaptive": 4.440892098500626e-16
+      }
+    },
+    {
+      "seed": 2310320,
+      "arm": "Kinova",
+      "difference_rad": {
+        "measured_exact": 4.440892098500626e-16,
+        "fk_exact": 4.440892098500626e-16,
+        "adaptive": 4.440892098500626e-16
+      }
+    },
+    {
+      "seed": 2310321,
+      "arm": "Kinova",
+      "difference_rad": {
+        "measured_exact": 4.440892098500626e-16,
+        "fk_exact": 4.440892098500626e-16,
+        "adaptive": 4.440892098500626e-16
+      }
+    },
+    {
+      "seed": 2310322,
+      "arm": "Kinova",
+      "difference_rad": {
+        "measured_exact": 4.440892098500626e-16,
+        "fk_exact": 4.440892098500626e-16,
+        "adaptive": 4.440892098500626e-16
+      }
+    },
+    {
+      "seed": 2310323,
+      "arm": "Kinova",
+      "difference_rad": {
+        "measured_exact": 4.440892098500626e-16,
+        "fk_exact": 4.440892098500626e-16,
+        "adaptive": 4.440892098500626e-16
+      }
+    },
+    {
+      "seed": 2310324,
+      "arm": "Kinova",
+      "difference_rad": {
+        "measured_exact": 4.440892098500626e-16,
+        "fk_exact": 4.440892098500626e-16,
+        "adaptive": 8.881784197001252e-16
+      }
+    },
+    {
+      "seed": 2310325,
+      "arm": "Kinova",
+      "difference_rad": {
+        "measured_exact": 4.440892098500626e-16,
+        "fk_exact": 4.440892098500626e-16,
+        "adaptive": 4.440892098500626e-16
+      }
+    },
+    {
+      "seed": 2310326,
+      "arm": "Kinova",
+      "difference_rad": {
+        "measured_exact": 4.440892098500626e-16,
+        "fk_exact": 4.440892098500626e-16,
+        "adaptive": 4.440892098500626e-16
+      }
+    },
+    {
+      "seed": 2310327,
+      "arm": "Kinova",
+      "difference_rad": {
+        "measured_exact": 4.440892098500626e-16,
+        "fk_exact": 4.440892098500626e-16,
+        "adaptive": 8.881784197001252e-16
+      }
+    },
+    {
+      "seed": 2310328,
+      "arm": "Kinova",
+      "difference_rad": {
+        "measured_exact": 4.440892098500626e-16,
+        "fk_exact": 4.440892098500626e-16,
+        "adaptive": 4.718447854656915e-16
+      }
+    },
+    {
+      "seed": 2310329,
+      "arm": "Kinova",
+      "difference_rad": {
+        "measured_exact": 4.440892098500626e-16,
+        "fk_exact": 4.440892098500626e-16,
+        "adaptive": 1.6792123247455493e-15
+      }
+    },
+    {
+      "seed": 2310330,
+      "arm": "Kinova",
+      "difference_rad": {
+        "measured_exact": 4.440892098500626e-16,
+        "fk_exact": 4.440892098500626e-16,
+        "adaptive": 4.440892098500626e-16
+      }
+    },
+    {
+      "seed": 2310331,
+      "arm": "Kinova",
+      "difference_rad": {
+        "measured_exact": 4.440892098500626e-16,
+        "fk_exact": 4.440892098500626e-16,
+        "adaptive": 4.440892098500626e-16
+      }
+    }
+  ]
+}
