@@ -1,0 +1,13 @@
+{
+  "seed": 22610000,
+  "max_xyz_difference_m": {
+    "E120_pre_xyz": 0.0,
+    "E120_0_xyz": 0.0,
+    "E120_30_xyz": 0.0,
+    "E120_60_xyz": 0.0,
+    "ridge_pre_xyz": 0.0,
+    "ridge_0_xyz": 0.0,
+    "ridge_30_xyz": 0.0,
+    "ridge_60_xyz": 0.0
+  }
+}

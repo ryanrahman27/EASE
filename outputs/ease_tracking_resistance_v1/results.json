@@ -1,0 +1,635 @@
+{
+  "primary": 60,
+  "order": [
+    "E120",
+    "ridge"
+  ],
+  "by_angle": {
+    "0": {
+      "n": 160,
+      "passes": [
+        160,
+        160
+      ],
+      "rates_percent": [
+        100.0,
+        100.0
+      ],
+      "gain_pp": 0.0,
+      "interval_pp": [
+        0.0,
+        0.0
+      ],
+      "higher": false,
+      "at_least_five_pp": false,
+      "pairs": {
+        "both": 160,
+        "E120_only": 0,
+        "ridge_only": 0,
+        "neither": 0
+      },
+      "family_counts": {
+        "ZYYYZY": [
+          8,
+          8
+        ],
+        "ZYYXXZ": [
+          8,
+          8
+        ],
+        "ZYZXZY": [
+          8,
+          8
+        ],
+        "ZYYYYX": [
+          8,
+          8
+        ],
+        "ZYXZYY": [
+          8,
+          8
+        ],
+        "ZYYZXY": [
+          8,
+          8
+        ],
+        "ZYYZXZ": [
+          8,
+          8
+        ],
+        "ZYZZXZ": [
+          8,
+          8
+        ],
+        "ZYYXZZ": [
+          8,
+          8
+        ],
+        "ZYZZYX": [
+          8,
+          8
+        ],
+        "ZYXXYZ": [
+          8,
+          8
+        ],
+        "ZYXXZZ": [
+          8,
+          8
+        ],
+        "ZYYXXX": [
+          8,
+          8
+        ],
+        "ZYXYZZ": [
+          8,
+          8
+        ],
+        "ZYZYZZ": [
+          8,
+          8
+        ],
+        "ZYYYXY": [
+          8,
+          8
+        ],
+        "ZYYYYY": [
+          8,
+          8
+        ],
+        "ZYXZXY": [
+          8,
+          8
+        ],
+        "ZYXYZX": [
+          8,
+          8
+        ],
+        "ZYYZZY": [
+          8,
+          8
+        ]
+      },
+      "families_win_tie_loss": [
+        0,
+        20,
+        0
+      ],
+      "absolute_3mm": [
+        0,
+        0
+      ],
+      "shared_reference_passes": [
+        155,
+        153
+      ],
+      "mean_post_mm": [
+        6.272315020815235,
+        6.594240552789463
+      ]
+    },
+    "30": {
+      "n": 160,
+      "passes": [
+        152,
+        136
+      ],
+      "rates_percent": [
+        95.0,
+        85.0
+      ],
+      "gain_pp": 10.0,
+      "interval_pp": [
+        3.125,
+        18.125
+      ],
+      "higher": true,
+      "at_least_five_pp": true,
+      "pairs": {
+        "both": 133,
+        "E120_only": 19,
+        "ridge_only": 3,
+        "neither": 5
+      },
+      "family_counts": {
+        "ZYYYZY": [
+          8,
+          7
+        ],
+        "ZYYXXZ": [
+          7,
+          7
+        ],
+        "ZYZXZY": [
+          8,
+          6
+        ],
+        "ZYYYYX": [
+          8,
+          6
+        ],
+        "ZYXZYY": [
+          7,
+          4
+        ],
+        "ZYYZXY": [
+          8,
+          8
+        ],
+        "ZYYZXZ": [
+          8,
+          6
+        ],
+        "ZYZZXZ": [
+          8,
+          8
+        ],
+        "ZYYXZZ": [
+          7,
+          7
+        ],
+        "ZYZZYX": [
+          8,
+          8
+        ],
+        "ZYXXYZ": [
+          8,
+          7
+        ],
+        "ZYXXZZ": [
+          7,
+          7
+        ],
+        "ZYYXXX": [
+          8,
+          8
+        ],
+        "ZYXYZZ": [
+          7,
+          6
+        ],
+        "ZYZYZZ": [
+          8,
+          7
+        ],
+        "ZYYYXY": [
+          8,
+          8
+        ],
+        "ZYYYYY": [
+          7,
+          8
+        ],
+        "ZYXZXY": [
+          8,
+          3
+        ],
+        "ZYXYZX": [
+          6,
+          7
+        ],
+        "ZYYZZY": [
+          8,
+          8
+        ]
+      },
+      "families_win_tie_loss": [
+        9,
+        9,
+        2
+      ],
+      "absolute_3mm": [
+        0,
+        0
+      ],
+      "shared_reference_passes": [
+        151,
+        129
+      ],
+      "mean_post_mm": [
+        6.397161881891768,
+        6.841862045228678
+      ]
+    },
+    "60": {
+      "n": 160,
+      "passes": [
+        116,
+        91
+      ],
+      "rates_percent": [
+        72.5,
+        56.875
+      ],
+      "gain_pp": 15.625,
+      "interval_pp": [
+        6.875,
+        23.75
+      ],
+      "higher": true,
+      "at_least_five_pp": true,
+      "pairs": {
+        "both": 82,
+        "E120_only": 34,
+        "ridge_only": 9,
+        "neither": 35
+      },
+      "family_counts": {
+        "ZYYYZY": [
+          5,
+          4
+        ],
+        "ZYYXXZ": [
+          5,
+          4
+        ],
+        "ZYZXZY": [
+          7,
+          6
+        ],
+        "ZYYYYX": [
+          7,
+          6
+        ],
+        "ZYXZYY": [
+          4,
+          2
+        ],
+        "ZYYZXY": [
+          7,
+          5
+        ],
+        "ZYYZXZ": [
+          4,
+          1
+        ],
+        "ZYZZXZ": [
+          7,
+          8
+        ],
+        "ZYYXZZ": [
+          8,
+          6
+        ],
+        "ZYZZYX": [
+          7,
+          4
+        ],
+        "ZYXXYZ": [
+          7,
+          4
+        ],
+        "ZYXXZZ": [
+          6,
+          2
+        ],
+        "ZYYXXX": [
+          5,
+          6
+        ],
+        "ZYXYZZ": [
+          5,
+          6
+        ],
+        "ZYZYZZ": [
+          5,
+          5
+        ],
+        "ZYYYXY": [
+          8,
+          7
+        ],
+        "ZYYYYY": [
+          6,
+          3
+        ],
+        "ZYXZXY": [
+          3,
+          1
+        ],
+        "ZYXYZX": [
+          5,
+          7
+        ],
+        "ZYYZZY": [
+          5,
+          4
+        ]
+      },
+      "families_win_tie_loss": [
+        15,
+        1,
+        4
+      ],
+      "absolute_3mm": [
+        0,
+        0
+      ],
+      "shared_reference_passes": [
+        114,
+        83
+      ],
+      "mean_post_mm": [
+        6.865851443867347,
+        8.268233996128767
+      ]
+    },
+    "90": {
+      "n": 160,
+      "passes": [
+        78,
+        60
+      ],
+      "rates_percent": [
+        48.75,
+        37.5
+      ],
+      "gain_pp": 11.25,
+      "interval_pp": [
+        4.375,
+        18.75
+      ],
+      "higher": true,
+      "at_least_five_pp": true,
+      "pairs": {
+        "both": 47,
+        "E120_only": 31,
+        "ridge_only": 13,
+        "neither": 69
+      },
+      "family_counts": {
+        "ZYYYZY": [
+          5,
+          3
+        ],
+        "ZYYXXZ": [
+          5,
+          4
+        ],
+        "ZYZXZY": [
+          6,
+          5
+        ],
+        "ZYYYYX": [
+          5,
+          5
+        ],
+        "ZYXZYY": [
+          3,
+          2
+        ],
+        "ZYYZXY": [
+          5,
+          4
+        ],
+        "ZYYZXZ": [
+          0,
+          0
+        ],
+        "ZYZZXZ": [
+          4,
+          6
+        ],
+        "ZYYXZZ": [
+          5,
+          5
+        ],
+        "ZYZZYX": [
+          6,
+          5
+        ],
+        "ZYXXYZ": [
+          4,
+          4
+        ],
+        "ZYXXZZ": [
+          2,
+          1
+        ],
+        "ZYYXXX": [
+          2,
+          3
+        ],
+        "ZYXYZZ": [
+          5,
+          4
+        ],
+        "ZYZYZZ": [
+          1,
+          0
+        ],
+        "ZYYYXY": [
+          6,
+          3
+        ],
+        "ZYYYYY": [
+          5,
+          1
+        ],
+        "ZYXZXY": [
+          2,
+          1
+        ],
+        "ZYXYZX": [
+          6,
+          3
+        ],
+        "ZYYZZY": [
+          1,
+          1
+        ]
+      },
+      "families_win_tie_loss": [
+        13,
+        5,
+        2
+      ],
+      "absolute_3mm": [
+        0,
+        0
+      ],
+      "shared_reference_passes": [
+        84,
+        55
+      ],
+      "mean_post_mm": [
+        8.109418580327235,
+        11.523030474459423
+      ]
+    },
+    "-60": {
+      "n": 160,
+      "passes": [
+        110,
+        90
+      ],
+      "rates_percent": [
+        68.75,
+        56.25
+      ],
+      "gain_pp": 12.5,
+      "interval_pp": [
+        4.375,
+        21.25
+      ],
+      "higher": true,
+      "at_least_five_pp": true,
+      "pairs": {
+        "both": 75,
+        "E120_only": 35,
+        "ridge_only": 15,
+        "neither": 35
+      },
+      "family_counts": {
+        "ZYYYZY": [
+          5,
+          6
+        ],
+        "ZYYXXZ": [
+          6,
+          6
+        ],
+        "ZYZXZY": [
+          7,
+          5
+        ],
+        "ZYYYYX": [
+          6,
+          5
+        ],
+        "ZYXZYY": [
+          4,
+          3
+        ],
+        "ZYYZXY": [
+          7,
+          6
+        ],
+        "ZYYZXZ": [
+          0,
+          1
+        ],
+        "ZYZZXZ": [
+          8,
+          8
+        ],
+        "ZYYXZZ": [
+          5,
+          6
+        ],
+        "ZYZZYX": [
+          6,
+          6
+        ],
+        "ZYXXYZ": [
+          5,
+          1
+        ],
+        "ZYXXZZ": [
+          5,
+          3
+        ],
+        "ZYYXXX": [
+          7,
+          6
+        ],
+        "ZYXYZZ": [
+          6,
+          6
+        ],
+        "ZYZYZZ": [
+          5,
+          5
+        ],
+        "ZYYYXY": [
+          4,
+          2
+        ],
+        "ZYYYYY": [
+          7,
+          5
+        ],
+        "ZYXZXY": [
+          6,
+          1
+        ],
+        "ZYXYZX": [
+          6,
+          6
+        ],
+        "ZYYZZY": [
+          5,
+          3
+        ]
+      },
+      "families_win_tie_loss": [
+        11,
+        6,
+        3
+      ],
+      "absolute_3mm": [
+        0,
+        0
+      ],
+      "shared_reference_passes": [
+        109,
+        90
+      ],
+      "mean_post_mm": [
+        7.18589568046094,
+        8.36879107317866
+      ]
+    }
+  },
+  "substep_travel_mm": {
+    "mean": 11.860572362795002,
+    "min": 3.1784235987075053,
+    "max": 27.86515685335315,
+    "max_paired_difference": 0.0
+  },
+  "travel_mm": {
+    "mean": 11.799501608437721,
+    "min": 3.1243284315277005,
+    "max": 27.841535468750525
+  }
+}

@@ -562,5 +562,11 @@
     "folder": "outputs/ease_online_recovery_v1",
     "report_exists": true,
     "videos": 5
+  },
+  {
+    "experiment": "E226",
+    "folder": "outputs/ease_tracking_resistance_v1",
+    "report_exists": true,
+    "videos": 4
   }
 ]

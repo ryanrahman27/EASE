@@ -1,0 +1,402 @@
+[
+  {
+    "family": "ZYYYZY",
+    "angle": 30,
+    "compiled_tip_error_m": 5.958089221943807e-10
+  },
+  {
+    "family": "ZYYYZY",
+    "angle": 60,
+    "compiled_tip_error_m": 5.860229480156673e-10
+  },
+  {
+    "family": "ZYYYZY",
+    "angle": 90,
+    "compiled_tip_error_m": 3.882315336228415e-10
+  },
+  {
+    "family": "ZYYYZY",
+    "angle": -60,
+    "compiled_tip_error_m": 4.888043445150997e-10
+  },
+  {
+    "family": "ZYYXXZ",
+    "angle": 30,
+    "compiled_tip_error_m": 2.6053162381322346e-11
+  },
+  {
+    "family": "ZYYXXZ",
+    "angle": 60,
+    "compiled_tip_error_m": 5.161850222020725e-12
+  },
+  {
+    "family": "ZYYXXZ",
+    "angle": 90,
+    "compiled_tip_error_m": 3.245333067066415e-14
+  },
+  {
+    "family": "ZYYXXZ",
+    "angle": -60,
+    "compiled_tip_error_m": 1.4437663789648269e-11
+  },
+  {
+    "family": "ZYZXZY",
+    "angle": 30,
+    "compiled_tip_error_m": 1.7449269682203233e-12
+  },
+  {
+    "family": "ZYZXZY",
+    "angle": 60,
+    "compiled_tip_error_m": 7.117042094932217e-13
+  },
+  {
+    "family": "ZYZXZY",
+    "angle": 90,
+    "compiled_tip_error_m": 4.322415256007892e-12
+  },
+  {
+    "family": "ZYZXZY",
+    "angle": -60,
+    "compiled_tip_error_m": 3.1870727170477098e-12
+  },
+  {
+    "family": "ZYYYYX",
+    "angle": 30,
+    "compiled_tip_error_m": 3.781918792392206e-10
+  },
+  {
+    "family": "ZYYYYX",
+    "angle": 60,
+    "compiled_tip_error_m": 1.900911323185474e-10
+  },
+  {
+    "family": "ZYYYYX",
+    "angle": 90,
+    "compiled_tip_error_m": 1.0303444039847598e-10
+  },
+  {
+    "family": "ZYYYYX",
+    "angle": -60,
+    "compiled_tip_error_m": 3.281560264997628e-10
+  },
+  {
+    "family": "ZYXZYY",
+    "angle": 30,
+    "compiled_tip_error_m": 1.1482971636454913e-11
+  },
+  {
+    "family": "ZYXZYY",
+    "angle": 60,
+    "compiled_tip_error_m": 3.139394867175214e-11
+  },
+  {
+    "family": "ZYXZYY",
+    "angle": 90,
+    "compiled_tip_error_m": 9.693482041101651e-12
+  },
+  {
+    "family": "ZYXZYY",
+    "angle": -60,
+    "compiled_tip_error_m": 3.2350926852471564e-11
+  },
+  {
+    "family": "ZYYZXY",
+    "angle": 30,
+    "compiled_tip_error_m": 1.8136809765018205e-12
+  },
+  {
+    "family": "ZYYZXY",
+    "angle": 60,
+    "compiled_tip_error_m": 7.595776036910902e-12
+  },
+  {
+    "family": "ZYYZXY",
+    "angle": 90,
+    "compiled_tip_error_m": 2.2511648537286572e-11
+  },
+  {
+    "family": "ZYYZXY",
+    "angle": -60,
+    "compiled_tip_error_m": 2.4642130280933994e-11
+  },
+  {
+    "family": "ZYYZXZ",
+    "angle": 30,
+    "compiled_tip_error_m": 5.4780355872018754e-11
+  },
+  {
+    "family": "ZYYZXZ",
+    "angle": 60,
+    "compiled_tip_error_m": 2.6519047197012793e-10
+  },
+  {
+    "family": "ZYYZXZ",
+    "angle": 90,
+    "compiled_tip_error_m": 5.961888023941839e-10
+  },
+  {
+    "family": "ZYYZXZ",
+    "angle": -60,
+    "compiled_tip_error_m": 3.0887785721713705e-10
+  },
+  {
+    "family": "ZYZZXZ",
+    "angle": 30,
+    "compiled_tip_error_m": 8.489044824103196e-11
+  },
+  {
+    "family": "ZYZZXZ",
+    "angle": 60,
+    "compiled_tip_error_m": 5.87962930011914e-11
+  },
+  {
+    "family": "ZYZZXZ",
+    "angle": 90,
+    "compiled_tip_error_m": 3.34988427444312e-11
+  },
+  {
+    "family": "ZYZZXZ",
+    "angle": -60,
+    "compiled_tip_error_m": 5.918205084878073e-11
+  },
+  {
+    "family": "ZYYXZZ",
+    "angle": 30,
+    "compiled_tip_error_m": 4.476162117103504e-13
+  },
+  {
+    "family": "ZYYXZZ",
+    "angle": 60,
+    "compiled_tip_error_m": 5.101852580133411e-13
+  },
+  {
+    "family": "ZYYXZZ",
+    "angle": 90,
+    "compiled_tip_error_m": 1.82528707952386e-11
+  },
+  {
+    "family": "ZYYXZZ",
+    "angle": -60,
+    "compiled_tip_error_m": 5.320425971697861e-13
+  },
+  {
+    "family": "ZYZZYX",
+    "angle": 30,
+    "compiled_tip_error_m": 3.7071055951267737e-10
+  },
+  {
+    "family": "ZYZZYX",
+    "angle": 60,
+    "compiled_tip_error_m": 8.725177722978236e-10
+  },
+  {
+    "family": "ZYZZYX",
+    "angle": 90,
+    "compiled_tip_error_m": 7.032955984708608e-10
+  },
+  {
+    "family": "ZYZZYX",
+    "angle": -60,
+    "compiled_tip_error_m": 2.842696237667941e-10
+  },
+  {
+    "family": "ZYXXYZ",
+    "angle": 30,
+    "compiled_tip_error_m": 2.8234507767156123e-13
+  },
+  {
+    "family": "ZYXXYZ",
+    "angle": 60,
+    "compiled_tip_error_m": 1.6537637351186538e-12
+  },
+  {
+    "family": "ZYXXYZ",
+    "angle": 90,
+    "compiled_tip_error_m": 1.2839943171925412e-12
+  },
+  {
+    "family": "ZYXXYZ",
+    "angle": -60,
+    "compiled_tip_error_m": 1.7381482655867933e-12
+  },
+  {
+    "family": "ZYXXZZ",
+    "angle": 30,
+    "compiled_tip_error_m": 1.904777135781836e-11
+  },
+  {
+    "family": "ZYXXZZ",
+    "angle": 60,
+    "compiled_tip_error_m": 5.848772880750208e-12
+  },
+  {
+    "family": "ZYXXZZ",
+    "angle": 90,
+    "compiled_tip_error_m": 2.0400394130095254e-12
+  },
+  {
+    "family": "ZYXXZZ",
+    "angle": -60,
+    "compiled_tip_error_m": 8.633935758029717e-12
+  },
+  {
+    "family": "ZYYXXX",
+    "angle": 30,
+    "compiled_tip_error_m": 1.1900837078945605e-12
+  },
+  {
+    "family": "ZYYXXX",
+    "angle": 60,
+    "compiled_tip_error_m": 6.371120877281928e-13
+  },
+  {
+    "family": "ZYYXXX",
+    "angle": 90,
+    "compiled_tip_error_m": 9.588998035165958e-13
+  },
+  {
+    "family": "ZYYXXX",
+    "angle": -60,
+    "compiled_tip_error_m": 1.9100827445464288e-12
+  },
+  {
+    "family": "ZYXYZZ",
+    "angle": 30,
+    "compiled_tip_error_m": 2.6307932538732076e-11
+  },
+  {
+    "family": "ZYXYZZ",
+    "angle": 60,
+    "compiled_tip_error_m": 1.9709949028537822e-10
+  },
+  {
+    "family": "ZYXYZZ",
+    "angle": 90,
+    "compiled_tip_error_m": 3.33283337661873e-10
+  },
+  {
+    "family": "ZYXYZZ",
+    "angle": -60,
+    "compiled_tip_error_m": 2.418185813473488e-10
+  },
+  {
+    "family": "ZYZYZZ",
+    "angle": 30,
+    "compiled_tip_error_m": 4.145652841658941e-09
+  },
+  {
+    "family": "ZYZYZZ",
+    "angle": 60,
+    "compiled_tip_error_m": 2.4127722021984753e-09
+  },
+  {
+    "family": "ZYZYZZ",
+    "angle": 90,
+    "compiled_tip_error_m": 1.5024618624257063e-09
+  },
+  {
+    "family": "ZYZYZZ",
+    "angle": -60,
+    "compiled_tip_error_m": 1.2711875281567674e-09
+  },
+  {
+    "family": "ZYYYXY",
+    "angle": 30,
+    "compiled_tip_error_m": 2.438963355443768e-11
+  },
+  {
+    "family": "ZYYYXY",
+    "angle": 60,
+    "compiled_tip_error_m": 4.89327155994535e-11
+  },
+  {
+    "family": "ZYYYXY",
+    "angle": 90,
+    "compiled_tip_error_m": 5.433783359883656e-11
+  },
+  {
+    "family": "ZYYYXY",
+    "angle": -60,
+    "compiled_tip_error_m": 1.3595204670368894e-11
+  },
+  {
+    "family": "ZYYYYY",
+    "angle": 30,
+    "compiled_tip_error_m": 1.8378530510110222e-11
+  },
+  {
+    "family": "ZYYYYY",
+    "angle": 60,
+    "compiled_tip_error_m": 4.75543479509705e-11
+  },
+  {
+    "family": "ZYYYYY",
+    "angle": 90,
+    "compiled_tip_error_m": 6.601200902516528e-11
+  },
+  {
+    "family": "ZYYYYY",
+    "angle": -60,
+    "compiled_tip_error_m": 4.755434618513113e-11
+  },
+  {
+    "family": "ZYXZXY",
+    "angle": 30,
+    "compiled_tip_error_m": 1.5027540181085519e-12
+  },
+  {
+    "family": "ZYXZXY",
+    "angle": 60,
+    "compiled_tip_error_m": 1.843727931161438e-12
+  },
+  {
+    "family": "ZYXZXY",
+    "angle": 90,
+    "compiled_tip_error_m": 5.258741863249207e-12
+  },
+  {
+    "family": "ZYXZXY",
+    "angle": -60,
+    "compiled_tip_error_m": 1.938069321271714e-11
+  },
+  {
+    "family": "ZYXYZX",
+    "angle": 30,
+    "compiled_tip_error_m": 2.7059094442134453e-12
+  },
+  {
+    "family": "ZYXYZX",
+    "angle": 60,
+    "compiled_tip_error_m": 1.2536175949431112e-11
+  },
+  {
+    "family": "ZYXYZX",
+    "angle": 90,
+    "compiled_tip_error_m": 9.407649400817048e-10
+  },
+  {
+    "family": "ZYXYZX",
+    "angle": -60,
+    "compiled_tip_error_m": 8.108063552962525e-12
+  },
+  {
+    "family": "ZYYZZY",
+    "angle": 30,
+    "compiled_tip_error_m": 3.045774531925251e-10
+  },
+  {
+    "family": "ZYYZZY",
+    "angle": 60,
+    "compiled_tip_error_m": 6.906464849655875e-10
+  },
+  {
+    "family": "ZYYZZY",
+    "angle": 90,
+    "compiled_tip_error_m": 7.175839255690247e-10
+  },
+  {
+    "family": "ZYYZZY",
+    "angle": -60,
+    "compiled_tip_error_m": 3.298273807167664e-10
+  }
+]

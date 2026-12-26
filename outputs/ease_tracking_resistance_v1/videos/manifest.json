@@ -1,0 +1,40 @@
+{
+  "videos": [
+    {
+      "file": "case_22610000.webm",
+      "episode": 22610000,
+      "label": "both stay in band",
+      "frames": 165,
+      "sha256": "ec7cc00eb2c7a0c079e2c73f2e3a420178d196234efaa412f0398e4d3c953a30",
+      "E120_pass": true,
+      "ridge_pass": true
+    },
+    {
+      "file": "case_22610010.webm",
+      "episode": 22610010,
+      "label": "only E120 stays in band",
+      "frames": 165,
+      "sha256": "45e843e636c5eb495faf4e0d4c5a6c26b53e3fdcb37419da194f6e1b3cf117f7",
+      "E120_pass": true,
+      "ridge_pass": false
+    },
+    {
+      "file": "case_22610031.webm",
+      "episode": 22610031,
+      "label": "only ridge stays in band",
+      "frames": 165,
+      "sha256": "18e09bbe05e205392c6c207a99738e2137bc98241dedea116da9840bcc2ab35a",
+      "E120_pass": false,
+      "ridge_pass": true
+    },
+    {
+      "file": "case_22610001.webm",
+      "episode": 22610001,
+      "label": "both leave band",
+      "frames": 165,
+      "sha256": "82c78a38ad5d9789f81c4b50b7a8f459b93da38337ab2a1dbb2df40272ca3bcb",
+      "E120_pass": false,
+      "ridge_pass": false
+    }
+  ]
+}
