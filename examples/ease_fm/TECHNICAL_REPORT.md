@@ -8893,3 +8893,7 @@ Calibration-only switching completed 241/374 versus 239 for E120 on 16 held-out 
 ## E198 · Prospective calibration-based switching
 
 The frozen calibration rule completed 72/104 tasks versus 72/104 for E120. It rescued 0 E120 failures and lost 0 E120 successes. Arm-level paired improvements and regressions occurred on 0 and 0 arms respectively. [Report](../../outputs/ease_calibration_prospective_v1/report.md) · [Videos](../../outputs/ease_calibration_prospective_v1/videos/index.html)
+
+## E199 · Prospective calibration-based switching
+
+The frozen calibration rule completed 49/64 tasks versus 49/64 for E120. It rescued 0 E120 failures and lost 0 E120 successes. Arm-level paired improvements and regressions occurred on 0 and 0 arms respectively. [Report](../../outputs/ease_calibration_variants_v1/report.md) · [Videos](../../outputs/ease_calibration_variants_v1/videos/index.html)

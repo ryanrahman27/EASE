@@ -400,5 +400,11 @@
     "folder": "outputs/ease_calibration_prospective_v1",
     "report_exists": true,
     "videos": 22
+  },
+  {
+    "experiment": "E199",
+    "folder": "outputs/ease_calibration_variants_v1",
+    "report_exists": true,
+    "videos": 13
   }
 ]

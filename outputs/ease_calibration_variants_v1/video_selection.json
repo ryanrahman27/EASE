@@ -1,0 +1,83 @@
+[
+  {
+    "category": "Missed rescue",
+    "case": 14,
+    "body": 1990101,
+    "block": 1,
+    "eligible": true,
+    "fallback": null,
+    "raw_choice": "baseline",
+    "choice": "baseline",
+    "scores": [
+      -0.1469017770000302,
+      -0.08472440133894306
+    ],
+    "success": {
+      "baseline": false,
+      "a3": false,
+      "a6": true
+    },
+    "chosen_success": false,
+    "collision": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "k3": 48,
+    "k6": 51
+  },
+  {
+    "category": "Kept success",
+    "case": 0,
+    "body": 1990100,
+    "block": 0,
+    "eligible": true,
+    "fallback": null,
+    "raw_choice": "baseline",
+    "choice": "baseline",
+    "scores": [
+      0.03936592760637925,
+      0.02335574466525592
+    ],
+    "success": {
+      "baseline": true,
+      "a3": true,
+      "a6": true
+    },
+    "chosen_success": true,
+    "collision": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "k3": 83,
+    "k6": 86
+  },
+  {
+    "category": "All continuations failed",
+    "case": 9,
+    "body": 1990101,
+    "block": 0,
+    "eligible": true,
+    "fallback": null,
+    "raw_choice": "baseline",
+    "choice": "baseline",
+    "scores": [
+      -0.14511471371438528,
+      -0.10358554180395509
+    ],
+    "success": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "chosen_success": false,
+    "collision": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "k3": 83,
+    "k6": 86
+  }
+]

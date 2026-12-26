@@ -1,0 +1,132 @@
+[
+  {
+    "case": 0,
+    "body": 1990100,
+    "category": "Kept success",
+    "success": true,
+    "choice": "baseline",
+    "file": "arm_1990100_case_0.mp4",
+    "sha256": "03715534dfe010e332f42ce6a87d90eb17e41ca4654156d80e8fceefba911913",
+    "frames": 74
+  },
+  {
+    "case": 8,
+    "body": 1990101,
+    "category": "Task completed",
+    "success": true,
+    "choice": "baseline",
+    "file": "arm_1990101_case_8.mp4",
+    "sha256": "7e3bc4e5980adebf920545dd9a924fdfffe15694cfafee461988fe674ed8e43b",
+    "frames": 72
+  },
+  {
+    "case": 9,
+    "body": 1990101,
+    "category": "All continuations failed",
+    "success": false,
+    "choice": "baseline",
+    "file": "arm_1990101_case_9.mp4",
+    "sha256": "3f34701ca701a9ac44b33f26cbe5de2d6cc66882e69ed89b67878dacb994a9c8",
+    "frames": 110
+  },
+  {
+    "case": 14,
+    "body": 1990101,
+    "category": "Missed rescue",
+    "success": false,
+    "choice": "baseline",
+    "file": "arm_1990101_case_14.mp4",
+    "sha256": "328d69ab66f85f02b172865e800f543657501373ded1e9ea62643e24f3667470",
+    "frames": 114
+  },
+  {
+    "case": 16,
+    "body": 1990102,
+    "category": "Task failed",
+    "success": false,
+    "choice": "baseline",
+    "file": "arm_1990102_case_16.mp4",
+    "sha256": "f5e234a19e6c42911ed43196a52b3c92571d1d26436eefa54131e7be3b4c7c36",
+    "frames": 122
+  },
+  {
+    "case": 17,
+    "body": 1990102,
+    "category": "Task completed",
+    "success": true,
+    "choice": "baseline",
+    "file": "arm_1990102_case_17.mp4",
+    "sha256": "d90c24d15357a8b6d8f9a874c67575819a4ac9f017ababd0b93c7e4ab951a7fa",
+    "frames": 78
+  },
+  {
+    "case": 24,
+    "body": 1990103,
+    "category": "Task failed",
+    "success": false,
+    "choice": "baseline",
+    "file": "arm_1990103_case_24.mp4",
+    "sha256": "63f9b94740a39389025e675402d6a5498a0d238d7bbae005292e67c02eafa0a4",
+    "frames": 123
+  },
+  {
+    "case": 26,
+    "body": 1990103,
+    "category": "Task completed",
+    "success": true,
+    "choice": "baseline",
+    "file": "arm_1990103_case_26.mp4",
+    "sha256": "519d15a1ba7793f04b9e489cbedf1e8c786d779f74e9873647e0cf3c61e97a36",
+    "frames": 58
+  },
+  {
+    "case": 32,
+    "body": 1990104,
+    "category": "Task completed",
+    "success": true,
+    "choice": "baseline",
+    "file": "arm_1990104_case_32.mp4",
+    "sha256": "672bdfc91b948bd07c7bb1ef8d28c1861b39edbc61b57adb56e8949266c52b0f",
+    "frames": 61
+  },
+  {
+    "case": 40,
+    "body": 1990105,
+    "category": "Task completed",
+    "success": true,
+    "choice": "baseline",
+    "file": "arm_1990105_case_40.mp4",
+    "sha256": "67122bfb5a0cfb1df18366287e5830dadc3387cf5042fa79497576f985d94bcd",
+    "frames": 58
+  },
+  {
+    "case": 48,
+    "body": 1990106,
+    "category": "Task completed",
+    "success": true,
+    "choice": "baseline",
+    "file": "arm_1990106_case_48.mp4",
+    "sha256": "3ed06ccaa256fcf6bae993e074c8454135f62e527cd688d71d1d49ee445e8f51",
+    "frames": 60
+  },
+  {
+    "case": 49,
+    "body": 1990106,
+    "category": "Task failed",
+    "success": false,
+    "choice": "baseline",
+    "file": "arm_1990106_case_49.mp4",
+    "sha256": "e79e18d93a044c5275a99265c52d3b2271906d77e905b100f711e8eebe083860",
+    "frames": 119
+  },
+  {
+    "case": 56,
+    "body": 1990107,
+    "category": "Task completed",
+    "success": true,
+    "choice": "baseline",
+    "file": "arm_1990107_case_56.mp4",
+    "sha256": "b1875e01165c4dd2251e275ecee3513fae689f91338c0a0a7baf34445f45fa0d",
+    "frames": 57
+  }
+]

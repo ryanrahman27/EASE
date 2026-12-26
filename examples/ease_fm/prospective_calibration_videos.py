@@ -10,12 +10,17 @@ from pathlib import Path
 from prospective_calibration_panel import ROOT, digest, read, save
 
 
-def render(row,folder):
+def render(row, folder, specs=None):
     case=row["case"];tracks=[]
-    for key,step in (("baseline",0),("a3",3),("a6",6)):
-        branch=step if row["eligible"] else 0
-        path=ROOT/f"case_{case}/after_{branch}" if branch else ROOT/"online"
-        stem=f"{case}_after_{branch}_frozen_bias" if branch else f"{case}_e120_ensemble_frozen_bias"
+    if specs is None:
+        specs=[]
+        for key,step in (("baseline",0),("a3",3),("a6",6)):
+            branch=step if row["eligible"] else 0
+            path=ROOT/f"case_{case}/after_{branch}" if branch else ROOT/"online"
+            stem=f"{case}_after_{branch}_frozen_bias" if branch else f"{case}_e120_ensemble_frozen_bias"
+            title=("E120" if step==0 else f"Switch at {step}") if branch or not step else "Fallback to E120"
+            specs.append((key,title,path,stem))
+    for key,title,path,stem in specs:
         trial=read(path/"trials"/(stem+".json"))
         assert trial["body"]==row["body"] and trial["success"]==row["success"][key]
         m=mujoco.MjModel.from_xml_path(str(path/"states"/(stem+".xml")))
@@ -45,8 +50,7 @@ def render(row,folder):
                 renderer.update_scene(d,cam)
                 x=j*288
                 frame[57:265,x:x+288]=renderer.render()
-                key=("baseline","a3","a6")[j]
-                title=("E120","Switch at 3","Switch at 6")[j] if row["eligible"] or j==0 else "Fallback to E120"
+                key,title=specs[j][:2]
                 chosen=key==row["choice"]
                 label(title+("  [selected]" if chosen else ""),x+8,47,(129,224,194) if chosen else (237,239,241))
                 status=trace[h]["phase"] if h<len(states)-1 else ("Placed" if row["success"][key] else "Task failed")

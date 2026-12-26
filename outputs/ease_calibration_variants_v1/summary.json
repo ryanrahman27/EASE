@@ -1,0 +1,210 @@
+{
+  "overall": {
+    "n": 64,
+    "eligible": 64,
+    "baseline": 49,
+    "a3": 47,
+    "a6": 49,
+    "policy": 49,
+    "gains": 0,
+    "losses": 0,
+    "net": 0,
+    "choices": {
+      "baseline": 62,
+      "a3": 2
+    },
+    "available": 3,
+    "fallback": {}
+  },
+  "by_arm": {
+    "1990100": {
+      "n": 8,
+      "eligible": 8,
+      "baseline": 8,
+      "a3": 8,
+      "a6": 8,
+      "policy": 8,
+      "gains": 0,
+      "losses": 0,
+      "net": 0,
+      "choices": {
+        "baseline": 7,
+        "a3": 1
+      },
+      "available": 0,
+      "fallback": {}
+    },
+    "1990101": {
+      "n": 8,
+      "eligible": 8,
+      "baseline": 5,
+      "a3": 3,
+      "a6": 4,
+      "policy": 5,
+      "gains": 0,
+      "losses": 0,
+      "net": 0,
+      "choices": {
+        "baseline": 8
+      },
+      "available": 1,
+      "fallback": {}
+    },
+    "1990102": {
+      "n": 8,
+      "eligible": 8,
+      "baseline": 3,
+      "a3": 4,
+      "a6": 5,
+      "policy": 3,
+      "gains": 0,
+      "losses": 0,
+      "net": 0,
+      "choices": {
+        "baseline": 8
+      },
+      "available": 2,
+      "fallback": {}
+    },
+    "1990103": {
+      "n": 8,
+      "eligible": 8,
+      "baseline": 3,
+      "a3": 2,
+      "a6": 2,
+      "policy": 3,
+      "gains": 0,
+      "losses": 0,
+      "net": 0,
+      "choices": {
+        "baseline": 8
+      },
+      "available": 0,
+      "fallback": {}
+    },
+    "1990104": {
+      "n": 8,
+      "eligible": 8,
+      "baseline": 8,
+      "a3": 8,
+      "a6": 8,
+      "policy": 8,
+      "gains": 0,
+      "losses": 0,
+      "net": 0,
+      "choices": {
+        "baseline": 8
+      },
+      "available": 0,
+      "fallback": {}
+    },
+    "1990105": {
+      "n": 8,
+      "eligible": 8,
+      "baseline": 8,
+      "a3": 8,
+      "a6": 8,
+      "policy": 8,
+      "gains": 0,
+      "losses": 0,
+      "net": 0,
+      "choices": {
+        "baseline": 7,
+        "a3": 1
+      },
+      "available": 0,
+      "fallback": {}
+    },
+    "1990106": {
+      "n": 8,
+      "eligible": 8,
+      "baseline": 6,
+      "a3": 6,
+      "a6": 6,
+      "policy": 6,
+      "gains": 0,
+      "losses": 0,
+      "net": 0,
+      "choices": {
+        "baseline": 8
+      },
+      "available": 0,
+      "fallback": {}
+    },
+    "1990107": {
+      "n": 8,
+      "eligible": 8,
+      "baseline": 8,
+      "a3": 8,
+      "a6": 8,
+      "policy": 8,
+      "gains": 0,
+      "losses": 0,
+      "net": 0,
+      "choices": {
+        "baseline": 8
+      },
+      "available": 0,
+      "fallback": {}
+    }
+  },
+  "blocks": [
+    {
+      "n": 32,
+      "eligible": 32,
+      "baseline": 25,
+      "a3": 24,
+      "a6": 25,
+      "policy": 25,
+      "gains": 0,
+      "losses": 0,
+      "net": 0,
+      "choices": {
+        "baseline": 32
+      },
+      "available": 1,
+      "fallback": {}
+    },
+    {
+      "n": 32,
+      "eligible": 32,
+      "baseline": 24,
+      "a3": 23,
+      "a6": 24,
+      "policy": 24,
+      "gains": 0,
+      "losses": 0,
+      "net": 0,
+      "choices": {
+        "baseline": 30,
+        "a3": 2
+      },
+      "available": 2,
+      "fallback": {}
+    }
+  ],
+  "eligible_only": {
+    "n": 64,
+    "eligible": 64,
+    "baseline": 49,
+    "a3": 47,
+    "a6": 49,
+    "policy": 49,
+    "gains": 0,
+    "losses": 0,
+    "net": 0,
+    "choices": {
+      "baseline": 62,
+      "a3": 2
+    },
+    "available": 3,
+    "fallback": {}
+  },
+  "body_bootstrap_difference_pp": [
+    0.0,
+    0.0
+  ],
+  "positive_arms": 0,
+  "negative_arms": 0,
+  "arm_sign_p_two_sided": null
+}
