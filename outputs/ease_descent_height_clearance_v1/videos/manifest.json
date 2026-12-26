@@ -1,0 +1,188 @@
+[
+  {
+    "file": "height_fresh_00.mp4",
+    "frames": 131,
+    "sha256": "4c25484996ff3987f909c13aca4b7f535000d5c3f6de713e8f4d4d0fd6d46adf",
+    "caption": "Fresh 0 \u00b7 height \u00b7 baseline missed placement, intervention missed placement"
+  },
+  {
+    "file": "height_fresh_02.mp4",
+    "frames": 138,
+    "sha256": "9e27fb0326595029677785f68019580d4029f59d5b34dd29d0a084f48c6b872f",
+    "caption": "Fresh 2 \u00b7 height \u00b7 baseline missed placement, intervention missed placement"
+  },
+  {
+    "file": "height_fresh_04.mp4",
+    "frames": 131,
+    "sha256": "8c09a7785e93c4f5918daf49929da9b5369bd6938872f0111e4549b7e8356178",
+    "caption": "Fresh 4 \u00b7 height \u00b7 baseline missed placement, intervention missed placement"
+  },
+  {
+    "file": "height_fresh_05.mp4",
+    "frames": 137,
+    "sha256": "03b955d7d7128f23836c0fcc8d00c86486204639cdc8f4a27da69ce3e39e6882",
+    "caption": "Fresh 5 \u00b7 height \u00b7 baseline missed placement, intervention missed placement"
+  },
+  {
+    "file": "height_fresh_09.mp4",
+    "frames": 129,
+    "sha256": "9c61748b33f1aee415fedf0833abdba3abb9a6caa0dcf6ff814db5c642af4217",
+    "caption": "Fresh 9 \u00b7 height \u00b7 baseline missed placement, intervention missed placement"
+  },
+  {
+    "file": "height_fresh_11.mp4",
+    "frames": 138,
+    "sha256": "d25ae886687a469825f06336dce79df6600a8dcb7edbf45124bd81c207da5fa2",
+    "caption": "Fresh 11 \u00b7 height \u00b7 baseline missed placement, intervention missed placement"
+  },
+  {
+    "file": "height_fresh_03.mp4",
+    "frames": 69,
+    "sha256": "650be2c40d33ed0fee0abf08ce634fecdfd32452739d527c8e4aefffa6fca967",
+    "caption": "Fresh 3 \u00b7 height \u00b7 baseline placed, intervention placed"
+  },
+  {
+    "file": "height_fresh_06.mp4",
+    "frames": 111,
+    "sha256": "539ef9a858e8c52d4623dba2376a5e3435259a91808827ab5904f060dcf39878",
+    "caption": "Fresh 6 \u00b7 height \u00b7 baseline placed, intervention placed"
+  },
+  {
+    "file": "height_fresh_10.mp4",
+    "frames": 82,
+    "sha256": "994777ac49a6e9c00c62b3c63d715cf84cdc28778494be4c5d36875346f09e7f",
+    "caption": "Fresh 10 \u00b7 height \u00b7 baseline placed, intervention placed"
+  },
+  {
+    "file": "height_old_00.mp4",
+    "frames": 67,
+    "sha256": "87dc525f7e4fb813d60a7a9cd6fee04106b35c6080681177960bd7b9e80b8df7",
+    "caption": "Old 0 \u00b7 height \u00b7 baseline placed, intervention placed"
+  },
+  {
+    "file": "height_old_02.mp4",
+    "frames": 79,
+    "sha256": "8bd7680f69acf537c487aa2a63b3375c919d23ccce3035e4d233e4dac6864250",
+    "caption": "Old 2 \u00b7 height \u00b7 baseline placed, intervention placed"
+  },
+  {
+    "file": "height_old_04.mp4",
+    "frames": 94,
+    "sha256": "b2229401109a7050dbb4e3bb5f8617bcc00792a9ca76869d520aa38cbf9cf84c",
+    "caption": "Old 4 \u00b7 height \u00b7 baseline placed, intervention placed"
+  },
+  {
+    "file": "sustained_fresh_00.mp4",
+    "frames": 131,
+    "sha256": "f044ee3146b37d42c2bd879798e4abb18234dfc083d547a87562fc9666f8f6a1",
+    "caption": "Fresh 0 \u00b7 sustained \u00b7 baseline missed placement, intervention missed placement"
+  },
+  {
+    "file": "sustained_fresh_02.mp4",
+    "frames": 180,
+    "sha256": "94fdb38c83edb4b52f1f84cef35ffb1b47c70f922ccd1bf58b45964f3bbcfc1f",
+    "caption": "Fresh 2 \u00b7 sustained \u00b7 baseline missed placement, intervention lifted, failed"
+  },
+  {
+    "file": "sustained_fresh_04.mp4",
+    "frames": 131,
+    "sha256": "d1b17e4f8b0783ffcbd3def752908997256d1cbeb45358da8a12ae12c03bd426",
+    "caption": "Fresh 4 \u00b7 sustained \u00b7 baseline missed placement, intervention missed placement"
+  },
+  {
+    "file": "sustained_fresh_05.mp4",
+    "frames": 137,
+    "sha256": "6568c6c5a8f3e4dca0943ec3437cb349fb2128868917918e69e9980422e49c65",
+    "caption": "Fresh 5 \u00b7 sustained \u00b7 baseline missed placement, intervention lifted, failed"
+  },
+  {
+    "file": "sustained_fresh_09.mp4",
+    "frames": 129,
+    "sha256": "e671e9770031971779ed1becd3ab402d4554e3e11dd7c83cbed0121c4255a185",
+    "caption": "Fresh 9 \u00b7 sustained \u00b7 baseline missed placement, intervention missed placement"
+  },
+  {
+    "file": "sustained_fresh_11.mp4",
+    "frames": 138,
+    "sha256": "7e62a89e043f2483c4a54cc6355df7be9e7566d8f1bab092292d8b43dee32ea2",
+    "caption": "Fresh 11 \u00b7 sustained \u00b7 baseline missed placement, intervention missed placement"
+  },
+  {
+    "file": "sustained_fresh_03.mp4",
+    "frames": 69,
+    "sha256": "c31d389f6697350ff3614be597876313ebbd6c098735ea762c051536ea41fbb4",
+    "caption": "Fresh 3 \u00b7 sustained \u00b7 baseline placed, intervention placed"
+  },
+  {
+    "file": "sustained_fresh_06.mp4",
+    "frames": 110,
+    "sha256": "6eefec63c91e129f28bc07cf6cbad81e5fb96814fc081ab151a21db555ff748c",
+    "caption": "Fresh 6 \u00b7 sustained \u00b7 baseline placed, intervention placed"
+  },
+  {
+    "file": "sustained_fresh_10.mp4",
+    "frames": 82,
+    "sha256": "54550e16b041a46024a102de0adda15c66a2b1c8ae0af751533037d7e38268df",
+    "caption": "Fresh 10 \u00b7 sustained \u00b7 baseline placed, intervention placed"
+  },
+  {
+    "file": "sustained_old_00.mp4",
+    "frames": 67,
+    "sha256": "411d117294c4185222fc639dd1781bd7b6e84b171c9b1af70c3ad6943ab48817",
+    "caption": "Old 0 \u00b7 sustained \u00b7 baseline placed, intervention placed"
+  },
+  {
+    "file": "sustained_old_02.mp4",
+    "frames": 79,
+    "sha256": "b0a11d3ab1157e586ad110b6a90ffc3b22cba2ca70146e9c8b1d81877daa835b",
+    "caption": "Old 2 \u00b7 sustained \u00b7 baseline placed, intervention placed"
+  },
+  {
+    "file": "sustained_old_04.mp4",
+    "frames": 94,
+    "sha256": "e5f56d06b5adb1aebc738aa6f704ea6a3b930b86816071ff412484afab5341e8",
+    "caption": "Old 4 \u00b7 sustained \u00b7 baseline placed, intervention placed"
+  },
+  {
+    "file": "clearance_fresh_07.mp4",
+    "frames": 85,
+    "sha256": "50ba6a5059357e4653fdb9411dc782c80646c8e96325e06a7af91c90bc2f1b4f",
+    "caption": "Fresh 7 \u00b7 clearance \u00b7 baseline lifted, failed, intervention lifted, failed"
+  },
+  {
+    "file": "clearance_fresh_03.mp4",
+    "frames": 80,
+    "sha256": "6986bae3bd16e2ded6de3d1d370ab51032c048072b453d40b24254e80a7f9b32",
+    "caption": "Fresh 3 \u00b7 clearance \u00b7 baseline placed, intervention placed"
+  },
+  {
+    "file": "clearance_fresh_06.mp4",
+    "frames": 101,
+    "sha256": "8b1283e6ee0034154d3ebd1fd7e7fcf4ec04cd81cae47c7ffb736657c0b73bd9",
+    "caption": "Fresh 6 \u00b7 clearance \u00b7 baseline placed, intervention placed"
+  },
+  {
+    "file": "clearance_fresh_10.mp4",
+    "frames": 82,
+    "sha256": "ea7920a0667b9aa9200bfd4a2ec2bb0221eba295489111434a11cc4544b345dc",
+    "caption": "Fresh 10 \u00b7 clearance \u00b7 baseline placed, intervention placed"
+  },
+  {
+    "file": "clearance_old_00.mp4",
+    "frames": 74,
+    "sha256": "b57b57b77f238aef34d8dc9f0cee2ebb1b6f7fb6a5ffd0b95e00db72d2bcd0fc",
+    "caption": "Old 0 \u00b7 clearance \u00b7 baseline placed, intervention placed"
+  },
+  {
+    "file": "clearance_old_02.mp4",
+    "frames": 86,
+    "sha256": "c62529d190c805654aff3f76b9c44939a4397cae361c9adae899bfca45de16a5",
+    "caption": "Old 2 \u00b7 clearance \u00b7 baseline placed, intervention placed"
+  },
+  {
+    "file": "clearance_old_04.mp4",
+    "frames": 94,
+    "sha256": "12ac2ff325efbe34ded75d3d2ead2d2e99c8dd1ec926fa1dfdcb7f96d86124dc",
+    "caption": "Old 4 \u00b7 clearance \u00b7 baseline placed, intervention placed"
+  }
+]

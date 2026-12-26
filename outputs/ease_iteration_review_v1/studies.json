@@ -502,5 +502,11 @@
     "folder": "outputs/ease_closing_retreat_v1",
     "report_exists": true,
     "videos": 31
+  },
+  {
+    "experiment": "E216",
+    "folder": "outputs/ease_descent_height_clearance_v1",
+    "report_exists": true,
+    "videos": 31
   }
 ]

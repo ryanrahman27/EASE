@@ -20,7 +20,7 @@ def pose(env, data):
     return np.r_[data.site_xpos[env.site], data.site_xmat[env.site].reshape(3, 3)[:, 2]]
 
 
-def alignment(env):
+def alignment(env, *, height_weight=1.0):
     """Differentiate one real servo interval on independent copies of the simulator."""
     m, d, n = env.model, env.data, env.n
     scratch = mujoco.MjData(m)
@@ -28,6 +28,7 @@ def alignment(env):
     bias = env.clearance_controller.bias.copy()
     goal = np.r_[env.xy, .24, 0., 0., 1.]
     tolerances = np.array([.008, .008, .012, .08, .08, .08])
+    tolerances[2] /= height_weight
 
     def endpoint(u):
         mujoco.mj_copyData(scratch, m, d)

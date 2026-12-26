@@ -1,0 +1,12 @@
+{
+  "experiment": "E216",
+  "body": 1850115,
+  "height_cases": [0, 2, 4, 5, 9, 11],
+  "clearance_case": 7,
+  "regression_cases": {"fresh": [3, 6, 10], "E212": [0, 2, 4]},
+  "common_controller": "E215 descent and pre-close alignment plus E215 retreat and settle clearance on every placement. Rerun the combined comparison on the full union. All use exact archived task and calibration seeds, frozen E120 weights and bias, normal online motion updates, unchanged recovery, probe, closure predicates and episode budgets.",
+  "height": "During an eligible E215 descent alignment, multiply the vertical residual and Jacobian row by four (sixteen times the squared-error weight) when the tool is more than 24 mm above the 240 mm goal and has descended less than 2 mm over eight commands. First eligible at command 21. All other alignment components, existing table clearance, action limits and retry behavior are inherited.",
+  "clearance": "During descent extend E215's 7 mm signed-distance guard between the two pads and palm and the four proximal links. Activate inside 40 mm with the same incoming-velocity allowance. Jointly project the active nominal against self and native table barriers; run the projection on these commands even when the table alone would not activate. All later phases use the common controller.",
+  "sustained": "Exploratory follow-up after interim height traces showed upward rebound on unweighted commands. Once the stall triggers the first actual change, keep the same fourfold Z weighting on all subsequent eligible alignment calls within descent. The fixed probe, readiness and close phases remain as in E215. Repeat the full six-case height panel and six regression controls.",
+  "evaluation": "Separate full-episode comparisons. Measure signed and absolute descent height error, readiness at close, grasp, lift, final placement, forbidden contact by phase, and preservation of each former success. Verify calibration and state identity up to intervention. Additional MuJoCo queries make these privileged diagnostics on known fitting placements."
+}
