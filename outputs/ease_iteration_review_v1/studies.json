@@ -574,5 +574,11 @@
     "folder": "outputs/ease_joint_location_transfer_v1",
     "report_exists": true,
     "videos": 14
+  },
+  {
+    "experiment": "E228",
+    "folder": "outputs/ease_matched_update_v1",
+    "report_exists": true,
+    "videos": 6
   }
 ]

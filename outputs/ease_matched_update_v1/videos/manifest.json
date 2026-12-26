@@ -1,0 +1,80 @@
+[
+  {
+    "file": "joint5_22810000.webm",
+    "seed": 22810000,
+    "joint": 5,
+    "frames": 160,
+    "sha256": "2f9ff1c52a1c5f4c60cb31769d0f30ed97f37b678d946269a05cef3320f019b6",
+    "passed": {
+      "E120_live": true,
+      "E120_fixed": true,
+      "ridge_live": true,
+      "ridge_fixed": true
+    }
+  },
+  {
+    "file": "joint1_22810000.webm",
+    "seed": 22810000,
+    "joint": 1,
+    "frames": 160,
+    "sha256": "ec1ccbb2add7f40de1af2793e3ce91c0bbba50919d7a7a269fde2282f1bb018d",
+    "passed": {
+      "E120_live": true,
+      "E120_fixed": false,
+      "ridge_live": true,
+      "ridge_fixed": false
+    }
+  },
+  {
+    "file": "joint4_22810001.webm",
+    "seed": 22810001,
+    "joint": 4,
+    "frames": 160,
+    "sha256": "5e5242151e82707e39e0edce77883d77edcc4447aadfd7947c8f115ef337631c",
+    "passed": {
+      "E120_live": false,
+      "E120_fixed": true,
+      "ridge_live": false,
+      "ridge_fixed": false
+    }
+  },
+  {
+    "file": "joint2_22810000.webm",
+    "seed": 22810000,
+    "joint": 2,
+    "frames": 160,
+    "sha256": "6ed1652c04973313eb54103519f585411814533e2a11aa737ef33c283d28cc1b",
+    "passed": {
+      "E120_live": false,
+      "E120_fixed": false,
+      "ridge_live": false,
+      "ridge_fixed": false
+    }
+  },
+  {
+    "file": "joint4_22810010.webm",
+    "seed": 22810010,
+    "joint": 4,
+    "frames": 160,
+    "sha256": "475af49cc0e6811507e5f2885d29a5bdc3402fa69c2865a30aec88357eef4cd4",
+    "passed": {
+      "E120_live": true,
+      "E120_fixed": true,
+      "ridge_live": false,
+      "ridge_fixed": true
+    }
+  },
+  {
+    "file": "joint4_22810000.webm",
+    "seed": 22810000,
+    "joint": 4,
+    "frames": 160,
+    "sha256": "c4f1fae0211ab1a17e7af0a86b5392aebf8d90859f6628da59e307d6e569543f",
+    "passed": {
+      "E120_live": false,
+      "E120_fixed": false,
+      "ridge_live": false,
+      "ridge_fixed": false
+    }
+  }
+]
