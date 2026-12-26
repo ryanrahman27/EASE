@@ -1,0 +1,39 @@
+{
+  "videos": [
+    {
+      "file": "case_22510051.webm",
+      "episode": 22510051,
+      "label": "both recover",
+      "frames": 165,
+      "sha256": "f70a0e5071e3973583dd4322d40452a45621afdca89276d74a66454c2c64aa8b"
+    },
+    {
+      "file": "case_22510050.webm",
+      "episode": 22510050,
+      "label": "E120 recovers",
+      "frames": 165,
+      "sha256": "06952cc3354bb27a48cc44d8735fb7c0527c255b596f9f0e054fa0b957359282"
+    },
+    {
+      "file": "case_22510080.webm",
+      "episode": 22510080,
+      "label": "ridge recovers",
+      "frames": 165,
+      "sha256": "fb48b8a7e0c83ab8e5be6d6979b43a5d43c9800eeb7668fedc13e77df36be3d4"
+    },
+    {
+      "file": "case_22510001.webm",
+      "episode": 22510001,
+      "label": "E120 undisturbed",
+      "frames": 165,
+      "sha256": "5faebf6b0706307f3bbd473cb8dfae50e3eb1c692d9cca203bbab711c283b726"
+    },
+    {
+      "file": "case_22510000.webm",
+      "episode": 22510000,
+      "label": "ridge undisturbed",
+      "frames": 165,
+      "sha256": "84164d611fec6c2bea855060786eb8b33989e20ebf85307bf858be6cf0ef3a31"
+    }
+  ]
+}

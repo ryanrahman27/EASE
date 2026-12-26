@@ -556,5 +556,11 @@
     "folder": "outputs/ease_history_tracking_v2",
     "report_exists": true,
     "videos": 5
+  },
+  {
+    "experiment": "E225",
+    "folder": "outputs/ease_online_recovery_v1",
+    "report_exists": true,
+    "videos": 5
   }
 ]

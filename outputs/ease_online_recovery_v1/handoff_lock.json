@@ -1,0 +1,5 @@
+{
+  "source": "d2fa284bd24607e3eefde3f827f05d114777293c7236a25f88c287f632598464",
+  "cohort": "e1021b8dbd07b7f1fd4b5982893fdc579694884fef10d82b07d5d44a341a6c66",
+  "protocol": "Secondary test fixed before inspecting recovery scores. Replay each E225 exact-controller prefix and use its measured 60 tracking transitions to initialize both estimators without parameter updates. Fork at the identical simulator state for unchanged and 60-degree interventions. The same noisy observations and initial calibration maps are available to both estimators. Only the reference prefix driver uses exact kinematics. Apply the primary 3-mm settling definition and whole-family bootstrap. Separately show 1-mm and 5-mm band sensitivity for main and common-state comparisons."
+}

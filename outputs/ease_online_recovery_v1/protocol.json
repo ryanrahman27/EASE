@@ -1,0 +1,28 @@
+{
+  "experiment": "E225",
+  "families": [
+    "ZYZXZX",
+    "ZYXXXZ",
+    "ZYXYYZ",
+    "ZYYXZY",
+    "ZYXZZX",
+    "ZYZZYY",
+    "ZYYZXX",
+    "ZYYYYZ",
+    "ZYZYYY",
+    "ZYXXZX",
+    "ZYYZYZ",
+    "ZYZZXX"
+  ],
+  "conditions": [
+    0,
+    30,
+    60
+  ],
+  "primary_angle": 60,
+  "cohort": "12 previously unused six-joint ZY-prefix families, 3 new arm bodies per family, 2 distinct poses each. E224 gravity-compensated collision-disabled tracking. No model selection, retraining or discarded cases.",
+  "change": "After 60 tracking commands tilt the third hinge axis toward the next cyclic cardinal axis by 60 degrees, with a secondary 30-degree change and 0-degree sham. Re-anchor the hinge rest orientation about its current angle to preserve the world pose of every link and tool. Keep joint positions, velocities and actuator settings. This instantaneous simulator reconfiguration changes local kinematics. Estimators get no event flag or extra probes.",
+  "pairing": "Same eight calibration commands, final simulator state, executed tool travel, target loop and measurement-noise draws within every estimator comparison. Each estimator independently tracks for 60 commands; fork its own identical prefix for all interventions and for map-frozen controls. The target loop repeats for 60 more 40-ms commands. Frozen controls at 0 and 60 degrees retain live Cartesian feedback.",
+  "estimators": "Unmodified E224 online E120 reference ensemble and latest-32 noise-aware ridge regularized to the eight-command ridge initialization. Same damped servo. Exact online Jacobian reference for trackability.",
+  "endpoint": "Primary: mean capped settling time at 60 degrees. At each post step compute 5-command trailing true XYZ RMSE (include four pre-switch samples at onset), compare to synchronized own no-change branch. Settled from the first interval after the LAST excess >3 mm if at least five remaining samples stay inside the band. Score zero if never exceeds; 2.4 s if unresolved by end. This retrospective start time is not a real-time detection delay. Report never-disrupted, recovered-after-disruption and unresolved separately. Also report absolute post RMSE, final five-command RMSE <=10 mm, all time windows, frozen-map and exact controls. A faster-E120 claim requires family-paired 20,000 bootstrap 95% lower bound on ridge-minus-E120 >0 and mean gain >=0.12 s. Video examples first primary both-recovered, each discordant recovery outcome and both-unresolved, adding individual recovery/failure if available."
+}
