@@ -9035,3 +9035,7 @@ Across 128 paths with moderate controller-model errors, adaptive IK averaged 7.3
 ## E232 · Compare tracking at matched joint travel on fresh paths
 
 On 128 fresh non-repeating paths, fully matching travel in offline replays gave 35.08 mm tracking RMSE for adaptive IK and 11.42 mm for model IK. With settings chosen for accuracy and the original step limit, errors were 3.90 and 1.49 mm respectively. Step clipping strongly affected the matched comparison. [Report](../../outputs/ease_travel_ik_v1/report.md) · [Videos](../../outputs/ease_travel_ik_v1/videos/index.html)
+
+## E233 · Test efficient motion estimation and pace on held-out arms
+
+On 128 simulated paths on UR5e and KUKA iiwa 14, two-step ridge reduced joint travel by 22.7% versus one-step ridge. Both passed 62 paths, gaining five and losing five. Model IK passed 79. In a separate 64-path pace study, doubling time raised two-step passes from 30 to 62. [Pace videos](../../outputs/ease_efficient_ik_v1/pace/videos/index.html) · [Manuscript](../../papers/ease-motion/main.pdf) [Report](../../outputs/ease_efficient_ik_v1/report.md) · [Videos](../../outputs/ease_efficient_ik_v1/videos/index.html)

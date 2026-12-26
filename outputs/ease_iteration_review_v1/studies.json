@@ -604,5 +604,11 @@
     "folder": "outputs/ease_travel_ik_v1",
     "report_exists": true,
     "videos": 23
+  },
+  {
+    "experiment": "E233",
+    "folder": "outputs/ease_efficient_ik_v1",
+    "report_exists": true,
+    "videos": 23
   }
 ]

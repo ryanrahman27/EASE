@@ -1,0 +1,3586 @@
+[
+  {
+    "seed": 2330464,
+    "arm": "UR5e",
+    "duration": 4.8,
+    "conditions": {
+      "short": {
+        "rmse_mm": 29.38687126971978,
+        "passed": false,
+        "travel_rad": 4.736243201627703,
+        "common_mm": 29.38687126971978,
+        "common_pass": false
+      },
+      "memory": {
+        "rmse_mm": 16.715848218092322,
+        "passed": false,
+        "travel_rad": 3.341347768048893,
+        "common_mm": 16.715848218092322,
+        "common_pass": false
+      },
+      "measured": {
+        "rmse_mm": 17.988741382782592,
+        "passed": false,
+        "travel_rad": 2.8823211740525836,
+        "common_mm": 17.988741382782592,
+        "common_pass": false
+      }
+    }
+  },
+  {
+    "seed": 2330464,
+    "arm": "UR5e",
+    "duration": 9.6,
+    "conditions": {
+      "short": {
+        "rmse_mm": 1.8817358561048914,
+        "passed": true,
+        "travel_rad": 5.06774875467074,
+        "common_mm": 1.9122756013853839,
+        "common_pass": true
+      },
+      "memory": {
+        "rmse_mm": 6.367079326838575,
+        "passed": true,
+        "travel_rad": 3.4888280461116574,
+        "common_mm": 6.393801602432416,
+        "common_pass": true
+      },
+      "measured": {
+        "rmse_mm": 1.2873412938062228,
+        "passed": true,
+        "travel_rad": 2.7712808113995946,
+        "common_mm": 1.2881866784830693,
+        "common_pass": true
+      }
+    }
+  },
+  {
+    "seed": 2330465,
+    "arm": "UR5e",
+    "duration": 4.8,
+    "conditions": {
+      "short": {
+        "rmse_mm": 24.33720504453135,
+        "passed": false,
+        "travel_rad": 4.253536708001893,
+        "common_mm": 24.33720504453135,
+        "common_pass": false
+      },
+      "memory": {
+        "rmse_mm": 25.60947159050246,
+        "passed": false,
+        "travel_rad": 3.6395176821039565,
+        "common_mm": 25.60947159050246,
+        "common_pass": false
+      },
+      "measured": {
+        "rmse_mm": 25.74421158048028,
+        "passed": false,
+        "travel_rad": 2.7036382354190067,
+        "common_mm": 25.74421158048028,
+        "common_pass": false
+      }
+    }
+  },
+  {
+    "seed": 2330465,
+    "arm": "UR5e",
+    "duration": 9.6,
+    "conditions": {
+      "short": {
+        "rmse_mm": 6.11925319484501,
+        "passed": true,
+        "travel_rad": 6.296713107718687,
+        "common_mm": 6.2155696120264965,
+        "common_pass": true
+      },
+      "memory": {
+        "rmse_mm": 7.671251476294832,
+        "passed": true,
+        "travel_rad": 3.7925193035873335,
+        "common_mm": 7.680590228076478,
+        "common_pass": true
+      },
+      "measured": {
+        "rmse_mm": 1.0553459595869594,
+        "passed": true,
+        "travel_rad": 2.4438301980329062,
+        "common_mm": 1.055994968760337,
+        "common_pass": true
+      }
+    }
+  },
+  {
+    "seed": 2330466,
+    "arm": "UR5e",
+    "duration": 4.8,
+    "conditions": {
+      "short": {
+        "rmse_mm": 18.36960675567895,
+        "passed": false,
+        "travel_rad": 4.222472211220706,
+        "common_mm": 18.36960675567895,
+        "common_pass": false
+      },
+      "memory": {
+        "rmse_mm": 17.132242578678625,
+        "passed": false,
+        "travel_rad": 3.5016521338373208,
+        "common_mm": 17.132242578678625,
+        "common_pass": false
+      },
+      "measured": {
+        "rmse_mm": 12.873768892509451,
+        "passed": false,
+        "travel_rad": 2.4458156594904237,
+        "common_mm": 12.873768892509451,
+        "common_pass": false
+      }
+    }
+  },
+  {
+    "seed": 2330466,
+    "arm": "UR5e",
+    "duration": 9.6,
+    "conditions": {
+      "short": {
+        "rmse_mm": 2.1410798359379988,
+        "passed": true,
+        "travel_rad": 5.369742683797537,
+        "common_mm": 2.118016425131338,
+        "common_pass": true
+      },
+      "memory": {
+        "rmse_mm": 3.410779686279954,
+        "passed": true,
+        "travel_rad": 3.4277963441944097,
+        "common_mm": 3.416893312714499,
+        "common_pass": true
+      },
+      "measured": {
+        "rmse_mm": 0.8403193041019702,
+        "passed": true,
+        "travel_rad": 2.3840772865138287,
+        "common_mm": 0.8176837474828781,
+        "common_pass": true
+      }
+    }
+  },
+  {
+    "seed": 2330467,
+    "arm": "UR5e",
+    "duration": 4.8,
+    "conditions": {
+      "short": {
+        "rmse_mm": 8.598419527502648,
+        "passed": true,
+        "travel_rad": 3.811552920245944,
+        "common_mm": 8.598419527502648,
+        "common_pass": true
+      },
+      "memory": {
+        "rmse_mm": 6.222013028305033,
+        "passed": true,
+        "travel_rad": 3.2674981481524155,
+        "common_mm": 6.222013028305033,
+        "common_pass": true
+      },
+      "measured": {
+        "rmse_mm": 7.7746537243888705,
+        "passed": true,
+        "travel_rad": 2.629342156675572,
+        "common_mm": 7.7746537243888705,
+        "common_pass": true
+      }
+    }
+  },
+  {
+    "seed": 2330467,
+    "arm": "UR5e",
+    "duration": 9.6,
+    "conditions": {
+      "short": {
+        "rmse_mm": 1.0800210691839685,
+        "passed": true,
+        "travel_rad": 4.676225177968194,
+        "common_mm": 1.105841410983188,
+        "common_pass": true
+      },
+      "memory": {
+        "rmse_mm": 1.2622084954964934,
+        "passed": true,
+        "travel_rad": 3.7162862525962987,
+        "common_mm": 1.2946637460608112,
+        "common_pass": true
+      },
+      "measured": {
+        "rmse_mm": 0.8445073139248738,
+        "passed": true,
+        "travel_rad": 2.5389958248528055,
+        "common_mm": 0.8589209253055858,
+        "common_pass": true
+      }
+    }
+  },
+  {
+    "seed": 2330468,
+    "arm": "UR5e",
+    "duration": 4.8,
+    "conditions": {
+      "short": {
+        "rmse_mm": 29.32903810370287,
+        "passed": false,
+        "travel_rad": 4.662666885317629,
+        "common_mm": 29.32903810370287,
+        "common_pass": false
+      },
+      "memory": {
+        "rmse_mm": 20.041756571316437,
+        "passed": false,
+        "travel_rad": 4.039903724283777,
+        "common_mm": 20.041756571316437,
+        "common_pass": false
+      },
+      "measured": {
+        "rmse_mm": 16.965324827659426,
+        "passed": false,
+        "travel_rad": 2.5357602261052063,
+        "common_mm": 16.965324827659426,
+        "common_pass": false
+      }
+    }
+  },
+  {
+    "seed": 2330468,
+    "arm": "UR5e",
+    "duration": 9.6,
+    "conditions": {
+      "short": {
+        "rmse_mm": 3.8517292469601365,
+        "passed": true,
+        "travel_rad": 4.931065525777463,
+        "common_mm": 3.872911925921916,
+        "common_pass": true
+      },
+      "memory": {
+        "rmse_mm": 2.57240863972589,
+        "passed": true,
+        "travel_rad": 4.566042773416108,
+        "common_mm": 2.581066325425366,
+        "common_pass": true
+      },
+      "measured": {
+        "rmse_mm": 1.5096624640541885,
+        "passed": true,
+        "travel_rad": 2.6308112119533917,
+        "common_mm": 1.512775943268466,
+        "common_pass": true
+      }
+    }
+  },
+  {
+    "seed": 2330469,
+    "arm": "UR5e",
+    "duration": 4.8,
+    "conditions": {
+      "short": {
+        "rmse_mm": 19.36416901222521,
+        "passed": false,
+        "travel_rad": 3.8032962223883153,
+        "common_mm": 19.36416901222521,
+        "common_pass": false
+      },
+      "memory": {
+        "rmse_mm": 15.008828488473863,
+        "passed": false,
+        "travel_rad": 3.250306969247105,
+        "common_mm": 15.008828488473863,
+        "common_pass": false
+      },
+      "measured": {
+        "rmse_mm": 14.298490351891061,
+        "passed": false,
+        "travel_rad": 2.4303419504752037,
+        "common_mm": 14.298490351891061,
+        "common_pass": false
+      }
+    }
+  },
+  {
+    "seed": 2330469,
+    "arm": "UR5e",
+    "duration": 9.6,
+    "conditions": {
+      "short": {
+        "rmse_mm": 2.5419545843351146,
+        "passed": true,
+        "travel_rad": 5.607685130485111,
+        "common_mm": 2.594960922364509,
+        "common_pass": true
+      },
+      "memory": {
+        "rmse_mm": 1.318148271174148,
+        "passed": true,
+        "travel_rad": 3.384399086206085,
+        "common_mm": 1.3330411446852424,
+        "common_pass": true
+      },
+      "measured": {
+        "rmse_mm": 0.8117680075172596,
+        "passed": true,
+        "travel_rad": 2.4359078020701093,
+        "common_mm": 0.8091462382425327,
+        "common_pass": true
+      }
+    }
+  },
+  {
+    "seed": 2330470,
+    "arm": "UR5e",
+    "duration": 4.8,
+    "conditions": {
+      "short": {
+        "rmse_mm": 11.54509641778278,
+        "passed": false,
+        "travel_rad": 3.1953566597477785,
+        "common_mm": 11.54509641778278,
+        "common_pass": false
+      },
+      "memory": {
+        "rmse_mm": 10.482119751468629,
+        "passed": false,
+        "travel_rad": 2.6155605793571426,
+        "common_mm": 10.482119751468629,
+        "common_pass": false
+      },
+      "measured": {
+        "rmse_mm": 5.368755940836679,
+        "passed": true,
+        "travel_rad": 2.07827204468044,
+        "common_mm": 5.368755940836679,
+        "common_pass": true
+      }
+    }
+  },
+  {
+    "seed": 2330470,
+    "arm": "UR5e",
+    "duration": 9.6,
+    "conditions": {
+      "short": {
+        "rmse_mm": 3.73881964220903,
+        "passed": true,
+        "travel_rad": 4.284643975885895,
+        "common_mm": 3.744964364673935,
+        "common_pass": true
+      },
+      "memory": {
+        "rmse_mm": 2.600800725405143,
+        "passed": true,
+        "travel_rad": 2.899309883671534,
+        "common_mm": 2.6071691784251088,
+        "common_pass": true
+      },
+      "measured": {
+        "rmse_mm": 0.8253776445778556,
+        "passed": true,
+        "travel_rad": 2.1507712507495302,
+        "common_mm": 0.8023626636197934,
+        "common_pass": true
+      }
+    }
+  },
+  {
+    "seed": 2330471,
+    "arm": "UR5e",
+    "duration": 4.8,
+    "conditions": {
+      "short": {
+        "rmse_mm": 29.834275127370905,
+        "passed": false,
+        "travel_rad": 4.776947606501592,
+        "common_mm": 29.834275127370905,
+        "common_pass": false
+      },
+      "memory": {
+        "rmse_mm": 13.738704566302289,
+        "passed": false,
+        "travel_rad": 3.588092808675455,
+        "common_mm": 13.738704566302289,
+        "common_pass": false
+      },
+      "measured": {
+        "rmse_mm": 12.822550688783824,
+        "passed": false,
+        "travel_rad": 2.932412470175561,
+        "common_mm": 12.822550688783824,
+        "common_pass": false
+      }
+    }
+  },
+  {
+    "seed": 2330471,
+    "arm": "UR5e",
+    "duration": 9.6,
+    "conditions": {
+      "short": {
+        "rmse_mm": 10.415061301111628,
+        "passed": false,
+        "travel_rad": 6.176023656897619,
+        "common_mm": 10.634736783925948,
+        "common_pass": false
+      },
+      "memory": {
+        "rmse_mm": 2.7949690232208604,
+        "passed": true,
+        "travel_rad": 3.547659693000017,
+        "common_mm": 2.816393175868141,
+        "common_pass": true
+      },
+      "measured": {
+        "rmse_mm": 0.8888594007640281,
+        "passed": true,
+        "travel_rad": 2.7828788145691976,
+        "common_mm": 0.8775365391690761,
+        "common_pass": true
+      }
+    }
+  },
+  {
+    "seed": 2330472,
+    "arm": "UR5e",
+    "duration": 4.8,
+    "conditions": {
+      "short": {
+        "rmse_mm": 11.618588719661005,
+        "passed": false,
+        "travel_rad": 3.847237556974195,
+        "common_mm": 11.618588719661005,
+        "common_pass": false
+      },
+      "memory": {
+        "rmse_mm": 12.38490345606287,
+        "passed": false,
+        "travel_rad": 3.415943675949489,
+        "common_mm": 12.38490345606287,
+        "common_pass": false
+      },
+      "measured": {
+        "rmse_mm": 11.067138615240989,
+        "passed": false,
+        "travel_rad": 2.1872363166323487,
+        "common_mm": 11.067138615240989,
+        "common_pass": false
+      }
+    }
+  },
+  {
+    "seed": 2330472,
+    "arm": "UR5e",
+    "duration": 9.6,
+    "conditions": {
+      "short": {
+        "rmse_mm": 2.604555943770512,
+        "passed": true,
+        "travel_rad": 5.361375425139903,
+        "common_mm": 2.597761534889781,
+        "common_pass": true
+      },
+      "memory": {
+        "rmse_mm": 1.3010716960194446,
+        "passed": true,
+        "travel_rad": 3.388324153502076,
+        "common_mm": 1.279010775971333,
+        "common_pass": true
+      },
+      "measured": {
+        "rmse_mm": 0.7979143800973424,
+        "passed": true,
+        "travel_rad": 2.1845369668273893,
+        "common_mm": 0.8102030233033927,
+        "common_pass": true
+      }
+    }
+  },
+  {
+    "seed": 2330473,
+    "arm": "UR5e",
+    "duration": 4.8,
+    "conditions": {
+      "short": {
+        "rmse_mm": 22.67529623633712,
+        "passed": false,
+        "travel_rad": 4.2712296131930865,
+        "common_mm": 22.67529623633712,
+        "common_pass": false
+      },
+      "memory": {
+        "rmse_mm": 23.352075167431362,
+        "passed": false,
+        "travel_rad": 3.2666332644138434,
+        "common_mm": 23.352075167431362,
+        "common_pass": false
+      },
+      "measured": {
+        "rmse_mm": 20.816620340588678,
+        "passed": false,
+        "travel_rad": 2.6405003736991315,
+        "common_mm": 20.816620340588678,
+        "common_pass": false
+      }
+    }
+  },
+  {
+    "seed": 2330473,
+    "arm": "UR5e",
+    "duration": 9.6,
+    "conditions": {
+      "short": {
+        "rmse_mm": 3.6842406492355297,
+        "passed": true,
+        "travel_rad": 5.187083727502717,
+        "common_mm": 3.7179382998480515,
+        "common_pass": true
+      },
+      "memory": {
+        "rmse_mm": 3.776105298703716,
+        "passed": true,
+        "travel_rad": 3.9046788262609007,
+        "common_mm": 3.7921750825807177,
+        "common_pass": true
+      },
+      "measured": {
+        "rmse_mm": 2.465720090989502,
+        "passed": true,
+        "travel_rad": 2.7835121272710106,
+        "common_mm": 2.4687693678929734,
+        "common_pass": true
+      }
+    }
+  },
+  {
+    "seed": 2330474,
+    "arm": "UR5e",
+    "duration": 4.8,
+    "conditions": {
+      "short": {
+        "rmse_mm": 55.78931645460937,
+        "passed": false,
+        "travel_rad": 4.770257543825199,
+        "common_mm": 55.78931645460937,
+        "common_pass": false
+      },
+      "memory": {
+        "rmse_mm": 44.61955200208738,
+        "passed": false,
+        "travel_rad": 4.063171104360561,
+        "common_mm": 44.61955200208738,
+        "common_pass": false
+      },
+      "measured": {
+        "rmse_mm": 41.57724388461282,
+        "passed": false,
+        "travel_rad": 3.2884810809930047,
+        "common_mm": 41.57724388461282,
+        "common_pass": false
+      }
+    }
+  },
+  {
+    "seed": 2330474,
+    "arm": "UR5e",
+    "duration": 9.6,
+    "conditions": {
+      "short": {
+        "rmse_mm": 27.650627031424477,
+        "passed": false,
+        "travel_rad": 8.182892183342776,
+        "common_mm": 27.668656829109345,
+        "common_pass": false
+      },
+      "memory": {
+        "rmse_mm": 14.834195289682953,
+        "passed": false,
+        "travel_rad": 4.721591161001157,
+        "common_mm": 14.854422900221495,
+        "common_pass": false
+      },
+      "measured": {
+        "rmse_mm": 12.103641714800835,
+        "passed": false,
+        "travel_rad": 3.6211113939762907,
+        "common_mm": 12.134086976504603,
+        "common_pass": false
+      }
+    }
+  },
+  {
+    "seed": 2330475,
+    "arm": "UR5e",
+    "duration": 4.8,
+    "conditions": {
+      "short": {
+        "rmse_mm": 29.213087917615443,
+        "passed": false,
+        "travel_rad": 4.510437704823968,
+        "common_mm": 29.213087917615443,
+        "common_pass": false
+      },
+      "memory": {
+        "rmse_mm": 14.509996619701619,
+        "passed": false,
+        "travel_rad": 3.0597325625898173,
+        "common_mm": 14.509996619701619,
+        "common_pass": false
+      },
+      "measured": {
+        "rmse_mm": 11.814485083197262,
+        "passed": false,
+        "travel_rad": 2.2280637909495353,
+        "common_mm": 11.814485083197262,
+        "common_pass": false
+      }
+    }
+  },
+  {
+    "seed": 2330475,
+    "arm": "UR5e",
+    "duration": 9.6,
+    "conditions": {
+      "short": {
+        "rmse_mm": 12.032562712159631,
+        "passed": false,
+        "travel_rad": 7.1685521672222885,
+        "common_mm": 12.039194710363777,
+        "common_pass": false
+      },
+      "memory": {
+        "rmse_mm": 11.194485297915826,
+        "passed": false,
+        "travel_rad": 5.721151298875325,
+        "common_mm": 11.212620208514338,
+        "common_pass": false
+      },
+      "measured": {
+        "rmse_mm": 0.8516659099951016,
+        "passed": true,
+        "travel_rad": 2.2571468127613614,
+        "common_mm": 0.8864758537278152,
+        "common_pass": true
+      }
+    }
+  },
+  {
+    "seed": 2330476,
+    "arm": "UR5e",
+    "duration": 4.8,
+    "conditions": {
+      "short": {
+        "rmse_mm": 37.128579353692885,
+        "passed": false,
+        "travel_rad": 4.4503886632191705,
+        "common_mm": 37.128579353692885,
+        "common_pass": false
+      },
+      "memory": {
+        "rmse_mm": 36.402240796811235,
+        "passed": false,
+        "travel_rad": 4.205001563541852,
+        "common_mm": 36.402240796811235,
+        "common_pass": false
+      },
+      "measured": {
+        "rmse_mm": 37.17377034218682,
+        "passed": false,
+        "travel_rad": 2.581440265295603,
+        "common_mm": 37.17377034218682,
+        "common_pass": false
+      }
+    }
+  },
+  {
+    "seed": 2330476,
+    "arm": "UR5e",
+    "duration": 9.6,
+    "conditions": {
+      "short": {
+        "rmse_mm": 4.2382208904612995,
+        "passed": true,
+        "travel_rad": 4.928695924911413,
+        "common_mm": 4.207628538745612,
+        "common_pass": true
+      },
+      "memory": {
+        "rmse_mm": 4.326873286663766,
+        "passed": true,
+        "travel_rad": 4.192059272945145,
+        "common_mm": 4.3820701758403215,
+        "common_pass": true
+      },
+      "measured": {
+        "rmse_mm": 1.0599210701554242,
+        "passed": true,
+        "travel_rad": 2.5263041124509473,
+        "common_mm": 1.0600259189324732,
+        "common_pass": true
+      }
+    }
+  },
+  {
+    "seed": 2330477,
+    "arm": "UR5e",
+    "duration": 4.8,
+    "conditions": {
+      "short": {
+        "rmse_mm": 35.344203390082534,
+        "passed": false,
+        "travel_rad": 4.7645263495568635,
+        "common_mm": 35.344203390082534,
+        "common_pass": false
+      },
+      "memory": {
+        "rmse_mm": 36.05034805203217,
+        "passed": false,
+        "travel_rad": 3.591340382053164,
+        "common_mm": 36.05034805203217,
+        "common_pass": false
+      },
+      "measured": {
+        "rmse_mm": 25.722383831119956,
+        "passed": false,
+        "travel_rad": 3.1274174784298294,
+        "common_mm": 25.722383831119956,
+        "common_pass": false
+      }
+    }
+  },
+  {
+    "seed": 2330477,
+    "arm": "UR5e",
+    "duration": 9.6,
+    "conditions": {
+      "short": {
+        "rmse_mm": 20.631377598920345,
+        "passed": false,
+        "travel_rad": 6.057847779719263,
+        "common_mm": 20.63082869793791,
+        "common_pass": false
+      },
+      "memory": {
+        "rmse_mm": 4.519166910315736,
+        "passed": true,
+        "travel_rad": 3.8998405136729186,
+        "common_mm": 4.513082131371706,
+        "common_pass": true
+      },
+      "measured": {
+        "rmse_mm": 1.3856406526781406,
+        "passed": true,
+        "travel_rad": 2.936178334725633,
+        "common_mm": 1.3755800144476766,
+        "common_pass": true
+      }
+    }
+  },
+  {
+    "seed": 2330478,
+    "arm": "UR5e",
+    "duration": 4.8,
+    "conditions": {
+      "short": {
+        "rmse_mm": 11.387561268697228,
+        "passed": false,
+        "travel_rad": 3.521395495819555,
+        "common_mm": 11.387561268697228,
+        "common_pass": false
+      },
+      "memory": {
+        "rmse_mm": 11.157871742813636,
+        "passed": false,
+        "travel_rad": 2.6472663670353356,
+        "common_mm": 11.157871742813636,
+        "common_pass": false
+      },
+      "measured": {
+        "rmse_mm": 5.489619390274675,
+        "passed": true,
+        "travel_rad": 1.9281194434739115,
+        "common_mm": 5.489619390274675,
+        "common_pass": true
+      }
+    }
+  },
+  {
+    "seed": 2330478,
+    "arm": "UR5e",
+    "duration": 9.6,
+    "conditions": {
+      "short": {
+        "rmse_mm": 3.8208731128486826,
+        "passed": true,
+        "travel_rad": 3.6484271126688403,
+        "common_mm": 3.7676840660683437,
+        "common_pass": true
+      },
+      "memory": {
+        "rmse_mm": 2.7634854816478094,
+        "passed": true,
+        "travel_rad": 3.304672573578891,
+        "common_mm": 2.731735219915597,
+        "common_pass": true
+      },
+      "measured": {
+        "rmse_mm": 0.8395217905472728,
+        "passed": true,
+        "travel_rad": 1.980782231595829,
+        "common_mm": 0.831925253202561,
+        "common_pass": true
+      }
+    }
+  },
+  {
+    "seed": 2330479,
+    "arm": "UR5e",
+    "duration": 4.8,
+    "conditions": {
+      "short": {
+        "rmse_mm": 30.87139948799963,
+        "passed": false,
+        "travel_rad": 4.329574766227256,
+        "common_mm": 30.87139948799963,
+        "common_pass": false
+      },
+      "memory": {
+        "rmse_mm": 23.448949206584537,
+        "passed": false,
+        "travel_rad": 3.036935567635944,
+        "common_mm": 23.448949206584537,
+        "common_pass": false
+      },
+      "measured": {
+        "rmse_mm": 19.613815265410977,
+        "passed": false,
+        "travel_rad": 2.466261465297647,
+        "common_mm": 19.613815265410977,
+        "common_pass": false
+      }
+    }
+  },
+  {
+    "seed": 2330479,
+    "arm": "UR5e",
+    "duration": 9.6,
+    "conditions": {
+      "short": {
+        "rmse_mm": 1.964940687852227,
+        "passed": true,
+        "travel_rad": 4.810960208553967,
+        "common_mm": 1.9802665362737815,
+        "common_pass": true
+      },
+      "memory": {
+        "rmse_mm": 1.2498190995300986,
+        "passed": true,
+        "travel_rad": 3.0888712945100663,
+        "common_mm": 1.2335747342577665,
+        "common_pass": true
+      },
+      "measured": {
+        "rmse_mm": 0.8744279259738488,
+        "passed": true,
+        "travel_rad": 2.2302838502750513,
+        "common_mm": 0.8520785861391483,
+        "common_pass": true
+      }
+    }
+  },
+  {
+    "seed": 2330480,
+    "arm": "UR5e",
+    "duration": 4.8,
+    "conditions": {
+      "short": {
+        "rmse_mm": 31.39308294494232,
+        "passed": false,
+        "travel_rad": 4.613532193266834,
+        "common_mm": 31.39308294494232,
+        "common_pass": false
+      },
+      "memory": {
+        "rmse_mm": 25.467723306173532,
+        "passed": false,
+        "travel_rad": 4.211825677351063,
+        "common_mm": 25.467723306173532,
+        "common_pass": false
+      },
+      "measured": {
+        "rmse_mm": 21.96675929816679,
+        "passed": false,
+        "travel_rad": 3.187742502976562,
+        "common_mm": 21.96675929816679,
+        "common_pass": false
+      }
+    }
+  },
+  {
+    "seed": 2330480,
+    "arm": "UR5e",
+    "duration": 9.6,
+    "conditions": {
+      "short": {
+        "rmse_mm": 1.4731116847258183,
+        "passed": true,
+        "travel_rad": 5.018785449392173,
+        "common_mm": 1.4472541068286886,
+        "common_pass": true
+      },
+      "memory": {
+        "rmse_mm": 3.4105060032580767,
+        "passed": true,
+        "travel_rad": 4.370297176777443,
+        "common_mm": 3.4169426214861174,
+        "common_pass": true
+      },
+      "measured": {
+        "rmse_mm": 0.9882188210171902,
+        "passed": true,
+        "travel_rad": 3.1590466174527023,
+        "common_mm": 0.988822728322247,
+        "common_pass": true
+      }
+    }
+  },
+  {
+    "seed": 2330481,
+    "arm": "UR5e",
+    "duration": 4.8,
+    "conditions": {
+      "short": {
+        "rmse_mm": 42.84389295486157,
+        "passed": false,
+        "travel_rad": 4.779803845825631,
+        "common_mm": 42.84389295486157,
+        "common_pass": false
+      },
+      "memory": {
+        "rmse_mm": 32.08644157518078,
+        "passed": false,
+        "travel_rad": 4.139326586787709,
+        "common_mm": 32.08644157518078,
+        "common_pass": false
+      },
+      "measured": {
+        "rmse_mm": 29.71890095011336,
+        "passed": false,
+        "travel_rad": 3.5253878363394193,
+        "common_mm": 29.71890095011336,
+        "common_pass": false
+      }
+    }
+  },
+  {
+    "seed": 2330481,
+    "arm": "UR5e",
+    "duration": 9.6,
+    "conditions": {
+      "short": {
+        "rmse_mm": 2.1830626810610156,
+        "passed": true,
+        "travel_rad": 5.942946902151917,
+        "common_mm": 2.0529484319660822,
+        "common_pass": true
+      },
+      "memory": {
+        "rmse_mm": 5.811685449068357,
+        "passed": true,
+        "travel_rad": 5.173453701958678,
+        "common_mm": 5.783275585534439,
+        "common_pass": true
+      },
+      "measured": {
+        "rmse_mm": 1.659967720652113,
+        "passed": true,
+        "travel_rad": 3.5713934722369665,
+        "common_mm": 1.6532424687803333,
+        "common_pass": true
+      }
+    }
+  },
+  {
+    "seed": 2330482,
+    "arm": "UR5e",
+    "duration": 4.8,
+    "conditions": {
+      "short": {
+        "rmse_mm": 17.075239947438597,
+        "passed": false,
+        "travel_rad": 4.543010247854533,
+        "common_mm": 17.075239947438597,
+        "common_pass": false
+      },
+      "memory": {
+        "rmse_mm": 11.287455930754282,
+        "passed": false,
+        "travel_rad": 3.335454966413478,
+        "common_mm": 11.287455930754282,
+        "common_pass": false
+      },
+      "measured": {
+        "rmse_mm": 9.228920462271184,
+        "passed": true,
+        "travel_rad": 2.796009288704135,
+        "common_mm": 9.228920462271184,
+        "common_pass": true
+      }
+    }
+  },
+  {
+    "seed": 2330482,
+    "arm": "UR5e",
+    "duration": 9.6,
+    "conditions": {
+      "short": {
+        "rmse_mm": 1.406897976777995,
+        "passed": true,
+        "travel_rad": 4.545453248215406,
+        "common_mm": 1.3938582022719344,
+        "common_pass": true
+      },
+      "memory": {
+        "rmse_mm": 1.6514906212950287,
+        "passed": true,
+        "travel_rad": 3.418313832446514,
+        "common_mm": 1.6558067006558788,
+        "common_pass": true
+      },
+      "measured": {
+        "rmse_mm": 0.8033856354542916,
+        "passed": true,
+        "travel_rad": 2.5941025070298798,
+        "common_mm": 0.7988653734785504,
+        "common_pass": true
+      }
+    }
+  },
+  {
+    "seed": 2330483,
+    "arm": "UR5e",
+    "duration": 4.8,
+    "conditions": {
+      "short": {
+        "rmse_mm": 30.456240227328742,
+        "passed": false,
+        "travel_rad": 4.599454199095275,
+        "common_mm": 30.456240227328742,
+        "common_pass": false
+      },
+      "memory": {
+        "rmse_mm": 29.01768162982517,
+        "passed": false,
+        "travel_rad": 4.1785032449795185,
+        "common_mm": 29.01768162982517,
+        "common_pass": false
+      },
+      "measured": {
+        "rmse_mm": 31.8133927233233,
+        "passed": false,
+        "travel_rad": 2.911583630167703,
+        "common_mm": 31.8133927233233,
+        "common_pass": false
+      }
+    }
+  },
+  {
+    "seed": 2330483,
+    "arm": "UR5e",
+    "duration": 9.6,
+    "conditions": {
+      "short": {
+        "rmse_mm": 1.940635692347008,
+        "passed": true,
+        "travel_rad": 5.516073637710339,
+        "common_mm": 1.9140298757068586,
+        "common_pass": true
+      },
+      "memory": {
+        "rmse_mm": 4.171787304934979,
+        "passed": true,
+        "travel_rad": 4.0974010473887805,
+        "common_mm": 4.212319074664753,
+        "common_pass": true
+      },
+      "measured": {
+        "rmse_mm": 1.6653023844603514,
+        "passed": true,
+        "travel_rad": 3.1997592175072334,
+        "common_mm": 1.674104270129604,
+        "common_pass": true
+      }
+    }
+  },
+  {
+    "seed": 2330484,
+    "arm": "UR5e",
+    "duration": 4.8,
+    "conditions": {
+      "short": {
+        "rmse_mm": 39.89243389980258,
+        "passed": false,
+        "travel_rad": 4.669570335113869,
+        "common_mm": 39.89243389980258,
+        "common_pass": false
+      },
+      "memory": {
+        "rmse_mm": 27.723253114748815,
+        "passed": false,
+        "travel_rad": 4.04124500019917,
+        "common_mm": 27.723253114748815,
+        "common_pass": false
+      },
+      "measured": {
+        "rmse_mm": 23.98963646259307,
+        "passed": false,
+        "travel_rad": 3.0412281371147767,
+        "common_mm": 23.98963646259307,
+        "common_pass": false
+      }
+    }
+  },
+  {
+    "seed": 2330484,
+    "arm": "UR5e",
+    "duration": 9.6,
+    "conditions": {
+      "short": {
+        "rmse_mm": 17.657567711204084,
+        "passed": false,
+        "travel_rad": 6.528215013967904,
+        "common_mm": 17.869902074637917,
+        "common_pass": false
+      },
+      "memory": {
+        "rmse_mm": 3.958481336162434,
+        "passed": true,
+        "travel_rad": 3.402075088993205,
+        "common_mm": 3.961250926574523,
+        "common_pass": true
+      },
+      "measured": {
+        "rmse_mm": 0.8584233250267835,
+        "passed": true,
+        "travel_rad": 2.8987020921017823,
+        "common_mm": 0.8769716380862876,
+        "common_pass": true
+      }
+    }
+  },
+  {
+    "seed": 2330485,
+    "arm": "UR5e",
+    "duration": 4.8,
+    "conditions": {
+      "short": {
+        "rmse_mm": 44.316455979198025,
+        "passed": false,
+        "travel_rad": 4.854086960040411,
+        "common_mm": 44.316455979198025,
+        "common_pass": false
+      },
+      "memory": {
+        "rmse_mm": 30.852385706162732,
+        "passed": false,
+        "travel_rad": 3.827066865841617,
+        "common_mm": 30.852385706162732,
+        "common_pass": false
+      },
+      "measured": {
+        "rmse_mm": 19.150590759623004,
+        "passed": false,
+        "travel_rad": 3.1032461440378643,
+        "common_mm": 19.150590759623004,
+        "common_pass": false
+      }
+    }
+  },
+  {
+    "seed": 2330485,
+    "arm": "UR5e",
+    "duration": 9.6,
+    "conditions": {
+      "short": {
+        "rmse_mm": 10.185794727673729,
+        "passed": false,
+        "travel_rad": 6.075579176805051,
+        "common_mm": 10.208112495400233,
+        "common_pass": false
+      },
+      "memory": {
+        "rmse_mm": 6.894599486460748,
+        "passed": true,
+        "travel_rad": 3.7209110508869863,
+        "common_mm": 6.92281429246013,
+        "common_pass": true
+      },
+      "measured": {
+        "rmse_mm": 1.4272476214083663,
+        "passed": true,
+        "travel_rad": 2.798296970026623,
+        "common_mm": 1.439497870477059,
+        "common_pass": true
+      }
+    }
+  },
+  {
+    "seed": 2330486,
+    "arm": "UR5e",
+    "duration": 4.8,
+    "conditions": {
+      "short": {
+        "rmse_mm": 41.60297518197701,
+        "passed": false,
+        "travel_rad": 4.668409299892033,
+        "common_mm": 41.60297518197701,
+        "common_pass": false
+      },
+      "memory": {
+        "rmse_mm": 35.022410684627495,
+        "passed": false,
+        "travel_rad": 4.436878761281706,
+        "common_mm": 35.022410684627495,
+        "common_pass": false
+      },
+      "measured": {
+        "rmse_mm": 32.1618687818227,
+        "passed": false,
+        "travel_rad": 3.1738950243332886,
+        "common_mm": 32.1618687818227,
+        "common_pass": false
+      }
+    }
+  },
+  {
+    "seed": 2330486,
+    "arm": "UR5e",
+    "duration": 9.6,
+    "conditions": {
+      "short": {
+        "rmse_mm": 9.521588656765617,
+        "passed": true,
+        "travel_rad": 6.855261703665745,
+        "common_mm": 9.62665706257117,
+        "common_pass": true
+      },
+      "memory": {
+        "rmse_mm": 1.9341552010669998,
+        "passed": true,
+        "travel_rad": 3.997186196742169,
+        "common_mm": 1.9325975798426809,
+        "common_pass": true
+      },
+      "measured": {
+        "rmse_mm": 1.4116758613938434,
+        "passed": true,
+        "travel_rad": 2.999949611298501,
+        "common_mm": 1.4486797311143027,
+        "common_pass": true
+      }
+    }
+  },
+  {
+    "seed": 2330487,
+    "arm": "UR5e",
+    "duration": 4.8,
+    "conditions": {
+      "short": {
+        "rmse_mm": 29.606295274115855,
+        "passed": false,
+        "travel_rad": 4.706738761467882,
+        "common_mm": 29.606295274115855,
+        "common_pass": false
+      },
+      "memory": {
+        "rmse_mm": 17.549914629897142,
+        "passed": false,
+        "travel_rad": 3.8735277915878337,
+        "common_mm": 17.549914629897142,
+        "common_pass": false
+      },
+      "measured": {
+        "rmse_mm": 19.17997871542156,
+        "passed": false,
+        "travel_rad": 2.795148588720634,
+        "common_mm": 19.17997871542156,
+        "common_pass": false
+      }
+    }
+  },
+  {
+    "seed": 2330487,
+    "arm": "UR5e",
+    "duration": 9.6,
+    "conditions": {
+      "short": {
+        "rmse_mm": 2.477590432067843,
+        "passed": true,
+        "travel_rad": 5.150460293257434,
+        "common_mm": 2.4608115413593286,
+        "common_pass": true
+      },
+      "memory": {
+        "rmse_mm": 1.939774928498495,
+        "passed": true,
+        "travel_rad": 3.819586860189433,
+        "common_mm": 1.9419011283733467,
+        "common_pass": true
+      },
+      "measured": {
+        "rmse_mm": 0.9979413805329971,
+        "passed": true,
+        "travel_rad": 2.820442818236576,
+        "common_mm": 1.0074241264526276,
+        "common_pass": true
+      }
+    }
+  },
+  {
+    "seed": 2330488,
+    "arm": "UR5e",
+    "duration": 4.8,
+    "conditions": {
+      "short": {
+        "rmse_mm": 36.22476812163649,
+        "passed": false,
+        "travel_rad": 4.3112963149444194,
+        "common_mm": 36.22476812163649,
+        "common_pass": false
+      },
+      "memory": {
+        "rmse_mm": 19.712709242255563,
+        "passed": false,
+        "travel_rad": 3.613983732376841,
+        "common_mm": 19.712709242255563,
+        "common_pass": false
+      },
+      "measured": {
+        "rmse_mm": 18.39692385939014,
+        "passed": false,
+        "travel_rad": 2.9193833189116796,
+        "common_mm": 18.39692385939014,
+        "common_pass": false
+      }
+    }
+  },
+  {
+    "seed": 2330488,
+    "arm": "UR5e",
+    "duration": 9.6,
+    "conditions": {
+      "short": {
+        "rmse_mm": 1.3867440637029724,
+        "passed": true,
+        "travel_rad": 4.554543817762363,
+        "common_mm": 1.4437787493642003,
+        "common_pass": true
+      },
+      "memory": {
+        "rmse_mm": 1.6138612838833561,
+        "passed": true,
+        "travel_rad": 3.4428613800533063,
+        "common_mm": 1.65347384959601,
+        "common_pass": true
+      },
+      "measured": {
+        "rmse_mm": 1.0603518187555785,
+        "passed": true,
+        "travel_rad": 2.820791664577054,
+        "common_mm": 1.0933887371385673,
+        "common_pass": true
+      }
+    }
+  },
+  {
+    "seed": 2330489,
+    "arm": "UR5e",
+    "duration": 4.8,
+    "conditions": {
+      "short": {
+        "rmse_mm": 13.971023921138633,
+        "passed": false,
+        "travel_rad": 3.8623550459034037,
+        "common_mm": 13.971023921138633,
+        "common_pass": false
+      },
+      "memory": {
+        "rmse_mm": 14.952158636715563,
+        "passed": false,
+        "travel_rad": 3.4363652746176236,
+        "common_mm": 14.952158636715563,
+        "common_pass": false
+      },
+      "measured": {
+        "rmse_mm": 14.751691979718359,
+        "passed": false,
+        "travel_rad": 2.664745127772531,
+        "common_mm": 14.751691979718359,
+        "common_pass": false
+      }
+    }
+  },
+  {
+    "seed": 2330489,
+    "arm": "UR5e",
+    "duration": 9.6,
+    "conditions": {
+      "short": {
+        "rmse_mm": 1.759485136892745,
+        "passed": true,
+        "travel_rad": 4.221935982638053,
+        "common_mm": 1.7580619649730622,
+        "common_pass": true
+      },
+      "memory": {
+        "rmse_mm": 2.9457276728337574,
+        "passed": true,
+        "travel_rad": 3.5818478951564225,
+        "common_mm": 2.948713908435412,
+        "common_pass": true
+      },
+      "measured": {
+        "rmse_mm": 2.1226895216158734,
+        "passed": true,
+        "travel_rad": 2.6360282125320804,
+        "common_mm": 2.1273668005144803,
+        "common_pass": true
+      }
+    }
+  },
+  {
+    "seed": 2330490,
+    "arm": "UR5e",
+    "duration": 4.8,
+    "conditions": {
+      "short": {
+        "rmse_mm": 27.056018059536537,
+        "passed": false,
+        "travel_rad": 4.627482684596792,
+        "common_mm": 27.056018059536537,
+        "common_pass": false
+      },
+      "memory": {
+        "rmse_mm": 26.3875626059183,
+        "passed": false,
+        "travel_rad": 3.3743986647389166,
+        "common_mm": 26.3875626059183,
+        "common_pass": false
+      },
+      "measured": {
+        "rmse_mm": 24.037532643159015,
+        "passed": false,
+        "travel_rad": 2.4924653317078382,
+        "common_mm": 24.037532643159015,
+        "common_pass": false
+      }
+    }
+  },
+  {
+    "seed": 2330490,
+    "arm": "UR5e",
+    "duration": 9.6,
+    "conditions": {
+      "short": {
+        "rmse_mm": 4.6753932273788825,
+        "passed": true,
+        "travel_rad": 4.576347841330982,
+        "common_mm": 4.675138304693132,
+        "common_pass": true
+      },
+      "memory": {
+        "rmse_mm": 3.5004478659619687,
+        "passed": true,
+        "travel_rad": 4.115991868074691,
+        "common_mm": 3.5313993265259627,
+        "common_pass": true
+      },
+      "measured": {
+        "rmse_mm": 1.9303470277266896,
+        "passed": true,
+        "travel_rad": 2.5411228169611437,
+        "common_mm": 1.941686814998549,
+        "common_pass": true
+      }
+    }
+  },
+  {
+    "seed": 2330491,
+    "arm": "UR5e",
+    "duration": 4.8,
+    "conditions": {
+      "short": {
+        "rmse_mm": 36.466728725792926,
+        "passed": false,
+        "travel_rad": 4.643849671003313,
+        "common_mm": 36.466728725792926,
+        "common_pass": false
+      },
+      "memory": {
+        "rmse_mm": 32.63779426892512,
+        "passed": false,
+        "travel_rad": 4.293415083931965,
+        "common_mm": 32.63779426892512,
+        "common_pass": false
+      },
+      "measured": {
+        "rmse_mm": 29.511729623663,
+        "passed": false,
+        "travel_rad": 3.4363501741055416,
+        "common_mm": 29.511729623663,
+        "common_pass": false
+      }
+    }
+  },
+  {
+    "seed": 2330491,
+    "arm": "UR5e",
+    "duration": 9.6,
+    "conditions": {
+      "short": {
+        "rmse_mm": 12.840862157915534,
+        "passed": false,
+        "travel_rad": 7.348342263243143,
+        "common_mm": 12.859820499383305,
+        "common_pass": false
+      },
+      "memory": {
+        "rmse_mm": 4.460121674703451,
+        "passed": true,
+        "travel_rad": 4.297563414522562,
+        "common_mm": 4.4718806146111705,
+        "common_pass": true
+      },
+      "measured": {
+        "rmse_mm": 2.1769717032164406,
+        "passed": true,
+        "travel_rad": 3.266364945953771,
+        "common_mm": 2.1830355275254902,
+        "common_pass": true
+      }
+    }
+  },
+  {
+    "seed": 2330492,
+    "arm": "UR5e",
+    "duration": 4.8,
+    "conditions": {
+      "short": {
+        "rmse_mm": 1.6063427599326492,
+        "passed": true,
+        "travel_rad": 2.5788950340011167,
+        "common_mm": 1.6063427599326492,
+        "common_pass": true
+      },
+      "memory": {
+        "rmse_mm": 1.8726986585973777,
+        "passed": true,
+        "travel_rad": 2.1226912560464495,
+        "common_mm": 1.8726986585973777,
+        "common_pass": true
+      },
+      "measured": {
+        "rmse_mm": 1.1802199508379334,
+        "passed": true,
+        "travel_rad": 1.5287227803189571,
+        "common_mm": 1.1802199508379334,
+        "common_pass": true
+      }
+    }
+  },
+  {
+    "seed": 2330492,
+    "arm": "UR5e",
+    "duration": 9.6,
+    "conditions": {
+      "short": {
+        "rmse_mm": 1.7764400730799998,
+        "passed": true,
+        "travel_rad": 3.7271445861936168,
+        "common_mm": 1.7907994796787596,
+        "common_pass": true
+      },
+      "memory": {
+        "rmse_mm": 1.3123177361591563,
+        "passed": true,
+        "travel_rad": 2.4772201267271026,
+        "common_mm": 1.3340984591403036,
+        "common_pass": true
+      },
+      "measured": {
+        "rmse_mm": 0.8070999663378627,
+        "passed": true,
+        "travel_rad": 1.7186950996378005,
+        "common_mm": 0.8114148620541889,
+        "common_pass": true
+      }
+    }
+  },
+  {
+    "seed": 2330493,
+    "arm": "UR5e",
+    "duration": 4.8,
+    "conditions": {
+      "short": {
+        "rmse_mm": 14.41474270286878,
+        "passed": false,
+        "travel_rad": 4.270215133349524,
+        "common_mm": 14.41474270286878,
+        "common_pass": false
+      },
+      "memory": {
+        "rmse_mm": 5.787616158924973,
+        "passed": true,
+        "travel_rad": 2.7288187413872285,
+        "common_mm": 5.787616158924973,
+        "common_pass": true
+      },
+      "measured": {
+        "rmse_mm": 1.8194505850179863,
+        "passed": true,
+        "travel_rad": 1.9119198876539252,
+        "common_mm": 1.8194505850179863,
+        "common_pass": true
+      }
+    }
+  },
+  {
+    "seed": 2330493,
+    "arm": "UR5e",
+    "duration": 9.6,
+    "conditions": {
+      "short": {
+        "rmse_mm": 1.6191975941568653,
+        "passed": true,
+        "travel_rad": 4.4332468480767515,
+        "common_mm": 1.5278476603663314,
+        "common_pass": true
+      },
+      "memory": {
+        "rmse_mm": 1.599483523938323,
+        "passed": true,
+        "travel_rad": 3.1499471364412197,
+        "common_mm": 1.593819078354738,
+        "common_pass": true
+      },
+      "measured": {
+        "rmse_mm": 0.8645107979478323,
+        "passed": true,
+        "travel_rad": 2.0068036733674,
+        "common_mm": 0.8470980560351051,
+        "common_pass": true
+      }
+    }
+  },
+  {
+    "seed": 2330494,
+    "arm": "UR5e",
+    "duration": 4.8,
+    "conditions": {
+      "short": {
+        "rmse_mm": 22.676967675490218,
+        "passed": false,
+        "travel_rad": 4.014418057670557,
+        "common_mm": 22.676967675490218,
+        "common_pass": false
+      },
+      "memory": {
+        "rmse_mm": 17.992219084380324,
+        "passed": false,
+        "travel_rad": 3.561234105321659,
+        "common_mm": 17.992219084380324,
+        "common_pass": false
+      },
+      "measured": {
+        "rmse_mm": 17.731450563347536,
+        "passed": false,
+        "travel_rad": 2.5332844121213087,
+        "common_mm": 17.731450563347536,
+        "common_pass": false
+      }
+    }
+  },
+  {
+    "seed": 2330494,
+    "arm": "UR5e",
+    "duration": 9.6,
+    "conditions": {
+      "short": {
+        "rmse_mm": 14.581441779331222,
+        "passed": false,
+        "travel_rad": 6.635242177065356,
+        "common_mm": 14.607050500250141,
+        "common_pass": false
+      },
+      "memory": {
+        "rmse_mm": 2.2022747569279084,
+        "passed": true,
+        "travel_rad": 3.826040359740679,
+        "common_mm": 2.2137048692601713,
+        "common_pass": true
+      },
+      "measured": {
+        "rmse_mm": 0.8247464059873935,
+        "passed": true,
+        "travel_rad": 2.548005310692845,
+        "common_mm": 0.8299604430319909,
+        "common_pass": true
+      }
+    }
+  },
+  {
+    "seed": 2330495,
+    "arm": "UR5e",
+    "duration": 4.8,
+    "conditions": {
+      "short": {
+        "rmse_mm": 4.1970534953177205,
+        "passed": true,
+        "travel_rad": 3.0844380846732276,
+        "common_mm": 4.1970534953177205,
+        "common_pass": true
+      },
+      "memory": {
+        "rmse_mm": 5.570877062908397,
+        "passed": true,
+        "travel_rad": 1.9656563701335572,
+        "common_mm": 5.570877062908397,
+        "common_pass": true
+      },
+      "measured": {
+        "rmse_mm": 2.81580625371107,
+        "passed": true,
+        "travel_rad": 1.6689625871768003,
+        "common_mm": 2.81580625371107,
+        "common_pass": true
+      }
+    }
+  },
+  {
+    "seed": 2330495,
+    "arm": "UR5e",
+    "duration": 9.6,
+    "conditions": {
+      "short": {
+        "rmse_mm": 1.920756261782413,
+        "passed": true,
+        "travel_rad": 4.04858124783228,
+        "common_mm": 1.9527402604682078,
+        "common_pass": true
+      },
+      "memory": {
+        "rmse_mm": 2.518989138927219,
+        "passed": true,
+        "travel_rad": 2.3792098284448593,
+        "common_mm": 2.51152210329552,
+        "common_pass": true
+      },
+      "measured": {
+        "rmse_mm": 0.8163244005993505,
+        "passed": true,
+        "travel_rad": 1.8195025618976604,
+        "common_mm": 0.8165996871427854,
+        "common_pass": true
+      }
+    }
+  },
+  {
+    "seed": 2330564,
+    "arm": "iiwa14",
+    "duration": 4.8,
+    "conditions": {
+      "short": {
+        "rmse_mm": 9.520750119872574,
+        "passed": true,
+        "travel_rad": 5.45288927533811,
+        "common_mm": 9.520750119872574,
+        "common_pass": true
+      },
+      "memory": {
+        "rmse_mm": 13.457181666858396,
+        "passed": false,
+        "travel_rad": 3.3226610453139616,
+        "common_mm": 13.457181666858396,
+        "common_pass": false
+      },
+      "measured": {
+        "rmse_mm": 2.304782660578203,
+        "passed": true,
+        "travel_rad": 2.299052705049516,
+        "common_mm": 2.304782660578203,
+        "common_pass": true
+      }
+    }
+  },
+  {
+    "seed": 2330564,
+    "arm": "iiwa14",
+    "duration": 9.6,
+    "conditions": {
+      "short": {
+        "rmse_mm": 3.710210776910175,
+        "passed": true,
+        "travel_rad": 6.836906224468847,
+        "common_mm": 3.6859301474857253,
+        "common_pass": true
+      },
+      "memory": {
+        "rmse_mm": 5.918354020649531,
+        "passed": true,
+        "travel_rad": 4.164239694723822,
+        "common_mm": 5.926066790081077,
+        "common_pass": true
+      },
+      "measured": {
+        "rmse_mm": 0.9748071209443354,
+        "passed": true,
+        "travel_rad": 2.409858989367981,
+        "common_mm": 0.960066344875127,
+        "common_pass": true
+      }
+    }
+  },
+  {
+    "seed": 2330565,
+    "arm": "iiwa14",
+    "duration": 4.8,
+    "conditions": {
+      "short": {
+        "rmse_mm": 1.966888470895451,
+        "passed": true,
+        "travel_rad": 3.392714548514439,
+        "common_mm": 1.966888470895451,
+        "common_pass": true
+      },
+      "memory": {
+        "rmse_mm": 1.8955532507995154,
+        "passed": true,
+        "travel_rad": 2.0786746899091684,
+        "common_mm": 1.8955532507995154,
+        "common_pass": true
+      },
+      "measured": {
+        "rmse_mm": 0.8719735536676227,
+        "passed": true,
+        "travel_rad": 1.296283927180248,
+        "common_mm": 0.8719735536676227,
+        "common_pass": true
+      }
+    }
+  },
+  {
+    "seed": 2330565,
+    "arm": "iiwa14",
+    "duration": 9.6,
+    "conditions": {
+      "short": {
+        "rmse_mm": 1.7825044952907667,
+        "passed": true,
+        "travel_rad": 5.340450849989841,
+        "common_mm": 1.8238313243202682,
+        "common_pass": true
+      },
+      "memory": {
+        "rmse_mm": 1.1697608322458293,
+        "passed": true,
+        "travel_rad": 2.469569418037622,
+        "common_mm": 1.1547875342707146,
+        "common_pass": true
+      },
+      "measured": {
+        "rmse_mm": 0.8034660518797518,
+        "passed": true,
+        "travel_rad": 1.5314796188575952,
+        "common_mm": 0.77392052910205,
+        "common_pass": true
+      }
+    }
+  },
+  {
+    "seed": 2330566,
+    "arm": "iiwa14",
+    "duration": 4.8,
+    "conditions": {
+      "short": {
+        "rmse_mm": 2.8674857114675127,
+        "passed": true,
+        "travel_rad": 3.797758541519399,
+        "common_mm": 2.8674857114675127,
+        "common_pass": true
+      },
+      "memory": {
+        "rmse_mm": 3.0311228051223225,
+        "passed": true,
+        "travel_rad": 2.841701339804155,
+        "common_mm": 3.0311228051223225,
+        "common_pass": true
+      },
+      "measured": {
+        "rmse_mm": 0.7300049792484431,
+        "passed": true,
+        "travel_rad": 2.062466774256319,
+        "common_mm": 0.7300049792484431,
+        "common_pass": true
+      }
+    }
+  },
+  {
+    "seed": 2330566,
+    "arm": "iiwa14",
+    "duration": 9.6,
+    "conditions": {
+      "short": {
+        "rmse_mm": 1.849491219978101,
+        "passed": true,
+        "travel_rad": 5.821295830476994,
+        "common_mm": 1.8575699379263677,
+        "common_pass": true
+      },
+      "memory": {
+        "rmse_mm": 1.2726769459680376,
+        "passed": true,
+        "travel_rad": 3.111407449431775,
+        "common_mm": 1.3131088989889643,
+        "common_pass": true
+      },
+      "measured": {
+        "rmse_mm": 0.7348222521673722,
+        "passed": true,
+        "travel_rad": 2.1786190685134876,
+        "common_mm": 0.7504421661565182,
+        "common_pass": true
+      }
+    }
+  },
+  {
+    "seed": 2330567,
+    "arm": "iiwa14",
+    "duration": 4.8,
+    "conditions": {
+      "short": {
+        "rmse_mm": 3.8075241661308636,
+        "passed": true,
+        "travel_rad": 4.713272952512818,
+        "common_mm": 3.8075241661308636,
+        "common_pass": true
+      },
+      "memory": {
+        "rmse_mm": 2.9332789573450047,
+        "passed": true,
+        "travel_rad": 3.660341081331328,
+        "common_mm": 2.9332789573450047,
+        "common_pass": true
+      },
+      "measured": {
+        "rmse_mm": 1.2074374465302569,
+        "passed": true,
+        "travel_rad": 2.2271800154955326,
+        "common_mm": 1.2074374465302569,
+        "common_pass": true
+      }
+    }
+  },
+  {
+    "seed": 2330567,
+    "arm": "iiwa14",
+    "duration": 9.6,
+    "conditions": {
+      "short": {
+        "rmse_mm": 2.132816939872683,
+        "passed": true,
+        "travel_rad": 6.222039422834651,
+        "common_mm": 2.2537208648101377,
+        "common_pass": true
+      },
+      "memory": {
+        "rmse_mm": 2.6561617911024733,
+        "passed": true,
+        "travel_rad": 3.728301075669716,
+        "common_mm": 2.6023966396106224,
+        "common_pass": true
+      },
+      "measured": {
+        "rmse_mm": 0.9421999834578656,
+        "passed": true,
+        "travel_rad": 2.377137451858044,
+        "common_mm": 0.9588114377419322,
+        "common_pass": true
+      }
+    }
+  },
+  {
+    "seed": 2330568,
+    "arm": "iiwa14",
+    "duration": 4.8,
+    "conditions": {
+      "short": {
+        "rmse_mm": 9.509777587564399,
+        "passed": true,
+        "travel_rad": 6.403404798042418,
+        "common_mm": 9.509777587564399,
+        "common_pass": true
+      },
+      "memory": {
+        "rmse_mm": 5.83177275272724,
+        "passed": true,
+        "travel_rad": 3.202785900146588,
+        "common_mm": 5.83177275272724,
+        "common_pass": true
+      },
+      "measured": {
+        "rmse_mm": 1.0235356060428757,
+        "passed": true,
+        "travel_rad": 2.4861478820981815,
+        "common_mm": 1.0235356060428757,
+        "common_pass": true
+      }
+    }
+  },
+  {
+    "seed": 2330568,
+    "arm": "iiwa14",
+    "duration": 9.6,
+    "conditions": {
+      "short": {
+        "rmse_mm": 2.6911593088645898,
+        "passed": true,
+        "travel_rad": 6.487317189784246,
+        "common_mm": 2.640847212449476,
+        "common_pass": true
+      },
+      "memory": {
+        "rmse_mm": 1.7329080096381784,
+        "passed": true,
+        "travel_rad": 3.4190410370446536,
+        "common_mm": 1.7458897816946937,
+        "common_pass": true
+      },
+      "measured": {
+        "rmse_mm": 0.8720140480707461,
+        "passed": true,
+        "travel_rad": 2.591790310364052,
+        "common_mm": 0.8296352527045677,
+        "common_pass": true
+      }
+    }
+  },
+  {
+    "seed": 2330569,
+    "arm": "iiwa14",
+    "duration": 4.8,
+    "conditions": {
+      "short": {
+        "rmse_mm": 10.27373983484722,
+        "passed": false,
+        "travel_rad": 4.283735631997256,
+        "common_mm": 10.27373983484722,
+        "common_pass": false
+      },
+      "memory": {
+        "rmse_mm": 10.108440481719137,
+        "passed": false,
+        "travel_rad": 3.5003730511693956,
+        "common_mm": 10.108440481719137,
+        "common_pass": false
+      },
+      "measured": {
+        "rmse_mm": 1.3255596101046785,
+        "passed": true,
+        "travel_rad": 2.4776251259759468,
+        "common_mm": 1.3255596101046785,
+        "common_pass": true
+      }
+    }
+  },
+  {
+    "seed": 2330569,
+    "arm": "iiwa14",
+    "duration": 9.6,
+    "conditions": {
+      "short": {
+        "rmse_mm": 2.80864296052692,
+        "passed": true,
+        "travel_rad": 7.325897784752585,
+        "common_mm": 2.7713681105119625,
+        "common_pass": true
+      },
+      "memory": {
+        "rmse_mm": 3.2716629970290407,
+        "passed": true,
+        "travel_rad": 3.4595317930323666,
+        "common_mm": 3.3404990422605523,
+        "common_pass": true
+      },
+      "measured": {
+        "rmse_mm": 0.901917007147765,
+        "passed": true,
+        "travel_rad": 2.5484528329830147,
+        "common_mm": 0.8934546659135532,
+        "common_pass": true
+      }
+    }
+  },
+  {
+    "seed": 2330570,
+    "arm": "iiwa14",
+    "duration": 4.8,
+    "conditions": {
+      "short": {
+        "rmse_mm": 2.759640702335434,
+        "passed": true,
+        "travel_rad": 4.862020691877328,
+        "common_mm": 2.759640702335434,
+        "common_pass": true
+      },
+      "memory": {
+        "rmse_mm": 6.960343634098612,
+        "passed": true,
+        "travel_rad": 2.785108941107878,
+        "common_mm": 6.960343634098612,
+        "common_pass": true
+      },
+      "measured": {
+        "rmse_mm": 1.0657720626438059,
+        "passed": true,
+        "travel_rad": 1.9847271477913844,
+        "common_mm": 1.0657720626438059,
+        "common_pass": true
+      }
+    }
+  },
+  {
+    "seed": 2330570,
+    "arm": "iiwa14",
+    "duration": 9.6,
+    "conditions": {
+      "short": {
+        "rmse_mm": 2.51343422155113,
+        "passed": true,
+        "travel_rad": 6.159078269411263,
+        "common_mm": 2.4658870698353503,
+        "common_pass": true
+      },
+      "memory": {
+        "rmse_mm": 2.9850435816413534,
+        "passed": true,
+        "travel_rad": 4.473699556466213,
+        "common_mm": 3.0178861677730833,
+        "common_pass": true
+      },
+      "measured": {
+        "rmse_mm": 0.88701040194307,
+        "passed": true,
+        "travel_rad": 2.1129243530662527,
+        "common_mm": 0.892944194412165,
+        "common_pass": true
+      }
+    }
+  },
+  {
+    "seed": 2330571,
+    "arm": "iiwa14",
+    "duration": 4.8,
+    "conditions": {
+      "short": {
+        "rmse_mm": 6.794186121573257,
+        "passed": true,
+        "travel_rad": 4.8541270726236085,
+        "common_mm": 6.794186121573257,
+        "common_pass": true
+      },
+      "memory": {
+        "rmse_mm": 8.013603057331277,
+        "passed": true,
+        "travel_rad": 4.431535337085625,
+        "common_mm": 8.013603057331277,
+        "common_pass": true
+      },
+      "measured": {
+        "rmse_mm": 1.0070637598876817,
+        "passed": true,
+        "travel_rad": 2.1940344994066736,
+        "common_mm": 1.0070637598876817,
+        "common_pass": true
+      }
+    }
+  },
+  {
+    "seed": 2330571,
+    "arm": "iiwa14",
+    "duration": 9.6,
+    "conditions": {
+      "short": {
+        "rmse_mm": 2.146003615468154,
+        "passed": true,
+        "travel_rad": 6.383070599184517,
+        "common_mm": 2.127625424512908,
+        "common_pass": true
+      },
+      "memory": {
+        "rmse_mm": 1.7712608882098668,
+        "passed": true,
+        "travel_rad": 4.475620523137158,
+        "common_mm": 1.7558918423170689,
+        "common_pass": true
+      },
+      "measured": {
+        "rmse_mm": 0.8551839157510362,
+        "passed": true,
+        "travel_rad": 2.3038731988948067,
+        "common_mm": 0.831130675273054,
+        "common_pass": true
+      }
+    }
+  },
+  {
+    "seed": 2330572,
+    "arm": "iiwa14",
+    "duration": 4.8,
+    "conditions": {
+      "short": {
+        "rmse_mm": 2.4676284793066143,
+        "passed": true,
+        "travel_rad": 4.388589583411176,
+        "common_mm": 2.4676284793066143,
+        "common_pass": true
+      },
+      "memory": {
+        "rmse_mm": 3.2461711771638857,
+        "passed": true,
+        "travel_rad": 3.631190895950347,
+        "common_mm": 3.2461711771638857,
+        "common_pass": true
+      },
+      "measured": {
+        "rmse_mm": 1.1286414648132457,
+        "passed": true,
+        "travel_rad": 2.698757671543188,
+        "common_mm": 1.1286414648132457,
+        "common_pass": true
+      }
+    }
+  },
+  {
+    "seed": 2330572,
+    "arm": "iiwa14",
+    "duration": 9.6,
+    "conditions": {
+      "short": {
+        "rmse_mm": 1.9364008935234052,
+        "passed": true,
+        "travel_rad": 7.055993844742575,
+        "common_mm": 1.9389178528609048,
+        "common_pass": true
+      },
+      "memory": {
+        "rmse_mm": 2.3104093460824626,
+        "passed": true,
+        "travel_rad": 4.449218556633804,
+        "common_mm": 2.305843242483976,
+        "common_pass": true
+      },
+      "measured": {
+        "rmse_mm": 0.8682032506152997,
+        "passed": true,
+        "travel_rad": 2.77392973665794,
+        "common_mm": 0.8358751327110588,
+        "common_pass": true
+      }
+    }
+  },
+  {
+    "seed": 2330573,
+    "arm": "iiwa14",
+    "duration": 4.8,
+    "conditions": {
+      "short": {
+        "rmse_mm": 10.650326109011278,
+        "passed": false,
+        "travel_rad": 5.844955444855225,
+        "common_mm": 10.650326109011278,
+        "common_pass": false
+      },
+      "memory": {
+        "rmse_mm": 12.491878862891737,
+        "passed": false,
+        "travel_rad": 3.916762732787887,
+        "common_mm": 12.491878862891737,
+        "common_pass": false
+      },
+      "measured": {
+        "rmse_mm": 4.148325189384277,
+        "passed": true,
+        "travel_rad": 2.681478624424358,
+        "common_mm": 4.148325189384277,
+        "common_pass": true
+      }
+    }
+  },
+  {
+    "seed": 2330573,
+    "arm": "iiwa14",
+    "duration": 9.6,
+    "conditions": {
+      "short": {
+        "rmse_mm": 5.927270996537832,
+        "passed": true,
+        "travel_rad": 7.826536027697019,
+        "common_mm": 5.864740186202663,
+        "common_pass": true
+      },
+      "memory": {
+        "rmse_mm": 8.781082636639455,
+        "passed": true,
+        "travel_rad": 4.198676667091553,
+        "common_mm": 8.718413072139224,
+        "common_pass": true
+      },
+      "measured": {
+        "rmse_mm": 0.7829900675645558,
+        "passed": true,
+        "travel_rad": 2.7198278083462073,
+        "common_mm": 0.7746044895437476,
+        "common_pass": true
+      }
+    }
+  },
+  {
+    "seed": 2330574,
+    "arm": "iiwa14",
+    "duration": 4.8,
+    "conditions": {
+      "short": {
+        "rmse_mm": 6.829142503957381,
+        "passed": true,
+        "travel_rad": 4.414254743812897,
+        "common_mm": 6.829142503957381,
+        "common_pass": true
+      },
+      "memory": {
+        "rmse_mm": 6.160146357623693,
+        "passed": true,
+        "travel_rad": 3.2512576204245978,
+        "common_mm": 6.160146357623693,
+        "common_pass": true
+      },
+      "measured": {
+        "rmse_mm": 1.0653395083781045,
+        "passed": true,
+        "travel_rad": 2.436752228054648,
+        "common_mm": 1.0653395083781045,
+        "common_pass": true
+      }
+    }
+  },
+  {
+    "seed": 2330574,
+    "arm": "iiwa14",
+    "duration": 9.6,
+    "conditions": {
+      "short": {
+        "rmse_mm": 1.9292769216925356,
+        "passed": true,
+        "travel_rad": 5.685516526166609,
+        "common_mm": 1.9788042772899717,
+        "common_pass": true
+      },
+      "memory": {
+        "rmse_mm": 1.4533322459837938,
+        "passed": true,
+        "travel_rad": 4.005804811385392,
+        "common_mm": 1.4192283883204306,
+        "common_pass": true
+      },
+      "measured": {
+        "rmse_mm": 0.8348050964067657,
+        "passed": true,
+        "travel_rad": 2.5414275505194004,
+        "common_mm": 0.8390412893274394,
+        "common_pass": true
+      }
+    }
+  },
+  {
+    "seed": 2330575,
+    "arm": "iiwa14",
+    "duration": 4.8,
+    "conditions": {
+      "short": {
+        "rmse_mm": 4.664546825560087,
+        "passed": true,
+        "travel_rad": 4.040451200826739,
+        "common_mm": 4.664546825560087,
+        "common_pass": true
+      },
+      "memory": {
+        "rmse_mm": 2.883133323011299,
+        "passed": true,
+        "travel_rad": 3.0074564341222265,
+        "common_mm": 2.883133323011299,
+        "common_pass": true
+      },
+      "measured": {
+        "rmse_mm": 0.9324711062294628,
+        "passed": true,
+        "travel_rad": 1.8148635353275497,
+        "common_mm": 0.9324711062294628,
+        "common_pass": true
+      }
+    }
+  },
+  {
+    "seed": 2330575,
+    "arm": "iiwa14",
+    "duration": 9.6,
+    "conditions": {
+      "short": {
+        "rmse_mm": 2.464782266905796,
+        "passed": true,
+        "travel_rad": 5.758496493717089,
+        "common_mm": 2.513926363883969,
+        "common_pass": true
+      },
+      "memory": {
+        "rmse_mm": 2.15849007663376,
+        "passed": true,
+        "travel_rad": 3.3022363149591603,
+        "common_mm": 2.1499721665485274,
+        "common_pass": true
+      },
+      "measured": {
+        "rmse_mm": 0.8882464521238023,
+        "passed": true,
+        "travel_rad": 1.963151799797908,
+        "common_mm": 0.8767952093451856,
+        "common_pass": true
+      }
+    }
+  },
+  {
+    "seed": 2330576,
+    "arm": "iiwa14",
+    "duration": 4.8,
+    "conditions": {
+      "short": {
+        "rmse_mm": 3.7720215131420805,
+        "passed": true,
+        "travel_rad": 4.170857561557565,
+        "common_mm": 3.7720215131420805,
+        "common_pass": true
+      },
+      "memory": {
+        "rmse_mm": 3.0165625458990037,
+        "passed": true,
+        "travel_rad": 3.2378198181390596,
+        "common_mm": 3.0165625458990037,
+        "common_pass": true
+      },
+      "measured": {
+        "rmse_mm": 1.2462313017948818,
+        "passed": true,
+        "travel_rad": 1.7804883880139926,
+        "common_mm": 1.2462313017948818,
+        "common_pass": true
+      }
+    }
+  },
+  {
+    "seed": 2330576,
+    "arm": "iiwa14",
+    "duration": 9.6,
+    "conditions": {
+      "short": {
+        "rmse_mm": 2.460210484791095,
+        "passed": true,
+        "travel_rad": 6.146494230444421,
+        "common_mm": 2.517839740990269,
+        "common_pass": true
+      },
+      "memory": {
+        "rmse_mm": 1.7411245072759367,
+        "passed": true,
+        "travel_rad": 2.857463365383075,
+        "common_mm": 1.712005389045816,
+        "common_pass": true
+      },
+      "measured": {
+        "rmse_mm": 0.9852271195570732,
+        "passed": true,
+        "travel_rad": 1.929082593148379,
+        "common_mm": 0.9648157546583216,
+        "common_pass": true
+      }
+    }
+  },
+  {
+    "seed": 2330577,
+    "arm": "iiwa14",
+    "duration": 4.8,
+    "conditions": {
+      "short": {
+        "rmse_mm": 5.8847255999961865,
+        "passed": true,
+        "travel_rad": 4.853407210083864,
+        "common_mm": 5.8847255999961865,
+        "common_pass": true
+      },
+      "memory": {
+        "rmse_mm": 3.4330634987982034,
+        "passed": true,
+        "travel_rad": 3.25053645055143,
+        "common_mm": 3.4330634987982034,
+        "common_pass": true
+      },
+      "measured": {
+        "rmse_mm": 1.31598085711497,
+        "passed": true,
+        "travel_rad": 2.449209259665067,
+        "common_mm": 1.31598085711497,
+        "common_pass": true
+      }
+    }
+  },
+  {
+    "seed": 2330577,
+    "arm": "iiwa14",
+    "duration": 9.6,
+    "conditions": {
+      "short": {
+        "rmse_mm": 4.172492378982689,
+        "passed": true,
+        "travel_rad": 5.604623872123867,
+        "common_mm": 4.142792825900767,
+        "common_pass": true
+      },
+      "memory": {
+        "rmse_mm": 1.658079015800149,
+        "passed": true,
+        "travel_rad": 3.848976686803936,
+        "common_mm": 1.6223863904863982,
+        "common_pass": true
+      },
+      "measured": {
+        "rmse_mm": 0.8739434921451857,
+        "passed": true,
+        "travel_rad": 2.5590523314460505,
+        "common_mm": 0.8451711833381351,
+        "common_pass": true
+      }
+    }
+  },
+  {
+    "seed": 2330578,
+    "arm": "iiwa14",
+    "duration": 4.8,
+    "conditions": {
+      "short": {
+        "rmse_mm": 23.52445944418685,
+        "passed": false,
+        "travel_rad": 6.856130663828596,
+        "common_mm": 23.52445944418685,
+        "common_pass": false
+      },
+      "memory": {
+        "rmse_mm": 14.717618172071028,
+        "passed": false,
+        "travel_rad": 4.460863514865897,
+        "common_mm": 14.717618172071028,
+        "common_pass": false
+      },
+      "measured": {
+        "rmse_mm": 12.246827220304395,
+        "passed": false,
+        "travel_rad": 3.04751478987825,
+        "common_mm": 12.246827220304395,
+        "common_pass": false
+      }
+    }
+  },
+  {
+    "seed": 2330578,
+    "arm": "iiwa14",
+    "duration": 9.6,
+    "conditions": {
+      "short": {
+        "rmse_mm": 3.202807183239352,
+        "passed": true,
+        "travel_rad": 7.92372294497628,
+        "common_mm": 3.1339625915071423,
+        "common_pass": true
+      },
+      "memory": {
+        "rmse_mm": 1.5037231361264918,
+        "passed": true,
+        "travel_rad": 4.483302790108983,
+        "common_mm": 1.5033857493070106,
+        "common_pass": true
+      },
+      "measured": {
+        "rmse_mm": 1.2124412192361176,
+        "passed": true,
+        "travel_rad": 3.074731022904202,
+        "common_mm": 1.1952465207837493,
+        "common_pass": true
+      }
+    }
+  },
+  {
+    "seed": 2330579,
+    "arm": "iiwa14",
+    "duration": 4.8,
+    "conditions": {
+      "short": {
+        "rmse_mm": 5.811809609231467,
+        "passed": true,
+        "travel_rad": 5.006254831762529,
+        "common_mm": 5.811809609231467,
+        "common_pass": true
+      },
+      "memory": {
+        "rmse_mm": 7.90047508759106,
+        "passed": true,
+        "travel_rad": 2.7930639829400348,
+        "common_mm": 7.90047508759106,
+        "common_pass": true
+      },
+      "measured": {
+        "rmse_mm": 1.2076784643037684,
+        "passed": true,
+        "travel_rad": 1.9461773435161427,
+        "common_mm": 1.2076784643037684,
+        "common_pass": true
+      }
+    }
+  },
+  {
+    "seed": 2330579,
+    "arm": "iiwa14",
+    "duration": 9.6,
+    "conditions": {
+      "short": {
+        "rmse_mm": 2.192789775637707,
+        "passed": true,
+        "travel_rad": 6.795954205966299,
+        "common_mm": 2.265944244796924,
+        "common_pass": true
+      },
+      "memory": {
+        "rmse_mm": 3.6623084518470983,
+        "passed": true,
+        "travel_rad": 3.72920411895478,
+        "common_mm": 3.6526234576031102,
+        "common_pass": true
+      },
+      "measured": {
+        "rmse_mm": 0.9313386740406858,
+        "passed": true,
+        "travel_rad": 2.0592030733809317,
+        "common_mm": 0.9004340120949774,
+        "common_pass": true
+      }
+    }
+  },
+  {
+    "seed": 2330580,
+    "arm": "iiwa14",
+    "duration": 4.8,
+    "conditions": {
+      "short": {
+        "rmse_mm": 3.9957748782458844,
+        "passed": true,
+        "travel_rad": 4.5995561545351595,
+        "common_mm": 3.9957748782458844,
+        "common_pass": true
+      },
+      "memory": {
+        "rmse_mm": 7.492400093873745,
+        "passed": true,
+        "travel_rad": 3.7702737537829996,
+        "common_mm": 7.492400093873745,
+        "common_pass": true
+      },
+      "measured": {
+        "rmse_mm": 0.9960739882505023,
+        "passed": true,
+        "travel_rad": 2.0224316269675184,
+        "common_mm": 0.9960739882505023,
+        "common_pass": true
+      }
+    }
+  },
+  {
+    "seed": 2330580,
+    "arm": "iiwa14",
+    "duration": 9.6,
+    "conditions": {
+      "short": {
+        "rmse_mm": 2.6283973458162273,
+        "passed": true,
+        "travel_rad": 6.1647479788436765,
+        "common_mm": 2.5864959313591793,
+        "common_pass": true
+      },
+      "memory": {
+        "rmse_mm": 3.2259369379902805,
+        "passed": true,
+        "travel_rad": 3.070449319604854,
+        "common_mm": 3.1897672884392363,
+        "common_pass": true
+      },
+      "measured": {
+        "rmse_mm": 0.8188913903720282,
+        "passed": true,
+        "travel_rad": 2.1166663552036544,
+        "common_mm": 0.8030382024620915,
+        "common_pass": true
+      }
+    }
+  },
+  {
+    "seed": 2330581,
+    "arm": "iiwa14",
+    "duration": 4.8,
+    "conditions": {
+      "short": {
+        "rmse_mm": 2.0040735380373236,
+        "passed": true,
+        "travel_rad": 5.189307560410368,
+        "common_mm": 2.0040735380373236,
+        "common_pass": true
+      },
+      "memory": {
+        "rmse_mm": 1.5737569149472075,
+        "passed": true,
+        "travel_rad": 2.6879903883495206,
+        "common_mm": 1.5737569149472075,
+        "common_pass": true
+      },
+      "measured": {
+        "rmse_mm": 0.8079727439678691,
+        "passed": true,
+        "travel_rad": 2.259879487402534,
+        "common_mm": 0.8079727439678691,
+        "common_pass": true
+      }
+    }
+  },
+  {
+    "seed": 2330581,
+    "arm": "iiwa14",
+    "duration": 9.6,
+    "conditions": {
+      "short": {
+        "rmse_mm": 1.7164820172059274,
+        "passed": true,
+        "travel_rad": 6.362450367645237,
+        "common_mm": 1.7020173319446708,
+        "common_pass": true
+      },
+      "memory": {
+        "rmse_mm": 1.2109675084362406,
+        "passed": true,
+        "travel_rad": 2.9995232050834915,
+        "common_mm": 1.2401895572150918,
+        "common_pass": true
+      },
+      "measured": {
+        "rmse_mm": 0.7821354865105499,
+        "passed": true,
+        "travel_rad": 2.356863617409294,
+        "common_mm": 0.8110564130985938,
+        "common_pass": true
+      }
+    }
+  },
+  {
+    "seed": 2330582,
+    "arm": "iiwa14",
+    "duration": 4.8,
+    "conditions": {
+      "short": {
+        "rmse_mm": 7.972883093041177,
+        "passed": true,
+        "travel_rad": 5.8560847934323395,
+        "common_mm": 7.972883093041177,
+        "common_pass": true
+      },
+      "memory": {
+        "rmse_mm": 11.244133163469296,
+        "passed": false,
+        "travel_rad": 5.752318194262135,
+        "common_mm": 11.244133163469296,
+        "common_pass": false
+      },
+      "measured": {
+        "rmse_mm": 3.5755686455780036,
+        "passed": true,
+        "travel_rad": 2.84212384528314,
+        "common_mm": 3.5755686455780036,
+        "common_pass": true
+      }
+    }
+  },
+  {
+    "seed": 2330582,
+    "arm": "iiwa14",
+    "duration": 9.6,
+    "conditions": {
+      "short": {
+        "rmse_mm": 2.1643586449912973,
+        "passed": true,
+        "travel_rad": 7.15829509289541,
+        "common_mm": 2.209367186291429,
+        "common_pass": true
+      },
+      "memory": {
+        "rmse_mm": 1.470231862552504,
+        "passed": true,
+        "travel_rad": 3.679903703784432,
+        "common_mm": 1.4458665604986,
+        "common_pass": true
+      },
+      "measured": {
+        "rmse_mm": 0.9284124898889606,
+        "passed": true,
+        "travel_rad": 2.836357651153137,
+        "common_mm": 0.9200944335671768,
+        "common_pass": true
+      }
+    }
+  },
+  {
+    "seed": 2330583,
+    "arm": "iiwa14",
+    "duration": 4.8,
+    "conditions": {
+      "short": {
+        "rmse_mm": 6.492067095126785,
+        "passed": true,
+        "travel_rad": 3.244291139437147,
+        "common_mm": 6.492067095126785,
+        "common_pass": true
+      },
+      "memory": {
+        "rmse_mm": 6.961820585811878,
+        "passed": true,
+        "travel_rad": 2.566702358154127,
+        "common_mm": 6.961820585811878,
+        "common_pass": true
+      },
+      "measured": {
+        "rmse_mm": 0.9618059725594259,
+        "passed": true,
+        "travel_rad": 1.9595376689427835,
+        "common_mm": 0.9618059725594259,
+        "common_pass": true
+      }
+    }
+  },
+  {
+    "seed": 2330583,
+    "arm": "iiwa14",
+    "duration": 9.6,
+    "conditions": {
+      "short": {
+        "rmse_mm": 1.9658839401529038,
+        "passed": true,
+        "travel_rad": 5.951969533082766,
+        "common_mm": 2.017714140025087,
+        "common_pass": true
+      },
+      "memory": {
+        "rmse_mm": 3.92898590172858,
+        "passed": true,
+        "travel_rad": 3.058600769915184,
+        "common_mm": 3.95850761460236,
+        "common_pass": true
+      },
+      "measured": {
+        "rmse_mm": 0.8235042198542601,
+        "passed": true,
+        "travel_rad": 2.0679318126819437,
+        "common_mm": 0.8300575561237713,
+        "common_pass": true
+      }
+    }
+  },
+  {
+    "seed": 2330584,
+    "arm": "iiwa14",
+    "duration": 4.8,
+    "conditions": {
+      "short": {
+        "rmse_mm": 4.3664523204158225,
+        "passed": true,
+        "travel_rad": 4.053991062748061,
+        "common_mm": 4.3664523204158225,
+        "common_pass": true
+      },
+      "memory": {
+        "rmse_mm": 4.052163792855196,
+        "passed": true,
+        "travel_rad": 3.213128263115471,
+        "common_mm": 4.052163792855196,
+        "common_pass": true
+      },
+      "measured": {
+        "rmse_mm": 1.2237035200306292,
+        "passed": true,
+        "travel_rad": 2.113653979019286,
+        "common_mm": 1.2237035200306292,
+        "common_pass": true
+      }
+    }
+  },
+  {
+    "seed": 2330584,
+    "arm": "iiwa14",
+    "duration": 9.6,
+    "conditions": {
+      "short": {
+        "rmse_mm": 2.3271152910056125,
+        "passed": true,
+        "travel_rad": 5.856491753891746,
+        "common_mm": 2.1180822253277127,
+        "common_pass": true
+      },
+      "memory": {
+        "rmse_mm": 2.654154164446785,
+        "passed": true,
+        "travel_rad": 3.169944405923512,
+        "common_mm": 2.663694710736899,
+        "common_pass": true
+      },
+      "measured": {
+        "rmse_mm": 0.9809771238699379,
+        "passed": true,
+        "travel_rad": 2.278520856768494,
+        "common_mm": 0.9375449223073866,
+        "common_pass": true
+      }
+    }
+  },
+  {
+    "seed": 2330585,
+    "arm": "iiwa14",
+    "duration": 4.8,
+    "conditions": {
+      "short": {
+        "rmse_mm": 2.4159280254407145,
+        "passed": true,
+        "travel_rad": 4.820204021989027,
+        "common_mm": 2.4159280254407145,
+        "common_pass": true
+      },
+      "memory": {
+        "rmse_mm": 1.8131522391511536,
+        "passed": true,
+        "travel_rad": 3.104671648575179,
+        "common_mm": 1.8131522391511536,
+        "common_pass": true
+      },
+      "measured": {
+        "rmse_mm": 1.3771322089259554,
+        "passed": true,
+        "travel_rad": 2.360835476016849,
+        "common_mm": 1.3771322089259554,
+        "common_pass": true
+      }
+    }
+  },
+  {
+    "seed": 2330585,
+    "arm": "iiwa14",
+    "duration": 9.6,
+    "conditions": {
+      "short": {
+        "rmse_mm": 1.9549945756742872,
+        "passed": true,
+        "travel_rad": 6.192784553996251,
+        "common_mm": 1.9782478495550477,
+        "common_pass": true
+      },
+      "memory": {
+        "rmse_mm": 1.199585696697294,
+        "passed": true,
+        "travel_rad": 3.1593123755630903,
+        "common_mm": 1.223058581782192,
+        "common_pass": true
+      },
+      "measured": {
+        "rmse_mm": 0.9905797489004214,
+        "passed": true,
+        "travel_rad": 2.4597194226950476,
+        "common_mm": 0.971819409613334,
+        "common_pass": true
+      }
+    }
+  },
+  {
+    "seed": 2330586,
+    "arm": "iiwa14",
+    "duration": 4.8,
+    "conditions": {
+      "short": {
+        "rmse_mm": 23.194609741047778,
+        "passed": false,
+        "travel_rad": 7.031049462211791,
+        "common_mm": 23.194609741047778,
+        "common_pass": false
+      },
+      "memory": {
+        "rmse_mm": 9.312309552680759,
+        "passed": true,
+        "travel_rad": 3.9047219322870808,
+        "common_mm": 9.312309552680759,
+        "common_pass": true
+      },
+      "measured": {
+        "rmse_mm": 11.156701645692815,
+        "passed": false,
+        "travel_rad": 2.3670217625706966,
+        "common_mm": 11.156701645692815,
+        "common_pass": false
+      }
+    }
+  },
+  {
+    "seed": 2330586,
+    "arm": "iiwa14",
+    "duration": 9.6,
+    "conditions": {
+      "short": {
+        "rmse_mm": 2.600402230512993,
+        "passed": true,
+        "travel_rad": 7.245738094068461,
+        "common_mm": 2.537270634384035,
+        "common_pass": true
+      },
+      "memory": {
+        "rmse_mm": 2.16319187885539,
+        "passed": true,
+        "travel_rad": 3.830359025117272,
+        "common_mm": 2.136496873446812,
+        "common_pass": true
+      },
+      "measured": {
+        "rmse_mm": 0.9102750789016445,
+        "passed": true,
+        "travel_rad": 2.4131418346067397,
+        "common_mm": 0.9096932635849284,
+        "common_pass": true
+      }
+    }
+  },
+  {
+    "seed": 2330587,
+    "arm": "iiwa14",
+    "duration": 4.8,
+    "conditions": {
+      "short": {
+        "rmse_mm": 7.0693761053265245,
+        "passed": true,
+        "travel_rad": 4.237048417528898,
+        "common_mm": 7.0693761053265245,
+        "common_pass": true
+      },
+      "memory": {
+        "rmse_mm": 10.548519730113698,
+        "passed": false,
+        "travel_rad": 3.845307203016075,
+        "common_mm": 10.548519730113698,
+        "common_pass": false
+      },
+      "measured": {
+        "rmse_mm": 3.182616897477775,
+        "passed": true,
+        "travel_rad": 2.078216548145712,
+        "common_mm": 3.182616897477775,
+        "common_pass": true
+      }
+    }
+  },
+  {
+    "seed": 2330587,
+    "arm": "iiwa14",
+    "duration": 9.6,
+    "conditions": {
+      "short": {
+        "rmse_mm": 4.40010183260112,
+        "passed": true,
+        "travel_rad": 5.466436140088286,
+        "common_mm": 4.334680443637617,
+        "common_pass": true
+      },
+      "memory": {
+        "rmse_mm": 5.516862522028086,
+        "passed": true,
+        "travel_rad": 3.3411094502095464,
+        "common_mm": 5.509400571902083,
+        "common_pass": true
+      },
+      "measured": {
+        "rmse_mm": 0.860342913912036,
+        "passed": true,
+        "travel_rad": 2.178468179655634,
+        "common_mm": 0.8313112195649245,
+        "common_pass": true
+      }
+    }
+  },
+  {
+    "seed": 2330588,
+    "arm": "iiwa14",
+    "duration": 4.8,
+    "conditions": {
+      "short": {
+        "rmse_mm": 3.5474978102401398,
+        "passed": true,
+        "travel_rad": 5.175812490287287,
+        "common_mm": 3.5474978102401398,
+        "common_pass": true
+      },
+      "memory": {
+        "rmse_mm": 6.184079542711554,
+        "passed": true,
+        "travel_rad": 3.9380069526965595,
+        "common_mm": 6.184079542711554,
+        "common_pass": true
+      },
+      "measured": {
+        "rmse_mm": 2.720545835798551,
+        "passed": true,
+        "travel_rad": 2.6486516798015702,
+        "common_mm": 2.720545835798551,
+        "common_pass": true
+      }
+    }
+  },
+  {
+    "seed": 2330588,
+    "arm": "iiwa14",
+    "duration": 9.6,
+    "conditions": {
+      "short": {
+        "rmse_mm": 2.0539579550012115,
+        "passed": true,
+        "travel_rad": 6.995427898738574,
+        "common_mm": 2.132610902237618,
+        "common_pass": true
+      },
+      "memory": {
+        "rmse_mm": 2.4333096421287816,
+        "passed": true,
+        "travel_rad": 4.316038664075788,
+        "common_mm": 2.4243170005357624,
+        "common_pass": true
+      },
+      "measured": {
+        "rmse_mm": 0.8709050926996534,
+        "passed": true,
+        "travel_rad": 2.665624223072665,
+        "common_mm": 0.8471956664806894,
+        "common_pass": true
+      }
+    }
+  },
+  {
+    "seed": 2330589,
+    "arm": "iiwa14",
+    "duration": 4.8,
+    "conditions": {
+      "short": {
+        "rmse_mm": 4.696900502220473,
+        "passed": true,
+        "travel_rad": 4.5356150231137455,
+        "common_mm": 4.696900502220473,
+        "common_pass": true
+      },
+      "memory": {
+        "rmse_mm": 2.6524390073710147,
+        "passed": true,
+        "travel_rad": 3.853614078923391,
+        "common_mm": 2.6524390073710147,
+        "common_pass": true
+      },
+      "measured": {
+        "rmse_mm": 1.9875198584905405,
+        "passed": true,
+        "travel_rad": 2.6083011634996733,
+        "common_mm": 1.9875198584905405,
+        "common_pass": true
+      }
+    }
+  },
+  {
+    "seed": 2330589,
+    "arm": "iiwa14",
+    "duration": 9.6,
+    "conditions": {
+      "short": {
+        "rmse_mm": 2.550986157858336,
+        "passed": true,
+        "travel_rad": 6.103231007577074,
+        "common_mm": 2.536396205451073,
+        "common_pass": true
+      },
+      "memory": {
+        "rmse_mm": 3.3770642840375786,
+        "passed": true,
+        "travel_rad": 3.7242274976086502,
+        "common_mm": 3.352287642744044,
+        "common_pass": true
+      },
+      "measured": {
+        "rmse_mm": 0.8797844279734751,
+        "passed": true,
+        "travel_rad": 2.699895255826534,
+        "common_mm": 0.8966614030971529,
+        "common_pass": true
+      }
+    }
+  },
+  {
+    "seed": 2330590,
+    "arm": "iiwa14",
+    "duration": 4.8,
+    "conditions": {
+      "short": {
+        "rmse_mm": 5.18628424936859,
+        "passed": true,
+        "travel_rad": 4.316116868146288,
+        "common_mm": 5.18628424936859,
+        "common_pass": true
+      },
+      "memory": {
+        "rmse_mm": 4.579485021318262,
+        "passed": true,
+        "travel_rad": 3.531307308664857,
+        "common_mm": 4.579485021318262,
+        "common_pass": true
+      },
+      "measured": {
+        "rmse_mm": 1.3573690724622183,
+        "passed": true,
+        "travel_rad": 2.544008161596474,
+        "common_mm": 1.3573690724622183,
+        "common_pass": true
+      }
+    }
+  },
+  {
+    "seed": 2330590,
+    "arm": "iiwa14",
+    "duration": 9.6,
+    "conditions": {
+      "short": {
+        "rmse_mm": 3.081915279152077,
+        "passed": true,
+        "travel_rad": 7.102860597454113,
+        "common_mm": 3.062089539396433,
+        "common_pass": true
+      },
+      "memory": {
+        "rmse_mm": 2.1893767344373525,
+        "passed": true,
+        "travel_rad": 3.8950609621548047,
+        "common_mm": 2.195794434599255,
+        "common_pass": true
+      },
+      "measured": {
+        "rmse_mm": 0.9619465856855722,
+        "passed": true,
+        "travel_rad": 2.676349868163092,
+        "common_mm": 0.9281664770505881,
+        "common_pass": true
+      }
+    }
+  },
+  {
+    "seed": 2330591,
+    "arm": "iiwa14",
+    "duration": 4.8,
+    "conditions": {
+      "short": {
+        "rmse_mm": 6.146005464198522,
+        "passed": true,
+        "travel_rad": 4.406911961693654,
+        "common_mm": 6.146005464198522,
+        "common_pass": true
+      },
+      "memory": {
+        "rmse_mm": 3.398348838576113,
+        "passed": true,
+        "travel_rad": 3.5234259021185985,
+        "common_mm": 3.398348838576113,
+        "common_pass": true
+      },
+      "measured": {
+        "rmse_mm": 1.6402846225189696,
+        "passed": true,
+        "travel_rad": 2.4070300838665886,
+        "common_mm": 1.6402846225189696,
+        "common_pass": true
+      }
+    }
+  },
+  {
+    "seed": 2330591,
+    "arm": "iiwa14",
+    "duration": 9.6,
+    "conditions": {
+      "short": {
+        "rmse_mm": 3.3496951268307984,
+        "passed": true,
+        "travel_rad": 6.747763185771286,
+        "common_mm": 3.296598240767343,
+        "common_pass": true
+      },
+      "memory": {
+        "rmse_mm": 3.1718985694015207,
+        "passed": true,
+        "travel_rad": 4.400654219366289,
+        "common_mm": 3.127764829728637,
+        "common_pass": true
+      },
+      "measured": {
+        "rmse_mm": 0.8072249745628347,
+        "passed": true,
+        "travel_rad": 2.4688312529486955,
+        "common_mm": 0.7597935223823011,
+        "common_pass": true
+      }
+    }
+  },
+  {
+    "seed": 2330592,
+    "arm": "iiwa14",
+    "duration": 4.8,
+    "conditions": {
+      "short": {
+        "rmse_mm": 4.475745278379655,
+        "passed": true,
+        "travel_rad": 5.1235446043575745,
+        "common_mm": 4.475745278379655,
+        "common_pass": true
+      },
+      "memory": {
+        "rmse_mm": 2.6327185408848828,
+        "passed": true,
+        "travel_rad": 3.134370505421807,
+        "common_mm": 2.6327185408848828,
+        "common_pass": true
+      },
+      "measured": {
+        "rmse_mm": 1.1073594037836476,
+        "passed": true,
+        "travel_rad": 2.466619312978591,
+        "common_mm": 1.1073594037836476,
+        "common_pass": true
+      }
+    }
+  },
+  {
+    "seed": 2330592,
+    "arm": "iiwa14",
+    "duration": 9.6,
+    "conditions": {
+      "short": {
+        "rmse_mm": 2.00621415515414,
+        "passed": true,
+        "travel_rad": 6.019536405249809,
+        "common_mm": 2.13198158044594,
+        "common_pass": true
+      },
+      "memory": {
+        "rmse_mm": 1.0810983088771067,
+        "passed": true,
+        "travel_rad": 3.7005260285866144,
+        "common_mm": 1.1011025912133474,
+        "common_pass": true
+      },
+      "measured": {
+        "rmse_mm": 0.8529207243643464,
+        "passed": true,
+        "travel_rad": 2.57943670454736,
+        "common_mm": 0.8370246524190259,
+        "common_pass": true
+      }
+    }
+  },
+  {
+    "seed": 2330593,
+    "arm": "iiwa14",
+    "duration": 4.8,
+    "conditions": {
+      "short": {
+        "rmse_mm": 2.068350767261448,
+        "passed": true,
+        "travel_rad": 4.613004528685048,
+        "common_mm": 2.068350767261448,
+        "common_pass": true
+      },
+      "memory": {
+        "rmse_mm": 2.2535982890091484,
+        "passed": true,
+        "travel_rad": 2.9046071094876016,
+        "common_mm": 2.2535982890091484,
+        "common_pass": true
+      },
+      "measured": {
+        "rmse_mm": 0.9904606476830256,
+        "passed": true,
+        "travel_rad": 1.8502906392800564,
+        "common_mm": 0.9904606476830256,
+        "common_pass": true
+      }
+    }
+  },
+  {
+    "seed": 2330593,
+    "arm": "iiwa14",
+    "duration": 9.6,
+    "conditions": {
+      "short": {
+        "rmse_mm": 2.4172103756531373,
+        "passed": true,
+        "travel_rad": 5.64917861299984,
+        "common_mm": 2.3781911638183026,
+        "common_pass": true
+      },
+      "memory": {
+        "rmse_mm": 2.1669026238058495,
+        "passed": true,
+        "travel_rad": 2.9116451204331577,
+        "common_mm": 2.205343578467473,
+        "common_pass": true
+      },
+      "measured": {
+        "rmse_mm": 0.844048861025809,
+        "passed": true,
+        "travel_rad": 1.9686671246317333,
+        "common_mm": 0.820733933315107,
+        "common_pass": true
+      }
+    }
+  },
+  {
+    "seed": 2330594,
+    "arm": "iiwa14",
+    "duration": 4.8,
+    "conditions": {
+      "short": {
+        "rmse_mm": 18.98228110492358,
+        "passed": false,
+        "travel_rad": 6.247450671158083,
+        "common_mm": 18.98228110492358,
+        "common_pass": false
+      },
+      "memory": {
+        "rmse_mm": 6.813374786830716,
+        "passed": true,
+        "travel_rad": 3.672706860722204,
+        "common_mm": 6.813374786830716,
+        "common_pass": true
+      },
+      "measured": {
+        "rmse_mm": 1.092438942986491,
+        "passed": true,
+        "travel_rad": 2.848835318271462,
+        "common_mm": 1.092438942986491,
+        "common_pass": true
+      }
+    }
+  },
+  {
+    "seed": 2330594,
+    "arm": "iiwa14",
+    "duration": 9.6,
+    "conditions": {
+      "short": {
+        "rmse_mm": 15.007880369972773,
+        "passed": false,
+        "travel_rad": 10.18879879585323,
+        "common_mm": 15.061448549692917,
+        "common_pass": false
+      },
+      "memory": {
+        "rmse_mm": 2.6261980660156956,
+        "passed": true,
+        "travel_rad": 3.8483957210799353,
+        "common_mm": 2.606339926057261,
+        "common_pass": true
+      },
+      "measured": {
+        "rmse_mm": 0.8554946657249412,
+        "passed": true,
+        "travel_rad": 2.961201976576484,
+        "common_mm": 0.8384310367291492,
+        "common_pass": true
+      }
+    }
+  },
+  {
+    "seed": 2330595,
+    "arm": "iiwa14",
+    "duration": 4.8,
+    "conditions": {
+      "short": {
+        "rmse_mm": 2.6498366126194335,
+        "passed": true,
+        "travel_rad": 3.829855174450308,
+        "common_mm": 2.6498366126194335,
+        "common_pass": true
+      },
+      "memory": {
+        "rmse_mm": 1.4301822050089277,
+        "passed": true,
+        "travel_rad": 2.5654649146553017,
+        "common_mm": 1.4301822050089277,
+        "common_pass": true
+      },
+      "measured": {
+        "rmse_mm": 0.9473069110310228,
+        "passed": true,
+        "travel_rad": 1.5784992713076695,
+        "common_mm": 0.9473069110310228,
+        "common_pass": true
+      }
+    }
+  },
+  {
+    "seed": 2330595,
+    "arm": "iiwa14",
+    "duration": 9.6,
+    "conditions": {
+      "short": {
+        "rmse_mm": 1.946878118858286,
+        "passed": true,
+        "travel_rad": 5.346942515801114,
+        "common_mm": 1.9019104796517299,
+        "common_pass": true
+      },
+      "memory": {
+        "rmse_mm": 1.1057199638365782,
+        "passed": true,
+        "travel_rad": 2.534063397142762,
+        "common_mm": 1.091629924245986,
+        "common_pass": true
+      },
+      "measured": {
+        "rmse_mm": 0.846696604412621,
+        "passed": true,
+        "travel_rad": 1.7701603059565774,
+        "common_mm": 0.8485225548811518,
+        "common_pass": true
+      }
+    }
+  }
+]

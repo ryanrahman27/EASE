@@ -1,0 +1,227 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=.94in,headheight=14pt,headsep=14pt,footskip=24pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,booktabs,graphicx,xcolor,mathptmx}
+\usepackage{hyperref}
+\definecolor{ink}{HTML}{17334D}
+\definecolor{accent}{HTML}{006D65}
+\hypersetup{colorlinks=true,linkcolor=accent,citecolor=accent,urlcolor=accent,
+pdftitle={How Much Motion Does It Take to Track a Path on an Unfamiliar Arm?},pdfauthor={Ryan Rahman}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{.43em}
+\renewcommand{\arraystretch}{1.18}
+\raggedbottom
+\pagestyle{myheadings}
+\markright{\small\color{ink} EASE \quad / \quad Cartesian tracking from measured motion \hfill Ryan Rahman \quad}
+\newcommand{\sect}[1]{\section[#1]{\color{ink}#1}}
+\newcommand{\lead}[1]{\textbf{\color{ink}#1}\enspace}
+\newcommand{\capline}[2]{\par{\small\lead{#1.}#2\par}}
+\newcommand{\R}{\mathbb{R}}
+\begin{document}
+\thispagestyle{plain}
+\begin{center}
+{\LARGE\bfseries\color{ink}How Much Motion Does It Take to Track a Path\\[4pt]on an Unfamiliar Arm?\par}
+\vspace{4pt}
+{\large Online Jacobian estimation across six- and seven-joint manipulators\par}
+\vspace{6pt}
+Ryan Rahman \quad $\cdot$ \quad University of Waterloo
+\end{center}
+
+\lead{Abstract}
+A controller can estimate how joints move a tool from measured displacements, but doing so may require excess joint motion. We compare two online ridge estimators under a common differential inverse kinematics controller. We select settings on four simulated arms, freeze them across designs, and evaluate a held-out UR5e and KUKA iiwa 14 with eight probe commands per path. Over 128 fresh paths, a discounted fit to overlapping two-step displacements reduces mean joint travel by 22.7\% (paired 95\% interval 21.1--24.4) relative to a rolling one-step fit. Mean position error falls from 17.26 to 14.20\,mm. Both pass 62 paths at a 10\,mm threshold, with five gains and five losses. A model-based controller with perturbed geometry passes 79 paths and uses less motion. In a separate paired test on 64 new paths, doubling execution time raises the two-step controller's pass count from 30 to 62. The results quantify the cost of estimating motion without a supplied kinematic model and show why execution time matters when assessing transfer.
+
+\sect{Introduction}
+A Cartesian command specifies where a tool should go. Executing it requires knowing which joints can move the tool in that direction. A robot model supplies this information through a Jacobian. An alternative is to observe the tool while moving the joints and estimate the local map as the robot works. This is attractive when porting a controller to an arm with unfamiliar kinematics.
+
+Tracking error alone misses a practical cost. An arm can follow a target closely while making many corrective joint movements. Conversely, a controller that barely moves can score well on a travel budget. We therefore measure position error, thresholded path completion and actual joint travel on the same trials. We also test how the ranking changes when the motion estimator, servo settings or time available to track the path changes.
+
+\lead{Contribution.}
+We evaluate a single adaptive controller configuration on two simulated designs excluded from parameter selection. A two-step estimator uses less motion on both designs than the one-step estimator. Its effect on thresholded success differs by arm. A separate pace experiment repeats identical spatial paths at two durations to distinguish difficulty following a path at speed from difficulty following its geometry.
+
+\lead{Scope.}
+The controller receives joint positions, limits, tool position in the target frame and a joint command interface. It receives no link dimensions, joint axes or robot identity. The simulator uses a robot model to generate reachable targets and simulate the plant. We evaluate free-space translation with generated targets.
+\begin{center}
+\small
+\begin{tabular*}{.97\linewidth}{@{\extracolsep{\fill}}llr@{}}
+\toprule
+\textbf{Evaluation stage} & \textbf{Simulated arms} & \textbf{Paths}\\
+\midrule
+Choose one setting per method & PiperX, OpenArm, Panda, Kinova & 64\\
+Test fresh paths & Same four designs & 128\\
+Test unfamiliar designs & UR5e and KUKA iiwa 14 & 128\\
+Follow up at two speeds & UR5e and KUKA iiwa 14 & 64 new, paired\\
+\bottomrule
+\end{tabular*}
+\end{center}
+\newpage
+\sect{Estimating local motion from measurements}
+\lead{Related work.}
+Uncalibrated visual servoing established that measured motion can update a local Jacobian online \cite{eye,piepmeier}. Przystupa et al.\ compared local and neural Jacobian methods for visual servoing and kinematic control \cite{przystupa}. Li et al.\ inferred Jacobian fields for diverse robots from visual data \cite{li}. Grace et al.\ demonstrated online inverse-Jacobian estimation on physical hands and a UR5e \cite{grace}. Our empirical question is how much measured joint motion two displacement estimators consume when the same control settings transfer to different arm designs. We assume direct access to noisy Cartesian tool measurements. Image-based estimation would introduce additional uncertainty.
+
+\lead{Local map.}
+Let $q_t\in\R^n$ denote measured joint angles in radians, $x_t\in\R^3$ the measured tool position in metres and $g_t$ the current Cartesian target. The estimator supplies $B_t\in\R^{n\times3}$ such that $\Delta x\simeq B_t^\top\Delta q$. For lag $\ell$, define $u_i=q_i-q_{i-\ell}$ and $v_i=x_i-x_{i-\ell}$. At each control step we solve
+\begin{equation}
+ B_t=\left(10^{-4}I_n+\sum_{i\in H_t}\rho^{t-i}u_i u_i^\top\right)^{-1}
+                 \sum_{i\in H_t}\rho^{t-i}u_i v_i^\top .
+\end{equation}
+\textbf{One-step ridge} uses $\ell=1$, $\rho=0.98$ and the latest 12 transitions, or all available transitions if fewer. \textbf{Two-step ridge} uses $\ell=2$, $\rho=0.96$ and all available overlapping two-step displacements since calibration began. We recursively discount the sufficient statistics and restore the diagonal penalty at each step. Both fits include the probe measurements initially.
+
+Longer displacements can increase the motion signal relative to measurement noise. A longer history can retain information about joint directions that the current trajectory rarely excites \cite{goel}. It also retains information from different poses. The comparison changes lag, retention and discount together. Their separate effects remain unresolved.
+
+\lead{Actuator response.}
+We draw two vectors of independent joint offsets uniformly in $[-0.012,0.012]$ rad around the starting pose, holding each vector for four steps. For joint $j$, let $a_{ij}$ be the commanded angle minus the current angle and $b_{ij}$ the corresponding observed change over one interval. We estimate a fixed response for the rest of that path,
+\begin{equation}
+ s_j=\operatorname{clip}_{[0.15,1.15]}
+ \frac{\sum_{i=1}^8 a_{ij}b_{ij}+0.5\cdot10^{-6}}
+      {\sum_{i=1}^8 a_{ij}^2+10^{-6}} .
+\end{equation}
+This diagonal approximation ignores cross-joint coupling. All three main controllers use it.
+
+\lead{Servo.}
+Write $A_t=\operatorname{diag}(s)B_t$ and let $\bar{s}$ be the mean response. For gain $k$ and damping $d$, the damped least-squares step \cite{wampler} is
+\begin{equation}
+ \delta q_t = A_t\left(A_t^\top A_t+(d\bar{s})^2 I_3\right)^{-1}k(g_t-x_t).
+\end{equation}
+We clip the step at $\pm0.04$ rad per joint and enforce joint and actuator limits. Model IK substitutes a geometric Jacobian for $B_t^\top$. The same numerics thus separate the source of the map from the inversion procedure.
+\newpage
+\sect{Experimental design}
+We used gravity-compensated free-space MuJoCo simulation \cite{mujoco} with arm collisions disabled. We selected settings using 16 paths each on PiperX, OpenArm v1, Franka Panda and Kinova Gen3. These designs also supplied 32 fresh evaluation paths each. The six-joint UR5e and seven-joint KUKA LBR iiwa 14 were excluded from selection. Each supplied 64 primary test paths. We checked their model compilation and probe replay before evaluation. Their asset files and settings were fixed before scoring. All 256 test paths were retained.
+
+\lead{Targets and measurements.}
+We sample each initial joint within $\pm0.35$ rad of its nominal pose and enforce a 0.15 rad margin at the limits. From the post-probe state $q_0$, we form a reference path using three random orthonormal directions $u,v,w$ in joint space,
+\begin{equation}
+ q^\star(\tau)=q_0+0.16\sin(a\tau)u+0.12(1-\cos(b\tau))v+0.095\sin(c\tau)w .
+\end{equation}
+We draw $a,b,c$ uniformly from $[0.87,1.08]$, $[0.64,0.84]$ and $[1.21,1.49]$. We sample $\tau=2\pi i/60$ for $i=1,\ldots,120$, clip to limits and take the true tool position at each configuration. The controller sees only the current Cartesian target. Targets need not be equally difficult across arms. Each method starts from the identical post-probe simulator state and receives the same additive noise draws (independent 0.5\,mm standard deviation per tool coordinate). Tracking at 25\,Hz gives a 4.8\,s path.
+
+\lead{Conventional comparator.}
+We compute the Jacobian from the model at measured joint angles. The main comparison uses a static signed $2^\circ$ zero offset at each joint, signed $4^\circ$ base yaw and a 20\,mm displacement of the tool point in a random local direction. Signs and direction vary by path. Perturbations affect only the controller's model. All methods receive external tool feedback. An accurate-geometry control keeps the same servo settings.
+
+\lead{Selection.}
+For each method we tested the same 60 combinations of gain $\{0.65,0.85,1,1.15,1.35\}$, damping $\{0.025,0.055,0.095,0.15\}$ and previous-step mixing weight $\{0,0.25,0.45\}$. We inspected development outcomes, then fixed the selection rule before evaluating fresh paths. We maximize development pass count, breaking ties by the sum of mean error in mm and mean travel in rad, then by error and grid order. All winners use gain one and zero mixing. Damping is 0.15 for two-step ridge and 0.095 for one-step ridge and model IK. Each winner is shared across all arms. Only the response vector and online motion estimates vary with measured history.
+
+\lead{Outcomes.}
+For each path we compute $R=(T^{-1}\sum_t\lVert x_t^{\rm true}-g_t\rVert_2^2)^{1/2}$, with a pass if $R\leq10$\,mm. Joint travel $L=\sum_t\lVert q_t-q_{t-1}\rVert_1$ excludes calibration and is sampled at command boundaries. It omits within-step reversals and does not measure energy. Progressively stronger travel penalties select additional settings by minimizing mean $R+\lambda L$ on development paths, with $\lambda=0,1,3,8,20,50$ in mm/rad. No test-time replay or outcome-based tuning sets the motion budget.
+
+\lead{Decision rule.}
+Before testing, we required a positive lower 95\% confidence limit for the two-step estimator's relative travel saving over one-step ridge and at least as many observed passes on the two held-out designs combined. This is a sample-level engineering criterion. We separately checked a five-percentage-point noninferiority margin on the pass probability. We report individual gains and losses because the aggregate count can hide failures concentrated on one arm.
+
+Each adaptive controller starts every path with empty history. There is no transfer of fitted maps between episodes. The settings and the formula for estimating the response are the only information carried over from development.
+\newpage
+\sect{Results on unfamiliar arms}
+\capline{Table 1}{New 4.8\,s paths on designs excluded from selection. Entries give mean position RMSE in mm, mean travel in rad and number of passes out of 64. Model IK uses perturbed geometry.}
+\begin{center}
+\begin{tabular*}{.98\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+\toprule
+&\multicolumn{3}{c}{UR5e}&\multicolumn{3}{c}{KUKA iiwa 14}\\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+Controller & RMSE & Travel & Passes & RMSE & Travel & Passes\\
+\midrule
+One-step ridge & 29.01 & 4.27 & 5 & 5.51 & 4.52 & 57\\
+Two-step ridge & 22.75 & 3.52 & 9 & 5.65 & 3.27 & 53\\
+Model IK & 19.24 & 2.66 & 16 & 2.08 & 2.20 & 63\\
+Accurate model IK & 19.12 & 2.57 & 15 & 1.98 & 2.17 & 63\\
+\bottomrule
+\end{tabular*}
+\end{center}
+
+\lead{Motion efficiency.}
+Across both held-out designs, two-step ridge reduced mean travel from 4.40 to 3.40 rad, a saving of 22.7\% [21.1, 24.4]. Savings were 17.5\% [15.5, 19.6] on UR5e and 27.6\% [25.1, 30.1] on iiwa. Mean RMSE fell by 3.06\,mm [1.88, 4.37]. UR5e accounts for this reduction. On iiwa, the error difference was $+0.14$\,mm $[-0.94,1.02]$. When we reran one-step ridge with the two-step servo settings, the two-step fit still saved 23.2\% [21.3, 25.1] travel.
+
+\lead{What equal pass counts hide.}
+Both adaptive controllers passed 62 of 128 paths. The two-step estimator gained four UR5e passes and one iiwa pass while losing five iiwa passes. The paired difference was 0.0 percentage points $[-4.69,+4.69]$. The two prespecified sample criteria were met, with a positive lower interval for travel savings and no decrease in observed total passes. A separate conservative check could not establish noninferiority within five percentage points (Section~7).
+
+\begin{center}
+\includegraphics[width=.93\linewidth]{tradeoff.pdf}
+\end{center}
+\capline{Figure 1}{Filled points show the selected controllers. Open marks show additional distinct settings chosen using travel penalties on development data. Several penalties selected the same setting. The two panels have different vertical scales. Model IK occupies a lower-error, lower-travel region in both cohorts.}
+\newpage
+\sect{Execution time changes the transfer result}
+All controllers had difficulty with UR5e at the original pace. The mean measured joint response over the eight probes was 0.185 on UR5e and 0.326 on iiwa. These values suggest that the two plants respond differently over a 40\,ms interval. They do not isolate a cause of failure.
+
+After observing the primary results, we fixed a secondary pace experiment on 32 additional paths per held-out design. For each path, we ran all three controllers at both 4.8 and 9.6 seconds, keeping the servo rate, probe sequence and settings fixed. We doubled the duration by inserting a Cartesian midpoint before each original target. Noise at shared points was identical, with independent draws for additional samples. The slower condition gives twice as many observations and opportunities to correct errors. The experiment cannot separate those effects from lower target speed.
+
+\begin{center}
+\includegraphics[width=.96\linewidth]{pace.pdf}
+\end{center}
+\capline{Figure 2}{Paired two-step ridge trials on new paths. Each thin line connects the errors for one spatial path, evaluated at the same 120 waypoints at both speeds. Diamonds show means. Counts above the panels use the dashed 10\,mm threshold. The vertical scales differ.}
+
+\capline{Table 2}{Secondary comparison across 64 paths. Each cell gives the result at 4.8\,s followed by 9.6\,s. These errors include every command at each duration. Pass counts agree with the shared-waypoint analysis.}
+\begin{center}
+\begin{tabular*}{.96\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+Controller & RMSE (mm) & Joint travel (rad) & Passes out of 64\\
+\midrule
+One-step ridge & 16.48 / 4.56 & 4.55 / 5.95 & 30 / 55\\
+Two-step ridge & 13.28 / 3.21 & 3.45 / 3.69 & 30 / 62\\
+Model IK & 10.20 / 1.21 & 2.46 / 2.50 & 37 / 63\\
+\bottomrule
+\end{tabular*}
+\end{center}
+
+At half speed, two-step ridge passed 30 of 32 UR5e paths and all 32 iiwa paths. Its mean error on the original UR5e waypoints fell from 20.65 to 3.82\,mm, a reduction of 16.83\,mm [13.70, 19.98]. On iiwa, it fell from 5.91 to 2.61\,mm. Extra time also raised model IK's pass count from 37 to 63. All three controllers benefited from more time.
+\newpage
+\sect{Why the comparator matters}
+\lead{Fresh paths on the four development designs.}
+We also ran the frozen controllers on 128 new paths from the four designs used for selection. This measures within-design generalization. The results help distinguish changing the estimator from changing the distribution of arms.
+
+\capline{Table 3}{Fresh paths on familiar designs. The previous controller used separate settings per arm. The three E233 methods share their respective settings across all six designs.}
+\begin{center}
+\begin{tabular*}{.95\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+Controller & RMSE (mm) & Travel (rad) & Passes out of 128\\
+\midrule
+Previous adaptive controller (E232) & 3.54 & 3.61 & 123\\
+One-step ridge & 4.30 & 3.85 & 124\\
+Two-step ridge & 4.06 & 3.06 & 127\\
+Model IK & 1.32 & 2.49 & 128\\
+\bottomrule
+\end{tabular*}
+\end{center}
+Compared with the previous accuracy-tuned controller, two-step ridge saved 15.4\% [13.5, 17.4] of joint travel. It gained five paths and lost one. Mean error rose 0.52\,mm [0.12, 0.90]. A threshold can therefore improve even when average accuracy worsens. On the two held-out arms, conventional IK used 2.43 rad compared with 3.40 rad for two-step ridge and had 3.54\,mm lower error [2.90, 4.23]. Even moderate model errors left substantial value in the supplied geometry.
+
+\lead{Earlier experiments.}
+The following studies motivated the present protocol. Their endpoints and cohorts differ, so we do not pool their estimates. The earlier learned controller used a frozen ensemble of three Transformers to map discounted displacement statistics to a translation Jacobian. Its weights had been trained on manipulation histories.
+
+\begin{itemize}
+\setlength{\itemsep}{3pt}
+\item In E225, a simulated hinge change gave an estimated 0.086\,s settling advantage over position ridge $[-0.056,0.222]$. In E226 and E227, the ensemble stayed within 3\,mm of its own unchanged rolling error more often than position ridge (116 vs.\ 91 of 160 and 391 vs.\ 336 of 600). In E228 a shared prefix and frozen-map controls showed that update benefits were sensitive to the choice of unchanged reference.
+\item E229 used a separate analytical development sweep and 480 paired trials across 20 held-out six-axis layouts. The learned estimator beat original position ridge (8.30 vs.\ 10.24\,mm) but trailed selected incremental ridge (7.02\,mm). E230 repeated the selected pair on four named designs after a synthetic axis change. Incremental ridge averaged 7.54\,mm and the ensemble 9.48\,mm.
+\item E231 compared ridge with model IK under moderate model errors on repeated loops. Ridge averaged 7.32 vs.\ 7.72\,mm while using 51\% more joint motion. E232 then selected settings separately per arm. On fresh non-repeating paths, accuracy-tuned adaptive and conventional controllers achieved 3.90 and 1.49\,mm. Enforcing equal travel by tightening step limits in offline replays impaired tracking. E233 keeps the same step cap and reports travel alongside error.
+\end{itemize}
+\newpage
+\sect{Interpretation and reproducibility}
+\lead{Uncertainty.}
+For 20,000 bootstrap draws (seed 233), we resampled paired paths within each design, weighting designs equally. We report percentile intervals. Savings are $100(1-\bar L_{\rm two}/\bar L_{\rm one})$. Intervals describe sampled paths and noise conditional on fixed settings and designs. They omit model-selection variability \cite{bouthillier}. For sparse paired outcomes we also computed a conservative lower bound on pass-rate change. Within each arm we bound the probability of losing a previously passing path with a one-sided Clopper--Pearson upper bound at tail probability $0.025/2$. Negating the mean upper bound and ignoring rescues gives $-12.69$ percentage points. Thus equal counts do not establish that the loss in success probability is below five points. Comparisons beyond the specified primary test are descriptive.
+
+\lead{What transfers.}
+Two-step ridge operated with one frozen servo configuration across joint counts. Its geometric map came entirely from measured motion. It still required a joint interface, motion limits, coordinated measurements in a common frame and adequate excitation. On hardware, external tool sensing would have to remain accurate at the control rate. A learned manipulation policy could use this interface to request waypoints, as in systems that separate end-effector prediction and execution \cite{chi}. This study includes no physical trials, grasping, orientation control or learned high-level policy. Two held-out simulations provide limited evidence about other designs.
+
+\lead{Replication.}
+We used Menagerie models \cite{menagerie} for UR5e and iiwa with their source actuators and attachment sites. The simulator disabled contacts and compensated gravity. Kinova tracks the bracelet, and the other development arms track gripper points. PiperX uses custom position servos. We archived case seeds, reference hashes, settings, individual errors and commands. Independent least-squares and geometric reconstructions verified 122,880 main commands to within $5\times10^{-14}$ rad. The supplementary material records protocols and separate pace results.
+
+\lead{Conclusion.}
+A shared adaptive estimator reduced motion on both unfamiliar designs. The same aggregate pass count concealed opposing changes by arm. Conventional IK remained more efficient and accurate. The pace test shows why an execution-time specification belongs alongside any claim of transfer.
+
+\begingroup
+\small
+\begin{thebibliography}{11}
+\setlength{\itemsep}{1pt}\setlength{\parskip}{0pt}
+\bibitem{eye} J. A. Piepmeier and H. Lipkin. \href{https://doi.org/10.1177/027836490302210002}{Uncalibrated eye-in-hand visual servoing}. IJRR, 2003.
+\bibitem{menagerie} Google DeepMind. \href{https://github.com/google-deepmind/mujoco_menagerie/tree/cda5236f98383f6fbaa4820c6b18dba892cd087f}{MuJoCo Menagerie}, revision cda5236. UR5e and KUKA LBR iiwa 14.
+\bibitem{piepmeier} J. A. Piepmeier, G. V. McMurray, and H. Lipkin.
+\href{https://doi.org/10.1109/TRA.2003.820923}{Uncalibrated dynamic visual servoing}. IEEE Trans. Robotics and Automation, 20(1), 143--147, 2004.
+\bibitem{przystupa} M. Przystupa, M. Dehghan, M. Jagersand, and A. R. Mahmood.
+\href{https://arxiv.org/abs/2106.06083}{Analyzing neural Jacobian methods in applications of visual servoing and kinematic control}. ICRA, 2021.
+\bibitem{li} S. L. Li et al. \href{https://doi.org/10.1038/s41586-025-09170-0}{Controlling diverse robots by inferring Jacobian fields with deep networks}. Nature 643, 89--95, 2025.
+\bibitem{wampler} C. W. Wampler. \href{https://doi.org/10.1109/TSMC.1986.289285}{Manipulator inverse kinematic solutions based on vector formulations and damped least-squares methods}. IEEE Trans. Systems, Man, and Cybernetics, 16(1), 1986.
+\bibitem{goel} A. Goel, A. L. Bruce, and D. S. Bernstein.
+\href{https://arxiv.org/abs/2003.03523}{Recursive least squares with variable-direction forgetting---compensating for the loss of persistency}. arXiv:2003.03523, 2020.
+\bibitem{mujoco} E. Todorov, T. Erez, and Y. Tassa. \href{https://doi.org/10.1109/IROS.2012.6386109}{MuJoCo: A physics engine for model-based control}. IROS, 2012.
+\bibitem{bouthillier} X. Bouthillier et al. \href{https://arxiv.org/abs/2103.03098}{Accounting for variance in machine learning benchmarks}. MLSys, 2021.
+\bibitem{chi} C. Chi et al. \href{https://doi.org/10.1177/02783649241273668}{Diffusion policy: Visuomotor policy learning via action diffusion}. International Journal of Robotics Research, online 2024.
+\bibitem{grace} J. T. Grace, P. Chanrungmaneekul, K. Hang, and A. M. Dollar.
+\href{https://www.eng.yale.edu/grablab/pubs/Grace_IROS2025.pdf}{On the role of Jacobians in robust manipulation}. IROS, 2025.
+\end{thebibliography}
+\endgroup
+\end{document}

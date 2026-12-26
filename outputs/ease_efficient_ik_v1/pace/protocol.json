@@ -1,0 +1,6 @@
+{
+  "study": "E233 secondary pace test",
+  "reason": "Low UR5e pass rate under all methods. Decided after E233 main evaluation.",
+  "design": "New 32 paths per external design, paired 4.8 s and 9.6 s at 25 Hz. Insert midpoint between each consecutive pair of reference XYZ positions including starting tool position. At shared points use identical noise, at extra midpoints independent samples. Same eight probes, same E233 global controllers and fixed cap. No exclusions.",
+  "outcomes": "Full-path RMSE and pass counts by arm. Also evaluate both durations at identical original 120 points. Report total travel without normalizing by time. Moderate errors for measured controller."
+}

@@ -1,0 +1,92 @@
+[
+  {
+    "arm": "UR5e",
+    "pose": 64,
+    "scenario": "pace",
+    "seed": 2330464,
+    "file": "UR5e_pace_pose65.webm",
+    "sha256": "f3cd346490c291ba8608eb4ea809fbd76863b22f0fc7df60ceebe48b85292e0b",
+    "frames": 160,
+    "max_replay_error_m": 0.0,
+    "passed": [
+      false,
+      true
+    ],
+    "rmse_mm": [
+      16.715848218092322,
+      6.367079326838577
+    ]
+  },
+  {
+    "arm": "UR5e",
+    "pose": 67,
+    "scenario": "pace",
+    "seed": 2330467,
+    "file": "UR5e_pace_pose68.webm",
+    "sha256": "d149ebce85d0cc9e0c69562d6eed0088f2d6a5c1520426ad7905c94ec0a655cf",
+    "frames": 160,
+    "max_replay_error_m": 0.0,
+    "passed": [
+      true,
+      true
+    ],
+    "rmse_mm": [
+      6.222013028305033,
+      1.2622084954964934
+    ]
+  },
+  {
+    "arm": "UR5e",
+    "pose": 74,
+    "scenario": "pace",
+    "seed": 2330474,
+    "file": "UR5e_pace_pose75.webm",
+    "sha256": "45779920433d599226b4e2ecef3f18ee116d5c9560f44e4128d825a283f4fba4",
+    "frames": 160,
+    "max_replay_error_m": 0.0,
+    "passed": [
+      false,
+      false
+    ],
+    "rmse_mm": [
+      44.61955200208738,
+      14.834195289682953
+    ]
+  },
+  {
+    "arm": "iiwa14",
+    "pose": 64,
+    "scenario": "pace",
+    "seed": 2330564,
+    "file": "iiwa14_pace_pose65.webm",
+    "sha256": "8855fad244c4311d65b91aff75dfa8477ea087e1e830040c600b5380d438bd56",
+    "frames": 160,
+    "max_replay_error_m": 0.0,
+    "passed": [
+      false,
+      true
+    ],
+    "rmse_mm": [
+      13.457181666858398,
+      5.918354020649527
+    ]
+  },
+  {
+    "arm": "iiwa14",
+    "pose": 65,
+    "scenario": "pace",
+    "seed": 2330565,
+    "file": "iiwa14_pace_pose66.webm",
+    "sha256": "34385f04fb08fb7cf15fc9c7b42f43208832b650124c5ccd343b435642a77b87",
+    "frames": 160,
+    "max_replay_error_m": 0.0,
+    "passed": [
+      true,
+      true
+    ],
+    "rmse_mm": [
+      1.8955532507995159,
+      1.169760832245829
+    ]
+  }
+]

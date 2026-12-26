@@ -1,0 +1,326 @@
+[
+  {
+    "arm": "UR5e",
+    "pose": 0,
+    "scenario": "measured",
+    "seed": 2330400,
+    "file": "UR5e_measured_pose01.webm",
+    "sha256": "4e993ac99159a551e5c9239369c8c29a0d5b20caa4d010b514306e72fc7731d8",
+    "frames": 160,
+    "max_replay_error_m": 0.0,
+    "passed": [
+      false,
+      true
+    ],
+    "rmse_mm": [
+      12.582399383217389,
+      6.457490299140564
+    ]
+  },
+  {
+    "arm": "UR5e",
+    "pose": 1,
+    "scenario": "measured",
+    "seed": 2330401,
+    "file": "UR5e_measured_pose02.webm",
+    "sha256": "339435811d3ce159b7234416cc1aab8b014f2e1a9ce05f471d463c11b6b7c2db",
+    "frames": 160,
+    "max_replay_error_m": 0.0,
+    "passed": [
+      false,
+      false
+    ],
+    "rmse_mm": [
+      33.88754542224728,
+      27.41017019419023
+    ]
+  },
+  {
+    "arm": "UR5e",
+    "pose": 8,
+    "scenario": "measured",
+    "seed": 2330408,
+    "file": "UR5e_measured_pose09.webm",
+    "sha256": "7200a968ee1bc377a2e4cef1031f41d56ff96abb5106a189cdb457e5ac534265",
+    "frames": 160,
+    "max_replay_error_m": 0.0,
+    "passed": [
+      true,
+      true
+    ],
+    "rmse_mm": [
+      9.319185690543687,
+      9.046579849091126
+    ]
+  },
+  {
+    "arm": "UR5e",
+    "pose": 8,
+    "scenario": "short",
+    "seed": 2330408,
+    "file": "UR5e_short_pose09.webm",
+    "sha256": "3a952296f23c3ef7bf9bde402789d768f4e300494d853b47370234adfd58de49",
+    "frames": 160,
+    "max_replay_error_m": 0.0,
+    "passed": [
+      true,
+      false
+    ],
+    "rmse_mm": [
+      9.319185690543687,
+      27.454212948791497
+    ]
+  },
+  {
+    "arm": "iiwa14",
+    "pose": 0,
+    "scenario": "measured",
+    "seed": 2330500,
+    "file": "iiwa14_measured_pose01.webm",
+    "sha256": "997e6665fb521fbdeff717c53fc029f3f090e5263511830938d121cfa88f8398",
+    "frames": 160,
+    "max_replay_error_m": 0.0,
+    "passed": [
+      true,
+      true
+    ],
+    "rmse_mm": [
+      5.234729180543319,
+      1.9711718331977242
+    ]
+  },
+  {
+    "arm": "iiwa14",
+    "pose": 8,
+    "scenario": "short",
+    "seed": 2330508,
+    "file": "iiwa14_short_pose09.webm",
+    "sha256": "5853ccb01b74af713c030e0fca4b0566d8a9b40fe71e56373a401619c790b5ba",
+    "frames": 160,
+    "max_replay_error_m": 0.0,
+    "passed": [
+      true,
+      false
+    ],
+    "rmse_mm": [
+      2.9244544521209326,
+      10.760579081966007
+    ]
+  },
+  {
+    "arm": "iiwa14",
+    "pose": 10,
+    "scenario": "measured",
+    "seed": 2330510,
+    "file": "iiwa14_measured_pose11.webm",
+    "sha256": "23cab4492ff6ec5c051a43ca8d53925dcdb48651a499fe57b3538d137880bae3",
+    "frames": 160,
+    "max_replay_error_m": 0.0,
+    "passed": [
+      false,
+      true
+    ],
+    "rmse_mm": [
+      16.410117520239382,
+      2.6951902483463943
+    ]
+  },
+  {
+    "arm": "iiwa14",
+    "pose": 15,
+    "scenario": "short",
+    "seed": 2330515,
+    "file": "iiwa14_short_pose16.webm",
+    "sha256": "721f1a922c8b29ed0240e1eec09c55d6630118a3830c60213962930cb1317c7b",
+    "frames": 160,
+    "max_replay_error_m": 0.0,
+    "passed": [
+      false,
+      true
+    ],
+    "rmse_mm": [
+      10.488376757752757,
+      7.112067382005809
+    ]
+  },
+  {
+    "arm": "iiwa14",
+    "pose": 45,
+    "scenario": "measured",
+    "seed": 2330545,
+    "file": "iiwa14_measured_pose46.webm",
+    "sha256": "f85848a2b48f90ab103ef07cb75725c3a4f7bbac07b869e673059e2c81868c6d",
+    "frames": 160,
+    "max_replay_error_m": 0.0,
+    "passed": [
+      false,
+      false
+    ],
+    "rmse_mm": [
+      14.467879444036575,
+      11.194159714296092
+    ]
+  },
+  {
+    "arm": "PiperX",
+    "pose": 0,
+    "scenario": "measured",
+    "seed": 2330000,
+    "file": "PiperX_measured_pose01.webm",
+    "sha256": "43daf0640ab5ccb8e962a56950a48199945affbbf2ea6b9b100154701b2b27c5",
+    "frames": 160,
+    "max_replay_error_m": 0.0,
+    "passed": [
+      true,
+      true
+    ],
+    "rmse_mm": [
+      3.794391814123545,
+      1.0182591626525634
+    ]
+  },
+  {
+    "arm": "PiperX",
+    "pose": 14,
+    "scenario": "short",
+    "seed": 2330014,
+    "file": "PiperX_short_pose15.webm",
+    "sha256": "810d6fc234bcc6af2eec0b49eddd6e6d3bf1ed716407d9c2cc20f8d23eb76ac3",
+    "frames": 160,
+    "max_replay_error_m": 0.0,
+    "passed": [
+      true,
+      false
+    ],
+    "rmse_mm": [
+      7.859449816383085,
+      19.08024767458895
+    ]
+  },
+  {
+    "arm": "OpenArm",
+    "pose": 0,
+    "scenario": "measured",
+    "seed": 2330100,
+    "file": "OpenArm_measured_pose01.webm",
+    "sha256": "4940c4b09a5b486de72ffc22d995b554a343856d8751f56b2adcb2658bc097b1",
+    "frames": 160,
+    "max_replay_error_m": 0.0,
+    "passed": [
+      true,
+      true
+    ],
+    "rmse_mm": [
+      2.0386310542831083,
+      1.871104028545957
+    ]
+  },
+  {
+    "arm": "OpenArm",
+    "pose": 1,
+    "scenario": "short",
+    "seed": 2330101,
+    "file": "OpenArm_short_pose02.webm",
+    "sha256": "bf068ce1741913af0e9db6b2113f310a1d0ab2371de7a4c8d47e4e23cae425d5",
+    "frames": 160,
+    "max_replay_error_m": 0.0,
+    "passed": [
+      true,
+      false
+    ],
+    "rmse_mm": [
+      4.632524776552247,
+      11.801510146891562
+    ]
+  },
+  {
+    "arm": "Panda",
+    "pose": 0,
+    "scenario": "measured",
+    "seed": 2330200,
+    "file": "Panda_measured_pose01.webm",
+    "sha256": "efafdb0089e61c1d8ad77dd38b765ab98074edd34f7e7c150c1c68d8f407dce4",
+    "frames": 160,
+    "max_replay_error_m": 0.0,
+    "passed": [
+      true,
+      true
+    ],
+    "rmse_mm": [
+      5.272149071818501,
+      1.2882125783238456
+    ]
+  },
+  {
+    "arm": "Panda",
+    "pose": 0,
+    "scenario": "short",
+    "seed": 2330200,
+    "file": "Panda_short_pose01.webm",
+    "sha256": "baa91062aaaf3cfcf3ce6ee26bbd97a8a6974a8b5867ee8f9a163e1ca2e21353",
+    "frames": 160,
+    "max_replay_error_m": 0.0,
+    "passed": [
+      true,
+      false
+    ],
+    "rmse_mm": [
+      5.272149071818501,
+      27.69131682446789
+    ]
+  },
+  {
+    "arm": "Panda",
+    "pose": 16,
+    "scenario": "measured",
+    "seed": 2330216,
+    "file": "Panda_measured_pose17.webm",
+    "sha256": "004da15550b0e868c309122ac7b27cb9b19fdfac6ca267e8e5ebc22d952fa8d4",
+    "frames": 160,
+    "max_replay_error_m": 0.0,
+    "passed": [
+      false,
+      true
+    ],
+    "rmse_mm": [
+      11.150040725842503,
+      0.9931380841417413
+    ]
+  },
+  {
+    "arm": "Panda",
+    "pose": 16,
+    "scenario": "short",
+    "seed": 2330216,
+    "file": "Panda_short_pose17.webm",
+    "sha256": "5e37bce071274c5837c8c702dc89d83edaed81c92266b3d7a33c1f4a8eada456",
+    "frames": 160,
+    "max_replay_error_m": 0.0,
+    "passed": [
+      false,
+      true
+    ],
+    "rmse_mm": [
+      11.150040725842503,
+      2.905925612412561
+    ]
+  },
+  {
+    "arm": "Kinova",
+    "pose": 0,
+    "scenario": "measured",
+    "seed": 2330300,
+    "file": "Kinova_measured_pose01.webm",
+    "sha256": "2d0908699767bed3753c675a821bce21c3f785dc562dba90b062634107196e18",
+    "frames": 160,
+    "max_replay_error_m": 0.0,
+    "passed": [
+      true,
+      true
+    ],
+    "rmse_mm": [
+      2.2391410803533964,
+      0.8866320630860962
+    ]
+  }
+]

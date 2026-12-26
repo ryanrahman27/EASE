@@ -1,0 +1,10 @@
+{
+  "main": {
+    "count": 18,
+    "max_replay_error_m": 0.0
+  },
+  "pace": {
+    "count": 5,
+    "max_replay_error_m": 0.0
+  }
+}
