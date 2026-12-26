@@ -1,0 +1,18 @@
+{
+  "videos": [
+    {
+      "file": "median.webm",
+      "case": 3,
+      "label": "Median E120 benefit vs native",
+      "verified_frames": 116,
+      "sha256": "f9a1cc77b5bcea8227ae261e7e0a3d610ef956f3b8ba335c615ae2611b616a16"
+    },
+    {
+      "file": "smallest.webm",
+      "case": 12,
+      "label": "Smallest E120 benefit vs native",
+      "verified_frames": 116,
+      "sha256": "7836819978d767fae99481c5b1f91852f50e564273ac1378570744e6bad022b5"
+    }
+  ]
+}

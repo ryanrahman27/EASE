@@ -538,5 +538,11 @@
     "folder": "outputs/ease_commissioning_prior_v1",
     "report_exists": true,
     "videos": 0
+  },
+  {
+    "experiment": "E222",
+    "folder": "outputs/ease_commissioning_noise_v1",
+    "report_exists": true,
+    "videos": 2
   }
 ]

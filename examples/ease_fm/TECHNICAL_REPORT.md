@@ -8985,3 +8985,7 @@ After eight clean calibration commands, frozen E120 predicted gripper translatio
 ## E221 · Transferring a prior over joint-to-gripper motion
 
 A full covariance prior estimated across 24 library arms reduced error from 1.780 to 1.005 mm relative to a diagonal prior, but the retrieved map remained more accurate. The measurements isolate local kinematic prediction at one posture and condition on measured joint movement. [Report](../../outputs/ease_commissioning_prior_v1/report.md)
+
+## E222 · Replicated noise robustness and its analytical control
+
+After eight commands with 0.5 mm position noise, E120 beat the native analytical estimator on all 48 independent confirmation arms, 3.170 versus 5.235 mm error. The paired difference was 2.065 mm [1.797, 2.341]. A simple analytical fit to centered absolute positions achieved 2.989 mm without a library. The strongest retrieval-based method reached 0.511 mm on these familiar layouts. This establishes a benefit over the deployed analytical baseline and identifies a stronger baseline for future neural comparisons. [Report](../../outputs/ease_commissioning_noise_v1/report.md) · [Calibration replays](../../outputs/ease_commissioning_noise_v1/videos/index.html)

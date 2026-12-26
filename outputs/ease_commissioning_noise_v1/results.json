@@ -1,0 +1,65 @@
+{
+  "E120_mm": 3.1696914642642766,
+  "results": {
+    "native": {
+      "method": "native",
+      "mm": 5.234695068468922,
+      "gain_mm": 2.0650036042046453,
+      "percent": 39.4484029574741,
+      "interval": [
+        1.7974110624255315,
+        2.3411127923078245
+      ],
+      "wins": 48,
+      "passed": true
+    },
+    "increment/zero": {
+      "method": "increment/zero/1e-05",
+      "mm": 3.1094582819397174,
+      "gain_mm": -0.06023318232455854,
+      "percent": -1.9370956888022424,
+      "interval": [
+        -0.15246530595735297,
+        0.030371405841997472
+      ],
+      "wins": 23,
+      "passed": false
+    },
+    "position/zero": {
+      "method": "position/zero/1e-05",
+      "mm": 2.989257963176661,
+      "gain_mm": -0.18043350108761488,
+      "percent": -6.0360632407873425,
+      "interval": [
+        -0.2784742520145353,
+        -0.08069820480761224
+      ],
+      "wins": 14,
+      "passed": false
+    },
+    "increment/prototype": {
+      "method": "increment/prototype/0.001",
+      "mm": 0.5905726733860283,
+      "gain_mm": -2.579118790878248,
+      "percent": -436.71488829494234,
+      "interval": [
+        -2.7390690353159135,
+        -2.4215738711481785
+      ],
+      "wins": 0,
+      "passed": false
+    },
+    "position/prototype": {
+      "method": "position/prototype/0.001",
+      "mm": 0.5112260752542679,
+      "gain_mm": -2.6584653890100083,
+      "percent": -520.0175651619043,
+      "interval": [
+        -2.8275309693730986,
+        -2.4880189417516103
+      ],
+      "wins": 0,
+      "passed": false
+    }
+  }
+}
