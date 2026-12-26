@@ -23,8 +23,9 @@ def folder(mode, group, i):
     return ROOT/mode/group/f"case_{i:02d}"
 
 
-def controller(original, mode):
-    base_factory = prev.instrument(prev.instrument(original, "retreat"), "descent_align")
+def controller(original, mode, *, base_factory=None, event_file="e216_events.json"):
+    if base_factory is None:
+        base_factory = prev.instrument(prev.instrument(original, "retreat"), "descent_align")
     def factory():
         build = base_factory()
         def wrap(dest, targets, logs):
@@ -64,7 +65,7 @@ def controller(original, mode):
                     return super().step(action,aperture)
             def record(env,home,c,**kwargs):
                 trial=rollout(env,home,c,**kwargs)
-                save(dest/"e216_events.json",events)
+                save(dest/event_file,events)
                 return trial
             return Arm,goals,record
         return wrap

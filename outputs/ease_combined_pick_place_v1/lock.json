@@ -1,0 +1,10 @@
+{
+  "outputs\\ease_combined_pick_place_v1\\cases.json": "8d32f39933d69937612c461bb10cc25ee1d6459eac17f4c20c1488a0e4099efd",
+  "outputs\\ease_combined_pick_place_v1\\protocol.json": "6112efc9faf44554cacdc8625ccaa8469ac4ed9908d39709ed26fa6be486553a",
+  "C:\\Users\\faisa\\piperx-openpi\\examples\\ease_fm\\combined_pick_place.py": "00b522e3a3990801cd275b6a78713ca2a2e162422034f95bd9a834c97a964e4c",
+  "C:\\Users\\faisa\\piperx-openpi\\examples\\ease_fm\\calibration_table_guard.py": "fca962f8b94652b2a7df4bd2715bc0b21f79b5166d82cb002e5d5beaee89b868",
+  "C:\\Users\\faisa\\piperx-openpi\\examples\\ease_fm\\contact_phase_guards.py": "1c46a5dc91a792e1629097baa79f6782c18114682c6fe3d19155e8cf79449c37",
+  "C:\\Users\\faisa\\piperx-openpi\\examples\\ease_fm\\descent_height_clearance.py": "1e821a3829948b8b62eac9c07fad87c2323730abcfd1e8b3313844396abdcc42",
+  "C:\\Users\\faisa\\piperx-openpi\\examples\\ease_fm\\closing_retreat_test.py": "3763502f545457e4156d8d898e26ba0e1463c20235f7002a41761d8a124d51a6",
+  "C:\\Users\\faisa\\piperx-openpi\\examples\\ease_fm\\fresh_recovery.py": "e1ceed0007d3d00add9a7545b335f81e12e581147f2f355ecf288faca0d2a94b"
+}

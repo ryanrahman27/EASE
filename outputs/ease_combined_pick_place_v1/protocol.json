@@ -1,0 +1,49 @@
+{
+  "experiment": "E219",
+  "known": [
+    [
+      "fresh",
+      7
+    ],
+    [
+      "fresh",
+      2
+    ],
+    [
+      "fresh",
+      5
+    ],
+    [
+      "fresh",
+      3
+    ],
+    [
+      "fresh",
+      6
+    ],
+    [
+      "fresh",
+      10
+    ],
+    [
+      "old",
+      0
+    ],
+    [
+      "old",
+      2
+    ],
+    [
+      "old",
+      4
+    ]
+  ],
+  "controller": "E218 mirrored calibration; E215 alignment plus E216 sustained height and E216 proximal link self-clearance during descent; E217 close/lift pad-table preview and release self-clearance; existing E215 retreat guard. Height objective is projected against table and self constraints together. No placement IDs or controller selection by episode.",
+  "prospective": "16 stratified XY placements sampled with E213's same bounds and target rule before any E219 rollout, on the same six-joint fitting arm. Unique calibration seed per placement, paired across combined, E218 pad and E218 release parents. Run all placements without exclusions, including calibration contacts.",
+  "comparisons": "Run combined on all nine known successes before unsealing fresh evaluations. Archive all outcomes even if a regression occurs. The two parent controllers provide paired fresh comparisons. No tuning on fresh results.",
+  "modes": [
+    "combined_mirror",
+    "pads_mirror",
+    "release_mirror"
+  ]
+}

@@ -42,7 +42,11 @@ def preview(env, cmd, aperture, scratch):
 
 
 def controller(original,mode):
-    base=inherited(original,PARENTS[mode])
+    if mode=="combined":
+        height=inherited(original,"sustained",event_file="height_events.json")
+        base=inherited(original,"clearance",base_factory=height,event_file="descent_clearance_events.json")
+    else:
+        base=inherited(original,PARENTS[mode])
     def factory():
         make=base()
         def wrap(dest,targets,logs):
@@ -53,7 +57,7 @@ def controller(original,mode):
                     if getattr(self,"clearance_controller",None) is None:
                         return super().step(action,aperture)
                     native=prior.project
-                    if mode=="release" and self.phase=="release":
+                    if mode in ("release","combined") and self.phase=="release":
                         dself,gself,raw=e216.prev.self_constraints(self)
                         if min(raw)<.04:
                             def joined(u,b,q,d,g,h):
@@ -62,7 +66,7 @@ def controller(original,mode):
                                 return v,solve,rhs[:len(d)]
                             with patch.object(prior,"project",joined),patch.object(prior,"ACTIVATION",np.inf):
                                 return super().step(action,aperture)
-                    if mode=="pads" and self.phase in ("close","lift"):
+                    if mode in ("pads","combined") and self.phase in ("close","lift"):
                         def guarded(u,b,q,d,g,h):
                             v,solve,rhs=native(u,b,q,d,g,h)
                             if min(d[-2:])>.025:

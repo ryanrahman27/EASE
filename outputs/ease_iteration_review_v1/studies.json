@@ -520,5 +520,11 @@
     "folder": "outputs/ease_calibration_table_guard_v1",
     "report_exists": true,
     "videos": 22
+  },
+  {
+    "experiment": "E219",
+    "folder": "outputs/ease_combined_pick_place_v1",
+    "report_exists": true,
+    "videos": 41
   }
 ]
