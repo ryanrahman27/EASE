@@ -1,0 +1,14 @@
+{
+  "study": "E212",
+  "population": "Fresh simulated placements on existing six-joint fitting arms. Eight on the case 100 body and four each on two other E198 arms drawn without replacement with seed 212.",
+  "sampling": "One Latin hypercube per arm over original E198 XY range and same placement-target convention. RNG [212,arm]. Unique calibration seed per placement, identical across conditions. No exclusion or replacement based on outcomes.",
+  "conditions": [
+    "native",
+    "excitation",
+    "half"
+  ],
+  "frozen": "Native E120 and E211 excitation and half rules verbatim, starting at descent command 9, with original baseline recovery, guards, probe, controller and scoring.",
+  "endpoint": "Complete placement success on all 16 starts per condition. Report per arm, common outcomes, gains/losses in all three pairwise contrasts, grasps, lifts and forbidden collisions. No tuning or early stopping for outcomes.",
+  "videos": "For each unordered method pair render one triplet of outcomes via two-panel comparisons: first case by ID of each observed success/failure combination (00,01,10,11). Preserve complete states for every run.",
+  "verification": "Within-case identical calibration, initial estimator, action/trace/state prefix through descent command 8 (or all if never eligible), baseline nominal request at first intervention and frozen bias. Replay E211 choices from past observed motion."
+}

@@ -478,5 +478,11 @@
     "folder": "outputs/ease_joint5_own_history_v1",
     "report_exists": true,
     "videos": 6
+  },
+  {
+    "experiment": "E212",
+    "folder": "outputs/ease_joint5_fresh_placements_v1",
+    "report_exists": true,
+    "videos": 10
   }
 ]

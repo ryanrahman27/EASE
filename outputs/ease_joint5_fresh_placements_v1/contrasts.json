@@ -1,0 +1,34 @@
+[
+  {
+    "first": "native",
+    "second": "excitation",
+    "rescues": [
+      6
+    ],
+    "losses": [
+      4
+    ],
+    "both_placed": 9,
+    "both_failed": 5
+  },
+  {
+    "first": "native",
+    "second": "half",
+    "rescues": [
+      6
+    ],
+    "losses": [
+      4
+    ],
+    "both_placed": 9,
+    "both_failed": 5
+  },
+  {
+    "first": "excitation",
+    "second": "half",
+    "rescues": [],
+    "losses": [],
+    "both_placed": 10,
+    "both_failed": 6
+  }
+]

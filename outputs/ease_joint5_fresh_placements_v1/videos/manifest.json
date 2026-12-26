@@ -1,0 +1,62 @@
+[
+  {
+    "file": "native_excitation_06.mp4",
+    "frames": 179,
+    "sha256": "8c826ef6a0447c2413c8a0abfa9c8f73da366c92da23f6b4dce4afd453fdbf41",
+    "caption": "E212   /   Arm 1850115   /   Placement 6 \u00b7 Native E120 (failed) vs Own-history scaling (placed)"
+  },
+  {
+    "file": "native_excitation_04.mp4",
+    "frames": 133,
+    "sha256": "a986883b0c8de11a8f9767df1d5232e8186609fc5fd4da5a8b4f649e82fcd07f",
+    "caption": "E212   /   Arm 1850115   /   Placement 4 \u00b7 Native E120 (placed) vs Own-history scaling (failed)"
+  },
+  {
+    "file": "native_excitation_00.mp4",
+    "frames": 74,
+    "sha256": "4142e47fa81caeda99cf48a8d37e1fbd193011f624024bf21ec52569a4336443",
+    "caption": "E212   /   Arm 1850115   /   Placement 0 \u00b7 Native E120 (placed) vs Own-history scaling (placed)"
+  },
+  {
+    "file": "native_excitation_01.mp4",
+    "frames": 137,
+    "sha256": "2b8109685b5450a4a8cc0e9bfe125298fef62d1df8a2af8b13ae7a93550aa5aa",
+    "caption": "E212   /   Arm 1850115   /   Placement 1 \u00b7 Native E120 (failed) vs Own-history scaling (failed)"
+  },
+  {
+    "file": "native_half_06.mp4",
+    "frames": 179,
+    "sha256": "6ad75035d5ecf620b3ddb4b7201382e5eee5c7d53768fb0f9c71866034ea5414",
+    "caption": "E212   /   Arm 1850115   /   Placement 6 \u00b7 Native E120 (failed) vs Fixed 50% (placed)"
+  },
+  {
+    "file": "native_half_04.mp4",
+    "frames": 133,
+    "sha256": "66199d246376542c71e0c16885a2667fee417e7288b1e236f0883a3935296765",
+    "caption": "E212   /   Arm 1850115   /   Placement 4 \u00b7 Native E120 (placed) vs Fixed 50% (failed)"
+  },
+  {
+    "file": "native_half_00.mp4",
+    "frames": 74,
+    "sha256": "78596515b962fa812210435c5d2e7c33964af6c1d9b8b29c294bfa2ee1735894",
+    "caption": "E212   /   Arm 1850115   /   Placement 0 \u00b7 Native E120 (placed) vs Fixed 50% (placed)"
+  },
+  {
+    "file": "native_half_01.mp4",
+    "frames": 137,
+    "sha256": "f697d4edab6bdebc564b1b30cd9e06402047ea05e6f82a178fa03f05c739671d",
+    "caption": "E212   /   Arm 1850115   /   Placement 1 \u00b7 Native E120 (failed) vs Fixed 50% (failed)"
+  },
+  {
+    "file": "excitation_half_00.mp4",
+    "frames": 74,
+    "sha256": "b409ec6852f6b067f559ffef33a1a7dae99edec7cb7c7b5ca7fa9256b17f5380",
+    "caption": "E212   /   Arm 1850115   /   Placement 0 \u00b7 Own-history scaling (placed) vs Fixed 50% (placed)"
+  },
+  {
+    "file": "excitation_half_01.mp4",
+    "frames": 137,
+    "sha256": "263f9429178b07fe13b8ce69aa1adc713dd7d2608c1993412cf66c077dcf227c",
+    "caption": "E212   /   Arm 1850115   /   Placement 1 \u00b7 Own-history scaling (failed) vs Fixed 50% (failed)"
+  }
+]

@@ -8945,3 +8945,7 @@ Starting at descent command 9, exchanging only the joint-5-to-world-X entry in t
 ## E211 · Recipient-only history for joint-5-to-world-X selection
 
 On the case 100 fitting pair, scaling the native coefficient according to how independently joint 5 moved in the recipient's recent history rescued the missed grasp and retained the neighboring placement success. A fixed 50% scale matched those two full-task completions. Selecting by recent X-displacement prediction error completed one of two. All six complete intervention episodes were collision-free, with E120 and recovery frozen. [Report](../../outputs/ease_joint5_own_history_v1/report.md) · [Videos](../../outputs/ease_joint5_own_history_v1/videos/index.html)
+
+## E212 · Frozen joint-5-to-world-X scaling on prospective placements
+
+We locked 16 new placements and calibration seeds before evaluation and retained every case. On the original case 100 arm all three methods completed 3/8. On two further fitting arms all three completed 4/4 and 3/4, respectively. Relative to native E120, both scaling rules rescued case 6 and lost case 4. Own-history and fixed 50% scaling agreed on all placement outcomes. All 48 complete episodes used frozen recovery and were collision-free. [Report](../../outputs/ease_joint5_fresh_placements_v1/report.md) · [Videos](../../outputs/ease_joint5_fresh_placements_v1/videos/index.html)
