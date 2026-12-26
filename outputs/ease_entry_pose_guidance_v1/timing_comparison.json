@@ -1,0 +1,14 @@
+{
+  "E198": {
+    "early_only_success": 3,
+    "late_only_success": 3,
+    "early_guided": 76,
+    "late_guided": 1
+  },
+  "E199": {
+    "early_only_success": 4,
+    "late_only_success": 5,
+    "early_guided": 55,
+    "late_guided": 0
+  }
+}

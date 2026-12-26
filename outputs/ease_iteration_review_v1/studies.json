@@ -442,5 +442,11 @@
     "folder": "outputs/ease_stall_pose_guidance_v1",
     "report_exists": true,
     "videos": 5
+  },
+  {
+    "experiment": "E206",
+    "folder": "outputs/ease_entry_pose_guidance_v1",
+    "report_exists": true,
+    "videos": 19
   }
 ]

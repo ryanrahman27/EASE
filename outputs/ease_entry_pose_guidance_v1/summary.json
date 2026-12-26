@@ -1,0 +1,881 @@
+{
+  "overall": {
+    "n": 168,
+    "success": {
+      "original": 121,
+      "lower": 120,
+      "added": 7,
+      "removed": 8,
+      "net": -1
+    },
+    "grasped": {
+      "original": 132,
+      "lower": 136,
+      "added": 5,
+      "removed": 1,
+      "net": 4
+    },
+    "lifted": {
+      "original": 130,
+      "lower": 135,
+      "added": 7,
+      "removed": 2,
+      "net": 5
+    },
+    "collision": {
+      "original": 22,
+      "lower": 25,
+      "added": 5,
+      "removed": 2,
+      "net": 3
+    },
+    "aliased": 0,
+    "attempted": 167,
+    "solved": 131,
+    "issued": 131
+  },
+  "by_panel": {
+    "E198": {
+      "n": 104,
+      "success": {
+        "original": 72,
+        "lower": 72,
+        "added": 3,
+        "removed": 3,
+        "net": 0
+      },
+      "grasped": {
+        "original": 77,
+        "lower": 81,
+        "added": 4,
+        "removed": 0,
+        "net": 4
+      },
+      "lifted": {
+        "original": 76,
+        "lower": 80,
+        "added": 5,
+        "removed": 1,
+        "net": 4
+      },
+      "collision": {
+        "original": 17,
+        "lower": 18,
+        "added": 1,
+        "removed": 0,
+        "net": 1
+      },
+      "aliased": 0,
+      "attempted": 103,
+      "solved": 76,
+      "issued": 76
+    },
+    "E199": {
+      "n": 64,
+      "success": {
+        "original": 49,
+        "lower": 48,
+        "added": 4,
+        "removed": 5,
+        "net": -1
+      },
+      "grasped": {
+        "original": 55,
+        "lower": 55,
+        "added": 1,
+        "removed": 1,
+        "net": 0
+      },
+      "lifted": {
+        "original": 54,
+        "lower": 55,
+        "added": 2,
+        "removed": 1,
+        "net": 1
+      },
+      "collision": {
+        "original": 5,
+        "lower": 7,
+        "added": 4,
+        "removed": 2,
+        "net": 2
+      },
+      "aliased": 0,
+      "attempted": 64,
+      "solved": 55,
+      "issued": 55
+    }
+  },
+  "by_arm": {
+    "1850100": {
+      "n": 8,
+      "success": {
+        "original": 8,
+        "lower": 8,
+        "added": 0,
+        "removed": 0,
+        "net": 0
+      },
+      "grasped": {
+        "original": 8,
+        "lower": 8,
+        "added": 0,
+        "removed": 0,
+        "net": 0
+      },
+      "lifted": {
+        "original": 8,
+        "lower": 8,
+        "added": 0,
+        "removed": 0,
+        "net": 0
+      },
+      "collision": {
+        "original": 0,
+        "lower": 0,
+        "added": 0,
+        "removed": 0,
+        "net": 0
+      },
+      "aliased": 0,
+      "attempted": 8,
+      "solved": 8,
+      "issued": 8
+    },
+    "1850101": {
+      "n": 8,
+      "success": {
+        "original": 7,
+        "lower": 7,
+        "added": 0,
+        "removed": 0,
+        "net": 0
+      },
+      "grasped": {
+        "original": 7,
+        "lower": 7,
+        "added": 0,
+        "removed": 0,
+        "net": 0
+      },
+      "lifted": {
+        "original": 7,
+        "lower": 7,
+        "added": 0,
+        "removed": 0,
+        "net": 0
+      },
+      "collision": {
+        "original": 0,
+        "lower": 0,
+        "added": 0,
+        "removed": 0,
+        "net": 0
+      },
+      "aliased": 0,
+      "attempted": 7,
+      "solved": 7,
+      "issued": 7
+    },
+    "1850104": {
+      "n": 8,
+      "success": {
+        "original": 6,
+        "lower": 6,
+        "added": 0,
+        "removed": 0,
+        "net": 0
+      },
+      "grasped": {
+        "original": 7,
+        "lower": 7,
+        "added": 0,
+        "removed": 0,
+        "net": 0
+      },
+      "lifted": {
+        "original": 7,
+        "lower": 7,
+        "added": 0,
+        "removed": 0,
+        "net": 0
+      },
+      "collision": {
+        "original": 0,
+        "lower": 0,
+        "added": 0,
+        "removed": 0,
+        "net": 0
+      },
+      "aliased": 0,
+      "attempted": 8,
+      "solved": 7,
+      "issued": 7
+    },
+    "1850105": {
+      "n": 8,
+      "success": {
+        "original": 8,
+        "lower": 8,
+        "added": 0,
+        "removed": 0,
+        "net": 0
+      },
+      "grasped": {
+        "original": 8,
+        "lower": 8,
+        "added": 0,
+        "removed": 0,
+        "net": 0
+      },
+      "lifted": {
+        "original": 8,
+        "lower": 8,
+        "added": 0,
+        "removed": 0,
+        "net": 0
+      },
+      "collision": {
+        "original": 0,
+        "lower": 0,
+        "added": 0,
+        "removed": 0,
+        "net": 0
+      },
+      "aliased": 0,
+      "attempted": 8,
+      "solved": 8,
+      "issued": 8
+    },
+    "1850106": {
+      "n": 8,
+      "success": {
+        "original": 8,
+        "lower": 8,
+        "added": 0,
+        "removed": 0,
+        "net": 0
+      },
+      "grasped": {
+        "original": 8,
+        "lower": 8,
+        "added": 0,
+        "removed": 0,
+        "net": 0
+      },
+      "lifted": {
+        "original": 8,
+        "lower": 8,
+        "added": 0,
+        "removed": 0,
+        "net": 0
+      },
+      "collision": {
+        "original": 0,
+        "lower": 0,
+        "added": 0,
+        "removed": 0,
+        "net": 0
+      },
+      "aliased": 0,
+      "attempted": 8,
+      "solved": 8,
+      "issued": 8
+    },
+    "1850107": {
+      "n": 8,
+      "success": {
+        "original": 7,
+        "lower": 6,
+        "added": 0,
+        "removed": 1,
+        "net": -1
+      },
+      "grasped": {
+        "original": 8,
+        "lower": 8,
+        "added": 0,
+        "removed": 0,
+        "net": 0
+      },
+      "lifted": {
+        "original": 8,
+        "lower": 8,
+        "added": 0,
+        "removed": 0,
+        "net": 0
+      },
+      "collision": {
+        "original": 0,
+        "lower": 0,
+        "added": 0,
+        "removed": 0,
+        "net": 0
+      },
+      "aliased": 0,
+      "attempted": 8,
+      "solved": 8,
+      "issued": 8
+    },
+    "1850108": {
+      "n": 8,
+      "success": {
+        "original": 6,
+        "lower": 8,
+        "added": 2,
+        "removed": 0,
+        "net": 2
+      },
+      "grasped": {
+        "original": 6,
+        "lower": 8,
+        "added": 2,
+        "removed": 0,
+        "net": 2
+      },
+      "lifted": {
+        "original": 6,
+        "lower": 8,
+        "added": 2,
+        "removed": 0,
+        "net": 2
+      },
+      "collision": {
+        "original": 0,
+        "lower": 0,
+        "added": 0,
+        "removed": 0,
+        "net": 0
+      },
+      "aliased": 0,
+      "attempted": 8,
+      "solved": 8,
+      "issued": 8
+    },
+    "1850109": {
+      "n": 8,
+      "success": {
+        "original": 6,
+        "lower": 6,
+        "added": 1,
+        "removed": 1,
+        "net": 0
+      },
+      "grasped": {
+        "original": 8,
+        "lower": 8,
+        "added": 0,
+        "removed": 0,
+        "net": 0
+      },
+      "lifted": {
+        "original": 7,
+        "lower": 7,
+        "added": 1,
+        "removed": 1,
+        "net": 0
+      },
+      "collision": {
+        "original": 1,
+        "lower": 1,
+        "added": 0,
+        "removed": 0,
+        "net": 0
+      },
+      "aliased": 0,
+      "attempted": 8,
+      "solved": 8,
+      "issued": 8
+    },
+    "1850111": {
+      "n": 8,
+      "success": {
+        "original": 7,
+        "lower": 6,
+        "added": 0,
+        "removed": 1,
+        "net": -1
+      },
+      "grasped": {
+        "original": 7,
+        "lower": 7,
+        "added": 0,
+        "removed": 0,
+        "net": 0
+      },
+      "lifted": {
+        "original": 7,
+        "lower": 7,
+        "added": 0,
+        "removed": 0,
+        "net": 0
+      },
+      "collision": {
+        "original": 1,
+        "lower": 2,
+        "added": 1,
+        "removed": 0,
+        "net": 1
+      },
+      "aliased": 0,
+      "attempted": 8,
+      "solved": 7,
+      "issued": 7
+    },
+    "1850112": {
+      "n": 8,
+      "success": {
+        "original": 4,
+        "lower": 4,
+        "added": 0,
+        "removed": 0,
+        "net": 0
+      },
+      "grasped": {
+        "original": 4,
+        "lower": 4,
+        "added": 0,
+        "removed": 0,
+        "net": 0
+      },
+      "lifted": {
+        "original": 4,
+        "lower": 4,
+        "added": 0,
+        "removed": 0,
+        "net": 0
+      },
+      "collision": {
+        "original": 3,
+        "lower": 3,
+        "added": 0,
+        "removed": 0,
+        "net": 0
+      },
+      "aliased": 0,
+      "attempted": 8,
+      "solved": 2,
+      "issued": 2
+    },
+    "1850113": {
+      "n": 8,
+      "success": {
+        "original": 3,
+        "lower": 3,
+        "added": 0,
+        "removed": 0,
+        "net": 0
+      },
+      "grasped": {
+        "original": 3,
+        "lower": 3,
+        "added": 0,
+        "removed": 0,
+        "net": 0
+      },
+      "lifted": {
+        "original": 3,
+        "lower": 3,
+        "added": 0,
+        "removed": 0,
+        "net": 0
+      },
+      "collision": {
+        "original": 2,
+        "lower": 2,
+        "added": 0,
+        "removed": 0,
+        "net": 0
+      },
+      "aliased": 0,
+      "attempted": 8,
+      "solved": 2,
+      "issued": 2
+    },
+    "1850114": {
+      "n": 8,
+      "success": {
+        "original": 0,
+        "lower": 0,
+        "added": 0,
+        "removed": 0,
+        "net": 0
+      },
+      "grasped": {
+        "original": 1,
+        "lower": 3,
+        "added": 2,
+        "removed": 0,
+        "net": 2
+      },
+      "lifted": {
+        "original": 1,
+        "lower": 3,
+        "added": 2,
+        "removed": 0,
+        "net": 2
+      },
+      "collision": {
+        "original": 8,
+        "lower": 8,
+        "added": 0,
+        "removed": 0,
+        "net": 0
+      },
+      "aliased": 0,
+      "attempted": 8,
+      "solved": 3,
+      "issued": 3
+    },
+    "1850115": {
+      "n": 8,
+      "success": {
+        "original": 2,
+        "lower": 2,
+        "added": 0,
+        "removed": 0,
+        "net": 0
+      },
+      "grasped": {
+        "original": 2,
+        "lower": 2,
+        "added": 0,
+        "removed": 0,
+        "net": 0
+      },
+      "lifted": {
+        "original": 2,
+        "lower": 2,
+        "added": 0,
+        "removed": 0,
+        "net": 0
+      },
+      "collision": {
+        "original": 2,
+        "lower": 2,
+        "added": 0,
+        "removed": 0,
+        "net": 0
+      },
+      "aliased": 0,
+      "attempted": 8,
+      "solved": 0,
+      "issued": 0
+    },
+    "1990100": {
+      "n": 8,
+      "success": {
+        "original": 8,
+        "lower": 8,
+        "added": 0,
+        "removed": 0,
+        "net": 0
+      },
+      "grasped": {
+        "original": 8,
+        "lower": 8,
+        "added": 0,
+        "removed": 0,
+        "net": 0
+      },
+      "lifted": {
+        "original": 8,
+        "lower": 8,
+        "added": 0,
+        "removed": 0,
+        "net": 0
+      },
+      "collision": {
+        "original": 0,
+        "lower": 0,
+        "added": 0,
+        "removed": 0,
+        "net": 0
+      },
+      "aliased": 0,
+      "attempted": 8,
+      "solved": 8,
+      "issued": 8
+    },
+    "1990101": {
+      "n": 8,
+      "success": {
+        "original": 5,
+        "lower": 6,
+        "added": 2,
+        "removed": 1,
+        "net": 1
+      },
+      "grasped": {
+        "original": 7,
+        "lower": 6,
+        "added": 0,
+        "removed": 1,
+        "net": -1
+      },
+      "lifted": {
+        "original": 6,
+        "lower": 6,
+        "added": 1,
+        "removed": 1,
+        "net": 0
+      },
+      "collision": {
+        "original": 0,
+        "lower": 0,
+        "added": 0,
+        "removed": 0,
+        "net": 0
+      },
+      "aliased": 0,
+      "attempted": 8,
+      "solved": 8,
+      "issued": 8
+    },
+    "1990102": {
+      "n": 8,
+      "success": {
+        "original": 3,
+        "lower": 4,
+        "added": 2,
+        "removed": 1,
+        "net": 1
+      },
+      "grasped": {
+        "original": 4,
+        "lower": 5,
+        "added": 1,
+        "removed": 0,
+        "net": 1
+      },
+      "lifted": {
+        "original": 4,
+        "lower": 5,
+        "added": 1,
+        "removed": 0,
+        "net": 1
+      },
+      "collision": {
+        "original": 3,
+        "lower": 2,
+        "added": 1,
+        "removed": 2,
+        "net": -1
+      },
+      "aliased": 0,
+      "attempted": 8,
+      "solved": 5,
+      "issued": 5
+    },
+    "1990103": {
+      "n": 8,
+      "success": {
+        "original": 3,
+        "lower": 3,
+        "added": 0,
+        "removed": 0,
+        "net": 0
+      },
+      "grasped": {
+        "original": 4,
+        "lower": 4,
+        "added": 0,
+        "removed": 0,
+        "net": 0
+      },
+      "lifted": {
+        "original": 4,
+        "lower": 4,
+        "added": 0,
+        "removed": 0,
+        "net": 0
+      },
+      "collision": {
+        "original": 2,
+        "lower": 2,
+        "added": 0,
+        "removed": 0,
+        "net": 0
+      },
+      "aliased": 0,
+      "attempted": 8,
+      "solved": 2,
+      "issued": 2
+    },
+    "1990104": {
+      "n": 8,
+      "success": {
+        "original": 8,
+        "lower": 6,
+        "added": 0,
+        "removed": 2,
+        "net": -2
+      },
+      "grasped": {
+        "original": 8,
+        "lower": 8,
+        "added": 0,
+        "removed": 0,
+        "net": 0
+      },
+      "lifted": {
+        "original": 8,
+        "lower": 8,
+        "added": 0,
+        "removed": 0,
+        "net": 0
+      },
+      "collision": {
+        "original": 0,
+        "lower": 2,
+        "added": 2,
+        "removed": 0,
+        "net": 2
+      },
+      "aliased": 0,
+      "attempted": 8,
+      "solved": 8,
+      "issued": 8
+    },
+    "1990105": {
+      "n": 8,
+      "success": {
+        "original": 8,
+        "lower": 8,
+        "added": 0,
+        "removed": 0,
+        "net": 0
+      },
+      "grasped": {
+        "original": 8,
+        "lower": 8,
+        "added": 0,
+        "removed": 0,
+        "net": 0
+      },
+      "lifted": {
+        "original": 8,
+        "lower": 8,
+        "added": 0,
+        "removed": 0,
+        "net": 0
+      },
+      "collision": {
+        "original": 0,
+        "lower": 0,
+        "added": 0,
+        "removed": 0,
+        "net": 0
+      },
+      "aliased": 0,
+      "attempted": 8,
+      "solved": 8,
+      "issued": 8
+    },
+    "1990106": {
+      "n": 8,
+      "success": {
+        "original": 6,
+        "lower": 6,
+        "added": 0,
+        "removed": 0,
+        "net": 0
+      },
+      "grasped": {
+        "original": 8,
+        "lower": 8,
+        "added": 0,
+        "removed": 0,
+        "net": 0
+      },
+      "lifted": {
+        "original": 8,
+        "lower": 8,
+        "added": 0,
+        "removed": 0,
+        "net": 0
+      },
+      "collision": {
+        "original": 0,
+        "lower": 0,
+        "added": 0,
+        "removed": 0,
+        "net": 0
+      },
+      "aliased": 0,
+      "attempted": 8,
+      "solved": 8,
+      "issued": 8
+    },
+    "1990107": {
+      "n": 8,
+      "success": {
+        "original": 8,
+        "lower": 7,
+        "added": 0,
+        "removed": 1,
+        "net": -1
+      },
+      "grasped": {
+        "original": 8,
+        "lower": 8,
+        "added": 0,
+        "removed": 0,
+        "net": 0
+      },
+      "lifted": {
+        "original": 8,
+        "lower": 8,
+        "added": 0,
+        "removed": 0,
+        "net": 0
+      },
+      "collision": {
+        "original": 0,
+        "lower": 1,
+        "added": 1,
+        "removed": 0,
+        "net": 1
+      },
+      "aliased": 0,
+      "attempted": 8,
+      "solved": 8,
+      "issued": 8
+    }
+  },
+  "target_failures": {
+    "n": 29,
+    "success": {
+      "original": 0,
+      "lower": 0,
+      "added": 0,
+      "removed": 0,
+      "net": 0
+    },
+    "grasped": {
+      "original": 0,
+      "lower": 0,
+      "added": 0,
+      "removed": 0,
+      "net": 0
+    },
+    "lifted": {
+      "original": 0,
+      "lower": 0,
+      "added": 0,
+      "removed": 0,
+      "net": 0
+    },
+    "collision": {
+      "original": 15,
+      "lower": 15,
+      "added": 0,
+      "removed": 0,
+      "net": 0
+    },
+    "aliased": 0,
+    "attempted": 29,
+    "solved": 0,
+    "issued": 0
+  }
+}

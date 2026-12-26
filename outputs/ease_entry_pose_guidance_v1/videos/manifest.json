@@ -1,0 +1,173 @@
+[
+  {
+    "file": "E198_49.mp4",
+    "frames": 121,
+    "sha256": "4bca869d26a2031ae6bbc9e1968eae27a443a54d8c50c80abeb9d9266b6734ed",
+    "caption": "E198 / arm 1850108 / case 49 / Recovered placement",
+    "panel": "E198",
+    "case": 49,
+    "success": true
+  },
+  {
+    "file": "E198_51.mp4",
+    "frames": 119,
+    "sha256": "841714afccdc40c664dfa5c322472a68a6d86aa3c99335c9bb12f19ba2337a04",
+    "caption": "E198 / arm 1850108 / case 51 / Recovered placement",
+    "panel": "E198",
+    "case": 51,
+    "success": true
+  },
+  {
+    "file": "E198_60.mp4",
+    "frames": 112,
+    "sha256": "4b40e0d36b56a5fe9579b71babd3dd53ed140ddcbf995bad70b0a31e46c4d17a",
+    "caption": "E198 / arm 1850109 / case 60 / Recovered placement",
+    "panel": "E198",
+    "case": 60,
+    "success": true
+  },
+  {
+    "file": "E198_41.mp4",
+    "frames": 117,
+    "sha256": "51728edfdbd697d5c8dbb52bbb2b532211bb5e6fae043490e2177e7bcea937b7",
+    "caption": "E198 / arm 1850107 / case 41 / Lost placement",
+    "panel": "E198",
+    "case": 41,
+    "success": false
+  },
+  {
+    "file": "E198_56.mp4",
+    "frames": 114,
+    "sha256": "936ff3d4e36264de5625cee4013362ea602151b0fdb82cd478ab5add7c08eaf7",
+    "caption": "E198 / arm 1850109 / case 56 / Lost placement",
+    "panel": "E198",
+    "case": 56,
+    "success": false
+  },
+  {
+    "file": "E198_66.mp4",
+    "frames": 82,
+    "sha256": "e2f4ca61dbda32dcd547e354023ad588ff9262ec193992c19b8cd76116447ec1",
+    "caption": "E198 / arm 1850111 / case 66 / Lost placement",
+    "panel": "E198",
+    "case": 66,
+    "success": false
+  },
+  {
+    "file": "E198_88.mp4",
+    "frames": 134,
+    "sha256": "a27922ecadd0057e25379af121e49406b86f88906654d73fe7951cc57ec597c3",
+    "caption": "E198 / arm 1850114 / case 88 / Recovered grasp",
+    "panel": "E198",
+    "case": 88,
+    "success": false
+  },
+  {
+    "file": "E198_19.mp4",
+    "frames": 101,
+    "sha256": "b702a637b28112f053e309130a75df67a3663dfbc8bdabfc43277f18b2ed1301",
+    "caption": "E198 / arm 1850104 / case 19 / Failed after guidance",
+    "panel": "E198",
+    "case": 19,
+    "success": false
+  },
+  {
+    "file": "E198_0.mp4",
+    "frames": 78,
+    "sha256": "ee5edb6d3058076c18e090886f80931f2d3aa13de01bbf33e21747ec6e72c267",
+    "caption": "E198 / arm 1850100 / case 0 / Completed",
+    "panel": "E198",
+    "case": 0,
+    "success": true
+  },
+  {
+    "file": "E198_15.mp4",
+    "frames": 108,
+    "sha256": "cb1e893d1fbfc31ddde8e3b9bd987063ba22ac92c9a4ea27ddcd4dabec0353eb",
+    "caption": "E198 / arm 1850101 / case 15 / Failed",
+    "panel": "E198",
+    "case": 15,
+    "success": false
+  },
+  {
+    "file": "E199_9.mp4",
+    "frames": 113,
+    "sha256": "fa2e54e0c42800f93e41406fb1427dbd90ea0457b422caf08209dec76482182f",
+    "caption": "E199 / arm 1990101 / case 9 / Recovered placement",
+    "panel": "E199",
+    "case": 9,
+    "success": true
+  },
+  {
+    "file": "E199_14.mp4",
+    "frames": 113,
+    "sha256": "3942f4592ed04a07b4246908750bb0a8a8f08b77c5812ac2534696f667893ddf",
+    "caption": "E199 / arm 1990101 / case 14 / Recovered placement",
+    "panel": "E199",
+    "case": 14,
+    "success": true
+  },
+  {
+    "file": "E199_19.mp4",
+    "frames": 166,
+    "sha256": "1a2b633897f44d0ffd7f0805d61ab81a1301281ec21779d12c56f768288adf2e",
+    "caption": "E199 / arm 1990102 / case 19 / Recovered placement",
+    "panel": "E199",
+    "case": 19,
+    "success": true
+  },
+  {
+    "file": "E199_22.mp4",
+    "frames": 84,
+    "sha256": "a8432f7c73d63382dac533846a04a27ee0b5d7d439bd2fc0379257299f2f3d84",
+    "caption": "E199 / arm 1990102 / case 22 / Recovered placement",
+    "panel": "E199",
+    "case": 22,
+    "success": true
+  },
+  {
+    "file": "E199_10.mp4",
+    "frames": 120,
+    "sha256": "01da11c167374030decefb6e641e8a2562fadc95355c6a6afcd04f5f07780743",
+    "caption": "E199 / arm 1990101 / case 10 / Lost placement",
+    "panel": "E199",
+    "case": 10,
+    "success": false
+  },
+  {
+    "file": "E199_17.mp4",
+    "frames": 79,
+    "sha256": "cce5e7e982632dcbb065d9472ec0cc797326bdb85f3e97e3d81ec2fca7b64926",
+    "caption": "E199 / arm 1990102 / case 17 / Lost placement",
+    "panel": "E199",
+    "case": 17,
+    "success": false
+  },
+  {
+    "file": "E199_36.mp4",
+    "frames": 76,
+    "sha256": "74bdbce1fce0ef4b4bfec0d86bce89229f8a0c5b82e7e5dc4e5610268d8fb231",
+    "caption": "E199 / arm 1990104 / case 36 / Lost placement",
+    "panel": "E199",
+    "case": 36,
+    "success": false
+  },
+  {
+    "file": "E199_39.mp4",
+    "frames": 77,
+    "sha256": "017fa7c3ed61ad1d0410d761876a8271ce15001b83ed6248cc97c72759c1790c",
+    "caption": "E199 / arm 1990104 / case 39 / Lost placement",
+    "panel": "E199",
+    "case": 39,
+    "success": false
+  },
+  {
+    "file": "E199_0.mp4",
+    "frames": 85,
+    "sha256": "d9a0521b22d4243bfb4606443164058ea3f7f5fd3dbeeaa8b68d631c588370a6",
+    "caption": "E199 / arm 1990100 / case 0 / Completed",
+    "panel": "E199",
+    "case": 0,
+    "success": true
+  }
+]

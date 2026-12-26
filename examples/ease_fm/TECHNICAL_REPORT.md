@@ -8921,3 +8921,7 @@ Lowering only the approach waypoint by 30 mm rescued 3 complete tasks and lost 1
 ## E205 · Model-assisted guidance for a stalled descent
 
 Exact-model joint guidance issued commands on 1/168 placements, rescued 0 complete tasks and lost 0 relative to E120. Of the 29 original no-grasp cases, 0 grasped and 0 completed. [Report](../../outputs/ease_stall_pose_guidance_v1/report.md) · [Videos](../../outputs/ease_stall_pose_guidance_v1/videos/index.html)
+
+## E206 · Model-assisted posture guidance at descent command 1
+
+Exact-model joint guidance issued commands on 131/168 placements, rescued 7 complete tasks and lost 8 relative to E120. Of the 29 original no-grasp cases, 0 grasped and 0 completed. [Report](../../outputs/ease_entry_pose_guidance_v1/report.md) · [Videos](../../outputs/ease_entry_pose_guidance_v1/videos/index.html)

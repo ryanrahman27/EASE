@@ -1,0 +1,15 @@
+{
+  "lock.json": "d1cd256250b00aadc6f95678f35b608236095f9551469caae588be25bc9f0fe2",
+  "paired.json": "aede9fe0b1633777ebda96934c3573229fe731e829c64394188ad4500331711d",
+  "protocol.json": "3ce565f04564182b35aaa88ab0140a20cf513509e46ac5322c0d7454346b3aac",
+  "summary.json": "d8f18bae209e92b750a727c51711c69b622654a5d2fb8094dd64d96b49676114",
+  "timing_comparison.json": "eb690b15b3f305dbe490470bd32538d411e371cfe065915cab20ab04fa98d348",
+  "report.md": "70ea5e0ad1421d7d588d2b8caf3907936f4e43a5c70bd29fb5d726b124d52016",
+  "per_arm.csv": "670b9bc0dbbb4f9e2c04dd0a9d3db0cc376bb8a44db58b592b6b282539041d9c",
+  "videos/manifest.json": "0855d1bf3bd64ac069f8b4bfab05b91208ba59a7dcceb693c25e8fa4746e1cc7",
+  "source/descent_entry_guidance.py": "103a794935d365ec896cb4983663efdc3074f893977d83537685d4dacb847378",
+  "source/grasp_comparison_report.py": "90302c0a22cdcbd116f1815878b29dd257f8ed2c5caaf870a548a0451173270d",
+  "source/grasp_comparison_videos.py": "b6c38ffea7debf51c61e18abf5d0e5ae07d53b9700b7c55e13a6f5509d175949",
+  "source/stall_pose_guidance.py": "09067b32b06cc5ccf1317683e51b1652b9cf25b1a4f1d962c4fb7f8b8d47d95e",
+  "source/stall_pose_report.py": "e243c1fec4ad533160bb98f5dc6420932fabad81c5531780f4c1aebf75cd9397"
+}

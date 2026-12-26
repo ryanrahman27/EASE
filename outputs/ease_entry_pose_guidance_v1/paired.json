@@ -1,0 +1,4914 @@
+[
+  {
+    "case": 0,
+    "body": 1850100,
+    "panel": "E198",
+    "alias": false,
+    "audit": {
+      "issued": 25,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        -1.0761284500342936,
+        0.49729444503070697,
+        0.6087431635469315,
+        -2.2680445119209263,
+        1.259327702230281,
+        -0.35074866467230653
+      ]
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 1,
+    "body": 1850100,
+    "panel": "E198",
+    "alias": false,
+    "audit": {
+      "issued": 19,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        -0.3466606229144001,
+        0.9890962960395655,
+        -0.0314599130842353,
+        -1.8462415036949167,
+        1.3817116840727441,
+        -0.5868759639645986
+      ]
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 2,
+    "body": 1850100,
+    "panel": "E198",
+    "alias": false,
+    "audit": {
+      "issued": 20,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        -0.24742649079482507,
+        0.7546673370664,
+        0.2479850666531928,
+        -2.1042684216137406,
+        1.2569089441464862,
+        -0.4817176593727689
+      ]
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 3,
+    "body": 1850100,
+    "panel": "E198",
+    "alias": false,
+    "audit": {
+      "issued": 19,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        -0.5159076680429862,
+        0.8917240833972421,
+        0.09280336350331353,
+        -1.9405255142188345,
+        1.335246886717978,
+        -0.5420236292196737
+      ]
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 4,
+    "body": 1850100,
+    "panel": "E198",
+    "alias": false,
+    "audit": {
+      "issued": 19,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        -0.6132109405174032,
+        0.9368265443066046,
+        0.03844905372953372,
+        -1.8906590116814908,
+        1.3608789852622138,
+        -0.5615375461670045
+      ]
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 5,
+    "body": 1850100,
+    "panel": "E198",
+    "alias": false,
+    "audit": {
+      "issued": 25,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        -0.16594929019807053,
+        0.5882353313913525,
+        0.42722401229878054,
+        -2.3026636217778513,
+        1.1777359290164624,
+        -0.4030446515183735
+      ]
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 6,
+    "body": 1850100,
+    "panel": "E198",
+    "alias": false,
+    "audit": {
+      "issued": 17,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        -0.3647904252268211,
+        1.093660941652521,
+        -0.12573939123678304,
+        -1.6451436327084492,
+        1.5197098434520802,
+        -0.6009744208346116
+      ]
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 7,
+    "body": 1850100,
+    "panel": "E198",
+    "alias": false,
+    "audit": {
+      "issued": 20,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        -0.9147042858346742,
+        0.7155169945403935,
+        0.37753843997989167,
+        -1.9803314959651905,
+        1.3674882466307388,
+        -0.4353784984119415
+      ]
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 8,
+    "body": 1850101,
+    "panel": "E198",
+    "alias": false,
+    "audit": {
+      "issued": 17,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        0.2479930541715488,
+        0.14614265999181905,
+        1.2972941871145178,
+        1.0226129313746701,
+        1.6374305952109083,
+        0.10861766223976353
+      ]
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 9,
+    "body": 1850101,
+    "panel": "E198",
+    "alias": false,
+    "audit": {
+      "issued": 19,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        0.47171895814242476,
+        0.31314709934079554,
+        1.1233464440880476,
+        0.6152729197773948,
+        1.6806897925454298,
+        0.07736139035717905
+      ]
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 10,
+    "body": 1850101,
+    "panel": "E198",
+    "alias": false,
+    "audit": {
+      "issued": 17,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        0.6213510206742018,
+        -0.5131699159617725,
+        1.8792044433802937,
+        1.148165180990831,
+        1.6557704099994592,
+        0.18652284388333765
+      ]
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 11,
+    "body": 1850101,
+    "panel": "E198",
+    "alias": false,
+    "audit": {
+      "issued": 15,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        0.07913953836401376,
+        0.022803342916651394,
+        1.4116218383171988,
+        1.3205612429748717,
+        1.604763988953416,
+        0.1320984744848471
+      ]
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 12,
+    "body": 1850101,
+    "panel": "E198",
+    "alias": false,
+    "audit": {
+      "issued": 16,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        0.40345863594461673,
+        0.5413526330181077,
+        0.7343660230737094,
+        1.8236727288260846,
+        1.49489691798934,
+        0.2854250585009114
+      ]
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 13,
+    "body": 1850101,
+    "panel": "E198",
+    "alias": false,
+    "audit": {
+      "issued": 18,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        0.4088034752200607,
+        -0.5600514335822675,
+        1.9283362489193987,
+        0.8981021923535011,
+        1.6980428217983878,
+        0.15796928561312162
+      ]
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 14,
+    "body": 1850101,
+    "panel": "E198",
+    "alias": false,
+    "audit": {
+      "issued": 17,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        -0.013111516783313243,
+        0.3017215030138019,
+        1.079565469405241,
+        1.598049913216671,
+        1.5655694812821779,
+        0.18943812465572687
+      ]
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 15,
+    "body": 1850101,
+    "panel": "E198",
+    "alias": false,
+    "audit": {
+      "issued": 0,
+      "solved": false,
+      "attempt": false
+    },
+    "native": {
+      "success": false,
+      "grasped": false,
+      "lifted": false,
+      "collision": false
+    },
+    "candidate": {
+      "success": false,
+      "grasped": false,
+      "lifted": false,
+      "collision": false
+    }
+  },
+  {
+    "case": 16,
+    "body": 1850104,
+    "panel": "E198",
+    "alias": false,
+    "audit": {
+      "issued": 18,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        2.3266675355089594,
+        -0.13995212937783322,
+        1.9564494999329554,
+        -2.4107166215641147,
+        2.0523855450044164,
+        1.1617328332938253
+      ]
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 17,
+    "body": 1850104,
+    "panel": "E198",
+    "alias": false,
+    "audit": {
+      "issued": 19,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        2.4158073780419396,
+        -0.14617754488849508,
+        1.8970871121839006,
+        -2.1064223239761994,
+        1.675842265960278,
+        1.2143293030871933
+      ]
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 18,
+    "body": 1850104,
+    "panel": "E198",
+    "alias": false,
+    "audit": {
+      "issued": 36,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        2.1600114293575112,
+        -0.260790637859384,
+        1.7811221985655903,
+        -1.9711711358373118,
+        1.064246988781175,
+        1.2372721993579203
+      ]
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 19,
+    "body": 1850104,
+    "panel": "E198",
+    "alias": false,
+    "audit": {
+      "issued": 19,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        1.6191566963570434,
+        -0.01622248485639223,
+        2.009776283138611,
+        -2.36902907949682,
+        2.330875171888319,
+        1.1315362158741311
+      ]
+    },
+    "native": {
+      "success": false,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": false,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 20,
+    "body": 1850104,
+    "panel": "E198",
+    "alias": false,
+    "audit": {
+      "issued": 21,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        1.834909193165483,
+        -0.029331002607573885,
+        2.0179610534884,
+        -2.451129234888709,
+        2.3833822712440247,
+        1.122735530915259
+      ]
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 21,
+    "body": 1850104,
+    "panel": "E198",
+    "alias": false,
+    "audit": {
+      "issued": 30,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        2.009080686280217,
+        -0.21846479948169778,
+        1.8263112981358285,
+        -2.0084495696508493,
+        1.2877017409994367,
+        1.2361797100642176
+      ]
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 22,
+    "body": 1850104,
+    "panel": "E198",
+    "alias": false,
+    "audit": {
+      "issued": 0,
+      "solved": false,
+      "attempt": true
+    },
+    "native": {
+      "success": false,
+      "grasped": false,
+      "lifted": false,
+      "collision": false
+    },
+    "candidate": {
+      "success": false,
+      "grasped": false,
+      "lifted": false,
+      "collision": false
+    }
+  },
+  {
+    "case": 23,
+    "body": 1850104,
+    "panel": "E198",
+    "alias": false,
+    "audit": {
+      "issued": 13,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        2.382784978824382,
+        -0.1480770650549783,
+        1.8287504988637326,
+        -1.613085519172406,
+        1.0839620887052275,
+        1.2741855408820493
+      ]
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 24,
+    "body": 1850105,
+    "panel": "E198",
+    "alias": false,
+    "audit": {
+      "issued": 35,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        2.0009995942687984,
+        -0.29605681114751664,
+        1.8474379685569613,
+        -2.026118492344424,
+        1.1856095394734454,
+        1.16840372923809
+      ]
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 25,
+    "body": 1850105,
+    "panel": "E198",
+    "alias": false,
+    "audit": {
+      "issued": 24,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        2.0583850926812435,
+        -0.015073911798084424,
+        2.1173698877864378,
+        -2.3040875190562935,
+        2.2750919482353447,
+        1.0240360595470777
+      ]
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 26,
+    "body": 1850105,
+    "panel": "E198",
+    "alias": false,
+    "audit": {
+      "issued": 30,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        2.3792378364163853,
+        -0.16111291784098677,
+        1.8488920107050886,
+        -1.238432525833453,
+        0.7039086709004618,
+        1.250451502957719
+      ]
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 27,
+    "body": 1850105,
+    "panel": "E198",
+    "alias": false,
+    "audit": {
+      "issued": 27,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        2.089347740632385,
+        -0.18330027901959087,
+        1.9244485471272366,
+        -1.914956544798657,
+        1.4234857640227854,
+        1.1742446209423414
+      ]
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 28,
+    "body": 1850105,
+    "panel": "E198",
+    "alias": false,
+    "audit": {
+      "issued": 36,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        2.4055752889924356,
+        -0.2617920130428866,
+        1.776982875533233,
+        -1.0561319788920565,
+        0.1377875602880547,
+        1.2390290141730536
+      ]
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 29,
+    "body": 1850105,
+    "panel": "E198",
+    "alias": false,
+    "audit": {
+      "issued": 37,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        2.011215571450274,
+        -0.2616157249785028,
+        1.855785897235332,
+        -1.8985873300005625,
+        1.1375878483465005,
+        1.186361150747501
+      ]
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 30,
+    "body": 1850105,
+    "panel": "E198",
+    "alias": false,
+    "audit": {
+      "issued": 30,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        2.147930573802996,
+        -0.2735400655755419,
+        1.9238008223763392,
+        -2.2417698239229673,
+        1.56001674314598,
+        1.1277534531099926
+      ]
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 31,
+    "body": 1850105,
+    "panel": "E198",
+    "alias": false,
+    "audit": {
+      "issued": 23,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        2.116100950991457,
+        -0.09680329044608298,
+        2.0838637659581116,
+        -2.3428760952806096,
+        2.147564918458169,
+        1.0494792166189915
+      ]
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 32,
+    "body": 1850106,
+    "panel": "E198",
+    "alias": false,
+    "audit": {
+      "issued": 13,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        -2.2921458268172787,
+        -0.16717934631023898,
+        -1.773890442069337,
+        -1.1377684133692536,
+        0.4410716732375636,
+        -1.30847951732817
+      ]
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 33,
+    "body": 1850106,
+    "panel": "E198",
+    "alias": false,
+    "audit": {
+      "issued": 17,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        -2.484909095500874,
+        -0.06167752211056049,
+        -1.909132709396691,
+        -1.8202037691898643,
+        1.6362497869873591,
+        -1.2270968682173196
+      ]
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 34,
+    "body": 1850106,
+    "panel": "E198",
+    "alias": false,
+    "audit": {
+      "issued": 19,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        -2.033089795142014,
+        -0.2743331986729435,
+        -1.876935521453875,
+        -2.4882929755820413,
+        1.7371135044183716,
+        -1.1626268581141996
+      ]
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 35,
+    "body": 1850106,
+    "panel": "E198",
+    "alias": false,
+    "audit": {
+      "issued": 17,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        -2.398942202671921,
+        -0.28021647836106867,
+        -1.7192744553177717,
+        -1.8007691768648209,
+        0.7047844979996765,
+        -1.2545904935023402
+      ]
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 36,
+    "body": 1850106,
+    "panel": "E198",
+    "alias": false,
+    "audit": {
+      "issued": 21,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        -1.8398834014231074,
+        -0.2505518905287102,
+        -1.8998539942855837,
+        -2.478491907750552,
+        1.8086595680608146,
+        -1.159987895797579
+      ]
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 37,
+    "body": 1850106,
+    "panel": "E198",
+    "alias": false,
+    "audit": {
+      "issued": 17,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        -2.317769761422646,
+        -0.2149021067071282,
+        -1.8403411130268297,
+        -2.088241084013615,
+        1.4016196043239577,
+        -1.2277074482701325
+      ]
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 38,
+    "body": 1850106,
+    "panel": "E198",
+    "alias": false,
+    "audit": {
+      "issued": 16,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        -2.4532934917547546,
+        -0.2193746417250432,
+        -1.8136002858284448,
+        -1.9700693653061008,
+        1.2223375452280376,
+        -1.2450256656524552
+      ]
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 39,
+    "body": 1850106,
+    "panel": "E198",
+    "alias": false,
+    "audit": {
+      "issued": 14,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        -2.449898811790707,
+        -0.1730349460668649,
+        -1.7822038550477048,
+        -1.3566032080008503,
+        0.6620920789264281,
+        -1.2984253264501862
+      ]
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 40,
+    "body": 1850107,
+    "panel": "E198",
+    "alias": false,
+    "audit": {
+      "issued": 18,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        1.9503971746807367,
+        -0.25830356603107135,
+        1.969225691145898,
+        -2.44066598866691,
+        1.8428102852478707,
+        1.0997518440850127
+      ]
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 41,
+    "body": 1850107,
+    "panel": "E198",
+    "alias": false,
+    "audit": {
+      "issued": 21,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        1.6316085748403166,
+        0.0005545418411248755,
+        2.1100073836752404,
+        -2.471154907221186,
+        2.4722349092385763,
+        1.031585042397875
+      ]
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": false,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 42,
+    "body": 1850107,
+    "panel": "E198",
+    "alias": false,
+    "audit": {
+      "issued": 33,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        2.490218347455829,
+        -0.34577386466536614,
+        1.7591190569741788,
+        -1.7394855261768878,
+        0.6479534974079588,
+        1.178881877655746
+      ]
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 43,
+    "body": 1850107,
+    "panel": "E198",
+    "alias": false,
+    "audit": {
+      "issued": 20,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        2.462952231180471,
+        -0.2043475382424421,
+        1.8995167366835957,
+        -1.8623430553763556,
+        1.2916518887878417,
+        1.1857042820259742
+      ]
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 44,
+    "body": 1850107,
+    "panel": "E198",
+    "alias": false,
+    "audit": {
+      "issued": 29,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        2.193571326778139,
+        -0.37144000083378004,
+        1.8579516732235157,
+        -2.4213878175616195,
+        1.4792826619009007,
+        1.105417015413578
+      ]
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 45,
+    "body": 1850107,
+    "panel": "E198",
+    "alias": false,
+    "audit": {
+      "issued": 31,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        2.4336726909547464,
+        -0.354011591548715,
+        1.8030634453210639,
+        -2.096188143083337,
+        1.0824253165225501,
+        1.1500926827734341
+      ]
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 46,
+    "body": 1850107,
+    "panel": "E198",
+    "alias": false,
+    "audit": {
+      "issued": 21,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        1.5330301240506286,
+        -0.021520131394435878,
+        2.1063714171898518,
+        -2.492872485556464,
+        2.450722373289996,
+        1.0348311781894453
+      ]
+    },
+    "native": {
+      "success": false,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": false,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 47,
+    "body": 1850107,
+    "panel": "E198",
+    "alias": false,
+    "audit": {
+      "issued": 13,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        2.4293643580309787,
+        -0.17877720374626777,
+        1.8724045465021648,
+        -1.505923837145847,
+        0.9594059780829466,
+        1.2215804948377267
+      ]
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 48,
+    "body": 1850108,
+    "panel": "E198",
+    "alias": false,
+    "audit": {
+      "issued": 21,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        2.1720296198915925,
+        -0.4988857821358725,
+        1.1707208623080405,
+        -2.066925229734793,
+        0.9457533677866713,
+        -0.07309166453216567
+      ]
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 49,
+    "body": 1850108,
+    "panel": "E198",
+    "alias": false,
+    "audit": {
+      "issued": 26,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        2.4973959117887654,
+        -0.008546848883763817,
+        1.6298002374433305,
+        -1.6742144102670358,
+        1.5683783988677498,
+        0.05957000795925643
+      ]
+    },
+    "native": {
+      "success": false,
+      "grasped": false,
+      "lifted": false,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 50,
+    "body": 1850108,
+    "panel": "E198",
+    "alias": false,
+    "audit": {
+      "issued": 16,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        2.443866931702872,
+        -0.6232878942944744,
+        1.0555337592323346,
+        -1.7236445338890518,
+        0.8364714027577433,
+        -0.31158694411626053
+      ]
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 51,
+    "body": 1850108,
+    "panel": "E198",
+    "alias": false,
+    "audit": {
+      "issued": 25,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        2.4970480010652216,
+        -0.4581448752453952,
+        1.2995602598578353,
+        -1.5782487026549499,
+        1.0960813381196177,
+        -0.2392665539736445
+      ]
+    },
+    "native": {
+      "success": false,
+      "grasped": false,
+      "lifted": false,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 52,
+    "body": 1850108,
+    "panel": "E198",
+    "alias": false,
+    "audit": {
+      "issued": 15,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        2.314160313305387,
+        -0.6760332095260102,
+        1.0350038191595552,
+        -1.5617662201820495,
+        0.823022278822442,
+        -0.41574612136352823
+      ]
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 53,
+    "body": 1850108,
+    "panel": "E198",
+    "alias": false,
+    "audit": {
+      "issued": 22,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        2.449716515473388,
+        -0.4278760753772693,
+        1.269424168258636,
+        -2.064060475017786,
+        1.0543670653581545,
+        -0.04141323241353919
+      ]
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 54,
+    "body": 1850108,
+    "panel": "E198",
+    "alias": false,
+    "audit": {
+      "issued": 18,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        2.49961410604891,
+        -0.3839979615871103,
+        1.3749824307944478,
+        -1.530497704350042,
+        1.1871883962120942,
+        -0.19660630886730446
+      ]
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 55,
+    "body": 1850108,
+    "panel": "E198",
+    "alias": false,
+    "audit": {
+      "issued": 23,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        2.129822910660422,
+        -0.4904239803481181,
+        1.1780768006867057,
+        -2.235329407064743,
+        0.9531206686991838,
+        0.024708268801750186
+      ]
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 56,
+    "body": 1850109,
+    "panel": "E198",
+    "alias": false,
+    "audit": {
+      "issued": 35,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        -2.2044154561247535,
+        1.9406169520215273,
+        -2.3631712580079505,
+        0.2671018551522044,
+        -1.5623628120224282,
+        1.8274054354100997
+      ]
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": false,
+      "grasped": true,
+      "lifted": false,
+      "collision": false
+    }
+  },
+  {
+    "case": 57,
+    "body": 1850109,
+    "panel": "E198",
+    "alias": false,
+    "audit": {
+      "issued": 26,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        -1.7009017376088904,
+        2.177874532373074,
+        -1.6500944397302117,
+        -0.21004460048611256,
+        -1.208653205193964,
+        2.224487005037208
+      ]
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 58,
+    "body": 1850109,
+    "panel": "E198",
+    "alias": false,
+    "audit": {
+      "issued": 23,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        -1.8307364404901085,
+        2.463276011378352,
+        -1.7571566790382644,
+        0.002513840587799092,
+        -1.3864280719590982,
+        2.462812698506934
+      ]
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 59,
+    "body": 1850109,
+    "panel": "E198",
+    "alias": false,
+    "audit": {
+      "issued": 26,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        -1.7690812647678786,
+        1.969012793749837,
+        -2.0968984400893724,
+        0.1638899017977367,
+        -1.4469982719141392,
+        1.915505274513983
+      ]
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 60,
+    "body": 1850109,
+    "panel": "E198",
+    "alias": false,
+    "audit": {
+      "issued": 34,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        -2.4102643424485564,
+        2.388194525165707,
+        -2.0690525948904384,
+        0.5992597981377286,
+        -1.7226415381615727,
+        2.275945649408121
+      ]
+    },
+    "native": {
+      "success": false,
+      "grasped": true,
+      "lifted": false,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 61,
+    "body": 1850109,
+    "panel": "E198",
+    "alias": false,
+    "audit": {
+      "issued": 24,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        -1.3942560972091478,
+        2.005873887882113,
+        -1.8278012284026997,
+        -0.019958213610552687,
+        -1.2727827097660207,
+        2.0113429794107307
+      ]
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 62,
+    "body": 1850109,
+    "panel": "E198",
+    "alias": false,
+    "audit": {
+      "issued": 26,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        -2.001146122338834,
+        2.0474089885510183,
+        -2.0589320467125303,
+        0.2083230271127286,
+        -1.5049159240602208,
+        1.988948288740127
+      ]
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 63,
+    "body": 1850109,
+    "panel": "E198",
+    "alias": false,
+    "audit": {
+      "issued": 24,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        -1.5226209751734907,
+        2.387522967044114,
+        -1.6305931441166595,
+        -0.30479597905045963,
+        -1.2435292757017729,
+        2.4471158947957283
+      ]
+    },
+    "native": {
+      "success": false,
+      "grasped": true,
+      "lifted": true,
+      "collision": true
+    },
+    "candidate": {
+      "success": false,
+      "grasped": true,
+      "lifted": true,
+      "collision": true
+    }
+  },
+  {
+    "case": 64,
+    "body": 1850111,
+    "panel": "E198",
+    "alias": false,
+    "audit": {
+      "issued": 27,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        -1.6692051078895955,
+        2.226195911896948,
+        -2.2416831208762558,
+        0.29497972933811795,
+        -1.3009333138718246,
+        2.0889895061421546
+      ]
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 65,
+    "body": 1850111,
+    "panel": "E198",
+    "alias": false,
+    "audit": {
+      "issued": 22,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        -1.7245743992288096,
+        2.437675862886165,
+        -1.9900370872169195,
+        0.1179191359432764,
+        -1.2491522526011711,
+        2.3948919011161145
+      ]
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 66,
+    "body": 1850111,
+    "panel": "E198",
+    "alias": false,
+    "audit": {
+      "issued": 24,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        -1.8245498409817271,
+        2.4195031148178914,
+        -1.823457770444269,
+        -0.2368864925437897,
+        -1.1359963313501324,
+        2.499999999728498
+      ]
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": false,
+      "grasped": true,
+      "lifted": true,
+      "collision": true
+    }
+  },
+  {
+    "case": 67,
+    "body": 1850111,
+    "panel": "E198",
+    "alias": false,
+    "audit": {
+      "issued": 25,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        -2.2811897178522202,
+        2.1389296578709396,
+        -2.205626293702944,
+        0.1895631228794865,
+        -1.2281386970872428,
+        2.0487590733969454
+      ]
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 68,
+    "body": 1850111,
+    "panel": "E198",
+    "alias": false,
+    "audit": {
+      "issued": 25,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        -1.3981056755210737,
+        2.162079053117224,
+        -1.8901500272492533,
+        -0.1215837489861133,
+        -1.0924655669392942,
+        2.209495423342715
+      ]
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 69,
+    "body": 1850111,
+    "panel": "E198",
+    "alias": false,
+    "audit": {
+      "issued": 0,
+      "solved": false,
+      "attempt": true
+    },
+    "native": {
+      "success": false,
+      "grasped": false,
+      "lifted": false,
+      "collision": true
+    },
+    "candidate": {
+      "success": false,
+      "grasped": false,
+      "lifted": false,
+      "collision": true
+    }
+  },
+  {
+    "case": 70,
+    "body": 1850111,
+    "panel": "E198",
+    "alias": false,
+    "audit": {
+      "issued": 22,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        -1.8283564413556788,
+        2.2183047330606698,
+        -2.1158638827529144,
+        0.16486905212922273,
+        -1.2391840732977328,
+        2.14779715385828
+      ]
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 71,
+    "body": 1850111,
+    "panel": "E198",
+    "alias": false,
+    "audit": {
+      "issued": 23,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        -2.492091875110841,
+        2.017980292398695,
+        -2.4545977177846687,
+        0.22366341509493431,
+        -1.1400883215756517,
+        1.877395392828015
+      ]
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 72,
+    "body": 1850112,
+    "panel": "E198",
+    "alias": false,
+    "audit": {
+      "issued": 19,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        0.39306194614524487,
+        2.49965764185264,
+        2.00513678700719,
+        -1.903339909338098,
+        -0.9550623771087079,
+        -2.0441979040961944
+      ]
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 73,
+    "body": 1850112,
+    "panel": "E198",
+    "alias": false,
+    "audit": {
+      "issued": 0,
+      "solved": false,
+      "attempt": true
+    },
+    "native": {
+      "success": false,
+      "grasped": false,
+      "lifted": false,
+      "collision": false
+    },
+    "candidate": {
+      "success": false,
+      "grasped": false,
+      "lifted": false,
+      "collision": false
+    }
+  },
+  {
+    "case": 74,
+    "body": 1850112,
+    "panel": "E198",
+    "alias": false,
+    "audit": {
+      "issued": 0,
+      "solved": false,
+      "attempt": true
+    },
+    "native": {
+      "success": false,
+      "grasped": false,
+      "lifted": false,
+      "collision": true
+    },
+    "candidate": {
+      "success": false,
+      "grasped": false,
+      "lifted": false,
+      "collision": true
+    }
+  },
+  {
+    "case": 75,
+    "body": 1850112,
+    "panel": "E198",
+    "alias": false,
+    "audit": {
+      "issued": 0,
+      "solved": false,
+      "attempt": true
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 76,
+    "body": 1850112,
+    "panel": "E198",
+    "alias": false,
+    "audit": {
+      "issued": 30,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        -0.0898561406964275,
+        2.4982870940058652,
+        2.0257869960892823,
+        -1.9181612158996955,
+        -0.9310679172473292,
+        -2.031210941969877
+      ]
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 77,
+    "body": 1850112,
+    "panel": "E198",
+    "alias": false,
+    "audit": {
+      "issued": 0,
+      "solved": false,
+      "attempt": true
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 78,
+    "body": 1850112,
+    "panel": "E198",
+    "alias": false,
+    "audit": {
+      "issued": 0,
+      "solved": false,
+      "attempt": true
+    },
+    "native": {
+      "success": false,
+      "grasped": false,
+      "lifted": false,
+      "collision": true
+    },
+    "candidate": {
+      "success": false,
+      "grasped": false,
+      "lifted": false,
+      "collision": true
+    }
+  },
+  {
+    "case": 79,
+    "body": 1850112,
+    "panel": "E198",
+    "alias": false,
+    "audit": {
+      "issued": 0,
+      "solved": false,
+      "attempt": true
+    },
+    "native": {
+      "success": false,
+      "grasped": false,
+      "lifted": false,
+      "collision": true
+    },
+    "candidate": {
+      "success": false,
+      "grasped": false,
+      "lifted": false,
+      "collision": true
+    }
+  },
+  {
+    "case": 80,
+    "body": 1850113,
+    "panel": "E198",
+    "alias": false,
+    "audit": {
+      "issued": 0,
+      "solved": false,
+      "attempt": true
+    },
+    "native": {
+      "success": false,
+      "grasped": false,
+      "lifted": false,
+      "collision": false
+    },
+    "candidate": {
+      "success": false,
+      "grasped": false,
+      "lifted": false,
+      "collision": false
+    }
+  },
+  {
+    "case": 81,
+    "body": 1850113,
+    "panel": "E198",
+    "alias": false,
+    "audit": {
+      "issued": 16,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        -0.021798450323481874,
+        2.188689980289635,
+        1.6069250650919524,
+        -2.496641897880984,
+        -0.7171085273790527,
+        -2.0638100705539095
+      ]
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 82,
+    "body": 1850113,
+    "panel": "E198",
+    "alias": false,
+    "audit": {
+      "issued": 0,
+      "solved": false,
+      "attempt": true
+    },
+    "native": {
+      "success": false,
+      "grasped": false,
+      "lifted": false,
+      "collision": false
+    },
+    "candidate": {
+      "success": false,
+      "grasped": false,
+      "lifted": false,
+      "collision": false
+    }
+  },
+  {
+    "case": 83,
+    "body": 1850113,
+    "panel": "E198",
+    "alias": false,
+    "audit": {
+      "issued": 0,
+      "solved": false,
+      "attempt": true
+    },
+    "native": {
+      "success": false,
+      "grasped": false,
+      "lifted": false,
+      "collision": true
+    },
+    "candidate": {
+      "success": false,
+      "grasped": false,
+      "lifted": false,
+      "collision": true
+    }
+  },
+  {
+    "case": 84,
+    "body": 1850113,
+    "panel": "E198",
+    "alias": false,
+    "audit": {
+      "issued": 21,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        -0.4190062841174984,
+        2.222257509445534,
+        1.5197309348764996,
+        -2.4632688128626623,
+        -0.7902244795343925,
+        -2.1212532370746526
+      ]
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 85,
+    "body": 1850113,
+    "panel": "E198",
+    "alias": false,
+    "audit": {
+      "issued": 0,
+      "solved": false,
+      "attempt": true
+    },
+    "native": {
+      "success": false,
+      "grasped": false,
+      "lifted": false,
+      "collision": true
+    },
+    "candidate": {
+      "success": false,
+      "grasped": false,
+      "lifted": false,
+      "collision": true
+    }
+  },
+  {
+    "case": 86,
+    "body": 1850113,
+    "panel": "E198",
+    "alias": false,
+    "audit": {
+      "issued": 0,
+      "solved": false,
+      "attempt": true
+    },
+    "native": {
+      "success": false,
+      "grasped": false,
+      "lifted": false,
+      "collision": false
+    },
+    "candidate": {
+      "success": false,
+      "grasped": false,
+      "lifted": false,
+      "collision": false
+    }
+  },
+  {
+    "case": 87,
+    "body": 1850113,
+    "panel": "E198",
+    "alias": false,
+    "audit": {
+      "issued": 0,
+      "solved": false,
+      "attempt": true
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 88,
+    "body": 1850114,
+    "panel": "E198",
+    "alias": false,
+    "audit": {
+      "issued": 39,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        -0.7119591461221497,
+        2.117632792409094,
+        1.7608826601030576,
+        -2.499999999907271,
+        -0.6020407205374433,
+        -2.018046882104285
+      ]
+    },
+    "native": {
+      "success": false,
+      "grasped": false,
+      "lifted": false,
+      "collision": true
+    },
+    "candidate": {
+      "success": false,
+      "grasped": true,
+      "lifted": true,
+      "collision": true
+    }
+  },
+  {
+    "case": 89,
+    "body": 1850114,
+    "panel": "E198",
+    "alias": false,
+    "audit": {
+      "issued": 29,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        0.2670051969752545,
+        2.158474277022701,
+        2.2506258620639157,
+        -2.406444680224616,
+        -0.4689335951387235,
+        -1.875116949281541
+      ]
+    },
+    "native": {
+      "success": false,
+      "grasped": false,
+      "lifted": false,
+      "collision": true
+    },
+    "candidate": {
+      "success": false,
+      "grasped": true,
+      "lifted": true,
+      "collision": true
+    }
+  },
+  {
+    "case": 90,
+    "body": 1850114,
+    "panel": "E198",
+    "alias": false,
+    "audit": {
+      "issued": 0,
+      "solved": false,
+      "attempt": true
+    },
+    "native": {
+      "success": false,
+      "grasped": false,
+      "lifted": false,
+      "collision": true
+    },
+    "candidate": {
+      "success": false,
+      "grasped": false,
+      "lifted": false,
+      "collision": true
+    }
+  },
+  {
+    "case": 91,
+    "body": 1850114,
+    "panel": "E198",
+    "alias": false,
+    "audit": {
+      "issued": 0,
+      "solved": false,
+      "attempt": true
+    },
+    "native": {
+      "success": false,
+      "grasped": false,
+      "lifted": false,
+      "collision": true
+    },
+    "candidate": {
+      "success": false,
+      "grasped": false,
+      "lifted": false,
+      "collision": true
+    }
+  },
+  {
+    "case": 92,
+    "body": 1850114,
+    "panel": "E198",
+    "alias": false,
+    "audit": {
+      "issued": 0,
+      "solved": false,
+      "attempt": true
+    },
+    "native": {
+      "success": false,
+      "grasped": false,
+      "lifted": false,
+      "collision": true
+    },
+    "candidate": {
+      "success": false,
+      "grasped": false,
+      "lifted": false,
+      "collision": true
+    }
+  },
+  {
+    "case": 93,
+    "body": 1850114,
+    "panel": "E198",
+    "alias": false,
+    "audit": {
+      "issued": 0,
+      "solved": false,
+      "attempt": true
+    },
+    "native": {
+      "success": false,
+      "grasped": false,
+      "lifted": false,
+      "collision": true
+    },
+    "candidate": {
+      "success": false,
+      "grasped": false,
+      "lifted": false,
+      "collision": true
+    }
+  },
+  {
+    "case": 94,
+    "body": 1850114,
+    "panel": "E198",
+    "alias": false,
+    "audit": {
+      "issued": 20,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        -0.6606515135786566,
+        2.1767101470796795,
+        1.4575003233594488,
+        -2.46873119490374,
+        -0.7538868762111554,
+        -2.168363698854372
+      ]
+    },
+    "native": {
+      "success": false,
+      "grasped": true,
+      "lifted": true,
+      "collision": true
+    },
+    "candidate": {
+      "success": false,
+      "grasped": true,
+      "lifted": true,
+      "collision": true
+    }
+  },
+  {
+    "case": 95,
+    "body": 1850114,
+    "panel": "E198",
+    "alias": false,
+    "audit": {
+      "issued": 0,
+      "solved": false,
+      "attempt": true
+    },
+    "native": {
+      "success": false,
+      "grasped": false,
+      "lifted": false,
+      "collision": true
+    },
+    "candidate": {
+      "success": false,
+      "grasped": false,
+      "lifted": false,
+      "collision": true
+    }
+  },
+  {
+    "case": 96,
+    "body": 1850115,
+    "panel": "E198",
+    "alias": false,
+    "audit": {
+      "issued": 0,
+      "solved": false,
+      "attempt": true
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 97,
+    "body": 1850115,
+    "panel": "E198",
+    "alias": false,
+    "audit": {
+      "issued": 0,
+      "solved": false,
+      "attempt": true
+    },
+    "native": {
+      "success": false,
+      "grasped": false,
+      "lifted": false,
+      "collision": false
+    },
+    "candidate": {
+      "success": false,
+      "grasped": false,
+      "lifted": false,
+      "collision": false
+    }
+  },
+  {
+    "case": 98,
+    "body": 1850115,
+    "panel": "E198",
+    "alias": false,
+    "audit": {
+      "issued": 0,
+      "solved": false,
+      "attempt": true
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 99,
+    "body": 1850115,
+    "panel": "E198",
+    "alias": false,
+    "audit": {
+      "issued": 0,
+      "solved": false,
+      "attempt": true
+    },
+    "native": {
+      "success": false,
+      "grasped": false,
+      "lifted": false,
+      "collision": true
+    },
+    "candidate": {
+      "success": false,
+      "grasped": false,
+      "lifted": false,
+      "collision": true
+    }
+  },
+  {
+    "case": 100,
+    "body": 1850115,
+    "panel": "E198",
+    "alias": false,
+    "audit": {
+      "issued": 0,
+      "solved": false,
+      "attempt": true
+    },
+    "native": {
+      "success": false,
+      "grasped": false,
+      "lifted": false,
+      "collision": false
+    },
+    "candidate": {
+      "success": false,
+      "grasped": false,
+      "lifted": false,
+      "collision": false
+    }
+  },
+  {
+    "case": 101,
+    "body": 1850115,
+    "panel": "E198",
+    "alias": false,
+    "audit": {
+      "issued": 0,
+      "solved": false,
+      "attempt": true
+    },
+    "native": {
+      "success": false,
+      "grasped": false,
+      "lifted": false,
+      "collision": false
+    },
+    "candidate": {
+      "success": false,
+      "grasped": false,
+      "lifted": false,
+      "collision": false
+    }
+  },
+  {
+    "case": 102,
+    "body": 1850115,
+    "panel": "E198",
+    "alias": false,
+    "audit": {
+      "issued": 0,
+      "solved": false,
+      "attempt": true
+    },
+    "native": {
+      "success": false,
+      "grasped": false,
+      "lifted": false,
+      "collision": false
+    },
+    "candidate": {
+      "success": false,
+      "grasped": false,
+      "lifted": false,
+      "collision": false
+    }
+  },
+  {
+    "case": 103,
+    "body": 1850115,
+    "panel": "E198",
+    "alias": false,
+    "audit": {
+      "issued": 0,
+      "solved": false,
+      "attempt": true
+    },
+    "native": {
+      "success": false,
+      "grasped": false,
+      "lifted": false,
+      "collision": true
+    },
+    "candidate": {
+      "success": false,
+      "grasped": false,
+      "lifted": false,
+      "collision": true
+    }
+  },
+  {
+    "case": 0,
+    "body": 1990100,
+    "panel": "E199",
+    "alias": false,
+    "audit": {
+      "issued": 21,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        2.486545743914677,
+        -0.4265027885060046,
+        1.515159789581583,
+        -1.3298194855171912,
+        1.165831594647581,
+        -0.1484355693202738
+      ]
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 1,
+    "body": 1990100,
+    "panel": "E199",
+    "alias": false,
+    "audit": {
+      "issued": 23,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        2.0657152138648875,
+        -0.5957881213583643,
+        1.2817083614069917,
+        -2.176741704948982,
+        0.926792574714825,
+        0.12598497111132065
+      ]
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 2,
+    "body": 1990100,
+    "panel": "E199",
+    "alias": false,
+    "audit": {
+      "issued": 22,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        2.4927137637172883,
+        -0.5824974946473837,
+        1.286220038396235,
+        -1.9645582682256544,
+        0.929826951777632,
+        -0.005451935379747498
+      ]
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 3,
+    "body": 1990100,
+    "panel": "E199",
+    "alias": false,
+    "audit": {
+      "issued": 15,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        2.499845338300729,
+        -0.741027544603308,
+        1.2151986687314849,
+        -1.2754963312694692,
+        0.8805758076367338,
+        -0.45804506291629304
+      ]
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 4,
+    "body": 1990100,
+    "panel": "E199",
+    "alias": false,
+    "audit": {
+      "issued": 18,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        2.4921726663486017,
+        -0.664900910481836,
+        1.1701285813700146,
+        -1.7772547878414746,
+        0.826948705036343,
+        -0.17484041674746204
+      ]
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 5,
+    "body": 1990100,
+    "panel": "E199",
+    "alias": false,
+    "audit": {
+      "issued": 20,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        2.4900534193638184,
+        -0.5342102851254648,
+        1.3598464943662447,
+        -1.8661824562309282,
+        1.000680269743639,
+        -0.024190420079998057
+      ]
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 6,
+    "body": 1990100,
+    "panel": "E199",
+    "alias": false,
+    "audit": {
+      "issued": 33,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        2.491711314901102,
+        0.10654778530734468,
+        1.8190186439711569,
+        -1.1794892302860032,
+        1.5761259603254767,
+        0.2696381662767557
+      ]
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 7,
+    "body": 1990100,
+    "panel": "E199",
+    "alias": false,
+    "audit": {
+      "issued": 15,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        2.277008342760438,
+        -0.7554108246763298,
+        1.055318420021914,
+        -1.6166440276643705,
+        0.7345531718441487,
+        -0.3331955010075318
+      ]
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 8,
+    "body": 1990101,
+    "panel": "E199",
+    "alias": false,
+    "audit": {
+      "issued": 30,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        -1.5094664254938894,
+        2.1327660449422856,
+        -1.8286317961687641,
+        0.2149557452026514,
+        -1.663217297939787,
+        2.1146627959250957
+      ]
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 9,
+    "body": 1990101,
+    "panel": "E199",
+    "alias": false,
+    "audit": {
+      "issued": 39,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        -2.492966422272018,
+        2.2237899537233177,
+        -1.995092002229483,
+        0.5586784913139886,
+        -1.9316030284235368,
+        2.2040835365697427
+      ]
+    },
+    "native": {
+      "success": false,
+      "grasped": true,
+      "lifted": false,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 10,
+    "body": 1990101,
+    "panel": "E199",
+    "alias": false,
+    "audit": {
+      "issued": 36,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        -2.4272686793775002,
+        1.681552547959618,
+        -2.3222372039442574,
+        0.06673391234122387,
+        -1.4596463482413158,
+        1.6521523927840707
+      ]
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": false,
+      "grasped": false,
+      "lifted": false,
+      "collision": false
+    }
+  },
+  {
+    "case": 11,
+    "body": 1990101,
+    "panel": "E199",
+    "alias": false,
+    "audit": {
+      "issued": 21,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        -1.3222352569179083,
+        2.4812251034386317,
+        -1.5886454623073611,
+        -0.1993157151403302,
+        -1.4011366593580152,
+        2.4999999956194316
+      ]
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 12,
+    "body": 1990101,
+    "panel": "E199",
+    "alias": false,
+    "audit": {
+      "issued": 30,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        -1.7862697139485428,
+        2.0557396256088856,
+        -1.8046418561972066,
+        0.14022288502809266,
+        -1.6075874306681077,
+        2.0417963042381606
+      ]
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 13,
+    "body": 1990101,
+    "panel": "E199",
+    "alias": false,
+    "audit": {
+      "issued": 38,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        -2.0866814256034463,
+        1.740972478600714,
+        -2.1127786257830303,
+        0.09574147098751522,
+        -1.6207577982922758,
+        1.7165786046153393
+      ]
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 14,
+    "body": 1990101,
+    "panel": "E199",
+    "alias": false,
+    "audit": {
+      "issued": 46,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        -1.5402303282628211,
+        1.998511231681987,
+        -2.0566084786534757,
+        0.36082981971231703,
+        -1.9355075117788303,
+        1.9742788484906624
+      ]
+    },
+    "native": {
+      "success": false,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 15,
+    "body": 1990101,
+    "panel": "E199",
+    "alias": false,
+    "audit": {
+      "issued": 100,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        -2.18489607758749,
+        1.6507071824557003,
+        -1.9918857062910509,
+        -0.005580047148712806,
+        -1.087959628950297,
+        1.6531453358368156
+      ]
+    },
+    "native": {
+      "success": false,
+      "grasped": false,
+      "lifted": false,
+      "collision": false
+    },
+    "candidate": {
+      "success": false,
+      "grasped": false,
+      "lifted": false,
+      "collision": false
+    }
+  },
+  {
+    "case": 16,
+    "body": 1990102,
+    "panel": "E199",
+    "alias": false,
+    "audit": {
+      "issued": 0,
+      "solved": false,
+      "attempt": true
+    },
+    "native": {
+      "success": false,
+      "grasped": false,
+      "lifted": false,
+      "collision": false
+    },
+    "candidate": {
+      "success": false,
+      "grasped": false,
+      "lifted": false,
+      "collision": false
+    }
+  },
+  {
+    "case": 17,
+    "body": 1990102,
+    "panel": "E199",
+    "alias": false,
+    "audit": {
+      "issued": 19,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        -0.39548767701468,
+        2.4069961848373977,
+        2.014707132240136,
+        -2.2814671992510345,
+        -0.778992117589551,
+        -1.8756116979531767
+      ]
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": false,
+      "grasped": true,
+      "lifted": true,
+      "collision": true
+    }
+  },
+  {
+    "case": 18,
+    "body": 1990102,
+    "panel": "E199",
+    "alias": false,
+    "audit": {
+      "issued": 25,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        0.25470471348421325,
+        2.484052406300963,
+        1.7168133807340944,
+        -2.0524380243388283,
+        -1.1136682460980178,
+        -2.080931505834769
+      ]
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 19,
+    "body": 1990102,
+    "panel": "E199",
+    "alias": false,
+    "audit": {
+      "issued": 29,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        1.7777482200080175,
+        2.3806338932412077,
+        2.014696794340368,
+        0.024713373380816774,
+        -2.388084181237898,
+        -1.8690715592761988
+      ]
+    },
+    "native": {
+      "success": false,
+      "grasped": false,
+      "lifted": false,
+      "collision": true
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 20,
+    "body": 1990102,
+    "panel": "E199",
+    "alias": false,
+    "audit": {
+      "issued": 0,
+      "solved": false,
+      "attempt": true
+    },
+    "native": {
+      "success": false,
+      "grasped": false,
+      "lifted": false,
+      "collision": false
+    },
+    "candidate": {
+      "success": false,
+      "grasped": false,
+      "lifted": false,
+      "collision": false
+    }
+  },
+  {
+    "case": 21,
+    "body": 1990102,
+    "panel": "E199",
+    "alias": false,
+    "audit": {
+      "issued": 24,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        0.32764954000981455,
+        2.4916616603888735,
+        1.7209628871227594,
+        -2.0332728403300897,
+        -1.1245779087796626,
+        -2.0810780169091414
+      ]
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 22,
+    "body": 1990102,
+    "panel": "E199",
+    "alias": false,
+    "audit": {
+      "issued": 17,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        0.5708231685229103,
+        2.371384793090141,
+        2.0029553101127133,
+        -2.3310026046018217,
+        -0.75141734075449,
+        -1.8728087332244754
+      ]
+    },
+    "native": {
+      "success": false,
+      "grasped": true,
+      "lifted": true,
+      "collision": true
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 23,
+    "body": 1990102,
+    "panel": "E199",
+    "alias": false,
+    "audit": {
+      "issued": 0,
+      "solved": false,
+      "attempt": true
+    },
+    "native": {
+      "success": false,
+      "grasped": false,
+      "lifted": false,
+      "collision": true
+    },
+    "candidate": {
+      "success": false,
+      "grasped": false,
+      "lifted": false,
+      "collision": true
+    }
+  },
+  {
+    "case": 24,
+    "body": 1990103,
+    "panel": "E199",
+    "alias": false,
+    "audit": {
+      "issued": 0,
+      "solved": false,
+      "attempt": true
+    },
+    "native": {
+      "success": false,
+      "grasped": false,
+      "lifted": false,
+      "collision": false
+    },
+    "candidate": {
+      "success": false,
+      "grasped": false,
+      "lifted": false,
+      "collision": false
+    }
+  },
+  {
+    "case": 25,
+    "body": 1990103,
+    "panel": "E199",
+    "alias": false,
+    "audit": {
+      "issued": 0,
+      "solved": false,
+      "attempt": true
+    },
+    "native": {
+      "success": false,
+      "grasped": true,
+      "lifted": true,
+      "collision": true
+    },
+    "candidate": {
+      "success": false,
+      "grasped": true,
+      "lifted": true,
+      "collision": true
+    }
+  },
+  {
+    "case": 26,
+    "body": 1990103,
+    "panel": "E199",
+    "alias": false,
+    "audit": {
+      "issued": 22,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        -0.18168745640026063,
+        2.127817728957583,
+        1.7247105165760481,
+        -2.4629267111510464,
+        -0.633257294412977,
+        -2.059828156291421
+      ]
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 27,
+    "body": 1990103,
+    "panel": "E199",
+    "alias": false,
+    "audit": {
+      "issued": 0,
+      "solved": false,
+      "attempt": true
+    },
+    "native": {
+      "success": false,
+      "grasped": false,
+      "lifted": false,
+      "collision": true
+    },
+    "candidate": {
+      "success": false,
+      "grasped": false,
+      "lifted": false,
+      "collision": true
+    }
+  },
+  {
+    "case": 28,
+    "body": 1990103,
+    "panel": "E199",
+    "alias": false,
+    "audit": {
+      "issued": 0,
+      "solved": false,
+      "attempt": true
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 29,
+    "body": 1990103,
+    "panel": "E199",
+    "alias": false,
+    "audit": {
+      "issued": 18,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        -0.08673312812766444,
+        2.1725035912375046,
+        1.6353087228190286,
+        -2.408546829240367,
+        -0.7254264095799785,
+        -2.1229211135435078
+      ]
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 30,
+    "body": 1990103,
+    "panel": "E199",
+    "alias": false,
+    "audit": {
+      "issued": 0,
+      "solved": false,
+      "attempt": true
+    },
+    "native": {
+      "success": false,
+      "grasped": false,
+      "lifted": false,
+      "collision": false
+    },
+    "candidate": {
+      "success": false,
+      "grasped": false,
+      "lifted": false,
+      "collision": false
+    }
+  },
+  {
+    "case": 31,
+    "body": 1990103,
+    "panel": "E199",
+    "alias": false,
+    "audit": {
+      "issued": 0,
+      "solved": false,
+      "attempt": true
+    },
+    "native": {
+      "success": false,
+      "grasped": false,
+      "lifted": false,
+      "collision": false
+    },
+    "candidate": {
+      "success": false,
+      "grasped": false,
+      "lifted": false,
+      "collision": false
+    }
+  },
+  {
+    "case": 32,
+    "body": 1990104,
+    "panel": "E199",
+    "alias": false,
+    "audit": {
+      "issued": 19,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        -0.21406049327603444,
+        0.8034856510713293,
+        0.3119121904877305,
+        -2.0605192227454556,
+        1.344385855945108,
+        -0.3985964211524588
+      ]
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 33,
+    "body": 1990104,
+    "panel": "E199",
+    "alias": false,
+    "audit": {
+      "issued": 22,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        -1.0741936109394923,
+        0.5429645920549162,
+        0.7048209011877355,
+        -2.2557753883228355,
+        1.3621076912885315,
+        -0.24836836096852538
+      ]
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 34,
+    "body": 1990104,
+    "panel": "E199",
+    "alias": false,
+    "audit": {
+      "issued": 22,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        -0.5599901911457228,
+        0.7272966176472301,
+        0.3676686847274739,
+        -2.2375343420341363,
+        1.2622827792042948,
+        -0.3682431480815821
+      ]
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 35,
+    "body": 1990104,
+    "panel": "E199",
+    "alias": false,
+    "audit": {
+      "issued": 17,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        -0.2545792152949054,
+        1.1243299765180883,
+        -0.13241191082916923,
+        -1.7562508706258362,
+        1.4508614537325204,
+        -0.5677117702002791
+      ]
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 36,
+    "body": 1990104,
+    "panel": "E199",
+    "alias": false,
+    "audit": {
+      "issued": 20,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        -0.5144224838388881,
+        0.8716462383749521,
+        0.1959608494564445,
+        -2.0391156900616796,
+        1.3272615117571065,
+        -0.44482531156386135
+      ]
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": false,
+      "grasped": true,
+      "lifted": true,
+      "collision": true
+    }
+  },
+  {
+    "case": 37,
+    "body": 1990104,
+    "panel": "E199",
+    "alias": false,
+    "audit": {
+      "issued": 20,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        -0.49845787502280875,
+        0.7354238780221363,
+        0.35540557333990264,
+        -2.2309509549999107,
+        1.2617892419780425,
+        -0.37334814832583746
+      ]
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 38,
+    "body": 1990104,
+    "panel": "E199",
+    "alias": false,
+    "audit": {
+      "issued": 24,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        -0.0724978694566413,
+        0.6112066022992323,
+        0.5278465463683408,
+        -2.3634162807605157,
+        1.2537348371463821,
+        -0.2981450078737036
+      ]
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 39,
+    "body": 1990104,
+    "panel": "E199",
+    "alias": false,
+    "audit": {
+      "issued": 17,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        -0.6786957473017925,
+        0.9913223053441443,
+        0.08540969749139755,
+        -1.7978468650391517,
+        1.4501393174433368,
+        -0.480291058661555
+      ]
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": false,
+      "grasped": true,
+      "lifted": true,
+      "collision": true
+    }
+  },
+  {
+    "case": 40,
+    "body": 1990105,
+    "panel": "E199",
+    "alias": false,
+    "audit": {
+      "issued": 16,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        0.6441874612410121,
+        0.07582099085378716,
+        1.3898506349549553,
+        1.0808916141862877,
+        1.6204041976500667,
+        0.09272175077338056
+      ]
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 41,
+    "body": 1990105,
+    "panel": "E199",
+    "alias": false,
+    "audit": {
+      "issued": 14,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        -0.06373711855396101,
+        -0.40387826044845765,
+        1.8239458455328583,
+        1.0471116297867513,
+        1.6466025147403343,
+        0.13040399028078065
+      ]
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 42,
+    "body": 1990105,
+    "panel": "E199",
+    "alias": false,
+    "audit": {
+      "issued": 14,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        0.40887114741416386,
+        -0.11801484840679127,
+        1.5772470160658467,
+        1.1718979271338246,
+        1.6142814798224818,
+        0.10277288651557914
+      ]
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 43,
+    "body": 1990105,
+    "panel": "E199",
+    "alias": false,
+    "audit": {
+      "issued": 12,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        0.4534369957225225,
+        0.617091095926484,
+        0.722643266295925,
+        1.2704748825918444,
+        1.6402817372774323,
+        0.22054471378027948
+      ]
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 44,
+    "body": 1990105,
+    "panel": "E199",
+    "alias": false,
+    "audit": {
+      "issued": 14,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        0.37026340845559896,
+        0.2887979562242326,
+        1.135734984703167,
+        1.3811467635916703,
+        1.5985603154933414,
+        0.14362258424648616
+      ]
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 45,
+    "body": 1990105,
+    "panel": "E199",
+    "alias": false,
+    "audit": {
+      "issued": 14,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        0.46858668249051844,
+        -0.0970799975675465,
+        1.5571189261356797,
+        1.1855001368330993,
+        1.6125693991035677,
+        0.10260770326131849
+      ]
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 46,
+    "body": 1990105,
+    "panel": "E199",
+    "alias": false,
+    "audit": {
+      "issued": 17,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        0.9192330517659998,
+        -0.4539387857792694,
+        1.8646283904224812,
+        0.9896790589284264,
+        1.6592158647825626,
+        0.13365170404425217
+      ]
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 47,
+    "body": 1990105,
+    "panel": "E199",
+    "alias": false,
+    "audit": {
+      "issued": 14,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        0.040603300749382135,
+        0.43350647582268753,
+        0.9760350206323625,
+        1.1048236459274872,
+        1.6437517057791127,
+        0.14393559023259267
+      ]
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 48,
+    "body": 1990106,
+    "panel": "E199",
+    "alias": false,
+    "audit": {
+      "issued": 18,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        2.2998081200571905,
+        -0.021742949760003124,
+        1.9323868336696435,
+        -1.9455977604744146,
+        1.8842033018640234,
+        1.2085813849161056
+      ]
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 49,
+    "body": 1990106,
+    "panel": "E199",
+    "alias": false,
+    "audit": {
+      "issued": 21,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        1.4736173842644789,
+        -0.040069307169078326,
+        2.0163789454965424,
+        -2.490019563643397,
+        2.397264946335789,
+        1.1235360920858029
+      ]
+    },
+    "native": {
+      "success": false,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": false,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 50,
+    "body": 1990106,
+    "panel": "E199",
+    "alias": false,
+    "audit": {
+      "issued": 20,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        2.1674281552670176,
+        -0.16894917296868323,
+        1.927706811169223,
+        -2.399077032798959,
+        1.9448968533770847,
+        1.1774717483325186
+      ]
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 51,
+    "body": 1990106,
+    "panel": "E199",
+    "alias": false,
+    "audit": {
+      "issued": 36,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        2.454341179557183,
+        -0.23664207206268253,
+        1.7441391710000467,
+        -1.5652623989260122,
+        0.6153152269231834,
+        1.2784213821589305
+      ]
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 52,
+    "body": 1990106,
+    "panel": "E199",
+    "alias": false,
+    "audit": {
+      "issued": 36,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        2.4039305568542626,
+        -0.2868521888012165,
+        1.7679590810527024,
+        -2.1510688439673156,
+        1.1664641043402595,
+        1.2242671190817978
+      ]
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 53,
+    "body": 1990106,
+    "panel": "E199",
+    "alias": false,
+    "audit": {
+      "issued": 19,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        2.1983091691829086,
+        -0.14539353351466813,
+        1.934861627597034,
+        -2.355627009958826,
+        1.9654829183817182,
+        1.1799776706395482
+      ]
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 54,
+    "body": 1990106,
+    "panel": "E199",
+    "alias": false,
+    "audit": {
+      "issued": 23,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        2.395118217005761,
+        0.029636445968919022,
+        2.0333003174173263,
+        -2.433656980524524,
+        2.4999999999318723,
+        1.1074123412974526
+      ]
+    },
+    "native": {
+      "success": false,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": false,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 55,
+    "body": 1990106,
+    "panel": "E199",
+    "alias": false,
+    "audit": {
+      "issued": 32,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        2.0277395356725916,
+        -0.21172973254296723,
+        1.7826118866714915,
+        -1.7379561998880315,
+        0.941466426628228,
+        1.2724326810742819
+      ]
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 56,
+    "body": 1990107,
+    "panel": "E199",
+    "alias": false,
+    "audit": {
+      "issued": 27,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        2.4981976488408275,
+        -0.22248170905674552,
+        1.9394193772479802,
+        -1.6378962901423086,
+        1.0772647687496941,
+        1.1428812968500408
+      ]
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 57,
+    "body": 1990107,
+    "panel": "E199",
+    "alias": false,
+    "audit": {
+      "issued": 29,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        1.9923765021457307,
+        -0.45717942430444974,
+        1.9252428816114322,
+        -2.4617908017818837,
+        1.5054119468016856,
+        1.0000976722551078
+      ]
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 58,
+    "body": 1990107,
+    "panel": "E199",
+    "alias": false,
+    "audit": {
+      "issued": 29,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        2.3071715891819142,
+        -0.2954357148662756,
+        1.9641213405001143,
+        -2.0343357997147744,
+        1.3632121370742156,
+        1.0835457352501134
+      ]
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 59,
+    "body": 1990107,
+    "panel": "E199",
+    "alias": false,
+    "audit": {
+      "issued": 40,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        1.7315273047126347,
+        -2.6709191111430746e-06,
+        1.911491246681903,
+        2.1576737792760054e-05,
+        -2.9506195170422804e-05,
+        1.2285460466680511
+      ]
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": false,
+      "grasped": true,
+      "lifted": true,
+      "collision": true
+    }
+  },
+  {
+    "case": 60,
+    "body": 1990107,
+    "panel": "E199",
+    "alias": false,
+    "audit": {
+      "issued": 31,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        2.168000130450128,
+        -0.22169091274678282,
+        1.9202291969785572,
+        -1.5127230048997218,
+        0.9305011117561022,
+        1.1594242804122683
+      ]
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 61,
+    "body": 1990107,
+    "panel": "E199",
+    "alias": false,
+    "audit": {
+      "issued": 27,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        2.332356307144506,
+        -0.26637061872997675,
+        1.9772748758596488,
+        -1.9826946529553056,
+        1.3786356868668825,
+        1.0889160023834161
+      ]
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 62,
+    "body": 1990107,
+    "panel": "E199",
+    "alias": false,
+    "audit": {
+      "issued": 25,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        2.479536130582264,
+        0.08683213735160245,
+        2.1602316030083246,
+        -1.8482322206132649,
+        2.0035677816675888,
+        0.9757507464723615
+      ]
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 63,
+    "body": 1990107,
+    "panel": "E199",
+    "alias": false,
+    "audit": {
+      "issued": 40,
+      "solved": true,
+      "attempt": true,
+      "witness_q": [
+        1.7960241398688472,
+        -0.22764918749342322,
+        1.865371121692262,
+        -0.8781434660014652,
+        0.20466679275532995,
+        1.2005455933771785
+      ]
+    },
+    "native": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    },
+    "candidate": {
+      "success": true,
+      "grasped": true,
+      "lifted": true,
+      "collision": false
+    }
+  }
+]

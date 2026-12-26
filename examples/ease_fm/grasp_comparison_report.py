@@ -20,7 +20,7 @@ def register(root,study,title,brief,names):
     for f,h in read(root/"lock.json").items():assert digest(f)==h
     index=Path("outputs/ease_iteration_review_v1/studies.json");ledger=read(index)
     if study not in [r["experiment"] for r in ledger]:
-        assert ledger[-1]["experiment"]=={"E202":"E201","E203":"E202","E204":"E203","E205":"E204"}[study]
+        assert ledger[-1]["experiment"]=={"E202":"E201","E203":"E202","E204":"E203","E205":"E204","E206":"E205"}[study]
         ledger.append(dict(experiment=study,folder=root.as_posix(),report_exists=True,videos=len(clips)));save(index,ledger)
     source=Path(__file__).parent
     for f,pre in [(source/"TECHNICAL_REPORT.md","../../outputs/"),(index.parent/"WORKING_STATE.md","../")]:
