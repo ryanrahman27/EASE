@@ -1,0 +1,5 @@
+{
+  "motivation": "Neither joint-only offsets nor independent clipped XY compensation activated on the missed-grasp endpoint. Negative joint-4 offsets that improved descent increased horizontal error. The compensated offsets also encountered active clearance constraints.",
+  "additional_exploratory_condition": "Use the same six J4 candidates and same 3 mrad bounds on other joints. Jointly select compensating increments by minimizing predicted next-step height under all original linearized clearance and joint bounds plus a linearized 0.02 mm horizontal-error improvement. The same exact one-step preview, acceptance criteria, frozen E120 and recovery govern execution.",
+  "evaluation": "Same two endpoints and measures as the initial protocol. This follow-up uses the same fitting pair after inspection of initial candidates."
+}

@@ -1,0 +1,74 @@
+[
+  {
+    "file": "baseline.mp4",
+    "frames": 172,
+    "sha256": "f50e269030c2e1ca1f7519cda1424df09454828debcd98e0600cfa95862f63ad",
+    "caption": "Case 100  /  baseline  /  two fixed placements"
+  },
+  {
+    "file": "joint4.mp4",
+    "frames": 172,
+    "sha256": "a90dca454885fe2f100d14fe37c55ae774db2e08bcc77f9bd9256b10460bee4d",
+    "caption": "Case 100  /  joint4  /  two fixed placements"
+  },
+  {
+    "file": "balanced.mp4",
+    "frames": 172,
+    "sha256": "0f26b575fff3db4444cbe5cc89052ca1b76b365ecb2bda733ad19aee874dcd82",
+    "caption": "Case 100  /  balanced  /  two fixed placements"
+  },
+  {
+    "file": "constrained.mp4",
+    "frames": 173,
+    "sha256": "cc2293218e4588b1dec3e748762a5eacb826c9e45940e2b8a34a0880a32f8cf4",
+    "caption": "Case 100  /  constrained  /  two fixed placements"
+  },
+  {
+    "file": "dual_progress.mp4",
+    "frames": 172,
+    "sha256": "a3f1d76bb18a2f9e092058e227222704bd414d744ca5e1d8d13aed502ec1c92d",
+    "caption": "Case 100  /  dual_progress  /  two fixed placements"
+  },
+  {
+    "file": "pulse17.mp4",
+    "frames": 172,
+    "sha256": "b4e7a45e0c2b0043063318683b5558bf37c0d9191e0fd2710e1188ff4344ba84",
+    "caption": "Case 100  /  pulse17  /  two fixed placements"
+  },
+  {
+    "file": "constrained_failed_endpoint.mp4",
+    "frames": 129,
+    "sha256": "87e7f5bb33716b100954806bd425a5203916566114fb5f2e0f84c769a303c7cf",
+    "caption": "Case 100  /  Originally missed  /  constrained"
+  },
+  {
+    "file": "constrained_grasp_endpoint.mp4",
+    "frames": 145,
+    "sha256": "616495a982f61cfa532d308a9ec4f11816d6de6fdc44b47a0585f1f59d8301c4",
+    "caption": "Case 100  /  Originally placed  /  constrained"
+  },
+  {
+    "file": "dual_progress_failed_endpoint.mp4",
+    "frames": 129,
+    "sha256": "3d8e339c8e0bc9bc5380e700b8251e0b262dac1e690e12b699748c8114f6ae3a",
+    "caption": "Case 100  /  Originally missed  /  dual_progress"
+  },
+  {
+    "file": "dual_progress_grasp_endpoint.mp4",
+    "frames": 145,
+    "sha256": "6ed4cbe253b415533aaa34c27715a9e35dbcc98df27e40876723e5740766cbf2",
+    "caption": "Case 100  /  Originally placed  /  dual_progress"
+  },
+  {
+    "file": "pulse17_failed_endpoint.mp4",
+    "frames": 129,
+    "sha256": "9c1374f2f6bb386b167dce067584b5727dda5c3e7ab0acb3c2d9e9ba278652bd",
+    "caption": "Case 100  /  Originally missed  /  pulse17"
+  },
+  {
+    "file": "pulse17_grasp_endpoint.mp4",
+    "frames": 145,
+    "sha256": "431e790f3c3b8fb241a2fa5158cd179e516d8bd0395d6c7882a7cd16b6ca45f1",
+    "caption": "Case 100  /  Originally placed  /  pulse17"
+  }
+]

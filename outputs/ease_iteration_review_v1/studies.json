@@ -454,5 +454,11 @@
     "folder": "outputs/ease_descent_command_motion_v1",
     "report_exists": true,
     "videos": 23
+  },
+  {
+    "experiment": "E208",
+    "folder": "outputs/ease_joint4_descent_v1",
+    "report_exists": true,
+    "videos": 12
   }
 ]

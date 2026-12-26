@@ -1,0 +1,4 @@
+{
+  "motivation": "The repeated dual-progress correction still accumulated 0.309 mm of extra XY error on the failed endpoint at command 17. Isolate one correction starting on the unmodified trajectory.",
+  "follow_up": "Use the identical dual-progress rule only on command 17, the prespecified end of the measurement window. Save command-17 effects and continue the rest of both episodes under the original controller. This intervention can test compatibility of descent and XY progress at one state; it cannot demonstrate sustained tracking."
+}

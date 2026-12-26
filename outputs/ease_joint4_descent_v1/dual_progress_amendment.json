@@ -1,0 +1,5 @@
+{
+  "motivation": "The first constrained test gained 1.336 mm of descent on the missed endpoint at command 17 while horizontal error increased by 1.087 mm compared with the frozen trajectory, despite strictly improving local horizontal error on each accepted action.",
+  "follow_up": "Same constraints, six joint-4 candidates, compensation bounds and physics checks as constrained. For each candidate additionally require local XY error reduction at least as large as its local extra descent, in mm, with a 0.02 mm linearization buffer during optimization. This seeks a reserve of horizontal progress against accumulated drift. No archived trajectory or paired donor command is used online.",
+  "scope": "Adaptive exploration on the same two fitting endpoints. Evaluate the full episode and report both trajectory-level errors even if every local check passes."
+}

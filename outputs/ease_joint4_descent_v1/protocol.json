@@ -1,0 +1,10 @@
+{
+  "study": "E208",
+  "cohort": "Both fixed-calibration E204 endpoints of E198 pair 100, evaluated for complete episodes. This is a targeted fitting diagnostic.",
+  "baseline": "E120 ensemble with frozen bias and standard online motion updates. Original bounded alignment recovery, release, probe, and task budgets in all conditions. Baseline must exactly reproduce archived states.",
+  "window": "Descend commands 1 through 17 inclusive. Only modify an eligible projected command with successful solve and no active recovery route.",
+  "tracing": "Log reference action, unbounded correction proposal, bounded E120 action, route/optimization target, diagnostic bounds-only solution with the same metric, native projected target, issued command, joint motion and measured world displacement.",
+  "candidates": "Joint 4 offsets of +/-2, 4, or 6 mrad from the native projection, clipped to original target limits. Joint-only mode holds all other targets fixed. Balanced mode also compensates in XY using one-step finite-difference sensitivities and a damped minimum-norm solve, capped at 3 mrad per other joint. Same rules and parameters on both placements.",
+  "selection": "Enforce original linearized table constraints to solver tolerance. A private 40 ms MuJoCo preview checks actual geometry on all substeps, rejects non-cube/table contacts and clearance below the lesser of 3 mm and the native substep minimum per geometry. Pick greatest descent gain above 0.05 mm without passing target height or increasing next-step horizontal distance relative to the native action on that same state. Default is the native action.",
+  "evaluation": "Compare end of command 17 height and XY distance to own placement, horizontal error throughout the window and complete-episode grasp, lift, placement and collision. Report local predicted alignment separately from accumulated alignment versus the baseline trajectory. Both candidates are privileged simulator diagnostics."
+}
