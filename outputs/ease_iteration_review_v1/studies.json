@@ -418,5 +418,11 @@
     "folder": "outputs/ease_calibration_start_v1",
     "report_exists": true,
     "videos": 9
+  },
+  {
+    "experiment": "E202",
+    "folder": "outputs/ease_grasp_divergence_v1",
+    "report_exists": true,
+    "videos": 29
   }
 ]

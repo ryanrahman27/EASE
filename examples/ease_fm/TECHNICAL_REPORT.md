@@ -8905,3 +8905,7 @@ E198: 71/104 with zero margin, 72 with the original rule and 72 with E120. E199:
 ## E201 · Switching before approach
 
 On E198 the immediate switch completed 69/104 versus 72 for E120, including 4 rescues unavailable at both descent checkpoints. On E199 the immediate switch completed 46/64 versus 49 for E120, including 1 rescues unavailable at both descent checkpoints. [Report](../../outputs/ease_calibration_start_v1/report.md) · [Videos](../../outputs/ease_calibration_start_v1/videos/index.html)
+
+## E202 · Same-arm grasp divergence and crossed calibration
+
+All 29 no-grasp E120 failures had same-arm grasp controls on 8 arms. The first geometry separation preceded pad contact in both native trials for 29 pairs. Only 0 failures received a positive closing command during close. Swapping calibration rescued 2 failed placements. [Report](../../outputs/ease_grasp_divergence_v1/report.md) · [Videos](../../outputs/ease_grasp_divergence_v1/videos/index.html)

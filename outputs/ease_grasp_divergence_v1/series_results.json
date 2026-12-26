@@ -1,0 +1,56 @@
+{
+  "conditions": {
+    "30 mm lower approach": {
+      "completions": [
+        68,
+        45
+      ],
+      "wins": 3,
+      "losses": 11,
+      "collision_counts": [
+        18,
+        4
+      ],
+      "target_grasps": 2,
+      "target_placed": 0,
+      "passes": false
+    },
+    "Privileged posture at command 49": {
+      "completions": [
+        72,
+        49
+      ],
+      "wins": 0,
+      "losses": 0,
+      "collision_counts": [
+        17,
+        5
+      ],
+      "target_grasps": 0,
+      "target_placed": 0,
+      "passes": false
+    },
+    "Privileged posture at command 1": {
+      "completions": [
+        72,
+        48
+      ],
+      "wins": 7,
+      "losses": 8,
+      "collision_counts": [
+        18,
+        7
+      ],
+      "target_grasps": 0,
+      "target_placed": 0,
+      "passes": false
+    }
+  },
+  "videos": {
+    "E202": 29,
+    "E203": 21,
+    "E204": 28,
+    "E205": 5,
+    "E206": 19
+  }
+}

@@ -1,0 +1,263 @@
+[
+  {
+    "file": "E198_failure_22_control_20.mp4",
+    "frames": 145,
+    "sha256": "f80a49846811a9dad25948cb5fa450ce348cec1f3a6015526f693ce6750490fe",
+    "panel": "E198",
+    "failure": 22,
+    "control": 20,
+    "caption": "E198  /  arm 1850104  /  placements 22 and 20"
+  },
+  {
+    "file": "E198_failure_69_control_67.mp4",
+    "frames": 195,
+    "sha256": "453f712a7dd070c01fdbe89c7052dde80b1ae84a478f3ecf614921dea18006a6",
+    "panel": "E198",
+    "failure": 69,
+    "control": 67,
+    "caption": "E198  /  arm 1850111  /  placements 69 and 67"
+  },
+  {
+    "file": "E198_failure_73_control_72.mp4",
+    "frames": 145,
+    "sha256": "79aca0d8f367f95a1aba8a8805be2eba755ac007e8fc2a5f08fa5488ffc96481",
+    "panel": "E198",
+    "failure": 73,
+    "control": 72,
+    "caption": "E198  /  arm 1850112  /  placements 73 and 72"
+  },
+  {
+    "file": "E198_failure_74_control_72.mp4",
+    "frames": 189,
+    "sha256": "4db47551ea7669cf500dcc8df500562d0524cfeb39ed5553bb407d7c904d0e29",
+    "panel": "E198",
+    "failure": 74,
+    "control": 72,
+    "caption": "E198  /  arm 1850112  /  placements 74 and 72"
+  },
+  {
+    "file": "E198_failure_78_control_72.mp4",
+    "frames": 190,
+    "sha256": "ef248ef5c4c4aa34e1099b97c7b4e68a187d3704b10d986c64de76d5bca94c2f",
+    "panel": "E198",
+    "failure": 78,
+    "control": 72,
+    "caption": "E198  /  arm 1850112  /  placements 78 and 72"
+  },
+  {
+    "file": "E198_failure_79_control_75.mp4",
+    "frames": 190,
+    "sha256": "8fc0a9b28e6bb6b2791510f43b4db06ef82e5fb696e7c22331a100a7f81fc976",
+    "panel": "E198",
+    "failure": 79,
+    "control": 75,
+    "caption": "E198  /  arm 1850112  /  placements 79 and 75"
+  },
+  {
+    "file": "E198_failure_80_control_87.mp4",
+    "frames": 146,
+    "sha256": "f04035938a3f1c0a2d469de6336d9549c1a92061b3dcff6fc926a0e8632f7787",
+    "panel": "E198",
+    "failure": 80,
+    "control": 87,
+    "caption": "E198  /  arm 1850113  /  placements 80 and 87"
+  },
+  {
+    "file": "E198_failure_82_control_81.mp4",
+    "frames": 140,
+    "sha256": "9f59c50f20e1c188069d40bbb3b986d1802208435b8006197271739258906c5d",
+    "panel": "E198",
+    "failure": 82,
+    "control": 81,
+    "caption": "E198  /  arm 1850113  /  placements 82 and 81"
+  },
+  {
+    "file": "E198_failure_83_control_84.mp4",
+    "frames": 195,
+    "sha256": "6d33ff63cdea4e189d55f5b5de2bd7d1db0b29ed4e735ec6b2f892b834c7a2de",
+    "panel": "E198",
+    "failure": 83,
+    "control": 84,
+    "caption": "E198  /  arm 1850113  /  placements 83 and 84"
+  },
+  {
+    "file": "E198_failure_85_control_84.mp4",
+    "frames": 175,
+    "sha256": "4c05c9a0cb6de85b7b9703a022af88a05628eb72d4c4e2a0426c56584034a1a4",
+    "panel": "E198",
+    "failure": 85,
+    "control": 84,
+    "caption": "E198  /  arm 1850113  /  placements 85 and 84"
+  },
+  {
+    "file": "E198_failure_86_control_81.mp4",
+    "frames": 178,
+    "sha256": "0af4cb22e7571ca92359030f08389875f16dc5011608bb45fa0ab54e0b10d880",
+    "panel": "E198",
+    "failure": 86,
+    "control": 81,
+    "caption": "E198  /  arm 1850113  /  placements 86 and 81"
+  },
+  {
+    "file": "E198_failure_90_control_94.mp4",
+    "frames": 192,
+    "sha256": "f00c08808f7c3cbcec3c3a7ba6c843dc02ec288dddf4380e1f4e1cb03f3972c9",
+    "panel": "E198",
+    "failure": 90,
+    "control": 94,
+    "caption": "E198  /  arm 1850114  /  placements 90 and 94"
+  },
+  {
+    "file": "E198_failure_91_control_94.mp4",
+    "frames": 192,
+    "sha256": "1452aaf6dd0bf76fce591d88ac055af11affaff58dd2b51f5d863d97b2ab0be6",
+    "panel": "E198",
+    "failure": 91,
+    "control": 94,
+    "caption": "E198  /  arm 1850114  /  placements 91 and 94"
+  },
+  {
+    "file": "E198_failure_92_control_94.mp4",
+    "frames": 193,
+    "sha256": "b71a6cfafe809c5d278f19e8c9305a64e3cd0da9fa1952531aab9c37223522ed",
+    "panel": "E198",
+    "failure": 92,
+    "control": 94,
+    "caption": "E198  /  arm 1850114  /  placements 92 and 94"
+  },
+  {
+    "file": "E198_failure_93_control_94.mp4",
+    "frames": 188,
+    "sha256": "2b7265060a2c01d7af107a934aa61759cffa7f66a9c0be7388ee2f0100ce6db4",
+    "panel": "E198",
+    "failure": 93,
+    "control": 94,
+    "caption": "E198  /  arm 1850114  /  placements 93 and 94"
+  },
+  {
+    "file": "E198_failure_95_control_94.mp4",
+    "frames": 145,
+    "sha256": "de536f1d2a11fb7981ff48a5a21beeb32921e3a096f16f7cb78e90e37b1e835b",
+    "panel": "E198",
+    "failure": 95,
+    "control": 94,
+    "caption": "E198  /  arm 1850114  /  placements 95 and 94"
+  },
+  {
+    "file": "E198_failure_97_control_96.mp4",
+    "frames": 188,
+    "sha256": "28049bed95602d54587fec821d9b50f4019fe7baee9dec301b116944df411c13",
+    "panel": "E198",
+    "failure": 97,
+    "control": 96,
+    "caption": "E198  /  arm 1850115  /  placements 97 and 96"
+  },
+  {
+    "file": "E198_failure_99_control_96.mp4",
+    "frames": 182,
+    "sha256": "feb18a3b6b5bcf3b38b101145dddf8d992b149c82090b9d2aea5454e52818056",
+    "panel": "E198",
+    "failure": 99,
+    "control": 96,
+    "caption": "E198  /  arm 1850115  /  placements 99 and 96"
+  },
+  {
+    "file": "E198_failure_100_control_96.mp4",
+    "frames": 188,
+    "sha256": "533cbc1b313148791759bf4ef41b0d4d1cf1444fb3b580d5c8e6c5233035f11c",
+    "panel": "E198",
+    "failure": 100,
+    "control": 96,
+    "caption": "E198  /  arm 1850115  /  placements 100 and 96"
+  },
+  {
+    "file": "E198_failure_101_control_96.mp4",
+    "frames": 181,
+    "sha256": "595f8721688314fcdc63eca564c876d27aa671bdf910a706af859355729fd2ab",
+    "panel": "E198",
+    "failure": 101,
+    "control": 96,
+    "caption": "E198  /  arm 1850115  /  placements 101 and 96"
+  },
+  {
+    "file": "E198_failure_102_control_96.mp4",
+    "frames": 188,
+    "sha256": "aaba200b0286da70181a32a21b3aad886cfd75a329f55ac9aac511153578264b",
+    "panel": "E198",
+    "failure": 102,
+    "control": 96,
+    "caption": "E198  /  arm 1850115  /  placements 102 and 96"
+  },
+  {
+    "file": "E198_failure_103_control_96.mp4",
+    "frames": 184,
+    "sha256": "2b6c1afeb53e36c0c6805162935c4e670be3f74a132992702e8e3c62bf224848",
+    "panel": "E198",
+    "failure": 103,
+    "control": 96,
+    "caption": "E198  /  arm 1850115  /  placements 103 and 96"
+  },
+  {
+    "file": "E199_failure_16_control_21.mp4",
+    "frames": 157,
+    "sha256": "f9c1f918738fa9539ba6d37baa3a1000fd33ad9a28ae5a444ef2663fca1e3efb",
+    "panel": "E199",
+    "failure": 16,
+    "control": 21,
+    "caption": "E199  /  arm 1990102  /  placements 16 and 21"
+  },
+  {
+    "file": "E199_failure_20_control_18.mp4",
+    "frames": 137,
+    "sha256": "95e2404e1d9bb6ab17c2f5750d97068e79dbfccf22a4cb9c974e2428e80a87d9",
+    "panel": "E199",
+    "failure": 20,
+    "control": 18,
+    "caption": "E199  /  arm 1990102  /  placements 20 and 18"
+  },
+  {
+    "file": "E199_failure_23_control_18.mp4",
+    "frames": 177,
+    "sha256": "af531dea63c5b86fb429c9c83cc4172244caef60eb2412d3e7acb4ed7e6df573",
+    "panel": "E199",
+    "failure": 23,
+    "control": 18,
+    "caption": "E199  /  arm 1990102  /  placements 23 and 18"
+  },
+  {
+    "file": "E199_failure_24_control_29.mp4",
+    "frames": 138,
+    "sha256": "240915830f2d0d2e23890dcea70f484995613b8135296937e765457ac57eee8b",
+    "panel": "E199",
+    "failure": 24,
+    "control": 29,
+    "caption": "E199  /  arm 1990103  /  placements 24 and 29"
+  },
+  {
+    "file": "E199_failure_27_control_28.mp4",
+    "frames": 193,
+    "sha256": "88f07498dcc4e3677cee6adff0406fe7cefe3ec0a8d8c69b402a7749ab5b7886",
+    "panel": "E199",
+    "failure": 27,
+    "control": 28,
+    "caption": "E199  /  arm 1990103  /  placements 27 and 28"
+  },
+  {
+    "file": "E199_failure_30_control_29.mp4",
+    "frames": 142,
+    "sha256": "be4e5b3e16135c0527902db0ffed6b5075b75f1eda006f5b556949946d2deda9",
+    "panel": "E199",
+    "failure": 30,
+    "control": 29,
+    "caption": "E199  /  arm 1990103  /  placements 30 and 29"
+  },
+  {
+    "file": "E199_failure_31_control_28.mp4",
+    "frames": 183,
+    "sha256": "ecf0cb25e4ea86b3e5b3dac45a1573a2817b50a06b3503e841547144dada4627",
+    "panel": "E199",
+    "failure": 31,
+    "control": 28,
+    "caption": "E199  /  arm 1990103  /  placements 31 and 28"
+  }
+]

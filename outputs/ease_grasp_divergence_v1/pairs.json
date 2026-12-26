@@ -1,0 +1,382 @@
+[
+  {
+    "panel": "E198",
+    "arm": 1850104,
+    "failure": 22,
+    "control": 20,
+    "controls": [
+      20,
+      16,
+      17,
+      19,
+      18,
+      21,
+      23
+    ],
+    "distance_mm": 78.38439193339818,
+    "control_completed": true
+  },
+  {
+    "panel": "E198",
+    "arm": 1850111,
+    "failure": 69,
+    "control": 67,
+    "controls": [
+      67,
+      71,
+      66,
+      70,
+      65,
+      64,
+      68
+    ],
+    "distance_mm": 84.88885016143206,
+    "control_completed": true
+  },
+  {
+    "panel": "E198",
+    "arm": 1850112,
+    "failure": 73,
+    "control": 72,
+    "controls": [
+      72,
+      77,
+      76,
+      75
+    ],
+    "distance_mm": 81.80925487714539,
+    "control_completed": true
+  },
+  {
+    "panel": "E198",
+    "arm": 1850112,
+    "failure": 74,
+    "control": 72,
+    "controls": [
+      72,
+      77,
+      75,
+      76
+    ],
+    "distance_mm": 101.35011335649122,
+    "control_completed": true
+  },
+  {
+    "panel": "E198",
+    "arm": 1850112,
+    "failure": 78,
+    "control": 72,
+    "controls": [
+      72,
+      77,
+      75,
+      76
+    ],
+    "distance_mm": 129.82039166883806,
+    "control_completed": true
+  },
+  {
+    "panel": "E198",
+    "arm": 1850112,
+    "failure": 79,
+    "control": 75,
+    "controls": [
+      75,
+      72,
+      76,
+      77
+    ],
+    "distance_mm": 80.76220028240004,
+    "control_completed": true
+  },
+  {
+    "panel": "E198",
+    "arm": 1850113,
+    "failure": 80,
+    "control": 87,
+    "controls": [
+      87,
+      84,
+      81
+    ],
+    "distance_mm": 44.575247982003226,
+    "control_completed": true
+  },
+  {
+    "panel": "E198",
+    "arm": 1850113,
+    "failure": 82,
+    "control": 81,
+    "controls": [
+      81,
+      87,
+      84
+    ],
+    "distance_mm": 111.65149190926049,
+    "control_completed": true
+  },
+  {
+    "panel": "E198",
+    "arm": 1850113,
+    "failure": 83,
+    "control": 84,
+    "controls": [
+      84,
+      87,
+      81
+    ],
+    "distance_mm": 159.01148160518827,
+    "control_completed": true
+  },
+  {
+    "panel": "E198",
+    "arm": 1850113,
+    "failure": 85,
+    "control": 84,
+    "controls": [
+      84,
+      87,
+      81
+    ],
+    "distance_mm": 156.1505185271123,
+    "control_completed": true
+  },
+  {
+    "panel": "E198",
+    "arm": 1850113,
+    "failure": 86,
+    "control": 81,
+    "controls": [
+      81,
+      87,
+      84
+    ],
+    "distance_mm": 113.77425136787093,
+    "control_completed": true
+  },
+  {
+    "panel": "E198",
+    "arm": 1850114,
+    "failure": 90,
+    "control": 94,
+    "controls": [
+      94
+    ],
+    "distance_mm": 233.389344414774,
+    "control_completed": false
+  },
+  {
+    "panel": "E198",
+    "arm": 1850114,
+    "failure": 91,
+    "control": 94,
+    "controls": [
+      94
+    ],
+    "distance_mm": 173.3853232917055,
+    "control_completed": false
+  },
+  {
+    "panel": "E198",
+    "arm": 1850114,
+    "failure": 92,
+    "control": 94,
+    "controls": [
+      94
+    ],
+    "distance_mm": 163.82365528558603,
+    "control_completed": false
+  },
+  {
+    "panel": "E198",
+    "arm": 1850114,
+    "failure": 93,
+    "control": 94,
+    "controls": [
+      94
+    ],
+    "distance_mm": 184.74545083856285,
+    "control_completed": false
+  },
+  {
+    "panel": "E198",
+    "arm": 1850114,
+    "failure": 95,
+    "control": 94,
+    "controls": [
+      94
+    ],
+    "distance_mm": 330.8137646101071,
+    "control_completed": false
+  },
+  {
+    "panel": "E198",
+    "arm": 1850115,
+    "failure": 97,
+    "control": 96,
+    "controls": [
+      96,
+      98
+    ],
+    "distance_mm": 134.46457319049426,
+    "control_completed": true
+  },
+  {
+    "panel": "E198",
+    "arm": 1850115,
+    "failure": 99,
+    "control": 96,
+    "controls": [
+      96,
+      98
+    ],
+    "distance_mm": 181.2420853154571,
+    "control_completed": true
+  },
+  {
+    "panel": "E198",
+    "arm": 1850115,
+    "failure": 100,
+    "control": 96,
+    "controls": [
+      96,
+      98
+    ],
+    "distance_mm": 50.215634435297865,
+    "control_completed": true
+  },
+  {
+    "panel": "E198",
+    "arm": 1850115,
+    "failure": 101,
+    "control": 96,
+    "controls": [
+      96,
+      98
+    ],
+    "distance_mm": 67.60651563867378,
+    "control_completed": true
+  },
+  {
+    "panel": "E198",
+    "arm": 1850115,
+    "failure": 102,
+    "control": 96,
+    "controls": [
+      96,
+      98
+    ],
+    "distance_mm": 184.77485224027023,
+    "control_completed": true
+  },
+  {
+    "panel": "E198",
+    "arm": 1850115,
+    "failure": 103,
+    "control": 96,
+    "controls": [
+      96,
+      98
+    ],
+    "distance_mm": 139.050526884489,
+    "control_completed": true
+  },
+  {
+    "panel": "E199",
+    "arm": 1990102,
+    "failure": 16,
+    "control": 21,
+    "controls": [
+      21,
+      22,
+      18,
+      17
+    ],
+    "distance_mm": 95.18952303823508,
+    "control_completed": true
+  },
+  {
+    "panel": "E199",
+    "arm": 1990102,
+    "failure": 20,
+    "control": 18,
+    "controls": [
+      18,
+      21,
+      17,
+      22
+    ],
+    "distance_mm": 59.10156332907309,
+    "control_completed": true
+  },
+  {
+    "panel": "E199",
+    "arm": 1990102,
+    "failure": 23,
+    "control": 18,
+    "controls": [
+      18,
+      21,
+      17,
+      22
+    ],
+    "distance_mm": 143.70396020652564,
+    "control_completed": true
+  },
+  {
+    "panel": "E199",
+    "arm": 1990103,
+    "failure": 24,
+    "control": 29,
+    "controls": [
+      29,
+      26,
+      28,
+      25
+    ],
+    "distance_mm": 95.18952303823508,
+    "control_completed": true
+  },
+  {
+    "panel": "E199",
+    "arm": 1990103,
+    "failure": 27,
+    "control": 28,
+    "controls": [
+      28,
+      29,
+      26,
+      25
+    ],
+    "distance_mm": 104.98473360049414,
+    "control_completed": true
+  },
+  {
+    "panel": "E199",
+    "arm": 1990103,
+    "failure": 30,
+    "control": 29,
+    "controls": [
+      29,
+      26,
+      28,
+      25
+    ],
+    "distance_mm": 144.8348337977497,
+    "control_completed": true
+  },
+  {
+    "panel": "E199",
+    "arm": 1990103,
+    "failure": 31,
+    "control": 28,
+    "controls": [
+      28,
+      26,
+      29,
+      25
+    ],
+    "distance_mm": 109.49599397124557,
+    "control_completed": true
+  }
+]

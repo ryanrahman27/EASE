@@ -1,0 +1,639 @@
+[
+  {
+    "panel": "E198",
+    "arm": 1850104,
+    "case": 20,
+    "nearest": 19,
+    "first": {
+      "phase": "approach",
+      "phase_command": 20,
+      "fail_command": 20,
+      "control_command": 20,
+      "alignment": "three consecutive phase-matched commands",
+      "signals": [
+        "xy"
+      ],
+      "failure": {
+        "xy": 22.362995692859982,
+        "height": 1.3656432630366755,
+        "axis": 0.019282992082385018,
+        "push": 4.440892098500626e-13
+      },
+      "control": {
+        "xy": 12.829815625034144,
+        "height": 1.441239898307911,
+        "axis": 0.01488124880946334,
+        "push": 4.440892098500626e-13
+      }
+    }
+  },
+  {
+    "panel": "E198",
+    "arm": 1850104,
+    "case": 16,
+    "nearest": 17,
+    "first": null
+  },
+  {
+    "panel": "E198",
+    "arm": 1850104,
+    "case": 17,
+    "nearest": 16,
+    "first": {
+      "phase": "approach",
+      "phase_command": 3,
+      "fail_command": 3,
+      "control_command": 3,
+      "alignment": "three consecutive phase-matched commands",
+      "signals": [
+        "xy"
+      ],
+      "failure": {
+        "xy": 87.33484394636234,
+        "height": 1.353579351124068,
+        "axis": 0.0059683124973757455,
+        "push": 4.440892098500626e-13
+      },
+      "control": {
+        "xy": 43.22079922938373,
+        "height": 6.427630462833511,
+        "axis": 0.048091967296559845,
+        "push": 4.440892098500626e-13
+      }
+    }
+  },
+  {
+    "panel": "E198",
+    "arm": 1850104,
+    "case": 19,
+    "nearest": 20,
+    "first": null
+  },
+  {
+    "panel": "E198",
+    "arm": 1850104,
+    "case": 18,
+    "nearest": 21,
+    "first": {
+      "phase": "approach",
+      "phase_command": 6,
+      "fail_command": 6,
+      "control_command": 6,
+      "alignment": "three consecutive phase-matched commands",
+      "signals": [
+        "axis"
+      ],
+      "failure": {
+        "xy": 67.97380032126372,
+        "height": 11.375956260213705,
+        "axis": 0.12085329720858914,
+        "push": 4.440892098500626e-13
+      },
+      "control": {
+        "xy": 76.18499921575794,
+        "height": 2.489045577447724,
+        "axis": 0.03779653790724503,
+        "push": 4.440892098500626e-13
+      }
+    }
+  },
+  {
+    "panel": "E198",
+    "arm": 1850104,
+    "case": 21,
+    "nearest": 18,
+    "first": null
+  },
+  {
+    "panel": "E198",
+    "arm": 1850104,
+    "case": 23,
+    "nearest": 17,
+    "first": {
+      "phase": "approach",
+      "phase_command": 10,
+      "fail_command": 10,
+      "control_command": 10,
+      "alignment": "three consecutive phase-matched commands",
+      "signals": [
+        "axis"
+      ],
+      "failure": {
+        "xy": 72.28550943653583,
+        "height": 0.9748965285423239,
+        "axis": 0.13856811435106922,
+        "push": 4.440892098500626e-13
+      },
+      "control": {
+        "xy": 36.54802297303435,
+        "height": 4.497086642473613,
+        "axis": 0.046048413388393716,
+        "push": 4.440892098500626e-13
+      }
+    }
+  },
+  {
+    "panel": "E198",
+    "arm": 1850111,
+    "case": 67,
+    "nearest": 71,
+    "first": {
+      "phase": "descend",
+      "phase_command": 1,
+      "fail_command": 18,
+      "control_command": 81,
+      "alignment": "three consecutive phase-matched commands",
+      "signals": [
+        "height"
+      ],
+      "failure": {
+        "xy": 4.70262654308753,
+        "height": 86.22208179741081,
+        "axis": 0.020781614882533404,
+        "push": 4.440892098500626e-13
+      },
+      "control": {
+        "xy": 13.246590252345081,
+        "height": 70.08685232126577,
+        "axis": 0.04822179357040183,
+        "push": 4.440892098500626e-13
+      }
+    }
+  },
+  {
+    "panel": "E198",
+    "arm": 1850111,
+    "case": 71,
+    "nearest": 67,
+    "first": {
+      "phase": "approach",
+      "phase_command": 7,
+      "fail_command": 7,
+      "control_command": 7,
+      "alignment": "three consecutive phase-matched commands",
+      "signals": [
+        "xy"
+      ],
+      "failure": {
+        "xy": 40.18691518290156,
+        "height": 12.836425449952616,
+        "axis": 0.03299376216828826,
+        "push": 4.440892098500626e-13
+      },
+      "control": {
+        "xy": 31.345374945159758,
+        "height": 0.5514644662334978,
+        "axis": 0.012739220916135286,
+        "push": 4.440892098500626e-13
+      }
+    }
+  },
+  {
+    "panel": "E198",
+    "arm": 1850111,
+    "case": 66,
+    "nearest": 67,
+    "first": {
+      "phase": "approach",
+      "phase_command": 8,
+      "fail_command": 8,
+      "control_command": 8,
+      "alignment": "three consecutive phase-matched commands",
+      "signals": [
+        "xy"
+      ],
+      "failure": {
+        "xy": 86.37952588815529,
+        "height": 28.055801174857788,
+        "axis": 0.08136084945493223,
+        "push": 2.7755575615628914e-13
+      },
+      "control": {
+        "xy": 24.82531968353232,
+        "height": 0.7067982068751921,
+        "axis": 0.012697173781816755,
+        "push": 4.440892098500626e-13
+      }
+    }
+  },
+  {
+    "panel": "E198",
+    "arm": 1850111,
+    "case": 70,
+    "nearest": 65,
+    "first": null
+  },
+  {
+    "panel": "E198",
+    "arm": 1850111,
+    "case": 65,
+    "nearest": 70,
+    "first": {
+      "phase": "approach",
+      "phase_command": 5,
+      "fail_command": 5,
+      "control_command": 5,
+      "alignment": "three consecutive phase-matched commands",
+      "signals": [
+        "axis"
+      ],
+      "failure": {
+        "xy": 57.81064824682573,
+        "height": 8.805795613256285,
+        "axis": 0.11301017911642901,
+        "push": 4.440892098500626e-13
+      },
+      "control": {
+        "xy": 43.356898976479656,
+        "height": 6.631951661506042,
+        "axis": 0.025342554839669747,
+        "push": 4.440892098500626e-13
+      }
+    }
+  },
+  {
+    "panel": "E198",
+    "arm": 1850111,
+    "case": 64,
+    "nearest": 70,
+    "first": null
+  },
+  {
+    "panel": "E198",
+    "arm": 1850111,
+    "case": 68,
+    "nearest": 70,
+    "first": {
+      "phase": "approach",
+      "phase_command": 6,
+      "fail_command": 6,
+      "control_command": 6,
+      "alignment": "three consecutive phase-matched commands",
+      "signals": [
+        "axis"
+      ],
+      "failure": {
+        "xy": 137.83336264148892,
+        "height": 13.634960577386279,
+        "axis": 0.11778299381163582,
+        "push": 4.440892098500626e-13
+      },
+      "control": {
+        "xy": 41.32658025199467,
+        "height": 6.293650605887824,
+        "axis": 0.028892036173465332,
+        "push": 4.440892098500626e-13
+      }
+    }
+  },
+  {
+    "panel": "E198",
+    "arm": 1850112,
+    "case": 72,
+    "nearest": 77,
+    "first": null
+  },
+  {
+    "panel": "E198",
+    "arm": 1850112,
+    "case": 77,
+    "nearest": 72,
+    "first": {
+      "phase": "approach",
+      "phase_command": 2,
+      "fail_command": 2,
+      "control_command": 2,
+      "alignment": "three consecutive phase-matched commands",
+      "signals": [
+        "xy"
+      ],
+      "failure": {
+        "xy": 86.52337713610619,
+        "height": 0.9594248669869687,
+        "axis": 0.039960632579512365,
+        "push": 4.440892098500626e-13
+      },
+      "control": {
+        "xy": 9.665867709232709,
+        "height": 2.3213693238935407,
+        "axis": 0.01727904723421173,
+        "push": 4.440892098500626e-13
+      }
+    }
+  },
+  {
+    "panel": "E198",
+    "arm": 1850112,
+    "case": 76,
+    "nearest": 75,
+    "first": {
+      "phase": "approach",
+      "phase_command": 4,
+      "fail_command": 4,
+      "control_command": 4,
+      "alignment": "three consecutive phase-matched commands",
+      "signals": [
+        "xy"
+      ],
+      "failure": {
+        "xy": 125.9881870525138,
+        "height": 3.797874546239921,
+        "axis": 0.043941326264256154,
+        "push": 1.0891283981264601e-10
+      },
+      "control": {
+        "xy": 79.29303529210118,
+        "height": 5.328586446135375,
+        "axis": 0.029180325325615143,
+        "push": 4.440892098500626e-13
+      }
+    }
+  },
+  {
+    "panel": "E198",
+    "arm": 1850112,
+    "case": 75,
+    "nearest": 76,
+    "first": {
+      "phase": "descend",
+      "phase_command": 10,
+      "fail_command": 35,
+      "control_command": 46,
+      "alignment": "three consecutive phase-matched commands",
+      "signals": [
+        "height"
+      ],
+      "failure": {
+        "xy": 5.455647856495463,
+        "height": 51.00042142932115,
+        "axis": 0.05515797112071646,
+        "push": 4.440892098500626e-13
+      },
+      "control": {
+        "xy": 7.240120912767024,
+        "height": 38.4358413691176,
+        "axis": 0.055787400025124785,
+        "push": 2.4790132383591643e-10
+      }
+    }
+  },
+  {
+    "panel": "E198",
+    "arm": 1850113,
+    "case": 87,
+    "nearest": 81,
+    "first": {
+      "phase": "approach",
+      "phase_command": 3,
+      "fail_command": 3,
+      "control_command": 3,
+      "alignment": "three consecutive phase-matched commands",
+      "signals": [
+        "xy"
+      ],
+      "failure": {
+        "xy": 53.3742263997184,
+        "height": 9.300003455027516,
+        "axis": 0.03140385654098889,
+        "push": 4.440892098500626e-13
+      },
+      "control": {
+        "xy": 40.16158884129221,
+        "height": 7.32893709139415,
+        "axis": 0.010966190680849147,
+        "push": 4.440892098500626e-13
+      }
+    }
+  },
+  {
+    "panel": "E198",
+    "arm": 1850113,
+    "case": 84,
+    "nearest": 87,
+    "first": null
+  },
+  {
+    "panel": "E198",
+    "arm": 1850113,
+    "case": 81,
+    "nearest": 87,
+    "first": null
+  },
+  {
+    "panel": "E198",
+    "arm": 1850115,
+    "case": 96,
+    "nearest": 98,
+    "first": {
+      "phase": "descend",
+      "phase_command": 2,
+      "fail_command": 14,
+      "control_command": 57,
+      "alignment": "three consecutive phase-matched commands",
+      "signals": [
+        "height"
+      ],
+      "failure": {
+        "xy": 4.433189146946181,
+        "height": 83.41004344618952,
+        "axis": 0.02750638246373504,
+        "push": 4.440892098500626e-13
+      },
+      "control": {
+        "xy": 7.08946609350534,
+        "height": 69.53643918208164,
+        "axis": 0.01969596051663633,
+        "push": 2.7755575615628914e-13
+      }
+    }
+  },
+  {
+    "panel": "E198",
+    "arm": 1850115,
+    "case": 98,
+    "nearest": 96,
+    "first": {
+      "phase": "approach",
+      "phase_command": 2,
+      "fail_command": 2,
+      "control_command": 2,
+      "alignment": "three consecutive phase-matched commands",
+      "signals": [
+        "xy"
+      ],
+      "failure": {
+        "xy": 152.52316761652898,
+        "height": 5.0421710332023695,
+        "axis": 0.04701715153768592,
+        "push": 2.7755575615628914e-13
+      },
+      "control": {
+        "xy": 25.90174087752207,
+        "height": 2.956416798538475,
+        "axis": 0.012128360734533866,
+        "push": 4.440892098500626e-13
+      }
+    }
+  },
+  {
+    "panel": "E199",
+    "arm": 1990102,
+    "case": 21,
+    "nearest": 18,
+    "first": {
+      "phase": "descend",
+      "phase_command": 3,
+      "fail_command": 14,
+      "control_command": 14,
+      "alignment": "three consecutive phase-matched commands",
+      "signals": [
+        "xy"
+      ],
+      "failure": {
+        "xy": 8.509681910419806,
+        "height": 70.28052385238892,
+        "axis": 0.07719900845926678,
+        "push": 4.440892098500626e-13
+      },
+      "control": {
+        "xy": 0.28068468182108075,
+        "height": 68.85607527956388,
+        "axis": 0.03572072177178034,
+        "push": 4.440892098500626e-13
+      }
+    }
+  },
+  {
+    "panel": "E199",
+    "arm": 1990102,
+    "case": 22,
+    "nearest": 21,
+    "first": {
+      "phase": "approach",
+      "phase_command": 3,
+      "fail_command": 3,
+      "control_command": 3,
+      "alignment": "three consecutive phase-matched commands",
+      "signals": [
+        "xy"
+      ],
+      "failure": {
+        "xy": 132.88282793602204,
+        "height": 28.924417802835613,
+        "axis": 0.0318275999594932,
+        "push": 1.873778909811108e-09
+      },
+      "control": {
+        "xy": 10.175583320073159,
+        "height": 16.73194870513395,
+        "axis": 0.015311738919833144,
+        "push": 4.440892098500626e-13
+      }
+    }
+  },
+  {
+    "panel": "E199",
+    "arm": 1990102,
+    "case": 18,
+    "nearest": 21,
+    "first": null
+  },
+  {
+    "panel": "E199",
+    "arm": 1990102,
+    "case": 17,
+    "nearest": 18,
+    "first": {
+      "phase": "descend",
+      "phase_command": 4,
+      "fail_command": 70,
+      "control_command": 15,
+      "alignment": "three consecutive phase-matched commands",
+      "signals": [
+        "xy"
+      ],
+      "failure": {
+        "xy": 10.137966059633742,
+        "height": 49.094541826775476,
+        "axis": 0.05031892304045375,
+        "push": 8.599601864592553e-11
+      },
+      "control": {
+        "xy": 0.668651348281288,
+        "height": 63.021854922092444,
+        "axis": 0.029377214716598623,
+        "push": 4.440892098500626e-13
+      }
+    }
+  },
+  {
+    "panel": "E199",
+    "arm": 1990103,
+    "case": 29,
+    "nearest": 26,
+    "first": null
+  },
+  {
+    "panel": "E199",
+    "arm": 1990103,
+    "case": 26,
+    "nearest": 29,
+    "first": null
+  },
+  {
+    "panel": "E199",
+    "arm": 1990103,
+    "case": 28,
+    "nearest": 26,
+    "first": {
+      "phase": "descend",
+      "phase_command": 2,
+      "fail_command": 20,
+      "control_command": 16,
+      "alignment": "three consecutive phase-matched commands",
+      "signals": [
+        "xy"
+      ],
+      "failure": {
+        "xy": 11.071631741221044,
+        "height": 69.42061411837864,
+        "axis": 0.032974731584925566,
+        "push": 4.440892098500626e-13
+      },
+      "control": {
+        "xy": 0.9025947816583718,
+        "height": 64.60158954762375,
+        "axis": 0.028183232918368648,
+        "push": 4.440892098500626e-13
+      }
+    }
+  },
+  {
+    "panel": "E199",
+    "arm": 1990103,
+    "case": 25,
+    "nearest": 26,
+    "first": {
+      "phase": "approach",
+      "phase_command": 3,
+      "fail_command": 3,
+      "control_command": 3,
+      "alignment": "three consecutive phase-matched commands",
+      "signals": [
+        "xy"
+      ],
+      "failure": {
+        "xy": 146.90131005185532,
+        "height": 30.572396293291394,
+        "axis": 0.06195495619503309,
+        "push": 2.637924717565594e-11
+      },
+      "control": {
+        "xy": 16.191009496770878,
+        "height": 19.778474037570493,
+        "axis": 0.0186578007499321,
+        "push": 4.440892098500626e-13
+      }
+    }
+  }
+]

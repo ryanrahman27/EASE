@@ -1,0 +1,12 @@
+{
+  "failure": {
+    "unique": 29,
+    "witness": 29,
+    "route": 20
+  },
+  "control": {
+    "unique": 13,
+    "witness": 13,
+    "route": 12
+  }
+}

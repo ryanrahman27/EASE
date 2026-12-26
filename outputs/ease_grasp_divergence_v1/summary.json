@@ -1,0 +1,538 @@
+{
+  "overall": {
+    "pairs": 29,
+    "controls": 13,
+    "arms": 8,
+    "control_full_success": 24,
+    "phase": {
+      "approach": 25,
+      "descend": 4
+    },
+    "phase_half": {
+      "approach": 25,
+      "descend": 4
+    },
+    "phase_double": {
+      "approach": 17,
+      "descend": 10,
+      "none": 2
+    },
+    "pad_phase": {
+      "descend": 4,
+      "close": 23,
+      "probe": 2
+    },
+    "sustained": 29,
+    "approach_reached_failure": 19,
+    "approach_reached_control": 27,
+    "ever_closed": 0,
+    "pad_count": {
+      "1": 10,
+      "0": 19
+    },
+    "failed_checks": {
+      "xy_mm": 27,
+      "object_drift_mm": 2,
+      "axis": 17,
+      "height_mm": 19
+    },
+    "close_failure_xy_mm": 26.151853802873717,
+    "close_control_xy_mm": 3.775346441341401,
+    "close_failure_height_mm": 19.991528716638896,
+    "close_control_height_mm": 1.7187498003907176,
+    "first_geometry_before_native_contact": 29,
+    "distance_mm": [
+      44.575247982003226,
+      113.77425136787093,
+      330.8137646101071
+    ],
+    "control_seed_rescued_grasp": 2,
+    "control_seed_rescued_task": 1,
+    "failure_seed_retained_control_grasp": 18,
+    "both_outcomes_stayed_with_xy": 17
+  },
+  "by_arm": {
+    "1850104": {
+      "pairs": 1,
+      "controls": 1,
+      "arms": 1,
+      "control_full_success": 1,
+      "phase": {
+        "approach": 1
+      },
+      "phase_half": {
+        "approach": 1
+      },
+      "phase_double": {
+        "approach": 1
+      },
+      "pad_phase": {
+        "descend": 1
+      },
+      "sustained": 1,
+      "approach_reached_failure": 0,
+      "approach_reached_control": 0,
+      "ever_closed": 0,
+      "pad_count": {
+        "1": 1
+      },
+      "failed_checks": {
+        "xy_mm": 1,
+        "object_drift_mm": 1
+      },
+      "close_failure_xy_mm": 30.164530883848247,
+      "close_control_xy_mm": 1.982716041418711,
+      "close_failure_height_mm": 3.9494329502307854,
+      "close_control_height_mm": 3.708693546100844,
+      "first_geometry_before_native_contact": 1,
+      "distance_mm": [
+        78.38439193339818,
+        78.38439193339818,
+        78.38439193339818
+      ],
+      "control_seed_rescued_grasp": 0,
+      "control_seed_rescued_task": 0,
+      "failure_seed_retained_control_grasp": 1,
+      "both_outcomes_stayed_with_xy": 1
+    },
+    "1850111": {
+      "pairs": 1,
+      "controls": 1,
+      "arms": 1,
+      "control_full_success": 1,
+      "phase": {
+        "approach": 1
+      },
+      "phase_half": {
+        "approach": 1
+      },
+      "phase_double": {
+        "approach": 1
+      },
+      "pad_phase": {
+        "close": 1
+      },
+      "sustained": 1,
+      "approach_reached_failure": 0,
+      "approach_reached_control": 1,
+      "ever_closed": 0,
+      "pad_count": {
+        "0": 1
+      },
+      "failed_checks": {
+        "xy_mm": 1
+      },
+      "close_failure_xy_mm": 14.34762900265582,
+      "close_control_xy_mm": 2.485710636477312,
+      "close_failure_height_mm": 7.164293905199598,
+      "close_control_height_mm": 4.799435236088668,
+      "first_geometry_before_native_contact": 1,
+      "distance_mm": [
+        84.88885016143206,
+        84.88885016143206,
+        84.88885016143206
+      ],
+      "control_seed_rescued_grasp": 0,
+      "control_seed_rescued_task": 0,
+      "failure_seed_retained_control_grasp": 1,
+      "both_outcomes_stayed_with_xy": 1
+    },
+    "1850112": {
+      "pairs": 4,
+      "controls": 2,
+      "arms": 1,
+      "control_full_success": 4,
+      "phase": {
+        "approach": 4
+      },
+      "phase_half": {
+        "approach": 4
+      },
+      "phase_double": {
+        "approach": 4
+      },
+      "pad_phase": {
+        "probe": 1,
+        "close": 3
+      },
+      "sustained": 4,
+      "approach_reached_failure": 3,
+      "approach_reached_control": 4,
+      "ever_closed": 0,
+      "pad_count": {
+        "1": 3,
+        "0": 1
+      },
+      "failed_checks": {
+        "xy_mm": 4,
+        "axis": 1,
+        "object_drift_mm": 1,
+        "height_mm": 1
+      },
+      "close_failure_xy_mm": 13.383491005003506,
+      "close_control_xy_mm": 2.1509156310732247,
+      "close_failure_height_mm": 10.369150596208021,
+      "close_control_height_mm": 5.161334945162799,
+      "first_geometry_before_native_contact": 4,
+      "distance_mm": [
+        80.76220028240004,
+        91.5796841168183,
+        129.82039166883806
+      ],
+      "control_seed_rescued_grasp": 0,
+      "control_seed_rescued_task": 0,
+      "failure_seed_retained_control_grasp": 4,
+      "both_outcomes_stayed_with_xy": 4
+    },
+    "1850113": {
+      "pairs": 5,
+      "controls": 3,
+      "arms": 1,
+      "control_full_success": 5,
+      "phase": {
+        "descend": 1,
+        "approach": 4
+      },
+      "phase_half": {
+        "descend": 1,
+        "approach": 4
+      },
+      "phase_double": {
+        "descend": 3,
+        "approach": 2
+      },
+      "pad_phase": {
+        "close": 5
+      },
+      "sustained": 5,
+      "approach_reached_failure": 4,
+      "approach_reached_control": 4,
+      "ever_closed": 0,
+      "pad_count": {
+        "0": 3,
+        "1": 2
+      },
+      "failed_checks": {
+        "xy_mm": 3,
+        "height_mm": 4,
+        "axis": 2
+      },
+      "close_failure_xy_mm": 13.201303374595984,
+      "close_control_xy_mm": 4.66263718298865,
+      "close_failure_height_mm": 19.991528716638896,
+      "close_control_height_mm": 5.99101345777181,
+      "first_geometry_before_native_contact": 5,
+      "distance_mm": [
+        44.575247982003226,
+        113.77425136787093,
+        159.01148160518827
+      ],
+      "control_seed_rescued_grasp": 1,
+      "control_seed_rescued_task": 1,
+      "failure_seed_retained_control_grasp": 4,
+      "both_outcomes_stayed_with_xy": 4
+    },
+    "1850114": {
+      "pairs": 5,
+      "controls": 1,
+      "arms": 1,
+      "control_full_success": 0,
+      "phase": {
+        "approach": 4,
+        "descend": 1
+      },
+      "phase_half": {
+        "approach": 4,
+        "descend": 1
+      },
+      "phase_double": {
+        "approach": 2,
+        "descend": 3
+      },
+      "pad_phase": {
+        "close": 5
+      },
+      "sustained": 5,
+      "approach_reached_failure": 1,
+      "approach_reached_control": 5,
+      "ever_closed": 0,
+      "pad_count": {
+        "0": 5
+      },
+      "failed_checks": {
+        "xy_mm": 5,
+        "height_mm": 5,
+        "axis": 5
+      },
+      "close_failure_xy_mm": 51.06111828892269,
+      "close_control_xy_mm": 3.775346441341401,
+      "close_failure_height_mm": 76.0044385146766,
+      "close_control_height_mm": 0.8924085406231408,
+      "first_geometry_before_native_contact": 5,
+      "distance_mm": [
+        163.82365528558603,
+        184.74545083856285,
+        330.8137646101071
+      ],
+      "control_seed_rescued_grasp": 0,
+      "control_seed_rescued_task": 0,
+      "failure_seed_retained_control_grasp": 3,
+      "both_outcomes_stayed_with_xy": 3
+    },
+    "1850115": {
+      "pairs": 6,
+      "controls": 1,
+      "arms": 1,
+      "control_full_success": 6,
+      "phase": {
+        "approach": 6
+      },
+      "phase_half": {
+        "approach": 6
+      },
+      "phase_double": {
+        "approach": 4,
+        "descend": 2
+      },
+      "pad_phase": {
+        "close": 6
+      },
+      "sustained": 6,
+      "approach_reached_failure": 4,
+      "approach_reached_control": 6,
+      "ever_closed": 0,
+      "pad_count": {
+        "0": 5,
+        "1": 1
+      },
+      "failed_checks": {
+        "xy_mm": 6,
+        "height_mm": 6,
+        "axis": 6
+      },
+      "close_failure_xy_mm": 59.308483909678564,
+      "close_control_xy_mm": 7.3031853527592645,
+      "close_failure_height_mm": 37.03474628085324,
+      "close_control_height_mm": 1.7187498003907176,
+      "first_geometry_before_native_contact": 6,
+      "distance_mm": [
+        50.215634435297865,
+        136.75755003749163,
+        184.77485224027023
+      ],
+      "control_seed_rescued_grasp": 0,
+      "control_seed_rescued_task": 0,
+      "failure_seed_retained_control_grasp": 0,
+      "both_outcomes_stayed_with_xy": 0
+    },
+    "1990102": {
+      "pairs": 3,
+      "controls": 2,
+      "arms": 1,
+      "control_full_success": 3,
+      "phase": {
+        "approach": 1,
+        "descend": 2
+      },
+      "phase_half": {
+        "approach": 1,
+        "descend": 2
+      },
+      "phase_double": {
+        "descend": 1,
+        "none": 2
+      },
+      "pad_phase": {
+        "descend": 1,
+        "close": 2
+      },
+      "sustained": 3,
+      "approach_reached_failure": 3,
+      "approach_reached_control": 3,
+      "ever_closed": 0,
+      "pad_count": {
+        "1": 1,
+        "0": 2
+      },
+      "failed_checks": {
+        "xy_mm": 3,
+        "axis": 1,
+        "height_mm": 1
+      },
+      "close_failure_xy_mm": 13.4331141361164,
+      "close_control_xy_mm": 2.1944088666336694,
+      "close_failure_height_mm": 11.028501895085336,
+      "close_control_height_mm": 5.609849042972098,
+      "first_geometry_before_native_contact": 3,
+      "distance_mm": [
+        59.10156332907309,
+        95.18952303823508,
+        143.70396020652564
+      ],
+      "control_seed_rescued_grasp": 1,
+      "control_seed_rescued_task": 0,
+      "failure_seed_retained_control_grasp": 3,
+      "both_outcomes_stayed_with_xy": 2
+    },
+    "1990103": {
+      "pairs": 4,
+      "controls": 2,
+      "arms": 1,
+      "control_full_success": 4,
+      "phase": {
+        "approach": 4
+      },
+      "phase_half": {
+        "approach": 4
+      },
+      "phase_double": {
+        "approach": 3,
+        "descend": 1
+      },
+      "pad_phase": {
+        "probe": 1,
+        "descend": 2,
+        "close": 1
+      },
+      "sustained": 4,
+      "approach_reached_failure": 4,
+      "approach_reached_control": 4,
+      "ever_closed": 0,
+      "pad_count": {
+        "1": 2,
+        "0": 2
+      },
+      "failed_checks": {
+        "xy_mm": 4,
+        "axis": 2,
+        "height_mm": 2
+      },
+      "close_failure_xy_mm": 25.957521816106073,
+      "close_control_xy_mm": 4.271664716508966,
+      "close_failure_height_mm": 18.986717407653064,
+      "close_control_height_mm": 0.9332329415739637,
+      "first_geometry_before_native_contact": 4,
+      "distance_mm": [
+        95.18952303823508,
+        107.24036378586985,
+        144.8348337977497
+      ],
+      "control_seed_rescued_grasp": 0,
+      "control_seed_rescued_task": 0,
+      "failure_seed_retained_control_grasp": 2,
+      "both_outcomes_stayed_with_xy": 2
+    }
+  },
+  "by_panel": {
+    "E198": {
+      "pairs": 22,
+      "controls": 9,
+      "arms": 6,
+      "control_full_success": 17,
+      "phase": {
+        "approach": 20,
+        "descend": 2
+      },
+      "phase_half": {
+        "approach": 20,
+        "descend": 2
+      },
+      "phase_double": {
+        "approach": 14,
+        "descend": 8
+      },
+      "pad_phase": {
+        "descend": 1,
+        "close": 20,
+        "probe": 1
+      },
+      "sustained": 22,
+      "approach_reached_failure": 12,
+      "approach_reached_control": 20,
+      "ever_closed": 0,
+      "pad_count": {
+        "1": 7,
+        "0": 15
+      },
+      "failed_checks": {
+        "xy_mm": 20,
+        "object_drift_mm": 2,
+        "axis": 14,
+        "height_mm": 16
+      },
+      "close_failure_xy_mm": 28.15819234336098,
+      "close_control_xy_mm": 3.775346441341401,
+      "close_failure_height_mm": 26.630618003790133,
+      "close_control_height_mm": 2.272237304743477,
+      "first_geometry_before_native_contact": 22,
+      "distance_mm": [
+        44.575247982003226,
+        132.14248242966616,
+        330.8137646101071
+      ],
+      "control_seed_rescued_grasp": 1,
+      "control_seed_rescued_task": 1,
+      "failure_seed_retained_control_grasp": 13,
+      "both_outcomes_stayed_with_xy": 13
+    },
+    "E199": {
+      "pairs": 7,
+      "controls": 4,
+      "arms": 2,
+      "control_full_success": 7,
+      "phase": {
+        "approach": 5,
+        "descend": 2
+      },
+      "phase_half": {
+        "approach": 5,
+        "descend": 2
+      },
+      "phase_double": {
+        "descend": 2,
+        "none": 2,
+        "approach": 3
+      },
+      "pad_phase": {
+        "descend": 3,
+        "close": 3,
+        "probe": 1
+      },
+      "sustained": 7,
+      "approach_reached_failure": 7,
+      "approach_reached_control": 7,
+      "ever_closed": 0,
+      "pad_count": {
+        "1": 3,
+        "0": 4
+      },
+      "failed_checks": {
+        "xy_mm": 7,
+        "axis": 3,
+        "height_mm": 3
+      },
+      "close_failure_xy_mm": 22.501494025630382,
+      "close_control_xy_mm": 2.7198520157448933,
+      "close_failure_height_mm": 11.53969976386976,
+      "close_control_height_mm": 1.6402003379715757,
+      "first_geometry_before_native_contact": 7,
+      "distance_mm": [
+        59.10156332907309,
+        104.98473360049414,
+        144.8348337977497
+      ],
+      "control_seed_rescued_grasp": 1,
+      "control_seed_rescued_task": 0,
+      "failure_seed_retained_control_grasp": 5,
+      "both_outcomes_stayed_with_xy": 4
+    }
+  },
+  "native_replays": 42,
+  "unique_runs": 100,
+  "matching_donor_calibrations": 100,
+  "success_success_first": {
+    "approach": 14,
+    "none": 11,
+    "descend": 6
+  }
+}

@@ -1,0 +1,502 @@
+[
+  {
+    "panel": "E198",
+    "placement": 20,
+    "seed_case": 20
+  },
+  {
+    "panel": "E198",
+    "placement": 20,
+    "seed_case": 22
+  },
+  {
+    "panel": "E198",
+    "placement": 22,
+    "seed_case": 20
+  },
+  {
+    "panel": "E198",
+    "placement": 22,
+    "seed_case": 22
+  },
+  {
+    "panel": "E198",
+    "placement": 67,
+    "seed_case": 67
+  },
+  {
+    "panel": "E198",
+    "placement": 67,
+    "seed_case": 69
+  },
+  {
+    "panel": "E198",
+    "placement": 69,
+    "seed_case": 67
+  },
+  {
+    "panel": "E198",
+    "placement": 69,
+    "seed_case": 69
+  },
+  {
+    "panel": "E198",
+    "placement": 72,
+    "seed_case": 72
+  },
+  {
+    "panel": "E198",
+    "placement": 72,
+    "seed_case": 73
+  },
+  {
+    "panel": "E198",
+    "placement": 72,
+    "seed_case": 74
+  },
+  {
+    "panel": "E198",
+    "placement": 72,
+    "seed_case": 78
+  },
+  {
+    "panel": "E198",
+    "placement": 73,
+    "seed_case": 72
+  },
+  {
+    "panel": "E198",
+    "placement": 73,
+    "seed_case": 73
+  },
+  {
+    "panel": "E198",
+    "placement": 74,
+    "seed_case": 72
+  },
+  {
+    "panel": "E198",
+    "placement": 74,
+    "seed_case": 74
+  },
+  {
+    "panel": "E198",
+    "placement": 75,
+    "seed_case": 75
+  },
+  {
+    "panel": "E198",
+    "placement": 75,
+    "seed_case": 79
+  },
+  {
+    "panel": "E198",
+    "placement": 78,
+    "seed_case": 72
+  },
+  {
+    "panel": "E198",
+    "placement": 78,
+    "seed_case": 78
+  },
+  {
+    "panel": "E198",
+    "placement": 79,
+    "seed_case": 75
+  },
+  {
+    "panel": "E198",
+    "placement": 79,
+    "seed_case": 79
+  },
+  {
+    "panel": "E198",
+    "placement": 80,
+    "seed_case": 80
+  },
+  {
+    "panel": "E198",
+    "placement": 80,
+    "seed_case": 87
+  },
+  {
+    "panel": "E198",
+    "placement": 81,
+    "seed_case": 81
+  },
+  {
+    "panel": "E198",
+    "placement": 81,
+    "seed_case": 82
+  },
+  {
+    "panel": "E198",
+    "placement": 81,
+    "seed_case": 86
+  },
+  {
+    "panel": "E198",
+    "placement": 82,
+    "seed_case": 81
+  },
+  {
+    "panel": "E198",
+    "placement": 82,
+    "seed_case": 82
+  },
+  {
+    "panel": "E198",
+    "placement": 83,
+    "seed_case": 83
+  },
+  {
+    "panel": "E198",
+    "placement": 83,
+    "seed_case": 84
+  },
+  {
+    "panel": "E198",
+    "placement": 84,
+    "seed_case": 83
+  },
+  {
+    "panel": "E198",
+    "placement": 84,
+    "seed_case": 84
+  },
+  {
+    "panel": "E198",
+    "placement": 84,
+    "seed_case": 85
+  },
+  {
+    "panel": "E198",
+    "placement": 85,
+    "seed_case": 84
+  },
+  {
+    "panel": "E198",
+    "placement": 85,
+    "seed_case": 85
+  },
+  {
+    "panel": "E198",
+    "placement": 86,
+    "seed_case": 81
+  },
+  {
+    "panel": "E198",
+    "placement": 86,
+    "seed_case": 86
+  },
+  {
+    "panel": "E198",
+    "placement": 87,
+    "seed_case": 80
+  },
+  {
+    "panel": "E198",
+    "placement": 87,
+    "seed_case": 87
+  },
+  {
+    "panel": "E198",
+    "placement": 90,
+    "seed_case": 90
+  },
+  {
+    "panel": "E198",
+    "placement": 90,
+    "seed_case": 94
+  },
+  {
+    "panel": "E198",
+    "placement": 91,
+    "seed_case": 91
+  },
+  {
+    "panel": "E198",
+    "placement": 91,
+    "seed_case": 94
+  },
+  {
+    "panel": "E198",
+    "placement": 92,
+    "seed_case": 92
+  },
+  {
+    "panel": "E198",
+    "placement": 92,
+    "seed_case": 94
+  },
+  {
+    "panel": "E198",
+    "placement": 93,
+    "seed_case": 93
+  },
+  {
+    "panel": "E198",
+    "placement": 93,
+    "seed_case": 94
+  },
+  {
+    "panel": "E198",
+    "placement": 94,
+    "seed_case": 90
+  },
+  {
+    "panel": "E198",
+    "placement": 94,
+    "seed_case": 91
+  },
+  {
+    "panel": "E198",
+    "placement": 94,
+    "seed_case": 92
+  },
+  {
+    "panel": "E198",
+    "placement": 94,
+    "seed_case": 93
+  },
+  {
+    "panel": "E198",
+    "placement": 94,
+    "seed_case": 94
+  },
+  {
+    "panel": "E198",
+    "placement": 94,
+    "seed_case": 95
+  },
+  {
+    "panel": "E198",
+    "placement": 95,
+    "seed_case": 94
+  },
+  {
+    "panel": "E198",
+    "placement": 95,
+    "seed_case": 95
+  },
+  {
+    "panel": "E198",
+    "placement": 96,
+    "seed_case": 96
+  },
+  {
+    "panel": "E198",
+    "placement": 96,
+    "seed_case": 97
+  },
+  {
+    "panel": "E198",
+    "placement": 96,
+    "seed_case": 99
+  },
+  {
+    "panel": "E198",
+    "placement": 96,
+    "seed_case": 100
+  },
+  {
+    "panel": "E198",
+    "placement": 96,
+    "seed_case": 101
+  },
+  {
+    "panel": "E198",
+    "placement": 96,
+    "seed_case": 102
+  },
+  {
+    "panel": "E198",
+    "placement": 96,
+    "seed_case": 103
+  },
+  {
+    "panel": "E198",
+    "placement": 97,
+    "seed_case": 96
+  },
+  {
+    "panel": "E198",
+    "placement": 97,
+    "seed_case": 97
+  },
+  {
+    "panel": "E198",
+    "placement": 99,
+    "seed_case": 96
+  },
+  {
+    "panel": "E198",
+    "placement": 99,
+    "seed_case": 99
+  },
+  {
+    "panel": "E198",
+    "placement": 100,
+    "seed_case": 96
+  },
+  {
+    "panel": "E198",
+    "placement": 100,
+    "seed_case": 100
+  },
+  {
+    "panel": "E198",
+    "placement": 101,
+    "seed_case": 96
+  },
+  {
+    "panel": "E198",
+    "placement": 101,
+    "seed_case": 101
+  },
+  {
+    "panel": "E198",
+    "placement": 102,
+    "seed_case": 96
+  },
+  {
+    "panel": "E198",
+    "placement": 102,
+    "seed_case": 102
+  },
+  {
+    "panel": "E198",
+    "placement": 103,
+    "seed_case": 96
+  },
+  {
+    "panel": "E198",
+    "placement": 103,
+    "seed_case": 103
+  },
+  {
+    "panel": "E199",
+    "placement": 16,
+    "seed_case": 16
+  },
+  {
+    "panel": "E199",
+    "placement": 16,
+    "seed_case": 21
+  },
+  {
+    "panel": "E199",
+    "placement": 18,
+    "seed_case": 18
+  },
+  {
+    "panel": "E199",
+    "placement": 18,
+    "seed_case": 20
+  },
+  {
+    "panel": "E199",
+    "placement": 18,
+    "seed_case": 23
+  },
+  {
+    "panel": "E199",
+    "placement": 20,
+    "seed_case": 18
+  },
+  {
+    "panel": "E199",
+    "placement": 20,
+    "seed_case": 20
+  },
+  {
+    "panel": "E199",
+    "placement": 21,
+    "seed_case": 16
+  },
+  {
+    "panel": "E199",
+    "placement": 21,
+    "seed_case": 21
+  },
+  {
+    "panel": "E199",
+    "placement": 23,
+    "seed_case": 18
+  },
+  {
+    "panel": "E199",
+    "placement": 23,
+    "seed_case": 23
+  },
+  {
+    "panel": "E199",
+    "placement": 24,
+    "seed_case": 24
+  },
+  {
+    "panel": "E199",
+    "placement": 24,
+    "seed_case": 29
+  },
+  {
+    "panel": "E199",
+    "placement": 27,
+    "seed_case": 27
+  },
+  {
+    "panel": "E199",
+    "placement": 27,
+    "seed_case": 28
+  },
+  {
+    "panel": "E199",
+    "placement": 28,
+    "seed_case": 27
+  },
+  {
+    "panel": "E199",
+    "placement": 28,
+    "seed_case": 28
+  },
+  {
+    "panel": "E199",
+    "placement": 28,
+    "seed_case": 31
+  },
+  {
+    "panel": "E199",
+    "placement": 29,
+    "seed_case": 24
+  },
+  {
+    "panel": "E199",
+    "placement": 29,
+    "seed_case": 29
+  },
+  {
+    "panel": "E199",
+    "placement": 29,
+    "seed_case": 30
+  },
+  {
+    "panel": "E199",
+    "placement": 30,
+    "seed_case": 29
+  },
+  {
+    "panel": "E199",
+    "placement": 30,
+    "seed_case": 30
+  },
+  {
+    "panel": "E199",
+    "placement": 31,
+    "seed_case": 28
+  },
+  {
+    "panel": "E199",
+    "placement": 31,
+    "seed_case": 31
+  }
+]
