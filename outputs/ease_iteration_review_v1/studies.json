@@ -490,5 +490,11 @@
     "folder": "outputs/ease_descent_drift_gate_v1",
     "report_exists": true,
     "videos": 6
+  },
+  {
+    "experiment": "E214",
+    "folder": "outputs/ease_fresh_failure_audit_v1",
+    "report_exists": true,
+    "videos": 32
   }
 ]

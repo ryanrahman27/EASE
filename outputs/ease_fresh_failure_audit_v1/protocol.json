@@ -1,0 +1,6 @@
+{
+  "study": "E214",
+  "selection": "All 12 E213 fresh placements under each policy, matched to the nearest initial XY among E212 full successes on the identical arm and home under that policy; ties by ID. All alternative eligible controls used for sensitivity. Different placements and calibration seeds; descriptive comparisons.",
+  "scoring": "Use original E202 directional three-command motion thresholds and unequal phase endpoints. Also compare pad identity and forbidden contact on common 2 ms phase-relative substeps. Log close readiness, requested and executed aperture, geometry and outcome. Trace every placement scoring criterion on the lifted cube.",
+  "gate": "E213 verified complete live gate trajectories identical to selected native or excitation branch; recheck state and trace for each fresh gate case. No controller intervention."
+}

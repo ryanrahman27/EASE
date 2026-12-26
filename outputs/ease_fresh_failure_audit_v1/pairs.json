@@ -1,0 +1,1034 @@
+[
+  {
+    "case": 0,
+    "mode": "native",
+    "branch": "native",
+    "control": {
+      "case": 4,
+      "branch": "native",
+      "distance_mm": 71.21015271872336
+    },
+    "controls": [
+      {
+        "case": 4,
+        "branch": "native",
+        "distance_mm": 71.21015271872336
+      },
+      {
+        "case": 2,
+        "branch": "native",
+        "distance_mm": 182.26493223518344
+      },
+      {
+        "case": 0,
+        "branch": "native",
+        "distance_mm": 205.26982886000826
+      }
+    ]
+  },
+  {
+    "case": 0,
+    "mode": "excitation",
+    "branch": "excitation",
+    "control": {
+      "case": 2,
+      "branch": "excitation",
+      "distance_mm": 182.26493223518344
+    },
+    "controls": [
+      {
+        "case": 2,
+        "branch": "excitation",
+        "distance_mm": 182.26493223518344
+      },
+      {
+        "case": 0,
+        "branch": "excitation",
+        "distance_mm": 205.26982886000826
+      },
+      {
+        "case": 6,
+        "branch": "excitation",
+        "distance_mm": 243.88010585490937
+      }
+    ]
+  },
+  {
+    "case": 0,
+    "mode": "gate",
+    "branch": "excitation",
+    "control": {
+      "case": 4,
+      "branch": "native",
+      "distance_mm": 71.21015271872336
+    },
+    "controls": [
+      {
+        "case": 4,
+        "branch": "native",
+        "distance_mm": 71.21015271872336
+      },
+      {
+        "case": 2,
+        "branch": "excitation",
+        "distance_mm": 182.26493223518344
+      },
+      {
+        "case": 0,
+        "branch": "native",
+        "distance_mm": 205.26982886000826
+      },
+      {
+        "case": 6,
+        "branch": "excitation",
+        "distance_mm": 243.88010585490937
+      }
+    ]
+  },
+  {
+    "case": 1,
+    "mode": "native",
+    "branch": "native",
+    "control": {
+      "case": 0,
+      "branch": "native",
+      "distance_mm": 56.64616349325698
+    },
+    "controls": [
+      {
+        "case": 0,
+        "branch": "native",
+        "distance_mm": 56.64616349325698
+      },
+      {
+        "case": 2,
+        "branch": "native",
+        "distance_mm": 73.87621082562775
+      },
+      {
+        "case": 4,
+        "branch": "native",
+        "distance_mm": 246.42183222162484
+      }
+    ]
+  },
+  {
+    "case": 1,
+    "mode": "excitation",
+    "branch": "excitation",
+    "control": {
+      "case": 6,
+      "branch": "excitation",
+      "distance_mm": 22.312780851254217
+    },
+    "controls": [
+      {
+        "case": 6,
+        "branch": "excitation",
+        "distance_mm": 22.312780851254217
+      },
+      {
+        "case": 0,
+        "branch": "excitation",
+        "distance_mm": 56.64616349325698
+      },
+      {
+        "case": 2,
+        "branch": "excitation",
+        "distance_mm": 73.87621082562775
+      }
+    ]
+  },
+  {
+    "case": 1,
+    "mode": "gate",
+    "branch": "native",
+    "control": {
+      "case": 6,
+      "branch": "excitation",
+      "distance_mm": 22.312780851254217
+    },
+    "controls": [
+      {
+        "case": 6,
+        "branch": "excitation",
+        "distance_mm": 22.312780851254217
+      },
+      {
+        "case": 0,
+        "branch": "native",
+        "distance_mm": 56.64616349325698
+      },
+      {
+        "case": 2,
+        "branch": "excitation",
+        "distance_mm": 73.87621082562775
+      },
+      {
+        "case": 4,
+        "branch": "native",
+        "distance_mm": 246.42183222162484
+      }
+    ]
+  },
+  {
+    "case": 2,
+    "mode": "native",
+    "branch": "native",
+    "control": {
+      "case": 2,
+      "branch": "native",
+      "distance_mm": 123.58460590645852
+    },
+    "controls": [
+      {
+        "case": 2,
+        "branch": "native",
+        "distance_mm": 123.58460590645852
+      },
+      {
+        "case": 0,
+        "branch": "native",
+        "distance_mm": 130.888011517187
+      },
+      {
+        "case": 4,
+        "branch": "native",
+        "distance_mm": 262.3878634210831
+      }
+    ]
+  },
+  {
+    "case": 2,
+    "mode": "excitation",
+    "branch": "excitation",
+    "control": {
+      "case": 6,
+      "branch": "excitation",
+      "distance_mm": 90.13224202096252
+    },
+    "controls": [
+      {
+        "case": 6,
+        "branch": "excitation",
+        "distance_mm": 90.13224202096252
+      },
+      {
+        "case": 2,
+        "branch": "excitation",
+        "distance_mm": 123.58460590645852
+      },
+      {
+        "case": 0,
+        "branch": "excitation",
+        "distance_mm": 130.888011517187
+      }
+    ]
+  },
+  {
+    "case": 2,
+    "mode": "gate",
+    "branch": "excitation",
+    "control": {
+      "case": 6,
+      "branch": "excitation",
+      "distance_mm": 90.13224202096252
+    },
+    "controls": [
+      {
+        "case": 6,
+        "branch": "excitation",
+        "distance_mm": 90.13224202096252
+      },
+      {
+        "case": 2,
+        "branch": "excitation",
+        "distance_mm": 123.58460590645852
+      },
+      {
+        "case": 0,
+        "branch": "native",
+        "distance_mm": 130.888011517187
+      },
+      {
+        "case": 4,
+        "branch": "native",
+        "distance_mm": 262.3878634210831
+      }
+    ]
+  },
+  {
+    "case": 3,
+    "mode": "native",
+    "branch": "native",
+    "control": {
+      "case": 2,
+      "branch": "native",
+      "distance_mm": 78.57340648238983
+    },
+    "controls": [
+      {
+        "case": 2,
+        "branch": "native",
+        "distance_mm": 78.57340648238983
+      },
+      {
+        "case": 0,
+        "branch": "native",
+        "distance_mm": 93.86357865985433
+      },
+      {
+        "case": 4,
+        "branch": "native",
+        "distance_mm": 97.9903714734204
+      }
+    ]
+  },
+  {
+    "case": 3,
+    "mode": "excitation",
+    "branch": "excitation",
+    "control": {
+      "case": 2,
+      "branch": "excitation",
+      "distance_mm": 78.57340648238983
+    },
+    "controls": [
+      {
+        "case": 2,
+        "branch": "excitation",
+        "distance_mm": 78.57340648238983
+      },
+      {
+        "case": 0,
+        "branch": "excitation",
+        "distance_mm": 93.86357865985433
+      },
+      {
+        "case": 6,
+        "branch": "excitation",
+        "distance_mm": 148.68058107044087
+      }
+    ]
+  },
+  {
+    "case": 3,
+    "mode": "gate",
+    "branch": "native",
+    "control": {
+      "case": 2,
+      "branch": "excitation",
+      "distance_mm": 78.57340648238983
+    },
+    "controls": [
+      {
+        "case": 2,
+        "branch": "excitation",
+        "distance_mm": 78.57340648238983
+      },
+      {
+        "case": 0,
+        "branch": "native",
+        "distance_mm": 93.86357865985433
+      },
+      {
+        "case": 4,
+        "branch": "native",
+        "distance_mm": 97.9903714734204
+      },
+      {
+        "case": 6,
+        "branch": "excitation",
+        "distance_mm": 148.68058107044087
+      }
+    ]
+  },
+  {
+    "case": 4,
+    "mode": "native",
+    "branch": "native",
+    "control": {
+      "case": 2,
+      "branch": "native",
+      "distance_mm": 90.08970830863846
+    },
+    "controls": [
+      {
+        "case": 2,
+        "branch": "native",
+        "distance_mm": 90.08970830863846
+      },
+      {
+        "case": 0,
+        "branch": "native",
+        "distance_mm": 108.33885150641582
+      },
+      {
+        "case": 4,
+        "branch": "native",
+        "distance_mm": 198.8274403421652
+      }
+    ]
+  },
+  {
+    "case": 4,
+    "mode": "excitation",
+    "branch": "excitation",
+    "control": {
+      "case": 2,
+      "branch": "excitation",
+      "distance_mm": 90.08970830863846
+    },
+    "controls": [
+      {
+        "case": 2,
+        "branch": "excitation",
+        "distance_mm": 90.08970830863846
+      },
+      {
+        "case": 6,
+        "branch": "excitation",
+        "distance_mm": 100.66757941833423
+      },
+      {
+        "case": 0,
+        "branch": "excitation",
+        "distance_mm": 108.33885150641582
+      }
+    ]
+  },
+  {
+    "case": 4,
+    "mode": "gate",
+    "branch": "excitation",
+    "control": {
+      "case": 2,
+      "branch": "excitation",
+      "distance_mm": 90.08970830863846
+    },
+    "controls": [
+      {
+        "case": 2,
+        "branch": "excitation",
+        "distance_mm": 90.08970830863846
+      },
+      {
+        "case": 6,
+        "branch": "excitation",
+        "distance_mm": 100.66757941833423
+      },
+      {
+        "case": 0,
+        "branch": "native",
+        "distance_mm": 108.33885150641582
+      },
+      {
+        "case": 4,
+        "branch": "native",
+        "distance_mm": 198.8274403421652
+      }
+    ]
+  },
+  {
+    "case": 5,
+    "mode": "native",
+    "branch": "native",
+    "control": {
+      "case": 2,
+      "branch": "native",
+      "distance_mm": 156.76223575231893
+    },
+    "controls": [
+      {
+        "case": 2,
+        "branch": "native",
+        "distance_mm": 156.76223575231893
+      },
+      {
+        "case": 4,
+        "branch": "native",
+        "distance_mm": 178.9968600923078
+      },
+      {
+        "case": 0,
+        "branch": "native",
+        "distance_mm": 180.12667935608906
+      }
+    ]
+  },
+  {
+    "case": 5,
+    "mode": "excitation",
+    "branch": "excitation",
+    "control": {
+      "case": 2,
+      "branch": "excitation",
+      "distance_mm": 156.76223575231893
+    },
+    "controls": [
+      {
+        "case": 2,
+        "branch": "excitation",
+        "distance_mm": 156.76223575231893
+      },
+      {
+        "case": 0,
+        "branch": "excitation",
+        "distance_mm": 180.12667935608906
+      },
+      {
+        "case": 6,
+        "branch": "excitation",
+        "distance_mm": 186.5358556858721
+      }
+    ]
+  },
+  {
+    "case": 5,
+    "mode": "gate",
+    "branch": "excitation",
+    "control": {
+      "case": 2,
+      "branch": "excitation",
+      "distance_mm": 156.76223575231893
+    },
+    "controls": [
+      {
+        "case": 2,
+        "branch": "excitation",
+        "distance_mm": 156.76223575231893
+      },
+      {
+        "case": 4,
+        "branch": "native",
+        "distance_mm": 178.9968600923078
+      },
+      {
+        "case": 0,
+        "branch": "native",
+        "distance_mm": 180.12667935608906
+      },
+      {
+        "case": 6,
+        "branch": "excitation",
+        "distance_mm": 186.5358556858721
+      }
+    ]
+  },
+  {
+    "case": 6,
+    "mode": "native",
+    "branch": "native",
+    "control": {
+      "case": 4,
+      "branch": "native",
+      "distance_mm": 183.50127764453305
+    },
+    "controls": [
+      {
+        "case": 4,
+        "branch": "native",
+        "distance_mm": 183.50127764453305
+      },
+      {
+        "case": 2,
+        "branch": "native",
+        "distance_mm": 201.38252394135225
+      },
+      {
+        "case": 0,
+        "branch": "native",
+        "distance_mm": 225.5142096278924
+      }
+    ]
+  },
+  {
+    "case": 6,
+    "mode": "excitation",
+    "branch": "excitation",
+    "control": {
+      "case": 2,
+      "branch": "excitation",
+      "distance_mm": 201.38252394135225
+    },
+    "controls": [
+      {
+        "case": 2,
+        "branch": "excitation",
+        "distance_mm": 201.38252394135225
+      },
+      {
+        "case": 0,
+        "branch": "excitation",
+        "distance_mm": 225.5142096278924
+      },
+      {
+        "case": 6,
+        "branch": "excitation",
+        "distance_mm": 236.16604831669812
+      }
+    ]
+  },
+  {
+    "case": 6,
+    "mode": "gate",
+    "branch": "excitation",
+    "control": {
+      "case": 4,
+      "branch": "native",
+      "distance_mm": 183.50127764453305
+    },
+    "controls": [
+      {
+        "case": 4,
+        "branch": "native",
+        "distance_mm": 183.50127764453305
+      },
+      {
+        "case": 2,
+        "branch": "excitation",
+        "distance_mm": 201.38252394135225
+      },
+      {
+        "case": 0,
+        "branch": "native",
+        "distance_mm": 225.5142096278924
+      },
+      {
+        "case": 6,
+        "branch": "excitation",
+        "distance_mm": 236.16604831669812
+      }
+    ]
+  },
+  {
+    "case": 7,
+    "mode": "native",
+    "branch": "native",
+    "control": {
+      "case": 2,
+      "branch": "native",
+      "distance_mm": 54.96827901398888
+    },
+    "controls": [
+      {
+        "case": 2,
+        "branch": "native",
+        "distance_mm": 54.96827901398888
+      },
+      {
+        "case": 0,
+        "branch": "native",
+        "distance_mm": 64.27926943012868
+      },
+      {
+        "case": 4,
+        "branch": "native",
+        "distance_mm": 130.94608117680343
+      }
+    ]
+  },
+  {
+    "case": 7,
+    "mode": "excitation",
+    "branch": "excitation",
+    "control": {
+      "case": 2,
+      "branch": "excitation",
+      "distance_mm": 54.96827901398888
+    },
+    "controls": [
+      {
+        "case": 2,
+        "branch": "excitation",
+        "distance_mm": 54.96827901398888
+      },
+      {
+        "case": 0,
+        "branch": "excitation",
+        "distance_mm": 64.27926943012868
+      },
+      {
+        "case": 6,
+        "branch": "excitation",
+        "distance_mm": 122.5532003387798
+      }
+    ]
+  },
+  {
+    "case": 7,
+    "mode": "gate",
+    "branch": "native",
+    "control": {
+      "case": 2,
+      "branch": "excitation",
+      "distance_mm": 54.96827901398888
+    },
+    "controls": [
+      {
+        "case": 2,
+        "branch": "excitation",
+        "distance_mm": 54.96827901398888
+      },
+      {
+        "case": 0,
+        "branch": "native",
+        "distance_mm": 64.27926943012868
+      },
+      {
+        "case": 6,
+        "branch": "excitation",
+        "distance_mm": 122.5532003387798
+      },
+      {
+        "case": 4,
+        "branch": "native",
+        "distance_mm": 130.94608117680343
+      }
+    ]
+  },
+  {
+    "case": 8,
+    "mode": "native",
+    "branch": "native",
+    "control": {
+      "case": 4,
+      "branch": "native",
+      "distance_mm": 76.26260880138825
+    },
+    "controls": [
+      {
+        "case": 4,
+        "branch": "native",
+        "distance_mm": 76.26260880138825
+      },
+      {
+        "case": 2,
+        "branch": "native",
+        "distance_mm": 123.35666282551003
+      },
+      {
+        "case": 0,
+        "branch": "native",
+        "distance_mm": 146.44152312172747
+      }
+    ]
+  },
+  {
+    "case": 8,
+    "mode": "excitation",
+    "branch": "excitation",
+    "control": {
+      "case": 2,
+      "branch": "excitation",
+      "distance_mm": 123.35666282551003
+    },
+    "controls": [
+      {
+        "case": 2,
+        "branch": "excitation",
+        "distance_mm": 123.35666282551003
+      },
+      {
+        "case": 0,
+        "branch": "excitation",
+        "distance_mm": 146.44152312172747
+      },
+      {
+        "case": 6,
+        "branch": "excitation",
+        "distance_mm": 185.9749932047785
+      }
+    ]
+  },
+  {
+    "case": 8,
+    "mode": "gate",
+    "branch": "excitation",
+    "control": {
+      "case": 4,
+      "branch": "native",
+      "distance_mm": 76.26260880138825
+    },
+    "controls": [
+      {
+        "case": 4,
+        "branch": "native",
+        "distance_mm": 76.26260880138825
+      },
+      {
+        "case": 2,
+        "branch": "excitation",
+        "distance_mm": 123.35666282551003
+      },
+      {
+        "case": 0,
+        "branch": "native",
+        "distance_mm": 146.44152312172747
+      },
+      {
+        "case": 6,
+        "branch": "excitation",
+        "distance_mm": 185.9749932047785
+      }
+    ]
+  },
+  {
+    "case": 9,
+    "mode": "native",
+    "branch": "native",
+    "control": {
+      "case": 2,
+      "branch": "native",
+      "distance_mm": 63.167958245130244
+    },
+    "controls": [
+      {
+        "case": 2,
+        "branch": "native",
+        "distance_mm": 63.167958245130244
+      },
+      {
+        "case": 0,
+        "branch": "native",
+        "distance_mm": 74.45122130863763
+      },
+      {
+        "case": 4,
+        "branch": "native",
+        "distance_mm": 209.98002517751206
+      }
+    ]
+  },
+  {
+    "case": 9,
+    "mode": "excitation",
+    "branch": "excitation",
+    "control": {
+      "case": 6,
+      "branch": "excitation",
+      "distance_mm": 58.45166800767716
+    },
+    "controls": [
+      {
+        "case": 6,
+        "branch": "excitation",
+        "distance_mm": 58.45166800767716
+      },
+      {
+        "case": 2,
+        "branch": "excitation",
+        "distance_mm": 63.167958245130244
+      },
+      {
+        "case": 0,
+        "branch": "excitation",
+        "distance_mm": 74.45122130863763
+      }
+    ]
+  },
+  {
+    "case": 9,
+    "mode": "gate",
+    "branch": "excitation",
+    "control": {
+      "case": 6,
+      "branch": "excitation",
+      "distance_mm": 58.45166800767716
+    },
+    "controls": [
+      {
+        "case": 6,
+        "branch": "excitation",
+        "distance_mm": 58.45166800767716
+      },
+      {
+        "case": 2,
+        "branch": "excitation",
+        "distance_mm": 63.167958245130244
+      },
+      {
+        "case": 0,
+        "branch": "native",
+        "distance_mm": 74.45122130863763
+      },
+      {
+        "case": 4,
+        "branch": "native",
+        "distance_mm": 209.98002517751206
+      }
+    ]
+  },
+  {
+    "case": 10,
+    "mode": "native",
+    "branch": "native",
+    "control": {
+      "case": 0,
+      "branch": "native",
+      "distance_mm": 81.02306354909547
+    },
+    "controls": [
+      {
+        "case": 0,
+        "branch": "native",
+        "distance_mm": 81.02306354909547
+      },
+      {
+        "case": 2,
+        "branch": "native",
+        "distance_mm": 102.64304780120092
+      },
+      {
+        "case": 4,
+        "branch": "native",
+        "distance_mm": 271.6003249791248
+      }
+    ]
+  },
+  {
+    "case": 10,
+    "mode": "excitation",
+    "branch": "excitation",
+    "control": {
+      "case": 6,
+      "branch": "excitation",
+      "distance_mm": 55.425671969711566
+    },
+    "controls": [
+      {
+        "case": 6,
+        "branch": "excitation",
+        "distance_mm": 55.425671969711566
+      },
+      {
+        "case": 0,
+        "branch": "excitation",
+        "distance_mm": 81.02306354909547
+      },
+      {
+        "case": 2,
+        "branch": "excitation",
+        "distance_mm": 102.64304780120092
+      }
+    ]
+  },
+  {
+    "case": 10,
+    "mode": "gate",
+    "branch": "native",
+    "control": {
+      "case": 6,
+      "branch": "excitation",
+      "distance_mm": 55.425671969711566
+    },
+    "controls": [
+      {
+        "case": 6,
+        "branch": "excitation",
+        "distance_mm": 55.425671969711566
+      },
+      {
+        "case": 0,
+        "branch": "native",
+        "distance_mm": 81.02306354909547
+      },
+      {
+        "case": 2,
+        "branch": "excitation",
+        "distance_mm": 102.64304780120092
+      },
+      {
+        "case": 4,
+        "branch": "native",
+        "distance_mm": 271.6003249791248
+      }
+    ]
+  },
+  {
+    "case": 11,
+    "mode": "native",
+    "branch": "native",
+    "control": {
+      "case": 0,
+      "branch": "native",
+      "distance_mm": 139.1986077004416
+    },
+    "controls": [
+      {
+        "case": 0,
+        "branch": "native",
+        "distance_mm": 139.1986077004416
+      },
+      {
+        "case": 2,
+        "branch": "native",
+        "distance_mm": 148.28017256034707
+      },
+      {
+        "case": 4,
+        "branch": "native",
+        "distance_mm": 317.09347987853715
+      }
+    ]
+  },
+  {
+    "case": 11,
+    "mode": "excitation",
+    "branch": "excitation",
+    "control": {
+      "case": 6,
+      "branch": "excitation",
+      "distance_mm": 79.40393743054831
+    },
+    "controls": [
+      {
+        "case": 6,
+        "branch": "excitation",
+        "distance_mm": 79.40393743054831
+      },
+      {
+        "case": 0,
+        "branch": "excitation",
+        "distance_mm": 139.1986077004416
+      },
+      {
+        "case": 2,
+        "branch": "excitation",
+        "distance_mm": 148.28017256034707
+      }
+    ]
+  },
+  {
+    "case": 11,
+    "mode": "gate",
+    "branch": "excitation",
+    "control": {
+      "case": 6,
+      "branch": "excitation",
+      "distance_mm": 79.40393743054831
+    },
+    "controls": [
+      {
+        "case": 6,
+        "branch": "excitation",
+        "distance_mm": 79.40393743054831
+      },
+      {
+        "case": 0,
+        "branch": "native",
+        "distance_mm": 139.1986077004416
+      },
+      {
+        "case": 2,
+        "branch": "excitation",
+        "distance_mm": 148.28017256034707
+      },
+      {
+        "case": 4,
+        "branch": "native",
+        "distance_mm": 317.09347987853715
+      }
+    ]
+  }
+]

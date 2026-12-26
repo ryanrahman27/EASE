@@ -1,0 +1,194 @@
+[
+  {
+    "file": "case03_retreat.mp4",
+    "frames": 145,
+    "sha256": "7b1cea9a30e26d61a77441fadfc4d1045a8340a222df9bd2b685e4047dc17540",
+    "caption": "Placement 3 \u00b7 On-target release and forbidden retreat contact"
+  },
+  {
+    "file": "fresh_00_native_control_04_native.mp4",
+    "frames": 142,
+    "sha256": "681620b39806aa5954202e3fc8c593c8f5685a645138b3d8400428d1e15d8a08",
+    "caption": "Fresh 0 vs successful E212 4 \u00b7 native"
+  },
+  {
+    "file": "fresh_00_excitation_control_02_excitation.mp4",
+    "frames": 187,
+    "sha256": "b98e1f6949caafdb0dc27d34ba1ebb92d942c9e5c13af25c0a8554f1cc34707e",
+    "caption": "Fresh 0 vs successful E212 2 \u00b7 excitation"
+  },
+  {
+    "file": "fresh_00_excitation_control_04_native.mp4",
+    "frames": 192,
+    "sha256": "e05fbe93537021e4ffe194b5a8d51d446c5546db0a7b3f7d8ca89c0e0f17edf5",
+    "caption": "Fresh 0 vs successful E212 4 \u00b7 gate"
+  },
+  {
+    "file": "fresh_01_native_control_00_native.mp4",
+    "frames": 137,
+    "sha256": "6167c344d616b9a2553cc14ab23f1a95356f969cc299ef320ca31f8a09be42b9",
+    "caption": "Fresh 1 vs successful E212 0 \u00b7 native"
+  },
+  {
+    "file": "fresh_01_excitation_control_06_excitation.mp4",
+    "frames": 188,
+    "sha256": "779ddef23ae1943e7ea46602552ee9c4397b0f21bd817a6bb1be2ee0e627f7c4",
+    "caption": "Fresh 1 vs successful E212 6 \u00b7 excitation"
+  },
+  {
+    "file": "fresh_01_native_control_06_excitation.mp4",
+    "frames": 181,
+    "sha256": "17257ca8e1f6f112871f5f51dfbae48f21e5bb4341706a9394759a38dd965a95",
+    "caption": "Fresh 1 vs successful E212 6 \u00b7 gate"
+  },
+  {
+    "file": "fresh_02_native_control_02_native.mp4",
+    "frames": 145,
+    "sha256": "40286f7f07718e39ee3cd4beaf292e3f4cf4aebf919a6ced71e850bfa5d93fb0",
+    "caption": "Fresh 2 vs successful E212 2 \u00b7 native"
+  },
+  {
+    "file": "fresh_02_excitation_control_06_excitation.mp4",
+    "frames": 196,
+    "sha256": "76b90b05427474f48f58df7bbd98e75ecb40fc496c353f7d0ab907c8923e14b7",
+    "caption": "Fresh 2 vs successful E212 6 \u00b7 excitation, gate"
+  },
+  {
+    "file": "fresh_03_native_control_02_native.mp4",
+    "frames": 103,
+    "sha256": "31ba37ce3789c10b0b02f5219b4ab94bef1c21bf877f7bfda9173d55ce9dc8ff",
+    "caption": "Fresh 3 vs successful E212 2 \u00b7 native"
+  },
+  {
+    "file": "fresh_03_excitation_control_02_excitation.mp4",
+    "frames": 109,
+    "sha256": "6dd45bc495ebeca42cfa2cd4789ed3f967f051e49c0347440cb37588a151bd2e",
+    "caption": "Fresh 3 vs successful E212 2 \u00b7 excitation"
+  },
+  {
+    "file": "fresh_03_native_control_02_excitation.mp4",
+    "frames": 109,
+    "sha256": "7ebcdc4b6524f59b32b14a430a4f9f42678abae65cb37b9cdcf2f8a1e7432fb4",
+    "caption": "Fresh 3 vs successful E212 2 \u00b7 gate"
+  },
+  {
+    "file": "fresh_04_native_control_02_native.mp4",
+    "frames": 138,
+    "sha256": "97d0924054c9053a8fce30f8e856d264c1b0f73cdbb15143c5d21782501c1845",
+    "caption": "Fresh 4 vs successful E212 2 \u00b7 native"
+  },
+  {
+    "file": "fresh_04_excitation_control_02_excitation.mp4",
+    "frames": 138,
+    "sha256": "c5c9585060ea29a5b0e237d64c12fa7da0ad17c37bb5fb7c608ff6984e7f0a0f",
+    "caption": "Fresh 4 vs successful E212 2 \u00b7 excitation, gate"
+  },
+  {
+    "file": "fresh_05_native_control_02_native.mp4",
+    "frames": 145,
+    "sha256": "83bf5d7f931771d950426ffa4db536706deb79b6c5a40572feba397228af7cb7",
+    "caption": "Fresh 5 vs successful E212 2 \u00b7 native"
+  },
+  {
+    "file": "fresh_05_excitation_control_02_excitation.mp4",
+    "frames": 145,
+    "sha256": "9994fc665d94d826ae0af2d5f39936f35aab0b193883e430ed321b4d7a2361fb",
+    "caption": "Fresh 5 vs successful E212 2 \u00b7 excitation, gate"
+  },
+  {
+    "file": "fresh_06_native_control_04_native.mp4",
+    "frames": 146,
+    "sha256": "21c4dd94383136c9fe2774a0db1d759ee735eb53b0723237e562f88072652d46",
+    "caption": "Fresh 6 vs successful E212 4 \u00b7 native"
+  },
+  {
+    "file": "fresh_06_excitation_control_02_excitation.mp4",
+    "frames": 145,
+    "sha256": "1d7b03addf6bcd5e2ed27e1cf3fc0c1568b7e354d88a72808be77379823fa3ba",
+    "caption": "Fresh 6 vs successful E212 2 \u00b7 excitation"
+  },
+  {
+    "file": "fresh_06_excitation_control_04_native.mp4",
+    "frames": 146,
+    "sha256": "b30d23d232dd1b7cebf3f0eaae822bb0a392b2a99e1860f90bff15c19fcf8a06",
+    "caption": "Fresh 6 vs successful E212 4 \u00b7 gate"
+  },
+  {
+    "file": "fresh_07_native_control_02_native.mp4",
+    "frames": 141,
+    "sha256": "69910c65c56fc80aa25c81180f56308fae962be90020756acb091a62267c535a",
+    "caption": "Fresh 7 vs successful E212 2 \u00b7 native"
+  },
+  {
+    "file": "fresh_07_excitation_control_02_excitation.mp4",
+    "frames": 141,
+    "sha256": "8d1532e1c82d04a5aaaf86c1dda6c1a3e98f2734d5d7893e0eebda5ba5741a11",
+    "caption": "Fresh 7 vs successful E212 2 \u00b7 excitation"
+  },
+  {
+    "file": "fresh_07_native_control_02_excitation.mp4",
+    "frames": 141,
+    "sha256": "b97b72b6c77bf946cb23d18ef3a8be28ae4cd7a03001e6833e3ad89653b9206c",
+    "caption": "Fresh 7 vs successful E212 2 \u00b7 gate"
+  },
+  {
+    "file": "fresh_08_native_control_04_native.mp4",
+    "frames": 142,
+    "sha256": "c50db8168c55a120ba25a06a346b8bff7855691d190a6073fefed2f415a06955",
+    "caption": "Fresh 8 vs successful E212 4 \u00b7 native"
+  },
+  {
+    "file": "fresh_08_excitation_control_02_excitation.mp4",
+    "frames": 139,
+    "sha256": "89f0bb3bc03bf8c30d0e35228f2ba0a847851b7c7f44cc116e3fdd6b90d9a4a5",
+    "caption": "Fresh 8 vs successful E212 2 \u00b7 excitation"
+  },
+  {
+    "file": "fresh_08_excitation_control_04_native.mp4",
+    "frames": 142,
+    "sha256": "ef7b57958e538e3ea5e94e194a8dc72bd8508e0d627bfd28cb0b740a04906395",
+    "caption": "Fresh 8 vs successful E212 4 \u00b7 gate"
+  },
+  {
+    "file": "fresh_09_native_control_02_native.mp4",
+    "frames": 138,
+    "sha256": "30d62cc6d8a968361898ae82b0343a49338db7cba03aa36af74d52c8900ad06f",
+    "caption": "Fresh 9 vs successful E212 2 \u00b7 native"
+  },
+  {
+    "file": "fresh_09_excitation_control_06_excitation.mp4",
+    "frames": 187,
+    "sha256": "6c4b22b0f63c6a3e051939c382acfecc1da5aeff5c86da70917d264cec4b4c0e",
+    "caption": "Fresh 9 vs successful E212 6 \u00b7 excitation, gate"
+  },
+  {
+    "file": "fresh_10_native_control_00_native.mp4",
+    "frames": 137,
+    "sha256": "7cb2ea85dc4cc9c66050f19f21d585ac6f7baf634efc068a0cf879e6b88fc66a",
+    "caption": "Fresh 10 vs successful E212 0 \u00b7 native"
+  },
+  {
+    "file": "fresh_10_excitation_control_06_excitation.mp4",
+    "frames": 189,
+    "sha256": "db484c89a114f540f911e4c9e324401f830e76efd807db0757071e7590ac2f86",
+    "caption": "Fresh 10 vs successful E212 6 \u00b7 excitation"
+  },
+  {
+    "file": "fresh_10_native_control_06_excitation.mp4",
+    "frames": 189,
+    "sha256": "7d74c921137f86ed045b72fe4e436c4957720feb0373b409879ecf92d6e67d4e",
+    "caption": "Fresh 10 vs successful E212 6 \u00b7 gate"
+  },
+  {
+    "file": "fresh_11_native_control_00_native.mp4",
+    "frames": 145,
+    "sha256": "895d7d9756f09b5dcd275220d5260132ed927f8dceb1b5238f2dcc569fa3cbbb",
+    "caption": "Fresh 11 vs successful E212 0 \u00b7 native"
+  },
+  {
+    "file": "fresh_11_excitation_control_06_excitation.mp4",
+    "frames": 196,
+    "sha256": "3fc9c14bbde35b06fc326515ab6c7b16a5f5f68af6c5965b064d75cf3d1e8f0d",
+    "caption": "Fresh 11 vs successful E212 6 \u00b7 excitation, gate"
+  }
+]
