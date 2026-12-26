@@ -388,5 +388,11 @@
     "folder": "outputs/ease_three_way_switch_v1",
     "report_exists": true,
     "videos": 4
+  },
+  {
+    "experiment": "E197",
+    "folder": "outputs/ease_calibration_switch_prediction_v1",
+    "report_exists": true,
+    "videos": 8
   }
 ]

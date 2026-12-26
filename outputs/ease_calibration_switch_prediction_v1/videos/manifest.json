@@ -1,0 +1,130 @@
+[
+  {
+    "cohort": "E185",
+    "case": 15,
+    "arm": 1850101,
+    "file": "E185_15.mp4",
+    "description": "Switch rescued the task",
+    "choice": "a3",
+    "success": true,
+    "frames": 63,
+    "sha256": "c15874cfe6e12060b7128180188de57083988c5ba2e92442922f87c6da834d94",
+    "prefix_verified": [
+      20,
+      23
+    ],
+    "format": "Recorded tool and cube trajectories, top and side projections"
+  },
+  {
+    "cohort": "E187",
+    "case": 11,
+    "arm": 1850102,
+    "file": "E187_11.mp4",
+    "description": "Switch rescued the task",
+    "choice": "a3",
+    "success": true,
+    "frames": 93,
+    "sha256": "ddcf445ff45d4307bb1ee65cf566254d2b7bf909c8b12bd773c7c1b680107197",
+    "prefix_verified": [
+      83,
+      86
+    ],
+    "format": "Recorded tool and cube trajectories, top and side projections"
+  },
+  {
+    "cohort": "E185",
+    "case": 322,
+    "arm": 1850108,
+    "file": "E185_322.mp4",
+    "description": "Switch rescued the task",
+    "choice": "a3",
+    "success": true,
+    "frames": 122,
+    "sha256": "5c70cc04ea760b5604689f2e1819e3b0f01959a01cd4fb20cebbd9b62581368b",
+    "prefix_verified": [
+      83,
+      86
+    ],
+    "format": "Recorded tool and cube trajectories, top and side projections"
+  },
+  {
+    "cohort": "E187",
+    "case": 93,
+    "arm": 1850110,
+    "file": "E187_93.mp4",
+    "description": "Switch rescued the task",
+    "choice": "a3",
+    "success": true,
+    "frames": 121,
+    "sha256": "33f503cf600260ed96d41202605dbc8605c4d60505285bfc1536896dc2064738",
+    "prefix_verified": [
+      83,
+      86
+    ],
+    "format": "Recorded tool and cube trajectories, top and side projections"
+  },
+  {
+    "cohort": "E187",
+    "case": 160,
+    "arm": 1850110,
+    "file": "E187_160.mp4",
+    "description": "Switch lost the task",
+    "choice": "a3",
+    "success": false,
+    "frames": 117,
+    "sha256": "ce77d99e34834730755f463b30cd09a3d6c1a42c74e4ef975f28c6d7703e2fac",
+    "prefix_verified": [
+      55,
+      58
+    ],
+    "format": "Recorded tool and cube trajectories, top and side projections"
+  },
+  {
+    "cohort": "E187",
+    "case": 257,
+    "arm": 1850110,
+    "file": "E187_257.mp4",
+    "description": "Switch rescued the task",
+    "choice": "a3",
+    "success": true,
+    "frames": 116,
+    "sha256": "394a02afdc9e9fc600df300dc90483cebce911d2f4b83d9c229704dd34c39d15",
+    "prefix_verified": [
+      47,
+      50
+    ],
+    "format": "Recorded tool and cube trajectories, top and side projections"
+  },
+  {
+    "cohort": "Fresh",
+    "case": 68,
+    "arm": 1850110,
+    "file": "Fresh_68.mp4",
+    "description": "Switched on the later placement set",
+    "choice": "a6",
+    "success": true,
+    "frames": 68,
+    "sha256": "fc131092e7d0a82fac293a8f8e6d917ed442379b2828d623f44fef1ed4f51593",
+    "prefix_verified": [
+      52,
+      55
+    ],
+    "format": "Recorded tool and cube trajectories, top and side projections"
+  },
+  {
+    "cohort": "Fresh",
+    "case": 13,
+    "arm": 1850102,
+    "file": "Fresh_13.mp4",
+    "description": "Kept E120; an alternative succeeded",
+    "choice": "baseline",
+    "success": false,
+    "frames": 131,
+    "sha256": "d5f00fbfa282d9be3515319e0692714b28b1e2beaca75e634ff8ea284b7797ca",
+    "prefix_verified": [
+      83,
+      86
+    ],
+    "format": "Recorded tool and cube trajectories, top and side projections"
+  }
+]

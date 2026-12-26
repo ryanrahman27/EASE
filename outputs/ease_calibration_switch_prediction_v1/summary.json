@@ -1,0 +1,3642 @@
+{
+  "calibration": {
+    "E185": {
+      "overall": {
+        "n": 374,
+        "baseline": 239,
+        "a3": 232,
+        "a6": 230,
+        "completed": 241,
+        "gains": 2,
+        "losses": 0,
+        "oracle": 255,
+        "choices": {
+          "baseline": 353,
+          "a3": 20,
+          "a6": 1
+        },
+        "timing": {
+          "a3": {
+            "arms": 16,
+            "non_tie_arms": 12,
+            "arm_sign_correct": 8,
+            "arm_rank_correlation": 0.5501491110064076,
+            "discordant": 29,
+            "rescues": 11,
+            "losses": 18,
+            "paired_auc": 0.7626262626262625
+          },
+          "a6": {
+            "arms": 16,
+            "non_tie_arms": 12,
+            "arm_sign_correct": 9,
+            "arm_rank_correlation": 0.05988990377257331,
+            "discordant": 29,
+            "rescues": 10,
+            "losses": 19,
+            "paired_auc": 0.5052631578947369
+          }
+        }
+      },
+      "by_arm": {
+        "1850100": {
+          "n": 24,
+          "baseline": 24,
+          "a3": 23,
+          "a6": 23,
+          "completed": 24,
+          "gains": 0,
+          "losses": 0,
+          "oracle": 24,
+          "choices": {
+            "baseline": 24
+          },
+          "timing": {
+            "a3": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 1,
+              "arm_rank_correlation": null,
+              "discordant": 1,
+              "rescues": 0,
+              "losses": 1,
+              "paired_auc": null
+            },
+            "a6": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 1,
+              "arm_rank_correlation": null,
+              "discordant": 1,
+              "rescues": 0,
+              "losses": 1,
+              "paired_auc": null
+            }
+          }
+        },
+        "1850101": {
+          "n": 15,
+          "baseline": 13,
+          "a3": 14,
+          "a6": 14,
+          "completed": 14,
+          "gains": 1,
+          "losses": 0,
+          "oracle": 14,
+          "choices": {
+            "baseline": 9,
+            "a3": 6
+          },
+          "timing": {
+            "a3": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 1,
+              "arm_rank_correlation": null,
+              "discordant": 1,
+              "rescues": 1,
+              "losses": 0,
+              "paired_auc": null
+            },
+            "a6": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 0,
+              "arm_rank_correlation": null,
+              "discordant": 1,
+              "rescues": 1,
+              "losses": 0,
+              "paired_auc": null
+            }
+          }
+        },
+        "1850102": {
+          "n": 23,
+          "baseline": 16,
+          "a3": 18,
+          "a6": 17,
+          "completed": 16,
+          "gains": 0,
+          "losses": 0,
+          "oracle": 19,
+          "choices": {
+            "baseline": 23
+          },
+          "timing": {
+            "a3": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 1,
+              "arm_rank_correlation": null,
+              "discordant": 2,
+              "rescues": 2,
+              "losses": 0,
+              "paired_auc": null
+            },
+            "a6": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 0,
+              "arm_rank_correlation": null,
+              "discordant": 1,
+              "rescues": 1,
+              "losses": 0,
+              "paired_auc": null
+            }
+          }
+        },
+        "1850103": {
+          "n": 24,
+          "baseline": 11,
+          "a3": 12,
+          "a6": 10,
+          "completed": 11,
+          "gains": 0,
+          "losses": 0,
+          "oracle": 18,
+          "choices": {
+            "baseline": 24
+          },
+          "timing": {
+            "a3": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 0,
+              "arm_rank_correlation": null,
+              "discordant": 7,
+              "rescues": 4,
+              "losses": 3,
+              "paired_auc": 0.5
+            },
+            "a6": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 1,
+              "arm_rank_correlation": null,
+              "discordant": 9,
+              "rescues": 4,
+              "losses": 5,
+              "paired_auc": 0.39999999999999997
+            }
+          }
+        },
+        "1850104": {
+          "n": 24,
+          "baseline": 19,
+          "a3": 18,
+          "a6": 18,
+          "completed": 19,
+          "gains": 0,
+          "losses": 0,
+          "oracle": 19,
+          "choices": {
+            "baseline": 23,
+            "a3": 1
+          },
+          "timing": {
+            "a3": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 0,
+              "arm_rank_correlation": null,
+              "discordant": 1,
+              "rescues": 0,
+              "losses": 1,
+              "paired_auc": null
+            },
+            "a6": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 1,
+              "arm_rank_correlation": null,
+              "discordant": 1,
+              "rescues": 0,
+              "losses": 1,
+              "paired_auc": null
+            }
+          }
+        },
+        "1850105": {
+          "n": 24,
+          "baseline": 24,
+          "a3": 24,
+          "a6": 24,
+          "completed": 24,
+          "gains": 0,
+          "losses": 0,
+          "oracle": 24,
+          "choices": {
+            "baseline": 24
+          },
+          "timing": {
+            "a3": {
+              "arms": 1,
+              "non_tie_arms": 0,
+              "arm_sign_correct": 0,
+              "arm_rank_correlation": null,
+              "discordant": 0,
+              "rescues": 0,
+              "losses": 0,
+              "paired_auc": null
+            },
+            "a6": {
+              "arms": 1,
+              "non_tie_arms": 0,
+              "arm_sign_correct": 0,
+              "arm_rank_correlation": null,
+              "discordant": 0,
+              "rescues": 0,
+              "losses": 0,
+              "paired_auc": null
+            }
+          }
+        },
+        "1850106": {
+          "n": 24,
+          "baseline": 23,
+          "a3": 23,
+          "a6": 23,
+          "completed": 23,
+          "gains": 0,
+          "losses": 0,
+          "oracle": 23,
+          "choices": {
+            "baseline": 24
+          },
+          "timing": {
+            "a3": {
+              "arms": 1,
+              "non_tie_arms": 0,
+              "arm_sign_correct": 0,
+              "arm_rank_correlation": null,
+              "discordant": 0,
+              "rescues": 0,
+              "losses": 0,
+              "paired_auc": null
+            },
+            "a6": {
+              "arms": 1,
+              "non_tie_arms": 0,
+              "arm_sign_correct": 0,
+              "arm_rank_correlation": null,
+              "discordant": 0,
+              "rescues": 0,
+              "losses": 0,
+              "paired_auc": null
+            }
+          }
+        },
+        "1850107": {
+          "n": 24,
+          "baseline": 20,
+          "a3": 19,
+          "a6": 18,
+          "completed": 20,
+          "gains": 0,
+          "losses": 0,
+          "oracle": 20,
+          "choices": {
+            "baseline": 24
+          },
+          "timing": {
+            "a3": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 0,
+              "arm_rank_correlation": null,
+              "discordant": 1,
+              "rescues": 0,
+              "losses": 1,
+              "paired_auc": null
+            },
+            "a6": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 0,
+              "arm_rank_correlation": null,
+              "discordant": 2,
+              "rescues": 0,
+              "losses": 2,
+              "paired_auc": null
+            }
+          }
+        },
+        "1850108": {
+          "n": 24,
+          "baseline": 21,
+          "a3": 22,
+          "a6": 22,
+          "completed": 22,
+          "gains": 1,
+          "losses": 0,
+          "oracle": 22,
+          "choices": {
+            "a3": 12,
+            "baseline": 12
+          },
+          "timing": {
+            "a3": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 1,
+              "arm_rank_correlation": null,
+              "discordant": 1,
+              "rescues": 1,
+              "losses": 0,
+              "paired_auc": null
+            },
+            "a6": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 1,
+              "arm_rank_correlation": null,
+              "discordant": 1,
+              "rescues": 1,
+              "losses": 0,
+              "paired_auc": null
+            }
+          }
+        },
+        "1850109": {
+          "n": 24,
+          "baseline": 20,
+          "a3": 17,
+          "a6": 18,
+          "completed": 20,
+          "gains": 0,
+          "losses": 0,
+          "oracle": 20,
+          "choices": {
+            "baseline": 24
+          },
+          "timing": {
+            "a3": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 1,
+              "arm_rank_correlation": null,
+              "discordant": 3,
+              "rescues": 0,
+              "losses": 3,
+              "paired_auc": null
+            },
+            "a6": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 1,
+              "arm_rank_correlation": null,
+              "discordant": 2,
+              "rescues": 0,
+              "losses": 2,
+              "paired_auc": null
+            }
+          }
+        },
+        "1850110": {
+          "n": 24,
+          "baseline": 15,
+          "a3": 18,
+          "a6": 17,
+          "completed": 15,
+          "gains": 0,
+          "losses": 0,
+          "oracle": 18,
+          "choices": {
+            "baseline": 22,
+            "a6": 1,
+            "a3": 1
+          },
+          "timing": {
+            "a3": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 1,
+              "arm_rank_correlation": null,
+              "discordant": 3,
+              "rescues": 3,
+              "losses": 0,
+              "paired_auc": null
+            },
+            "a6": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 1,
+              "arm_rank_correlation": null,
+              "discordant": 2,
+              "rescues": 2,
+              "losses": 0,
+              "paired_auc": null
+            }
+          }
+        },
+        "1850111": {
+          "n": 24,
+          "baseline": 16,
+          "a3": 12,
+          "a6": 14,
+          "completed": 16,
+          "gains": 0,
+          "losses": 0,
+          "oracle": 17,
+          "choices": {
+            "baseline": 24
+          },
+          "timing": {
+            "a3": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 1,
+              "arm_rank_correlation": null,
+              "discordant": 4,
+              "rescues": 0,
+              "losses": 4,
+              "paired_auc": null
+            },
+            "a6": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 1,
+              "arm_rank_correlation": null,
+              "discordant": 4,
+              "rescues": 1,
+              "losses": 3,
+              "paired_auc": 0.6666666666666667
+            }
+          }
+        },
+        "1850112": {
+          "n": 24,
+          "baseline": 8,
+          "a3": 7,
+          "a6": 7,
+          "completed": 8,
+          "gains": 0,
+          "losses": 0,
+          "oracle": 8,
+          "choices": {
+            "baseline": 24
+          },
+          "timing": {
+            "a3": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 1,
+              "arm_rank_correlation": null,
+              "discordant": 1,
+              "rescues": 0,
+              "losses": 1,
+              "paired_auc": null
+            },
+            "a6": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 1,
+              "arm_rank_correlation": null,
+              "discordant": 1,
+              "rescues": 0,
+              "losses": 1,
+              "paired_auc": null
+            }
+          }
+        },
+        "1850113": {
+          "n": 24,
+          "baseline": 4,
+          "a3": 4,
+          "a6": 4,
+          "completed": 4,
+          "gains": 0,
+          "losses": 0,
+          "oracle": 4,
+          "choices": {
+            "baseline": 24
+          },
+          "timing": {
+            "a3": {
+              "arms": 1,
+              "non_tie_arms": 0,
+              "arm_sign_correct": 0,
+              "arm_rank_correlation": null,
+              "discordant": 0,
+              "rescues": 0,
+              "losses": 0,
+              "paired_auc": null
+            },
+            "a6": {
+              "arms": 1,
+              "non_tie_arms": 0,
+              "arm_sign_correct": 0,
+              "arm_rank_correlation": null,
+              "discordant": 0,
+              "rescues": 0,
+              "losses": 0,
+              "paired_auc": null
+            }
+          }
+        },
+        "1850114": {
+          "n": 24,
+          "baseline": 0,
+          "a3": 0,
+          "a6": 0,
+          "completed": 0,
+          "gains": 0,
+          "losses": 0,
+          "oracle": 0,
+          "choices": {
+            "baseline": 24
+          },
+          "timing": {
+            "a3": {
+              "arms": 1,
+              "non_tie_arms": 0,
+              "arm_sign_correct": 0,
+              "arm_rank_correlation": null,
+              "discordant": 0,
+              "rescues": 0,
+              "losses": 0,
+              "paired_auc": null
+            },
+            "a6": {
+              "arms": 1,
+              "non_tie_arms": 0,
+              "arm_sign_correct": 0,
+              "arm_rank_correlation": null,
+              "discordant": 0,
+              "rescues": 0,
+              "losses": 0,
+              "paired_auc": null
+            }
+          }
+        },
+        "1850115": {
+          "n": 24,
+          "baseline": 5,
+          "a3": 1,
+          "a6": 1,
+          "completed": 5,
+          "gains": 0,
+          "losses": 0,
+          "oracle": 5,
+          "choices": {
+            "baseline": 24
+          },
+          "timing": {
+            "a3": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 0,
+              "arm_rank_correlation": null,
+              "discordant": 4,
+              "rescues": 0,
+              "losses": 4,
+              "paired_auc": null
+            },
+            "a6": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 1,
+              "arm_rank_correlation": null,
+              "discordant": 4,
+              "rescues": 0,
+              "losses": 4,
+              "paired_auc": null
+            }
+          }
+        }
+      }
+    },
+    "E187": {
+      "overall": {
+        "n": 283,
+        "baseline": 159,
+        "a3": 160,
+        "a6": 150,
+        "completed": 161,
+        "gains": 3,
+        "losses": 1,
+        "oracle": 214,
+        "choices": {
+          "baseline": 267,
+          "a3": 15,
+          "a6": 1
+        },
+        "timing": {
+          "a3": {
+            "arms": 3,
+            "non_tie_arms": 3,
+            "arm_sign_correct": 2,
+            "arm_rank_correlation": 1.0,
+            "discordant": 83,
+            "rescues": 42,
+            "losses": 41,
+            "paired_auc": 0.556910569105691
+          },
+          "a6": {
+            "arms": 3,
+            "non_tie_arms": 3,
+            "arm_sign_correct": 3,
+            "arm_rank_correlation": 0.5,
+            "discordant": 77,
+            "rescues": 34,
+            "losses": 43,
+            "paired_auc": 0.5574555403556771
+          }
+        }
+      },
+      "by_arm": {
+        "1850102": {
+          "n": 91,
+          "baseline": 55,
+          "a3": 50,
+          "a6": 53,
+          "completed": 56,
+          "gains": 1,
+          "losses": 0,
+          "oracle": 67,
+          "choices": {
+            "baseline": 89,
+            "a3": 2
+          },
+          "timing": {
+            "a3": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 0,
+              "arm_rank_correlation": null,
+              "discordant": 19,
+              "rescues": 7,
+              "losses": 12,
+              "paired_auc": 0.6309523809523809
+            },
+            "a6": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 1,
+              "arm_rank_correlation": null,
+              "discordant": 20,
+              "rescues": 9,
+              "losses": 11,
+              "paired_auc": 0.3838383838383838
+            }
+          }
+        },
+        "1850103": {
+          "n": 96,
+          "baseline": 50,
+          "a3": 42,
+          "a6": 39,
+          "completed": 50,
+          "gains": 0,
+          "losses": 0,
+          "oracle": 75,
+          "choices": {
+            "baseline": 96
+          },
+          "timing": {
+            "a3": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 1,
+              "arm_rank_correlation": null,
+              "discordant": 44,
+              "rescues": 18,
+              "losses": 26,
+              "paired_auc": 0.5363247863247864
+            },
+            "a6": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 1,
+              "arm_rank_correlation": null,
+              "discordant": 47,
+              "rescues": 18,
+              "losses": 29,
+              "paired_auc": 0.5306513409961686
+            }
+          }
+        },
+        "1850110": {
+          "n": 96,
+          "baseline": 54,
+          "a3": 68,
+          "a6": 58,
+          "completed": 55,
+          "gains": 2,
+          "losses": 1,
+          "oracle": 72,
+          "choices": {
+            "baseline": 82,
+            "a3": 13,
+            "a6": 1
+          },
+          "timing": {
+            "a3": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 1,
+              "arm_rank_correlation": null,
+              "discordant": 20,
+              "rescues": 17,
+              "losses": 3,
+              "paired_auc": 0.37254901960784315
+            },
+            "a6": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 1,
+              "arm_rank_correlation": null,
+              "discordant": 10,
+              "rescues": 7,
+              "losses": 3,
+              "paired_auc": 0.6190476190476191
+            }
+          }
+        }
+      }
+    },
+    "Fresh": {
+      "overall": {
+        "n": 71,
+        "baseline": 36,
+        "a3": 34,
+        "a6": 24,
+        "completed": 36,
+        "gains": 0,
+        "losses": 0,
+        "oracle": 50,
+        "choices": {
+          "baseline": 70,
+          "a6": 1
+        },
+        "timing": {
+          "a3": {
+            "arms": 3,
+            "non_tie_arms": 3,
+            "arm_sign_correct": 2,
+            "arm_rank_correlation": 1.0,
+            "discordant": 28,
+            "rescues": 13,
+            "losses": 15,
+            "paired_auc": 0.6923076923076923
+          },
+          "a6": {
+            "arms": 3,
+            "non_tie_arms": 3,
+            "arm_sign_correct": 3,
+            "arm_rank_correlation": 0.5,
+            "discordant": 24,
+            "rescues": 6,
+            "losses": 18,
+            "paired_auc": 0.888888888888889
+          }
+        }
+      },
+      "by_arm": {
+        "1850102": {
+          "n": 23,
+          "baseline": 17,
+          "a3": 13,
+          "a6": 11,
+          "completed": 17,
+          "gains": 0,
+          "losses": 0,
+          "oracle": 18,
+          "choices": {
+            "baseline": 23
+          },
+          "timing": {
+            "a3": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 0,
+              "arm_rank_correlation": null,
+              "discordant": 6,
+              "rescues": 1,
+              "losses": 5,
+              "paired_auc": 0.0
+            },
+            "a6": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 1,
+              "arm_rank_correlation": null,
+              "discordant": 6,
+              "rescues": 0,
+              "losses": 6,
+              "paired_auc": null
+            }
+          }
+        },
+        "1850103": {
+          "n": 24,
+          "baseline": 13,
+          "a3": 5,
+          "a6": 2,
+          "completed": 13,
+          "gains": 0,
+          "losses": 0,
+          "oracle": 16,
+          "choices": {
+            "baseline": 24
+          },
+          "timing": {
+            "a3": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 1,
+              "arm_rank_correlation": null,
+              "discordant": 12,
+              "rescues": 2,
+              "losses": 10,
+              "paired_auc": 0.9
+            },
+            "a6": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 1,
+              "arm_rank_correlation": null,
+              "discordant": 13,
+              "rescues": 1,
+              "losses": 12,
+              "paired_auc": 0.75
+            }
+          }
+        },
+        "1850110": {
+          "n": 24,
+          "baseline": 6,
+          "a3": 16,
+          "a6": 11,
+          "completed": 6,
+          "gains": 0,
+          "losses": 0,
+          "oracle": 16,
+          "choices": {
+            "baseline": 23,
+            "a6": 1
+          },
+          "timing": {
+            "a3": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 1,
+              "arm_rank_correlation": null,
+              "discordant": 10,
+              "rescues": 10,
+              "losses": 0,
+              "paired_auc": null
+            },
+            "a6": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 1,
+              "arm_rank_correlation": null,
+              "discordant": 5,
+              "rescues": 5,
+              "losses": 0,
+              "paired_auc": null
+            }
+          }
+        }
+      }
+    }
+  },
+  "commands_only": {
+    "E185": {
+      "overall": {
+        "n": 374,
+        "baseline": 239,
+        "a3": 232,
+        "a6": 230,
+        "completed": 238,
+        "gains": 1,
+        "losses": 2,
+        "oracle": 255,
+        "choices": {
+          "baseline": 342,
+          "a6": 3,
+          "a3": 29
+        },
+        "timing": {
+          "a3": {
+            "arms": 16,
+            "non_tie_arms": 12,
+            "arm_sign_correct": 6,
+            "arm_rank_correlation": -0.4051369812030883,
+            "discordant": 29,
+            "rescues": 11,
+            "losses": 18,
+            "paired_auc": 0.4242424242424242
+          },
+          "a6": {
+            "arms": 16,
+            "non_tie_arms": 12,
+            "arm_sign_correct": 8,
+            "arm_rank_correlation": -0.3473614418809252,
+            "discordant": 29,
+            "rescues": 10,
+            "losses": 19,
+            "paired_auc": 0.49473684210526314
+          }
+        }
+      },
+      "by_arm": {
+        "1850100": {
+          "n": 24,
+          "baseline": 24,
+          "a3": 23,
+          "a6": 23,
+          "completed": 24,
+          "gains": 0,
+          "losses": 0,
+          "oracle": 24,
+          "choices": {
+            "baseline": 24
+          },
+          "timing": {
+            "a3": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 1,
+              "arm_rank_correlation": null,
+              "discordant": 1,
+              "rescues": 0,
+              "losses": 1,
+              "paired_auc": null
+            },
+            "a6": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 1,
+              "arm_rank_correlation": null,
+              "discordant": 1,
+              "rescues": 0,
+              "losses": 1,
+              "paired_auc": null
+            }
+          }
+        },
+        "1850101": {
+          "n": 15,
+          "baseline": 13,
+          "a3": 14,
+          "a6": 14,
+          "completed": 13,
+          "gains": 0,
+          "losses": 0,
+          "oracle": 14,
+          "choices": {
+            "baseline": 15
+          },
+          "timing": {
+            "a3": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 0,
+              "arm_rank_correlation": null,
+              "discordant": 1,
+              "rescues": 1,
+              "losses": 0,
+              "paired_auc": null
+            },
+            "a6": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 0,
+              "arm_rank_correlation": null,
+              "discordant": 1,
+              "rescues": 1,
+              "losses": 0,
+              "paired_auc": null
+            }
+          }
+        },
+        "1850102": {
+          "n": 23,
+          "baseline": 16,
+          "a3": 18,
+          "a6": 17,
+          "completed": 16,
+          "gains": 0,
+          "losses": 0,
+          "oracle": 19,
+          "choices": {
+            "baseline": 23
+          },
+          "timing": {
+            "a3": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 0,
+              "arm_rank_correlation": null,
+              "discordant": 2,
+              "rescues": 2,
+              "losses": 0,
+              "paired_auc": null
+            },
+            "a6": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 0,
+              "arm_rank_correlation": null,
+              "discordant": 1,
+              "rescues": 1,
+              "losses": 0,
+              "paired_auc": null
+            }
+          }
+        },
+        "1850103": {
+          "n": 24,
+          "baseline": 11,
+          "a3": 12,
+          "a6": 10,
+          "completed": 11,
+          "gains": 0,
+          "losses": 0,
+          "oracle": 18,
+          "choices": {
+            "baseline": 24
+          },
+          "timing": {
+            "a3": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 0,
+              "arm_rank_correlation": null,
+              "discordant": 7,
+              "rescues": 4,
+              "losses": 3,
+              "paired_auc": 0.6666666666666667
+            },
+            "a6": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 1,
+              "arm_rank_correlation": null,
+              "discordant": 9,
+              "rescues": 4,
+              "losses": 5,
+              "paired_auc": 0.45
+            }
+          }
+        },
+        "1850104": {
+          "n": 24,
+          "baseline": 19,
+          "a3": 18,
+          "a6": 18,
+          "completed": 19,
+          "gains": 0,
+          "losses": 0,
+          "oracle": 19,
+          "choices": {
+            "baseline": 23,
+            "a6": 1
+          },
+          "timing": {
+            "a3": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 1,
+              "arm_rank_correlation": null,
+              "discordant": 1,
+              "rescues": 0,
+              "losses": 1,
+              "paired_auc": null
+            },
+            "a6": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 1,
+              "arm_rank_correlation": null,
+              "discordant": 1,
+              "rescues": 0,
+              "losses": 1,
+              "paired_auc": null
+            }
+          }
+        },
+        "1850105": {
+          "n": 24,
+          "baseline": 24,
+          "a3": 24,
+          "a6": 24,
+          "completed": 24,
+          "gains": 0,
+          "losses": 0,
+          "oracle": 24,
+          "choices": {
+            "baseline": 24
+          },
+          "timing": {
+            "a3": {
+              "arms": 1,
+              "non_tie_arms": 0,
+              "arm_sign_correct": 0,
+              "arm_rank_correlation": null,
+              "discordant": 0,
+              "rescues": 0,
+              "losses": 0,
+              "paired_auc": null
+            },
+            "a6": {
+              "arms": 1,
+              "non_tie_arms": 0,
+              "arm_sign_correct": 0,
+              "arm_rank_correlation": null,
+              "discordant": 0,
+              "rescues": 0,
+              "losses": 0,
+              "paired_auc": null
+            }
+          }
+        },
+        "1850106": {
+          "n": 24,
+          "baseline": 23,
+          "a3": 23,
+          "a6": 23,
+          "completed": 23,
+          "gains": 0,
+          "losses": 0,
+          "oracle": 23,
+          "choices": {
+            "baseline": 24
+          },
+          "timing": {
+            "a3": {
+              "arms": 1,
+              "non_tie_arms": 0,
+              "arm_sign_correct": 0,
+              "arm_rank_correlation": null,
+              "discordant": 0,
+              "rescues": 0,
+              "losses": 0,
+              "paired_auc": null
+            },
+            "a6": {
+              "arms": 1,
+              "non_tie_arms": 0,
+              "arm_sign_correct": 0,
+              "arm_rank_correlation": null,
+              "discordant": 0,
+              "rescues": 0,
+              "losses": 0,
+              "paired_auc": null
+            }
+          }
+        },
+        "1850107": {
+          "n": 24,
+          "baseline": 20,
+          "a3": 19,
+          "a6": 18,
+          "completed": 20,
+          "gains": 0,
+          "losses": 0,
+          "oracle": 20,
+          "choices": {
+            "baseline": 24
+          },
+          "timing": {
+            "a3": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 1,
+              "arm_rank_correlation": null,
+              "discordant": 1,
+              "rescues": 0,
+              "losses": 1,
+              "paired_auc": null
+            },
+            "a6": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 1,
+              "arm_rank_correlation": null,
+              "discordant": 2,
+              "rescues": 0,
+              "losses": 2,
+              "paired_auc": null
+            }
+          }
+        },
+        "1850108": {
+          "n": 24,
+          "baseline": 21,
+          "a3": 22,
+          "a6": 22,
+          "completed": 22,
+          "gains": 1,
+          "losses": 0,
+          "oracle": 22,
+          "choices": {
+            "baseline": 14,
+            "a3": 10
+          },
+          "timing": {
+            "a3": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 1,
+              "arm_rank_correlation": null,
+              "discordant": 1,
+              "rescues": 1,
+              "losses": 0,
+              "paired_auc": null
+            },
+            "a6": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 1,
+              "arm_rank_correlation": null,
+              "discordant": 1,
+              "rescues": 1,
+              "losses": 0,
+              "paired_auc": null
+            }
+          }
+        },
+        "1850109": {
+          "n": 24,
+          "baseline": 20,
+          "a3": 17,
+          "a6": 18,
+          "completed": 20,
+          "gains": 0,
+          "losses": 0,
+          "oracle": 20,
+          "choices": {
+            "baseline": 24
+          },
+          "timing": {
+            "a3": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 0,
+              "arm_rank_correlation": null,
+              "discordant": 3,
+              "rescues": 0,
+              "losses": 3,
+              "paired_auc": null
+            },
+            "a6": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 1,
+              "arm_rank_correlation": null,
+              "discordant": 2,
+              "rescues": 0,
+              "losses": 2,
+              "paired_auc": null
+            }
+          }
+        },
+        "1850110": {
+          "n": 24,
+          "baseline": 15,
+          "a3": 18,
+          "a6": 17,
+          "completed": 15,
+          "gains": 0,
+          "losses": 0,
+          "oracle": 18,
+          "choices": {
+            "baseline": 22,
+            "a6": 1,
+            "a3": 1
+          },
+          "timing": {
+            "a3": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 0,
+              "arm_rank_correlation": null,
+              "discordant": 3,
+              "rescues": 3,
+              "losses": 0,
+              "paired_auc": null
+            },
+            "a6": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 0,
+              "arm_rank_correlation": null,
+              "discordant": 2,
+              "rescues": 2,
+              "losses": 0,
+              "paired_auc": null
+            }
+          }
+        },
+        "1850111": {
+          "n": 24,
+          "baseline": 16,
+          "a3": 12,
+          "a6": 14,
+          "completed": 16,
+          "gains": 0,
+          "losses": 0,
+          "oracle": 17,
+          "choices": {
+            "baseline": 24
+          },
+          "timing": {
+            "a3": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 1,
+              "arm_rank_correlation": null,
+              "discordant": 4,
+              "rescues": 0,
+              "losses": 4,
+              "paired_auc": null
+            },
+            "a6": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 1,
+              "arm_rank_correlation": null,
+              "discordant": 4,
+              "rescues": 1,
+              "losses": 3,
+              "paired_auc": 0.6666666666666667
+            }
+          }
+        },
+        "1850112": {
+          "n": 24,
+          "baseline": 8,
+          "a3": 7,
+          "a6": 7,
+          "completed": 8,
+          "gains": 0,
+          "losses": 0,
+          "oracle": 8,
+          "choices": {
+            "baseline": 24
+          },
+          "timing": {
+            "a3": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 1,
+              "arm_rank_correlation": null,
+              "discordant": 1,
+              "rescues": 0,
+              "losses": 1,
+              "paired_auc": null
+            },
+            "a6": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 1,
+              "arm_rank_correlation": null,
+              "discordant": 1,
+              "rescues": 0,
+              "losses": 1,
+              "paired_auc": null
+            }
+          }
+        },
+        "1850113": {
+          "n": 24,
+          "baseline": 4,
+          "a3": 4,
+          "a6": 4,
+          "completed": 4,
+          "gains": 0,
+          "losses": 0,
+          "oracle": 4,
+          "choices": {
+            "baseline": 23,
+            "a3": 1
+          },
+          "timing": {
+            "a3": {
+              "arms": 1,
+              "non_tie_arms": 0,
+              "arm_sign_correct": 0,
+              "arm_rank_correlation": null,
+              "discordant": 0,
+              "rescues": 0,
+              "losses": 0,
+              "paired_auc": null
+            },
+            "a6": {
+              "arms": 1,
+              "non_tie_arms": 0,
+              "arm_sign_correct": 0,
+              "arm_rank_correlation": null,
+              "discordant": 0,
+              "rescues": 0,
+              "losses": 0,
+              "paired_auc": null
+            }
+          }
+        },
+        "1850114": {
+          "n": 24,
+          "baseline": 0,
+          "a3": 0,
+          "a6": 0,
+          "completed": 0,
+          "gains": 0,
+          "losses": 0,
+          "oracle": 0,
+          "choices": {
+            "baseline": 23,
+            "a6": 1
+          },
+          "timing": {
+            "a3": {
+              "arms": 1,
+              "non_tie_arms": 0,
+              "arm_sign_correct": 0,
+              "arm_rank_correlation": null,
+              "discordant": 0,
+              "rescues": 0,
+              "losses": 0,
+              "paired_auc": null
+            },
+            "a6": {
+              "arms": 1,
+              "non_tie_arms": 0,
+              "arm_sign_correct": 0,
+              "arm_rank_correlation": null,
+              "discordant": 0,
+              "rescues": 0,
+              "losses": 0,
+              "paired_auc": null
+            }
+          }
+        },
+        "1850115": {
+          "n": 24,
+          "baseline": 5,
+          "a3": 1,
+          "a6": 1,
+          "completed": 3,
+          "gains": 0,
+          "losses": 2,
+          "oracle": 5,
+          "choices": {
+            "a3": 17,
+            "baseline": 7
+          },
+          "timing": {
+            "a3": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 0,
+              "arm_rank_correlation": null,
+              "discordant": 4,
+              "rescues": 0,
+              "losses": 4,
+              "paired_auc": null
+            },
+            "a6": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 0,
+              "arm_rank_correlation": null,
+              "discordant": 4,
+              "rescues": 0,
+              "losses": 4,
+              "paired_auc": null
+            }
+          }
+        }
+      }
+    },
+    "E187": {
+      "overall": {
+        "n": 283,
+        "baseline": 159,
+        "a3": 160,
+        "a6": 150,
+        "completed": 160,
+        "gains": 1,
+        "losses": 0,
+        "oracle": 214,
+        "choices": {
+          "baseline": 278,
+          "a6": 5
+        },
+        "timing": {
+          "a3": {
+            "arms": 3,
+            "non_tie_arms": 3,
+            "arm_sign_correct": 2,
+            "arm_rank_correlation": 0.5,
+            "discordant": 83,
+            "rescues": 42,
+            "losses": 41,
+            "paired_auc": 0.6759581881533101
+          },
+          "a6": {
+            "arms": 3,
+            "non_tie_arms": 3,
+            "arm_sign_correct": 2,
+            "arm_rank_correlation": 0.5,
+            "discordant": 77,
+            "rescues": 34,
+            "losses": 43,
+            "paired_auc": 0.5690834473324213
+          }
+        }
+      },
+      "by_arm": {
+        "1850102": {
+          "n": 91,
+          "baseline": 55,
+          "a3": 50,
+          "a6": 53,
+          "completed": 55,
+          "gains": 0,
+          "losses": 0,
+          "oracle": 67,
+          "choices": {
+            "baseline": 91
+          },
+          "timing": {
+            "a3": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 1,
+              "arm_rank_correlation": null,
+              "discordant": 19,
+              "rescues": 7,
+              "losses": 12,
+              "paired_auc": 0.40476190476190477
+            },
+            "a6": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 1,
+              "arm_rank_correlation": null,
+              "discordant": 20,
+              "rescues": 9,
+              "losses": 11,
+              "paired_auc": 0.43434343434343436
+            }
+          }
+        },
+        "1850103": {
+          "n": 96,
+          "baseline": 50,
+          "a3": 42,
+          "a6": 39,
+          "completed": 50,
+          "gains": 0,
+          "losses": 0,
+          "oracle": 75,
+          "choices": {
+            "baseline": 96
+          },
+          "timing": {
+            "a3": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 1,
+              "arm_rank_correlation": null,
+              "discordant": 44,
+              "rescues": 18,
+              "losses": 26,
+              "paired_auc": 0.7457264957264957
+            },
+            "a6": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 1,
+              "arm_rank_correlation": null,
+              "discordant": 47,
+              "rescues": 18,
+              "losses": 29,
+              "paired_auc": 0.6168582375478927
+            }
+          }
+        },
+        "1850110": {
+          "n": 96,
+          "baseline": 54,
+          "a3": 68,
+          "a6": 58,
+          "completed": 55,
+          "gains": 1,
+          "losses": 0,
+          "oracle": 72,
+          "choices": {
+            "baseline": 91,
+            "a6": 5
+          },
+          "timing": {
+            "a3": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 0,
+              "arm_rank_correlation": null,
+              "discordant": 20,
+              "rescues": 17,
+              "losses": 3,
+              "paired_auc": 0.5882352941176471
+            },
+            "a6": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 0,
+              "arm_rank_correlation": null,
+              "discordant": 10,
+              "rescues": 7,
+              "losses": 3,
+              "paired_auc": 0.5238095238095238
+            }
+          }
+        }
+      }
+    },
+    "Fresh": {
+      "overall": {
+        "n": 71,
+        "baseline": 36,
+        "a3": 34,
+        "a6": 24,
+        "completed": 36,
+        "gains": 0,
+        "losses": 0,
+        "oracle": 50,
+        "choices": {
+          "baseline": 70,
+          "a3": 1
+        },
+        "timing": {
+          "a3": {
+            "arms": 3,
+            "non_tie_arms": 3,
+            "arm_sign_correct": 2,
+            "arm_rank_correlation": 0.5,
+            "discordant": 28,
+            "rescues": 13,
+            "losses": 15,
+            "paired_auc": 0.8205128205128206
+          },
+          "a6": {
+            "arms": 3,
+            "non_tie_arms": 3,
+            "arm_sign_correct": 2,
+            "arm_rank_correlation": 0.5,
+            "discordant": 24,
+            "rescues": 6,
+            "losses": 18,
+            "paired_auc": 0.9537037037037037
+          }
+        }
+      },
+      "by_arm": {
+        "1850102": {
+          "n": 23,
+          "baseline": 17,
+          "a3": 13,
+          "a6": 11,
+          "completed": 17,
+          "gains": 0,
+          "losses": 0,
+          "oracle": 18,
+          "choices": {
+            "baseline": 23
+          },
+          "timing": {
+            "a3": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 1,
+              "arm_rank_correlation": null,
+              "discordant": 6,
+              "rescues": 1,
+              "losses": 5,
+              "paired_auc": 0.19999999999999996
+            },
+            "a6": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 1,
+              "arm_rank_correlation": null,
+              "discordant": 6,
+              "rescues": 0,
+              "losses": 6,
+              "paired_auc": null
+            }
+          }
+        },
+        "1850103": {
+          "n": 24,
+          "baseline": 13,
+          "a3": 5,
+          "a6": 2,
+          "completed": 13,
+          "gains": 0,
+          "losses": 0,
+          "oracle": 16,
+          "choices": {
+            "baseline": 24
+          },
+          "timing": {
+            "a3": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 1,
+              "arm_rank_correlation": null,
+              "discordant": 12,
+              "rescues": 2,
+              "losses": 10,
+              "paired_auc": 0.75
+            },
+            "a6": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 1,
+              "arm_rank_correlation": null,
+              "discordant": 13,
+              "rescues": 1,
+              "losses": 12,
+              "paired_auc": 0.8333333333333334
+            }
+          }
+        },
+        "1850110": {
+          "n": 24,
+          "baseline": 6,
+          "a3": 16,
+          "a6": 11,
+          "completed": 6,
+          "gains": 0,
+          "losses": 0,
+          "oracle": 16,
+          "choices": {
+            "baseline": 23,
+            "a3": 1
+          },
+          "timing": {
+            "a3": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 0,
+              "arm_rank_correlation": null,
+              "discordant": 10,
+              "rescues": 10,
+              "losses": 0,
+              "paired_auc": null
+            },
+            "a6": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 0,
+              "arm_rank_correlation": null,
+              "discordant": 5,
+              "rescues": 5,
+              "losses": 0,
+              "paired_auc": null
+            }
+          }
+        }
+      }
+    }
+  },
+  "descent_only": {
+    "E185": {
+      "overall": {
+        "n": 374,
+        "baseline": 239,
+        "a3": 232,
+        "a6": 230,
+        "completed": 238,
+        "gains": 3,
+        "losses": 4,
+        "oracle": 255,
+        "choices": {
+          "baseline": 318,
+          "a3": 39,
+          "a6": 17
+        },
+        "timing": {
+          "a3": {
+            "arms": 16,
+            "non_tie_arms": 12,
+            "arm_sign_correct": 6,
+            "arm_rank_correlation": -0.0014949704103434992,
+            "discordant": 29,
+            "rescues": 11,
+            "losses": 18,
+            "paired_auc": 0.6464646464646464
+          },
+          "a6": {
+            "arms": 16,
+            "non_tie_arms": 12,
+            "arm_sign_correct": 7,
+            "arm_rank_correlation": -0.1003155888190603,
+            "discordant": 29,
+            "rescues": 10,
+            "losses": 19,
+            "paired_auc": 0.5421052631578948
+          }
+        }
+      },
+      "by_arm": {
+        "1850100": {
+          "n": 24,
+          "baseline": 24,
+          "a3": 23,
+          "a6": 23,
+          "completed": 24,
+          "gains": 0,
+          "losses": 0,
+          "oracle": 24,
+          "choices": {
+            "baseline": 20,
+            "a3": 4
+          },
+          "timing": {
+            "a3": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 0,
+              "arm_rank_correlation": null,
+              "discordant": 1,
+              "rescues": 0,
+              "losses": 1,
+              "paired_auc": null
+            },
+            "a6": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 1,
+              "arm_rank_correlation": null,
+              "discordant": 1,
+              "rescues": 0,
+              "losses": 1,
+              "paired_auc": null
+            }
+          }
+        },
+        "1850101": {
+          "n": 15,
+          "baseline": 13,
+          "a3": 14,
+          "a6": 14,
+          "completed": 13,
+          "gains": 0,
+          "losses": 0,
+          "oracle": 14,
+          "choices": {
+            "a6": 2,
+            "baseline": 13
+          },
+          "timing": {
+            "a3": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 0,
+              "arm_rank_correlation": null,
+              "discordant": 1,
+              "rescues": 1,
+              "losses": 0,
+              "paired_auc": null
+            },
+            "a6": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 0,
+              "arm_rank_correlation": null,
+              "discordant": 1,
+              "rescues": 1,
+              "losses": 0,
+              "paired_auc": null
+            }
+          }
+        },
+        "1850102": {
+          "n": 23,
+          "baseline": 16,
+          "a3": 18,
+          "a6": 17,
+          "completed": 18,
+          "gains": 2,
+          "losses": 0,
+          "oracle": 19,
+          "choices": {
+            "baseline": 19,
+            "a6": 3,
+            "a3": 1
+          },
+          "timing": {
+            "a3": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 0,
+              "arm_rank_correlation": null,
+              "discordant": 2,
+              "rescues": 2,
+              "losses": 0,
+              "paired_auc": null
+            },
+            "a6": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 0,
+              "arm_rank_correlation": null,
+              "discordant": 1,
+              "rescues": 1,
+              "losses": 0,
+              "paired_auc": null
+            }
+          }
+        },
+        "1850103": {
+          "n": 24,
+          "baseline": 11,
+          "a3": 12,
+          "a6": 10,
+          "completed": 11,
+          "gains": 0,
+          "losses": 0,
+          "oracle": 18,
+          "choices": {
+            "baseline": 24
+          },
+          "timing": {
+            "a3": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 0,
+              "arm_rank_correlation": null,
+              "discordant": 7,
+              "rescues": 4,
+              "losses": 3,
+              "paired_auc": 0.6666666666666667
+            },
+            "a6": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 1,
+              "arm_rank_correlation": null,
+              "discordant": 9,
+              "rescues": 4,
+              "losses": 5,
+              "paired_auc": 0.8
+            }
+          }
+        },
+        "1850104": {
+          "n": 24,
+          "baseline": 19,
+          "a3": 18,
+          "a6": 18,
+          "completed": 19,
+          "gains": 0,
+          "losses": 0,
+          "oracle": 19,
+          "choices": {
+            "baseline": 24
+          },
+          "timing": {
+            "a3": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 1,
+              "arm_rank_correlation": null,
+              "discordant": 1,
+              "rescues": 0,
+              "losses": 1,
+              "paired_auc": null
+            },
+            "a6": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 1,
+              "arm_rank_correlation": null,
+              "discordant": 1,
+              "rescues": 0,
+              "losses": 1,
+              "paired_auc": null
+            }
+          }
+        },
+        "1850105": {
+          "n": 24,
+          "baseline": 24,
+          "a3": 24,
+          "a6": 24,
+          "completed": 24,
+          "gains": 0,
+          "losses": 0,
+          "oracle": 24,
+          "choices": {
+            "baseline": 24
+          },
+          "timing": {
+            "a3": {
+              "arms": 1,
+              "non_tie_arms": 0,
+              "arm_sign_correct": 0,
+              "arm_rank_correlation": null,
+              "discordant": 0,
+              "rescues": 0,
+              "losses": 0,
+              "paired_auc": null
+            },
+            "a6": {
+              "arms": 1,
+              "non_tie_arms": 0,
+              "arm_sign_correct": 0,
+              "arm_rank_correlation": null,
+              "discordant": 0,
+              "rescues": 0,
+              "losses": 0,
+              "paired_auc": null
+            }
+          }
+        },
+        "1850106": {
+          "n": 24,
+          "baseline": 23,
+          "a3": 23,
+          "a6": 23,
+          "completed": 23,
+          "gains": 0,
+          "losses": 0,
+          "oracle": 23,
+          "choices": {
+            "baseline": 19,
+            "a3": 5
+          },
+          "timing": {
+            "a3": {
+              "arms": 1,
+              "non_tie_arms": 0,
+              "arm_sign_correct": 0,
+              "arm_rank_correlation": null,
+              "discordant": 0,
+              "rescues": 0,
+              "losses": 0,
+              "paired_auc": null
+            },
+            "a6": {
+              "arms": 1,
+              "non_tie_arms": 0,
+              "arm_sign_correct": 0,
+              "arm_rank_correlation": null,
+              "discordant": 0,
+              "rescues": 0,
+              "losses": 0,
+              "paired_auc": null
+            }
+          }
+        },
+        "1850107": {
+          "n": 24,
+          "baseline": 20,
+          "a3": 19,
+          "a6": 18,
+          "completed": 19,
+          "gains": 0,
+          "losses": 1,
+          "oracle": 20,
+          "choices": {
+            "baseline": 22,
+            "a3": 1,
+            "a6": 1
+          },
+          "timing": {
+            "a3": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 1,
+              "arm_rank_correlation": null,
+              "discordant": 1,
+              "rescues": 0,
+              "losses": 1,
+              "paired_auc": null
+            },
+            "a6": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 1,
+              "arm_rank_correlation": null,
+              "discordant": 2,
+              "rescues": 0,
+              "losses": 2,
+              "paired_auc": null
+            }
+          }
+        },
+        "1850108": {
+          "n": 24,
+          "baseline": 21,
+          "a3": 22,
+          "a6": 22,
+          "completed": 22,
+          "gains": 1,
+          "losses": 0,
+          "oracle": 22,
+          "choices": {
+            "baseline": 14,
+            "a3": 10
+          },
+          "timing": {
+            "a3": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 1,
+              "arm_rank_correlation": null,
+              "discordant": 1,
+              "rescues": 1,
+              "losses": 0,
+              "paired_auc": null
+            },
+            "a6": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 0,
+              "arm_rank_correlation": null,
+              "discordant": 1,
+              "rescues": 1,
+              "losses": 0,
+              "paired_auc": null
+            }
+          }
+        },
+        "1850109": {
+          "n": 24,
+          "baseline": 20,
+          "a3": 17,
+          "a6": 18,
+          "completed": 19,
+          "gains": 0,
+          "losses": 1,
+          "oracle": 20,
+          "choices": {
+            "a6": 2,
+            "baseline": 22
+          },
+          "timing": {
+            "a3": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 1,
+              "arm_rank_correlation": null,
+              "discordant": 3,
+              "rescues": 0,
+              "losses": 3,
+              "paired_auc": null
+            },
+            "a6": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 1,
+              "arm_rank_correlation": null,
+              "discordant": 2,
+              "rescues": 0,
+              "losses": 2,
+              "paired_auc": null
+            }
+          }
+        },
+        "1850110": {
+          "n": 24,
+          "baseline": 15,
+          "a3": 18,
+          "a6": 17,
+          "completed": 15,
+          "gains": 0,
+          "losses": 0,
+          "oracle": 18,
+          "choices": {
+            "baseline": 23,
+            "a3": 1
+          },
+          "timing": {
+            "a3": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 0,
+              "arm_rank_correlation": null,
+              "discordant": 3,
+              "rescues": 3,
+              "losses": 0,
+              "paired_auc": null
+            },
+            "a6": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 0,
+              "arm_rank_correlation": null,
+              "discordant": 2,
+              "rescues": 2,
+              "losses": 0,
+              "paired_auc": null
+            }
+          }
+        },
+        "1850111": {
+          "n": 24,
+          "baseline": 16,
+          "a3": 12,
+          "a6": 14,
+          "completed": 14,
+          "gains": 0,
+          "losses": 2,
+          "oracle": 17,
+          "choices": {
+            "baseline": 19,
+            "a3": 4,
+            "a6": 1
+          },
+          "timing": {
+            "a3": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 1,
+              "arm_rank_correlation": null,
+              "discordant": 4,
+              "rescues": 0,
+              "losses": 4,
+              "paired_auc": null
+            },
+            "a6": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 1,
+              "arm_rank_correlation": null,
+              "discordant": 4,
+              "rescues": 1,
+              "losses": 3,
+              "paired_auc": 0.0
+            }
+          }
+        },
+        "1850112": {
+          "n": 24,
+          "baseline": 8,
+          "a3": 7,
+          "a6": 7,
+          "completed": 8,
+          "gains": 0,
+          "losses": 0,
+          "oracle": 8,
+          "choices": {
+            "baseline": 21,
+            "a6": 2,
+            "a3": 1
+          },
+          "timing": {
+            "a3": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 1,
+              "arm_rank_correlation": null,
+              "discordant": 1,
+              "rescues": 0,
+              "losses": 1,
+              "paired_auc": null
+            },
+            "a6": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 1,
+              "arm_rank_correlation": null,
+              "discordant": 1,
+              "rescues": 0,
+              "losses": 1,
+              "paired_auc": null
+            }
+          }
+        },
+        "1850113": {
+          "n": 24,
+          "baseline": 4,
+          "a3": 4,
+          "a6": 4,
+          "completed": 4,
+          "gains": 0,
+          "losses": 0,
+          "oracle": 4,
+          "choices": {
+            "a6": 2,
+            "baseline": 13,
+            "a3": 9
+          },
+          "timing": {
+            "a3": {
+              "arms": 1,
+              "non_tie_arms": 0,
+              "arm_sign_correct": 0,
+              "arm_rank_correlation": null,
+              "discordant": 0,
+              "rescues": 0,
+              "losses": 0,
+              "paired_auc": null
+            },
+            "a6": {
+              "arms": 1,
+              "non_tie_arms": 0,
+              "arm_sign_correct": 0,
+              "arm_rank_correlation": null,
+              "discordant": 0,
+              "rescues": 0,
+              "losses": 0,
+              "paired_auc": null
+            }
+          }
+        },
+        "1850114": {
+          "n": 24,
+          "baseline": 0,
+          "a3": 0,
+          "a6": 0,
+          "completed": 0,
+          "gains": 0,
+          "losses": 0,
+          "oracle": 0,
+          "choices": {
+            "baseline": 22,
+            "a6": 2
+          },
+          "timing": {
+            "a3": {
+              "arms": 1,
+              "non_tie_arms": 0,
+              "arm_sign_correct": 0,
+              "arm_rank_correlation": null,
+              "discordant": 0,
+              "rescues": 0,
+              "losses": 0,
+              "paired_auc": null
+            },
+            "a6": {
+              "arms": 1,
+              "non_tie_arms": 0,
+              "arm_sign_correct": 0,
+              "arm_rank_correlation": null,
+              "discordant": 0,
+              "rescues": 0,
+              "losses": 0,
+              "paired_auc": null
+            }
+          }
+        },
+        "1850115": {
+          "n": 24,
+          "baseline": 5,
+          "a3": 1,
+          "a6": 1,
+          "completed": 5,
+          "gains": 0,
+          "losses": 0,
+          "oracle": 5,
+          "choices": {
+            "baseline": 19,
+            "a6": 2,
+            "a3": 3
+          },
+          "timing": {
+            "a3": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 0,
+              "arm_rank_correlation": null,
+              "discordant": 4,
+              "rescues": 0,
+              "losses": 4,
+              "paired_auc": null
+            },
+            "a6": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 0,
+              "arm_rank_correlation": null,
+              "discordant": 4,
+              "rescues": 0,
+              "losses": 4,
+              "paired_auc": null
+            }
+          }
+        }
+      }
+    },
+    "E187": {
+      "overall": {
+        "n": 283,
+        "baseline": 159,
+        "a3": 160,
+        "a6": 150,
+        "completed": 156,
+        "gains": 3,
+        "losses": 6,
+        "oracle": 214,
+        "choices": {
+          "a6": 20,
+          "baseline": 246,
+          "a3": 17
+        },
+        "timing": {
+          "a3": {
+            "arms": 3,
+            "non_tie_arms": 3,
+            "arm_sign_correct": 2,
+            "arm_rank_correlation": 0.5,
+            "discordant": 83,
+            "rescues": 42,
+            "losses": 41,
+            "paired_auc": 0.586527293844367
+          },
+          "a6": {
+            "arms": 3,
+            "non_tie_arms": 3,
+            "arm_sign_correct": 1,
+            "arm_rank_correlation": 0.5,
+            "discordant": 77,
+            "rescues": 34,
+            "losses": 43,
+            "paired_auc": 0.521203830369357
+          }
+        }
+      },
+      "by_arm": {
+        "1850102": {
+          "n": 91,
+          "baseline": 55,
+          "a3": 50,
+          "a6": 53,
+          "completed": 52,
+          "gains": 3,
+          "losses": 6,
+          "oracle": 67,
+          "choices": {
+            "a6": 20,
+            "baseline": 60,
+            "a3": 11
+          },
+          "timing": {
+            "a3": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 1,
+              "arm_rank_correlation": null,
+              "discordant": 19,
+              "rescues": 7,
+              "losses": 12,
+              "paired_auc": 0.4880952380952381
+            },
+            "a6": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 0,
+              "arm_rank_correlation": null,
+              "discordant": 20,
+              "rescues": 9,
+              "losses": 11,
+              "paired_auc": 0.5252525252525253
+            }
+          }
+        },
+        "1850103": {
+          "n": 96,
+          "baseline": 50,
+          "a3": 42,
+          "a6": 39,
+          "completed": 50,
+          "gains": 0,
+          "losses": 0,
+          "oracle": 75,
+          "choices": {
+            "baseline": 96
+          },
+          "timing": {
+            "a3": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 1,
+              "arm_rank_correlation": null,
+              "discordant": 44,
+              "rescues": 18,
+              "losses": 26,
+              "paired_auc": 0.6260683760683761
+            },
+            "a6": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 1,
+              "arm_rank_correlation": null,
+              "discordant": 47,
+              "rescues": 18,
+              "losses": 29,
+              "paired_auc": 0.5996168582375478
+            }
+          }
+        },
+        "1850110": {
+          "n": 96,
+          "baseline": 54,
+          "a3": 68,
+          "a6": 58,
+          "completed": 54,
+          "gains": 0,
+          "losses": 0,
+          "oracle": 72,
+          "choices": {
+            "baseline": 90,
+            "a3": 6
+          },
+          "timing": {
+            "a3": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 0,
+              "arm_rank_correlation": null,
+              "discordant": 20,
+              "rescues": 17,
+              "losses": 3,
+              "paired_auc": 0.23529411764705885
+            },
+            "a6": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 0,
+              "arm_rank_correlation": null,
+              "discordant": 10,
+              "rescues": 7,
+              "losses": 3,
+              "paired_auc": 0.09523809523809525
+            }
+          }
+        }
+      }
+    },
+    "Fresh": {
+      "overall": {
+        "n": 71,
+        "baseline": 36,
+        "a3": 34,
+        "a6": 24,
+        "completed": 34,
+        "gains": 0,
+        "losses": 2,
+        "oracle": 50,
+        "choices": {
+          "baseline": 65,
+          "a6": 4,
+          "a3": 2
+        },
+        "timing": {
+          "a3": {
+            "arms": 3,
+            "non_tie_arms": 3,
+            "arm_sign_correct": 2,
+            "arm_rank_correlation": 1.0,
+            "discordant": 28,
+            "rescues": 13,
+            "losses": 15,
+            "paired_auc": 0.7230769230769231
+          },
+          "a6": {
+            "arms": 3,
+            "non_tie_arms": 3,
+            "arm_sign_correct": 2,
+            "arm_rank_correlation": 0.5,
+            "discordant": 24,
+            "rescues": 6,
+            "losses": 18,
+            "paired_auc": 0.712962962962963
+          }
+        }
+      },
+      "by_arm": {
+        "1850102": {
+          "n": 23,
+          "baseline": 17,
+          "a3": 13,
+          "a6": 11,
+          "completed": 15,
+          "gains": 0,
+          "losses": 2,
+          "oracle": 18,
+          "choices": {
+            "baseline": 19,
+            "a6": 4
+          },
+          "timing": {
+            "a3": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 1,
+              "arm_rank_correlation": null,
+              "discordant": 6,
+              "rescues": 1,
+              "losses": 5,
+              "paired_auc": 0.8
+            },
+            "a6": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 1,
+              "arm_rank_correlation": null,
+              "discordant": 6,
+              "rescues": 0,
+              "losses": 6,
+              "paired_auc": null
+            }
+          }
+        },
+        "1850103": {
+          "n": 24,
+          "baseline": 13,
+          "a3": 5,
+          "a6": 2,
+          "completed": 13,
+          "gains": 0,
+          "losses": 0,
+          "oracle": 16,
+          "choices": {
+            "baseline": 24
+          },
+          "timing": {
+            "a3": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 1,
+              "arm_rank_correlation": null,
+              "discordant": 12,
+              "rescues": 2,
+              "losses": 10,
+              "paired_auc": 0.5
+            },
+            "a6": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 1,
+              "arm_rank_correlation": null,
+              "discordant": 13,
+              "rescues": 1,
+              "losses": 12,
+              "paired_auc": 0.9166666666666666
+            }
+          }
+        },
+        "1850110": {
+          "n": 24,
+          "baseline": 6,
+          "a3": 16,
+          "a6": 11,
+          "completed": 6,
+          "gains": 0,
+          "losses": 0,
+          "oracle": 16,
+          "choices": {
+            "baseline": 22,
+            "a3": 2
+          },
+          "timing": {
+            "a3": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 0,
+              "arm_rank_correlation": null,
+              "discordant": 10,
+              "rescues": 10,
+              "losses": 0,
+              "paired_auc": null
+            },
+            "a6": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 0,
+              "arm_rank_correlation": null,
+              "discordant": 5,
+              "rescues": 5,
+              "losses": 0,
+              "paired_auc": null
+            }
+          }
+        }
+      }
+    }
+  },
+  "calibration_and_descent": {
+    "E185": {
+      "overall": {
+        "n": 374,
+        "baseline": 239,
+        "a3": 232,
+        "a6": 230,
+        "completed": 238,
+        "gains": 5,
+        "losses": 6,
+        "oracle": 255,
+        "choices": {
+          "baseline": 316,
+          "a3": 44,
+          "a6": 14
+        },
+        "timing": {
+          "a3": {
+            "arms": 16,
+            "non_tie_arms": 12,
+            "arm_sign_correct": 9,
+            "arm_rank_correlation": 0.42606656694789724,
+            "discordant": 29,
+            "rescues": 11,
+            "losses": 18,
+            "paired_auc": 0.7272727272727273
+          },
+          "a6": {
+            "arms": 16,
+            "non_tie_arms": 12,
+            "arm_sign_correct": 7,
+            "arm_rank_correlation": -0.017966971131771994,
+            "discordant": 29,
+            "rescues": 10,
+            "losses": 19,
+            "paired_auc": 0.5684210526315789
+          }
+        }
+      },
+      "by_arm": {
+        "1850100": {
+          "n": 24,
+          "baseline": 24,
+          "a3": 23,
+          "a6": 23,
+          "completed": 24,
+          "gains": 0,
+          "losses": 0,
+          "oracle": 24,
+          "choices": {
+            "baseline": 24
+          },
+          "timing": {
+            "a3": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 1,
+              "arm_rank_correlation": null,
+              "discordant": 1,
+              "rescues": 0,
+              "losses": 1,
+              "paired_auc": null
+            },
+            "a6": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 1,
+              "arm_rank_correlation": null,
+              "discordant": 1,
+              "rescues": 0,
+              "losses": 1,
+              "paired_auc": null
+            }
+          }
+        },
+        "1850101": {
+          "n": 15,
+          "baseline": 13,
+          "a3": 14,
+          "a6": 14,
+          "completed": 14,
+          "gains": 1,
+          "losses": 0,
+          "oracle": 14,
+          "choices": {
+            "baseline": 8,
+            "a3": 7
+          },
+          "timing": {
+            "a3": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 1,
+              "arm_rank_correlation": null,
+              "discordant": 1,
+              "rescues": 1,
+              "losses": 0,
+              "paired_auc": null
+            },
+            "a6": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 0,
+              "arm_rank_correlation": null,
+              "discordant": 1,
+              "rescues": 1,
+              "losses": 0,
+              "paired_auc": null
+            }
+          }
+        },
+        "1850102": {
+          "n": 23,
+          "baseline": 16,
+          "a3": 18,
+          "a6": 17,
+          "completed": 18,
+          "gains": 2,
+          "losses": 0,
+          "oracle": 19,
+          "choices": {
+            "baseline": 16,
+            "a3": 7
+          },
+          "timing": {
+            "a3": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 1,
+              "arm_rank_correlation": null,
+              "discordant": 2,
+              "rescues": 2,
+              "losses": 0,
+              "paired_auc": null
+            },
+            "a6": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 0,
+              "arm_rank_correlation": null,
+              "discordant": 1,
+              "rescues": 1,
+              "losses": 0,
+              "paired_auc": null
+            }
+          }
+        },
+        "1850103": {
+          "n": 24,
+          "baseline": 11,
+          "a3": 12,
+          "a6": 10,
+          "completed": 11,
+          "gains": 0,
+          "losses": 0,
+          "oracle": 18,
+          "choices": {
+            "baseline": 24
+          },
+          "timing": {
+            "a3": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 0,
+              "arm_rank_correlation": null,
+              "discordant": 7,
+              "rescues": 4,
+              "losses": 3,
+              "paired_auc": 0.6666666666666667
+            },
+            "a6": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 1,
+              "arm_rank_correlation": null,
+              "discordant": 9,
+              "rescues": 4,
+              "losses": 5,
+              "paired_auc": 0.75
+            }
+          }
+        },
+        "1850104": {
+          "n": 24,
+          "baseline": 19,
+          "a3": 18,
+          "a6": 18,
+          "completed": 19,
+          "gains": 0,
+          "losses": 0,
+          "oracle": 19,
+          "choices": {
+            "a6": 1,
+            "baseline": 23
+          },
+          "timing": {
+            "a3": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 1,
+              "arm_rank_correlation": null,
+              "discordant": 1,
+              "rescues": 0,
+              "losses": 1,
+              "paired_auc": null
+            },
+            "a6": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 1,
+              "arm_rank_correlation": null,
+              "discordant": 1,
+              "rescues": 0,
+              "losses": 1,
+              "paired_auc": null
+            }
+          }
+        },
+        "1850105": {
+          "n": 24,
+          "baseline": 24,
+          "a3": 24,
+          "a6": 24,
+          "completed": 24,
+          "gains": 0,
+          "losses": 0,
+          "oracle": 24,
+          "choices": {
+            "baseline": 24
+          },
+          "timing": {
+            "a3": {
+              "arms": 1,
+              "non_tie_arms": 0,
+              "arm_sign_correct": 0,
+              "arm_rank_correlation": null,
+              "discordant": 0,
+              "rescues": 0,
+              "losses": 0,
+              "paired_auc": null
+            },
+            "a6": {
+              "arms": 1,
+              "non_tie_arms": 0,
+              "arm_sign_correct": 0,
+              "arm_rank_correlation": null,
+              "discordant": 0,
+              "rescues": 0,
+              "losses": 0,
+              "paired_auc": null
+            }
+          }
+        },
+        "1850106": {
+          "n": 24,
+          "baseline": 23,
+          "a3": 23,
+          "a6": 23,
+          "completed": 23,
+          "gains": 0,
+          "losses": 0,
+          "oracle": 23,
+          "choices": {
+            "baseline": 22,
+            "a3": 2
+          },
+          "timing": {
+            "a3": {
+              "arms": 1,
+              "non_tie_arms": 0,
+              "arm_sign_correct": 0,
+              "arm_rank_correlation": null,
+              "discordant": 0,
+              "rescues": 0,
+              "losses": 0,
+              "paired_auc": null
+            },
+            "a6": {
+              "arms": 1,
+              "non_tie_arms": 0,
+              "arm_sign_correct": 0,
+              "arm_rank_correlation": null,
+              "discordant": 0,
+              "rescues": 0,
+              "losses": 0,
+              "paired_auc": null
+            }
+          }
+        },
+        "1850107": {
+          "n": 24,
+          "baseline": 20,
+          "a3": 19,
+          "a6": 18,
+          "completed": 19,
+          "gains": 0,
+          "losses": 1,
+          "oracle": 20,
+          "choices": {
+            "baseline": 21,
+            "a3": 1,
+            "a6": 2
+          },
+          "timing": {
+            "a3": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 0,
+              "arm_rank_correlation": null,
+              "discordant": 1,
+              "rescues": 0,
+              "losses": 1,
+              "paired_auc": null
+            },
+            "a6": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 0,
+              "arm_rank_correlation": null,
+              "discordant": 2,
+              "rescues": 0,
+              "losses": 2,
+              "paired_auc": null
+            }
+          }
+        },
+        "1850108": {
+          "n": 24,
+          "baseline": 21,
+          "a3": 22,
+          "a6": 22,
+          "completed": 22,
+          "gains": 1,
+          "losses": 0,
+          "oracle": 22,
+          "choices": {
+            "a3": 16,
+            "baseline": 8
+          },
+          "timing": {
+            "a3": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 1,
+              "arm_rank_correlation": null,
+              "discordant": 1,
+              "rescues": 1,
+              "losses": 0,
+              "paired_auc": null
+            },
+            "a6": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 1,
+              "arm_rank_correlation": null,
+              "discordant": 1,
+              "rescues": 1,
+              "losses": 0,
+              "paired_auc": null
+            }
+          }
+        },
+        "1850109": {
+          "n": 24,
+          "baseline": 20,
+          "a3": 17,
+          "a6": 18,
+          "completed": 19,
+          "gains": 0,
+          "losses": 1,
+          "oracle": 20,
+          "choices": {
+            "a6": 2,
+            "baseline": 22
+          },
+          "timing": {
+            "a3": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 1,
+              "arm_rank_correlation": null,
+              "discordant": 3,
+              "rescues": 0,
+              "losses": 3,
+              "paired_auc": null
+            },
+            "a6": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 1,
+              "arm_rank_correlation": null,
+              "discordant": 2,
+              "rescues": 0,
+              "losses": 2,
+              "paired_auc": null
+            }
+          }
+        },
+        "1850110": {
+          "n": 24,
+          "baseline": 15,
+          "a3": 18,
+          "a6": 17,
+          "completed": 16,
+          "gains": 1,
+          "losses": 0,
+          "oracle": 18,
+          "choices": {
+            "baseline": 19,
+            "a3": 3,
+            "a6": 2
+          },
+          "timing": {
+            "a3": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 1,
+              "arm_rank_correlation": null,
+              "discordant": 3,
+              "rescues": 3,
+              "losses": 0,
+              "paired_auc": null
+            },
+            "a6": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 0,
+              "arm_rank_correlation": null,
+              "discordant": 2,
+              "rescues": 2,
+              "losses": 0,
+              "paired_auc": null
+            }
+          }
+        },
+        "1850111": {
+          "n": 24,
+          "baseline": 16,
+          "a3": 12,
+          "a6": 14,
+          "completed": 13,
+          "gains": 0,
+          "losses": 3,
+          "oracle": 17,
+          "choices": {
+            "baseline": 20,
+            "a6": 4
+          },
+          "timing": {
+            "a3": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 1,
+              "arm_rank_correlation": null,
+              "discordant": 4,
+              "rescues": 0,
+              "losses": 4,
+              "paired_auc": null
+            },
+            "a6": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 1,
+              "arm_rank_correlation": null,
+              "discordant": 4,
+              "rescues": 1,
+              "losses": 3,
+              "paired_auc": 0.0
+            }
+          }
+        },
+        "1850112": {
+          "n": 24,
+          "baseline": 8,
+          "a3": 7,
+          "a6": 7,
+          "completed": 8,
+          "gains": 0,
+          "losses": 0,
+          "oracle": 8,
+          "choices": {
+            "baseline": 24
+          },
+          "timing": {
+            "a3": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 1,
+              "arm_rank_correlation": null,
+              "discordant": 1,
+              "rescues": 0,
+              "losses": 1,
+              "paired_auc": null
+            },
+            "a6": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 1,
+              "arm_rank_correlation": null,
+              "discordant": 1,
+              "rescues": 0,
+              "losses": 1,
+              "paired_auc": null
+            }
+          }
+        },
+        "1850113": {
+          "n": 24,
+          "baseline": 4,
+          "a3": 4,
+          "a6": 4,
+          "completed": 4,
+          "gains": 0,
+          "losses": 0,
+          "oracle": 4,
+          "choices": {
+            "baseline": 21,
+            "a3": 3
+          },
+          "timing": {
+            "a3": {
+              "arms": 1,
+              "non_tie_arms": 0,
+              "arm_sign_correct": 0,
+              "arm_rank_correlation": null,
+              "discordant": 0,
+              "rescues": 0,
+              "losses": 0,
+              "paired_auc": null
+            },
+            "a6": {
+              "arms": 1,
+              "non_tie_arms": 0,
+              "arm_sign_correct": 0,
+              "arm_rank_correlation": null,
+              "discordant": 0,
+              "rescues": 0,
+              "losses": 0,
+              "paired_auc": null
+            }
+          }
+        },
+        "1850114": {
+          "n": 24,
+          "baseline": 0,
+          "a3": 0,
+          "a6": 0,
+          "completed": 0,
+          "gains": 0,
+          "losses": 0,
+          "oracle": 0,
+          "choices": {
+            "baseline": 24
+          },
+          "timing": {
+            "a3": {
+              "arms": 1,
+              "non_tie_arms": 0,
+              "arm_sign_correct": 0,
+              "arm_rank_correlation": null,
+              "discordant": 0,
+              "rescues": 0,
+              "losses": 0,
+              "paired_auc": null
+            },
+            "a6": {
+              "arms": 1,
+              "non_tie_arms": 0,
+              "arm_sign_correct": 0,
+              "arm_rank_correlation": null,
+              "discordant": 0,
+              "rescues": 0,
+              "losses": 0,
+              "paired_auc": null
+            }
+          }
+        },
+        "1850115": {
+          "n": 24,
+          "baseline": 5,
+          "a3": 1,
+          "a6": 1,
+          "completed": 4,
+          "gains": 0,
+          "losses": 1,
+          "oracle": 5,
+          "choices": {
+            "baseline": 16,
+            "a3": 5,
+            "a6": 3
+          },
+          "timing": {
+            "a3": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 0,
+              "arm_rank_correlation": null,
+              "discordant": 4,
+              "rescues": 0,
+              "losses": 4,
+              "paired_auc": null
+            },
+            "a6": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 0,
+              "arm_rank_correlation": null,
+              "discordant": 4,
+              "rescues": 0,
+              "losses": 4,
+              "paired_auc": null
+            }
+          }
+        }
+      }
+    },
+    "E187": {
+      "overall": {
+        "n": 283,
+        "baseline": 159,
+        "a3": 160,
+        "a6": 150,
+        "completed": 157,
+        "gains": 7,
+        "losses": 9,
+        "oracle": 214,
+        "choices": {
+          "a3": 68,
+          "baseline": 207,
+          "a6": 8
+        },
+        "timing": {
+          "a3": {
+            "arms": 3,
+            "non_tie_arms": 3,
+            "arm_sign_correct": 2,
+            "arm_rank_correlation": 0.5,
+            "discordant": 83,
+            "rescues": 42,
+            "losses": 41,
+            "paired_auc": 0.5423925667828107
+          },
+          "a6": {
+            "arms": 3,
+            "non_tie_arms": 3,
+            "arm_sign_correct": 1,
+            "arm_rank_correlation": 0.5,
+            "discordant": 77,
+            "rescues": 34,
+            "losses": 43,
+            "paired_auc": 0.5458276333789329
+          }
+        }
+      },
+      "by_arm": {
+        "1850102": {
+          "n": 91,
+          "baseline": 55,
+          "a3": 50,
+          "a6": 53,
+          "completed": 52,
+          "gains": 4,
+          "losses": 7,
+          "oracle": 67,
+          "choices": {
+            "a3": 42,
+            "baseline": 45,
+            "a6": 4
+          },
+          "timing": {
+            "a3": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 0,
+              "arm_rank_correlation": null,
+              "discordant": 19,
+              "rescues": 7,
+              "losses": 12,
+              "paired_auc": 0.4880952380952381
+            },
+            "a6": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 0,
+              "arm_rank_correlation": null,
+              "discordant": 20,
+              "rescues": 9,
+              "losses": 11,
+              "paired_auc": 0.5454545454545454
+            }
+          }
+        },
+        "1850103": {
+          "n": 96,
+          "baseline": 50,
+          "a3": 42,
+          "a6": 39,
+          "completed": 50,
+          "gains": 0,
+          "losses": 0,
+          "oracle": 75,
+          "choices": {
+            "baseline": 96
+          },
+          "timing": {
+            "a3": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 1,
+              "arm_rank_correlation": null,
+              "discordant": 44,
+              "rescues": 18,
+              "losses": 26,
+              "paired_auc": 0.6004273504273504
+            },
+            "a6": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 1,
+              "arm_rank_correlation": null,
+              "discordant": 47,
+              "rescues": 18,
+              "losses": 29,
+              "paired_auc": 0.5919540229885059
+            }
+          }
+        },
+        "1850110": {
+          "n": 96,
+          "baseline": 54,
+          "a3": 68,
+          "a6": 58,
+          "completed": 55,
+          "gains": 3,
+          "losses": 2,
+          "oracle": 72,
+          "choices": {
+            "a3": 26,
+            "baseline": 66,
+            "a6": 4
+          },
+          "timing": {
+            "a3": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 1,
+              "arm_rank_correlation": null,
+              "discordant": 20,
+              "rescues": 17,
+              "losses": 3,
+              "paired_auc": 0.19607843137254904
+            },
+            "a6": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 0,
+              "arm_rank_correlation": null,
+              "discordant": 10,
+              "rescues": 7,
+              "losses": 3,
+              "paired_auc": 0.19047619047619047
+            }
+          }
+        }
+      }
+    },
+    "Fresh": {
+      "overall": {
+        "n": 71,
+        "baseline": 36,
+        "a3": 34,
+        "a6": 24,
+        "completed": 36,
+        "gains": 2,
+        "losses": 2,
+        "oracle": 50,
+        "choices": {
+          "baseline": 56,
+          "a3": 13,
+          "a6": 2
+        },
+        "timing": {
+          "a3": {
+            "arms": 3,
+            "non_tie_arms": 3,
+            "arm_sign_correct": 2,
+            "arm_rank_correlation": 0.5,
+            "discordant": 28,
+            "rescues": 13,
+            "losses": 15,
+            "paired_auc": 0.6461538461538462
+          },
+          "a6": {
+            "arms": 3,
+            "non_tie_arms": 3,
+            "arm_sign_correct": 2,
+            "arm_rank_correlation": 1.0,
+            "discordant": 24,
+            "rescues": 6,
+            "losses": 18,
+            "paired_auc": 0.7407407407407407
+          }
+        }
+      },
+      "by_arm": {
+        "1850102": {
+          "n": 23,
+          "baseline": 17,
+          "a3": 13,
+          "a6": 11,
+          "completed": 16,
+          "gains": 1,
+          "losses": 2,
+          "oracle": 18,
+          "choices": {
+            "baseline": 14,
+            "a3": 9
+          },
+          "timing": {
+            "a3": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 0,
+              "arm_rank_correlation": null,
+              "discordant": 6,
+              "rescues": 1,
+              "losses": 5,
+              "paired_auc": 0.8
+            },
+            "a6": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 1,
+              "arm_rank_correlation": null,
+              "discordant": 6,
+              "rescues": 0,
+              "losses": 6,
+              "paired_auc": null
+            }
+          }
+        },
+        "1850103": {
+          "n": 24,
+          "baseline": 13,
+          "a3": 5,
+          "a6": 2,
+          "completed": 13,
+          "gains": 0,
+          "losses": 0,
+          "oracle": 16,
+          "choices": {
+            "baseline": 24
+          },
+          "timing": {
+            "a3": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 1,
+              "arm_rank_correlation": null,
+              "discordant": 12,
+              "rescues": 2,
+              "losses": 10,
+              "paired_auc": 0.9
+            },
+            "a6": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 1,
+              "arm_rank_correlation": null,
+              "discordant": 13,
+              "rescues": 1,
+              "losses": 12,
+              "paired_auc": 0.8333333333333334
+            }
+          }
+        },
+        "1850110": {
+          "n": 24,
+          "baseline": 6,
+          "a3": 16,
+          "a6": 11,
+          "completed": 7,
+          "gains": 1,
+          "losses": 0,
+          "oracle": 16,
+          "choices": {
+            "baseline": 18,
+            "a6": 2,
+            "a3": 4
+          },
+          "timing": {
+            "a3": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 1,
+              "arm_rank_correlation": null,
+              "discordant": 10,
+              "rescues": 10,
+              "losses": 0,
+              "paired_auc": null
+            },
+            "a6": {
+              "arms": 1,
+              "non_tie_arms": 1,
+              "arm_sign_correct": 0,
+              "arm_rank_correlation": null,
+              "discordant": 5,
+              "rescues": 5,
+              "losses": 0,
+              "paired_auc": null
+            }
+          }
+        }
+      }
+    }
+  }
+}

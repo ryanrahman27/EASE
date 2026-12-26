@@ -8885,3 +8885,7 @@ The gripper model chose the early switch for 20/21 later early-only rescues and 
 ## E196 · Keeping E120 or switching from the same descent history
 
 The three-choice policy completed 34/71 archived E195 placements versus 36/71 for E120. It switched six times, lost two previous successes and kept E120 on all 14 available rescues. This is a retrospective held-arm analysis of fitting placements. E120 remains the baseline. [Report](../../outputs/ease_three_way_switch_v1/report.md) · [Videos](../../outputs/ease_three_way_switch_v1/videos/index.html)
+
+## E197 · Calibration response on held-out fitting arms
+
+Calibration-only switching completed 241/374 versus 239 for E120 on 16 held-out fitting-arm folds, 161/283 versus 159 on later placements, and 36/71 versus 36 on the E195 archive. Early-switch arm-average ranking was moderately positive across 16 arms; within-arm ranking was weak. E120 and recovery remain frozen. [Report](../../outputs/ease_calibration_switch_prediction_v1/report.md) · [Videos](../../outputs/ease_calibration_switch_prediction_v1/videos/index.html)
