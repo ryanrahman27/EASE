@@ -8881,3 +8881,7 @@ E185 retained 5/11 original analytical rescues after waiting. The six-command wa
 ## E195 · Rescue timing from the first three commands
 
 The gripper model chose the early switch for 20/21 later early-only rescues and waited for 1/13 late-only rescues. Its ranking AUROC was 0.484. On 71 fresh eligible placements, the locked gap rule correctly chose early for 6/8 and waited for 1/1. [Report](../../outputs/ease_rescue_timing_v1/report.md) · [Videos](../../outputs/ease_rescue_timing_v1/videos/index.html)
+
+## E196 · Keeping E120 or switching from the same descent history
+
+The three-choice policy completed 34/71 archived E195 placements versus 36/71 for E120. It switched six times, lost two previous successes and kept E120 on all 14 available rescues. This is a retrospective held-arm analysis of fitting placements. E120 remains the baseline. [Report](../../outputs/ease_three_way_switch_v1/report.md) · [Videos](../../outputs/ease_three_way_switch_v1/videos/index.html)

@@ -1,0 +1,369 @@
+{
+  "E185": {
+    "overall": {
+      "n": 374,
+      "baseline": 239,
+      "a3": 232,
+      "a6": 230,
+      "completed": 238,
+      "gains": 3,
+      "losses": 4,
+      "oracle": 255,
+      "choices": {
+        "baseline": 318,
+        "a3": 39,
+        "a6": 17
+      }
+    },
+    "by_arm": {
+      "1850100": {
+        "n": 24,
+        "baseline": 24,
+        "a3": 23,
+        "a6": 23,
+        "completed": 24,
+        "gains": 0,
+        "losses": 0,
+        "oracle": 24,
+        "choices": {
+          "baseline": 20,
+          "a3": 4
+        }
+      },
+      "1850101": {
+        "n": 15,
+        "baseline": 13,
+        "a3": 14,
+        "a6": 14,
+        "completed": 13,
+        "gains": 0,
+        "losses": 0,
+        "oracle": 14,
+        "choices": {
+          "a6": 2,
+          "baseline": 13
+        }
+      },
+      "1850102": {
+        "n": 23,
+        "baseline": 16,
+        "a3": 18,
+        "a6": 17,
+        "completed": 18,
+        "gains": 2,
+        "losses": 0,
+        "oracle": 19,
+        "choices": {
+          "baseline": 19,
+          "a6": 3,
+          "a3": 1
+        }
+      },
+      "1850103": {
+        "n": 24,
+        "baseline": 11,
+        "a3": 12,
+        "a6": 10,
+        "completed": 11,
+        "gains": 0,
+        "losses": 0,
+        "oracle": 18,
+        "choices": {
+          "baseline": 24
+        }
+      },
+      "1850104": {
+        "n": 24,
+        "baseline": 19,
+        "a3": 18,
+        "a6": 18,
+        "completed": 19,
+        "gains": 0,
+        "losses": 0,
+        "oracle": 19,
+        "choices": {
+          "baseline": 24
+        }
+      },
+      "1850105": {
+        "n": 24,
+        "baseline": 24,
+        "a3": 24,
+        "a6": 24,
+        "completed": 24,
+        "gains": 0,
+        "losses": 0,
+        "oracle": 24,
+        "choices": {
+          "baseline": 24
+        }
+      },
+      "1850106": {
+        "n": 24,
+        "baseline": 23,
+        "a3": 23,
+        "a6": 23,
+        "completed": 23,
+        "gains": 0,
+        "losses": 0,
+        "oracle": 23,
+        "choices": {
+          "baseline": 19,
+          "a3": 5
+        }
+      },
+      "1850107": {
+        "n": 24,
+        "baseline": 20,
+        "a3": 19,
+        "a6": 18,
+        "completed": 19,
+        "gains": 0,
+        "losses": 1,
+        "oracle": 20,
+        "choices": {
+          "baseline": 22,
+          "a3": 1,
+          "a6": 1
+        }
+      },
+      "1850108": {
+        "n": 24,
+        "baseline": 21,
+        "a3": 22,
+        "a6": 22,
+        "completed": 22,
+        "gains": 1,
+        "losses": 0,
+        "oracle": 22,
+        "choices": {
+          "baseline": 14,
+          "a3": 10
+        }
+      },
+      "1850109": {
+        "n": 24,
+        "baseline": 20,
+        "a3": 17,
+        "a6": 18,
+        "completed": 19,
+        "gains": 0,
+        "losses": 1,
+        "oracle": 20,
+        "choices": {
+          "a6": 2,
+          "baseline": 22
+        }
+      },
+      "1850110": {
+        "n": 24,
+        "baseline": 15,
+        "a3": 18,
+        "a6": 17,
+        "completed": 15,
+        "gains": 0,
+        "losses": 0,
+        "oracle": 18,
+        "choices": {
+          "baseline": 23,
+          "a3": 1
+        }
+      },
+      "1850111": {
+        "n": 24,
+        "baseline": 16,
+        "a3": 12,
+        "a6": 14,
+        "completed": 14,
+        "gains": 0,
+        "losses": 2,
+        "oracle": 17,
+        "choices": {
+          "baseline": 19,
+          "a3": 4,
+          "a6": 1
+        }
+      },
+      "1850112": {
+        "n": 24,
+        "baseline": 8,
+        "a3": 7,
+        "a6": 7,
+        "completed": 8,
+        "gains": 0,
+        "losses": 0,
+        "oracle": 8,
+        "choices": {
+          "baseline": 21,
+          "a6": 2,
+          "a3": 1
+        }
+      },
+      "1850113": {
+        "n": 24,
+        "baseline": 4,
+        "a3": 4,
+        "a6": 4,
+        "completed": 4,
+        "gains": 0,
+        "losses": 0,
+        "oracle": 4,
+        "choices": {
+          "a6": 2,
+          "baseline": 13,
+          "a3": 9
+        }
+      },
+      "1850114": {
+        "n": 24,
+        "baseline": 0,
+        "a3": 0,
+        "a6": 0,
+        "completed": 0,
+        "gains": 0,
+        "losses": 0,
+        "oracle": 0,
+        "choices": {
+          "baseline": 22,
+          "a6": 2
+        }
+      },
+      "1850115": {
+        "n": 24,
+        "baseline": 5,
+        "a3": 1,
+        "a6": 1,
+        "completed": 5,
+        "gains": 0,
+        "losses": 0,
+        "oracle": 5,
+        "choices": {
+          "baseline": 19,
+          "a6": 2,
+          "a3": 3
+        }
+      }
+    }
+  },
+  "E187": {
+    "overall": {
+      "n": 283,
+      "baseline": 159,
+      "a3": 160,
+      "a6": 150,
+      "completed": 156,
+      "gains": 3,
+      "losses": 6,
+      "oracle": 214,
+      "choices": {
+        "a6": 20,
+        "baseline": 246,
+        "a3": 17
+      }
+    },
+    "by_arm": {
+      "1850102": {
+        "n": 91,
+        "baseline": 55,
+        "a3": 50,
+        "a6": 53,
+        "completed": 52,
+        "gains": 3,
+        "losses": 6,
+        "oracle": 67,
+        "choices": {
+          "a6": 20,
+          "baseline": 60,
+          "a3": 11
+        }
+      },
+      "1850103": {
+        "n": 96,
+        "baseline": 50,
+        "a3": 42,
+        "a6": 39,
+        "completed": 50,
+        "gains": 0,
+        "losses": 0,
+        "oracle": 75,
+        "choices": {
+          "baseline": 96
+        }
+      },
+      "1850110": {
+        "n": 96,
+        "baseline": 54,
+        "a3": 68,
+        "a6": 58,
+        "completed": 54,
+        "gains": 0,
+        "losses": 0,
+        "oracle": 72,
+        "choices": {
+          "baseline": 90,
+          "a3": 6
+        }
+      }
+    }
+  },
+  "Fresh": {
+    "overall": {
+      "n": 71,
+      "baseline": 36,
+      "a3": 34,
+      "a6": 24,
+      "completed": 34,
+      "gains": 0,
+      "losses": 2,
+      "oracle": 50,
+      "choices": {
+        "baseline": 65,
+        "a6": 4,
+        "a3": 2
+      }
+    },
+    "by_arm": {
+      "1850102": {
+        "n": 23,
+        "baseline": 17,
+        "a3": 13,
+        "a6": 11,
+        "completed": 15,
+        "gains": 0,
+        "losses": 2,
+        "oracle": 18,
+        "choices": {
+          "baseline": 19,
+          "a6": 4
+        }
+      },
+      "1850103": {
+        "n": 24,
+        "baseline": 13,
+        "a3": 5,
+        "a6": 2,
+        "completed": 13,
+        "gains": 0,
+        "losses": 0,
+        "oracle": 16,
+        "choices": {
+          "baseline": 24
+        }
+      },
+      "1850110": {
+        "n": 24,
+        "baseline": 6,
+        "a3": 16,
+        "a6": 11,
+        "completed": 6,
+        "gains": 0,
+        "losses": 0,
+        "oracle": 16,
+        "choices": {
+          "baseline": 22,
+          "a3": 2
+        }
+      }
+    }
+  }
+}

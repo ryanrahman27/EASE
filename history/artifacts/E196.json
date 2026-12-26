@@ -1,0 +1,29 @@
+{
+  "experiment": "E196",
+  "output": "outputs/ease_three_way_switch_v1",
+  "file_count": 13,
+  "videos": 4,
+  "archive_parts": [
+    {
+      "file": "E196-results.zip",
+      "bytes": 987575,
+      "sha256": "3ce6c8ff76116c788a2828da0a4e4c7414953019c752b5bf0687159b3d4dd569",
+      "files": {
+        "outputs/ease_three_way_switch_v1/folds.json": "6276403c75a04818db3078f1bbe4adbb1e0f975af0e5459f4fda37d5080d53c3",
+        "outputs/ease_three_way_switch_v1/predictions.json": "4c2f7615bcee9973c57fee3cf915b4da3cfd7d4a89c313e619cd8695e08e96e7",
+        "outputs/ease_three_way_switch_v1/protocol.json": "9c81a868cc577febaa35557708e97fac5dd8cf15d8c094d0a5af74b41a335416",
+        "outputs/ease_three_way_switch_v1/report.md": "55d8ea38138bb56992cae2ef2694af7dcdb4a1b79addb1057d841e54a589b292",
+        "outputs/ease_three_way_switch_v1/source/three_way_switch.py": "872bdf432f35e8d8d308ee7adf95040bcee3f73744a8378bb4de2555f0d454dd",
+        "outputs/ease_three_way_switch_v1/source/three_way_switch_videos.py": "611b31d81a22b62e21ec39205074d68da1c43e9aef1ca4c3daa122430ca60b5f",
+        "outputs/ease_three_way_switch_v1/summary.json": "ae6e84562f873ec10fedb6ee16c02989c7cd82c1549ca2833765267f01bea828",
+        "outputs/ease_three_way_switch_v1/videos/fresh_1.mp4": "94a75aad44159eb9385aed2c72ca7353d356f847e395816364eeeaeb29b204ca",
+        "outputs/ease_three_way_switch_v1/videos/fresh_12.mp4": "c42e4d7254b206fde396ac37c28abef83b635ea1c368ec87845b80f67b3a9d06",
+        "outputs/ease_three_way_switch_v1/videos/fresh_13.mp4": "6e3f6ab8916c13bf72853dc954a6cdbd78adf19a046ee6a1eca560dda29b386c",
+        "outputs/ease_three_way_switch_v1/videos/fresh_23.mp4": "05167e51f7df4746e6fecded3a282d1ec7404ab190871625c091a09dd0bdbd5f",
+        "outputs/ease_three_way_switch_v1/videos/index.html": "a0c6b859771a0163e50cc2b546750dda4f1c6daa67fb10a44e978f9fa6603940",
+        "outputs/ease_three_way_switch_v1/videos/manifest.json": "f33749981e0a01cb1d8d2bb51edac4de93decd3277477d794031c9b1ce6eb3e6"
+      },
+      "download": "https://github.com/ryanrahman27/EASE/releases/download/e196-e233-artifacts/E196-results.zip"
+    }
+  ]
+}

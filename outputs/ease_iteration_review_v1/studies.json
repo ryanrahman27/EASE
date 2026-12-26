@@ -382,5 +382,11 @@
     "folder": "outputs/ease_rescue_timing_v1",
     "report_exists": true,
     "videos": 54
+  },
+  {
+    "experiment": "E196",
+    "folder": "outputs/ease_three_way_switch_v1",
+    "report_exists": true,
+    "videos": 4
   }
 ]

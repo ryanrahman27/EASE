@@ -1,0 +1,42 @@
+{
+  "experiment": "E196",
+  "design": "Retrospective evaluation of saved matched continuations",
+  "train": "All eligible E185 placements on arms other than the evaluated arm",
+  "evaluation": [
+    "E185 out-of-arm",
+    "E187 later placements",
+    "E195 fresh placement archive"
+  ],
+  "features": [
+    "offset_x",
+    "offset_y",
+    "offset_z",
+    "gap_xy",
+    "gap_across",
+    "gap_along",
+    "tilt",
+    "velocity_x",
+    "velocity_y",
+    "velocity_z",
+    "last_velocity_x",
+    "last_velocity_y",
+    "last_velocity_z",
+    "speed_xy",
+    "closing_speed_xy",
+    "velocity_across",
+    "velocity_along",
+    "projected_gap_xy",
+    "projected_across",
+    "projected_along"
+  ],
+  "decision": "End of descent command 3. Commit to E120, switch at 3, or switch at 6.",
+  "target": "Paired full-task completion difference, switch minus baseline",
+  "ridge_alpha": 100,
+  "minimum_gain": 0.05,
+  "tie": "Equal eligible switching scores select a3",
+  "primary": "Complete placements and paired gains/losses vs E120 on the 71 archived E195 placements",
+  "source_sha256": {
+    "outputs\\ease_rescue_timing_v1\\rows.json": "8f673740761e2eb9e08c192159d386501970a53dfdbdffdaea7dbb74986b05b8",
+    "outputs\\ease_rescue_timing_v1\\fresh\\analysis_rows.json": "3aa7134e7b21d268f56223d66df639a619565318394e45a2ace4a0dc98db8474"
+  }
+}

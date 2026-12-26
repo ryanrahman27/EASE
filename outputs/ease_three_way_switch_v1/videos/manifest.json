@@ -1,0 +1,42 @@
+[
+  {
+    "case": 12,
+    "arm": 1850102,
+    "file": "fresh_12.mp4",
+    "description": "Switch lost an E120 success",
+    "choice": "a6",
+    "success": false,
+    "frames": 98,
+    "sha256": "c42e4d7254b206fde396ac37c28abef83b635ea1c368ec87845b80f67b3a9d06"
+  },
+  {
+    "case": 23,
+    "arm": 1850102,
+    "file": "fresh_23.mp4",
+    "description": "Switch lost an E120 success",
+    "choice": "a6",
+    "success": false,
+    "frames": 130,
+    "sha256": "05167e51f7df4746e6fecded3a282d1ec7404ab190871625c091a09dd0bdbd5f"
+  },
+  {
+    "case": 1,
+    "arm": 1850102,
+    "file": "fresh_1.mp4",
+    "description": "E120 completed the task",
+    "choice": "baseline",
+    "success": true,
+    "frames": 122,
+    "sha256": "94a75aad44159eb9385aed2c72ca7353d356f847e395816364eeeaeb29b204ca"
+  },
+  {
+    "case": 13,
+    "arm": 1850102,
+    "file": "fresh_13.mp4",
+    "description": "E120 missed an available rescue",
+    "choice": "baseline",
+    "success": false,
+    "frames": 131,
+    "sha256": "6e3f6ab8916c13bf72853dc954a6cdbd78adf19a046ee6a1eca560dda29b386c"
+  }
+]
