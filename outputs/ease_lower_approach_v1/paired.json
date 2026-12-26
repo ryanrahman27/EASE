@@ -1,0 +1,2858 @@
+[
+  {
+    "case": 0,
+    "body": 1850100,
+    "panel": "E198",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 1,
+    "body": 1850100,
+    "panel": "E198",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 2,
+    "body": 1850100,
+    "panel": "E198",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 3,
+    "body": 1850100,
+    "panel": "E198",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 4,
+    "body": 1850100,
+    "panel": "E198",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 5,
+    "body": 1850100,
+    "panel": "E198",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 6,
+    "body": 1850100,
+    "panel": "E198",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 7,
+    "body": 1850100,
+    "panel": "E198",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 8,
+    "body": 1850101,
+    "panel": "E198",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 9,
+    "body": 1850101,
+    "panel": "E198",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": false,
+      "success": false,
+      "lifted": false,
+      "collision": true
+    }
+  },
+  {
+    "case": 10,
+    "body": 1850101,
+    "panel": "E198",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 11,
+    "body": 1850101,
+    "panel": "E198",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 12,
+    "body": 1850101,
+    "panel": "E198",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 13,
+    "body": 1850101,
+    "panel": "E198",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 14,
+    "body": 1850101,
+    "panel": "E198",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 15,
+    "body": 1850101,
+    "panel": "E198",
+    "native": {
+      "grasped": false,
+      "success": false,
+      "lifted": false,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": false,
+      "lifted": true,
+      "collision": true
+    }
+  },
+  {
+    "case": 16,
+    "body": 1850104,
+    "panel": "E198",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 17,
+    "body": 1850104,
+    "panel": "E198",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 18,
+    "body": 1850104,
+    "panel": "E198",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 19,
+    "body": 1850104,
+    "panel": "E198",
+    "native": {
+      "grasped": true,
+      "success": false,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 20,
+    "body": 1850104,
+    "panel": "E198",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 21,
+    "body": 1850104,
+    "panel": "E198",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 22,
+    "body": 1850104,
+    "panel": "E198",
+    "native": {
+      "grasped": false,
+      "success": false,
+      "lifted": false,
+      "collision": false
+    },
+    "lower": {
+      "grasped": false,
+      "success": false,
+      "lifted": false,
+      "collision": false
+    }
+  },
+  {
+    "case": 23,
+    "body": 1850104,
+    "panel": "E198",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 24,
+    "body": 1850105,
+    "panel": "E198",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 25,
+    "body": 1850105,
+    "panel": "E198",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 26,
+    "body": 1850105,
+    "panel": "E198",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 27,
+    "body": 1850105,
+    "panel": "E198",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 28,
+    "body": 1850105,
+    "panel": "E198",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 29,
+    "body": 1850105,
+    "panel": "E198",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 30,
+    "body": 1850105,
+    "panel": "E198",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 31,
+    "body": 1850105,
+    "panel": "E198",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 32,
+    "body": 1850106,
+    "panel": "E198",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 33,
+    "body": 1850106,
+    "panel": "E198",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 34,
+    "body": 1850106,
+    "panel": "E198",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 35,
+    "body": 1850106,
+    "panel": "E198",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 36,
+    "body": 1850106,
+    "panel": "E198",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 37,
+    "body": 1850106,
+    "panel": "E198",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 38,
+    "body": 1850106,
+    "panel": "E198",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 39,
+    "body": 1850106,
+    "panel": "E198",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 40,
+    "body": 1850107,
+    "panel": "E198",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 41,
+    "body": 1850107,
+    "panel": "E198",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": false,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 42,
+    "body": 1850107,
+    "panel": "E198",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 43,
+    "body": 1850107,
+    "panel": "E198",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 44,
+    "body": 1850107,
+    "panel": "E198",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 45,
+    "body": 1850107,
+    "panel": "E198",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 46,
+    "body": 1850107,
+    "panel": "E198",
+    "native": {
+      "grasped": true,
+      "success": false,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": false,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 47,
+    "body": 1850107,
+    "panel": "E198",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 48,
+    "body": 1850108,
+    "panel": "E198",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 49,
+    "body": 1850108,
+    "panel": "E198",
+    "native": {
+      "grasped": false,
+      "success": false,
+      "lifted": false,
+      "collision": false
+    },
+    "lower": {
+      "grasped": false,
+      "success": false,
+      "lifted": false,
+      "collision": false
+    }
+  },
+  {
+    "case": 50,
+    "body": 1850108,
+    "panel": "E198",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 51,
+    "body": 1850108,
+    "panel": "E198",
+    "native": {
+      "grasped": false,
+      "success": false,
+      "lifted": false,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 52,
+    "body": 1850108,
+    "panel": "E198",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 53,
+    "body": 1850108,
+    "panel": "E198",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 54,
+    "body": 1850108,
+    "panel": "E198",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 55,
+    "body": 1850108,
+    "panel": "E198",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 56,
+    "body": 1850109,
+    "panel": "E198",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": false,
+      "lifted": false,
+      "collision": false
+    }
+  },
+  {
+    "case": 57,
+    "body": 1850109,
+    "panel": "E198",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 58,
+    "body": 1850109,
+    "panel": "E198",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 59,
+    "body": 1850109,
+    "panel": "E198",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 60,
+    "body": 1850109,
+    "panel": "E198",
+    "native": {
+      "grasped": true,
+      "success": false,
+      "lifted": false,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": false,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 61,
+    "body": 1850109,
+    "panel": "E198",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 62,
+    "body": 1850109,
+    "panel": "E198",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 63,
+    "body": 1850109,
+    "panel": "E198",
+    "native": {
+      "grasped": true,
+      "success": false,
+      "lifted": true,
+      "collision": true
+    },
+    "lower": {
+      "grasped": true,
+      "success": false,
+      "lifted": true,
+      "collision": true
+    }
+  },
+  {
+    "case": 64,
+    "body": 1850111,
+    "panel": "E198",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 65,
+    "body": 1850111,
+    "panel": "E198",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 66,
+    "body": 1850111,
+    "panel": "E198",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 67,
+    "body": 1850111,
+    "panel": "E198",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 68,
+    "body": 1850111,
+    "panel": "E198",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 69,
+    "body": 1850111,
+    "panel": "E198",
+    "native": {
+      "grasped": false,
+      "success": false,
+      "lifted": false,
+      "collision": true
+    },
+    "lower": {
+      "grasped": false,
+      "success": false,
+      "lifted": false,
+      "collision": true
+    }
+  },
+  {
+    "case": 70,
+    "body": 1850111,
+    "panel": "E198",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 71,
+    "body": 1850111,
+    "panel": "E198",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 72,
+    "body": 1850112,
+    "panel": "E198",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 73,
+    "body": 1850112,
+    "panel": "E198",
+    "native": {
+      "grasped": false,
+      "success": false,
+      "lifted": false,
+      "collision": false
+    },
+    "lower": {
+      "grasped": false,
+      "success": false,
+      "lifted": false,
+      "collision": false
+    }
+  },
+  {
+    "case": 74,
+    "body": 1850112,
+    "panel": "E198",
+    "native": {
+      "grasped": false,
+      "success": false,
+      "lifted": false,
+      "collision": true
+    },
+    "lower": {
+      "grasped": false,
+      "success": false,
+      "lifted": false,
+      "collision": true
+    }
+  },
+  {
+    "case": 75,
+    "body": 1850112,
+    "panel": "E198",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": false,
+      "success": false,
+      "lifted": false,
+      "collision": false
+    }
+  },
+  {
+    "case": 76,
+    "body": 1850112,
+    "panel": "E198",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 77,
+    "body": 1850112,
+    "panel": "E198",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 78,
+    "body": 1850112,
+    "panel": "E198",
+    "native": {
+      "grasped": false,
+      "success": false,
+      "lifted": false,
+      "collision": true
+    },
+    "lower": {
+      "grasped": false,
+      "success": false,
+      "lifted": false,
+      "collision": true
+    }
+  },
+  {
+    "case": 79,
+    "body": 1850112,
+    "panel": "E198",
+    "native": {
+      "grasped": false,
+      "success": false,
+      "lifted": false,
+      "collision": true
+    },
+    "lower": {
+      "grasped": false,
+      "success": false,
+      "lifted": false,
+      "collision": true
+    }
+  },
+  {
+    "case": 80,
+    "body": 1850113,
+    "panel": "E198",
+    "native": {
+      "grasped": false,
+      "success": false,
+      "lifted": false,
+      "collision": false
+    },
+    "lower": {
+      "grasped": false,
+      "success": false,
+      "lifted": false,
+      "collision": false
+    }
+  },
+  {
+    "case": 81,
+    "body": 1850113,
+    "panel": "E198",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 82,
+    "body": 1850113,
+    "panel": "E198",
+    "native": {
+      "grasped": false,
+      "success": false,
+      "lifted": false,
+      "collision": false
+    },
+    "lower": {
+      "grasped": false,
+      "success": false,
+      "lifted": false,
+      "collision": true
+    }
+  },
+  {
+    "case": 83,
+    "body": 1850113,
+    "panel": "E198",
+    "native": {
+      "grasped": false,
+      "success": false,
+      "lifted": false,
+      "collision": true
+    },
+    "lower": {
+      "grasped": false,
+      "success": false,
+      "lifted": false,
+      "collision": false
+    }
+  },
+  {
+    "case": 84,
+    "body": 1850113,
+    "panel": "E198",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 85,
+    "body": 1850113,
+    "panel": "E198",
+    "native": {
+      "grasped": false,
+      "success": false,
+      "lifted": false,
+      "collision": true
+    },
+    "lower": {
+      "grasped": false,
+      "success": false,
+      "lifted": false,
+      "collision": true
+    }
+  },
+  {
+    "case": 86,
+    "body": 1850113,
+    "panel": "E198",
+    "native": {
+      "grasped": false,
+      "success": false,
+      "lifted": false,
+      "collision": false
+    },
+    "lower": {
+      "grasped": false,
+      "success": false,
+      "lifted": false,
+      "collision": false
+    }
+  },
+  {
+    "case": 87,
+    "body": 1850113,
+    "panel": "E198",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": false,
+      "success": false,
+      "lifted": false,
+      "collision": false
+    }
+  },
+  {
+    "case": 88,
+    "body": 1850114,
+    "panel": "E198",
+    "native": {
+      "grasped": false,
+      "success": false,
+      "lifted": false,
+      "collision": true
+    },
+    "lower": {
+      "grasped": false,
+      "success": false,
+      "lifted": false,
+      "collision": true
+    }
+  },
+  {
+    "case": 89,
+    "body": 1850114,
+    "panel": "E198",
+    "native": {
+      "grasped": false,
+      "success": false,
+      "lifted": false,
+      "collision": true
+    },
+    "lower": {
+      "grasped": false,
+      "success": false,
+      "lifted": false,
+      "collision": true
+    }
+  },
+  {
+    "case": 90,
+    "body": 1850114,
+    "panel": "E198",
+    "native": {
+      "grasped": false,
+      "success": false,
+      "lifted": false,
+      "collision": true
+    },
+    "lower": {
+      "grasped": false,
+      "success": false,
+      "lifted": false,
+      "collision": true
+    }
+  },
+  {
+    "case": 91,
+    "body": 1850114,
+    "panel": "E198",
+    "native": {
+      "grasped": false,
+      "success": false,
+      "lifted": false,
+      "collision": true
+    },
+    "lower": {
+      "grasped": false,
+      "success": false,
+      "lifted": false,
+      "collision": true
+    }
+  },
+  {
+    "case": 92,
+    "body": 1850114,
+    "panel": "E198",
+    "native": {
+      "grasped": false,
+      "success": false,
+      "lifted": false,
+      "collision": true
+    },
+    "lower": {
+      "grasped": false,
+      "success": false,
+      "lifted": false,
+      "collision": true
+    }
+  },
+  {
+    "case": 93,
+    "body": 1850114,
+    "panel": "E198",
+    "native": {
+      "grasped": false,
+      "success": false,
+      "lifted": false,
+      "collision": true
+    },
+    "lower": {
+      "grasped": true,
+      "success": false,
+      "lifted": true,
+      "collision": true
+    }
+  },
+  {
+    "case": 94,
+    "body": 1850114,
+    "panel": "E198",
+    "native": {
+      "grasped": true,
+      "success": false,
+      "lifted": true,
+      "collision": true
+    },
+    "lower": {
+      "grasped": true,
+      "success": false,
+      "lifted": true,
+      "collision": true
+    }
+  },
+  {
+    "case": 95,
+    "body": 1850114,
+    "panel": "E198",
+    "native": {
+      "grasped": false,
+      "success": false,
+      "lifted": false,
+      "collision": true
+    },
+    "lower": {
+      "grasped": false,
+      "success": false,
+      "lifted": false,
+      "collision": true
+    }
+  },
+  {
+    "case": 96,
+    "body": 1850115,
+    "panel": "E198",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": false,
+      "success": false,
+      "lifted": false,
+      "collision": false
+    }
+  },
+  {
+    "case": 97,
+    "body": 1850115,
+    "panel": "E198",
+    "native": {
+      "grasped": false,
+      "success": false,
+      "lifted": false,
+      "collision": false
+    },
+    "lower": {
+      "grasped": false,
+      "success": false,
+      "lifted": false,
+      "collision": false
+    }
+  },
+  {
+    "case": 98,
+    "body": 1850115,
+    "panel": "E198",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 99,
+    "body": 1850115,
+    "panel": "E198",
+    "native": {
+      "grasped": false,
+      "success": false,
+      "lifted": false,
+      "collision": true
+    },
+    "lower": {
+      "grasped": false,
+      "success": false,
+      "lifted": false,
+      "collision": true
+    }
+  },
+  {
+    "case": 100,
+    "body": 1850115,
+    "panel": "E198",
+    "native": {
+      "grasped": false,
+      "success": false,
+      "lifted": false,
+      "collision": false
+    },
+    "lower": {
+      "grasped": false,
+      "success": false,
+      "lifted": false,
+      "collision": false
+    }
+  },
+  {
+    "case": 101,
+    "body": 1850115,
+    "panel": "E198",
+    "native": {
+      "grasped": false,
+      "success": false,
+      "lifted": false,
+      "collision": false
+    },
+    "lower": {
+      "grasped": false,
+      "success": false,
+      "lifted": false,
+      "collision": false
+    }
+  },
+  {
+    "case": 102,
+    "body": 1850115,
+    "panel": "E198",
+    "native": {
+      "grasped": false,
+      "success": false,
+      "lifted": false,
+      "collision": false
+    },
+    "lower": {
+      "grasped": false,
+      "success": false,
+      "lifted": false,
+      "collision": false
+    }
+  },
+  {
+    "case": 103,
+    "body": 1850115,
+    "panel": "E198",
+    "native": {
+      "grasped": false,
+      "success": false,
+      "lifted": false,
+      "collision": true
+    },
+    "lower": {
+      "grasped": false,
+      "success": false,
+      "lifted": false,
+      "collision": false
+    }
+  },
+  {
+    "case": 0,
+    "body": 1990100,
+    "panel": "E199",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 1,
+    "body": 1990100,
+    "panel": "E199",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 2,
+    "body": 1990100,
+    "panel": "E199",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 3,
+    "body": 1990100,
+    "panel": "E199",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 4,
+    "body": 1990100,
+    "panel": "E199",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 5,
+    "body": 1990100,
+    "panel": "E199",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 6,
+    "body": 1990100,
+    "panel": "E199",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 7,
+    "body": 1990100,
+    "panel": "E199",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 8,
+    "body": 1990101,
+    "panel": "E199",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 9,
+    "body": 1990101,
+    "panel": "E199",
+    "native": {
+      "grasped": true,
+      "success": false,
+      "lifted": false,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": false,
+      "lifted": false,
+      "collision": false
+    }
+  },
+  {
+    "case": 10,
+    "body": 1990101,
+    "panel": "E199",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": false,
+      "success": false,
+      "lifted": false,
+      "collision": false
+    }
+  },
+  {
+    "case": 11,
+    "body": 1990101,
+    "panel": "E199",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 12,
+    "body": 1990101,
+    "panel": "E199",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 13,
+    "body": 1990101,
+    "panel": "E199",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 14,
+    "body": 1990101,
+    "panel": "E199",
+    "native": {
+      "grasped": true,
+      "success": false,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": false,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 15,
+    "body": 1990101,
+    "panel": "E199",
+    "native": {
+      "grasped": false,
+      "success": false,
+      "lifted": false,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 16,
+    "body": 1990102,
+    "panel": "E199",
+    "native": {
+      "grasped": false,
+      "success": false,
+      "lifted": false,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": false,
+      "lifted": false,
+      "collision": false
+    }
+  },
+  {
+    "case": 17,
+    "body": 1990102,
+    "panel": "E199",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 18,
+    "body": 1990102,
+    "panel": "E199",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 19,
+    "body": 1990102,
+    "panel": "E199",
+    "native": {
+      "grasped": false,
+      "success": false,
+      "lifted": false,
+      "collision": true
+    },
+    "lower": {
+      "grasped": false,
+      "success": false,
+      "lifted": false,
+      "collision": true
+    }
+  },
+  {
+    "case": 20,
+    "body": 1990102,
+    "panel": "E199",
+    "native": {
+      "grasped": false,
+      "success": false,
+      "lifted": false,
+      "collision": false
+    },
+    "lower": {
+      "grasped": false,
+      "success": false,
+      "lifted": false,
+      "collision": false
+    }
+  },
+  {
+    "case": 21,
+    "body": 1990102,
+    "panel": "E199",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 22,
+    "body": 1990102,
+    "panel": "E199",
+    "native": {
+      "grasped": true,
+      "success": false,
+      "lifted": true,
+      "collision": true
+    },
+    "lower": {
+      "grasped": true,
+      "success": false,
+      "lifted": true,
+      "collision": true
+    }
+  },
+  {
+    "case": 23,
+    "body": 1990102,
+    "panel": "E199",
+    "native": {
+      "grasped": false,
+      "success": false,
+      "lifted": false,
+      "collision": true
+    },
+    "lower": {
+      "grasped": false,
+      "success": false,
+      "lifted": false,
+      "collision": false
+    }
+  },
+  {
+    "case": 24,
+    "body": 1990103,
+    "panel": "E199",
+    "native": {
+      "grasped": false,
+      "success": false,
+      "lifted": false,
+      "collision": false
+    },
+    "lower": {
+      "grasped": false,
+      "success": false,
+      "lifted": false,
+      "collision": false
+    }
+  },
+  {
+    "case": 25,
+    "body": 1990103,
+    "panel": "E199",
+    "native": {
+      "grasped": true,
+      "success": false,
+      "lifted": true,
+      "collision": true
+    },
+    "lower": {
+      "grasped": false,
+      "success": false,
+      "lifted": false,
+      "collision": false
+    }
+  },
+  {
+    "case": 26,
+    "body": 1990103,
+    "panel": "E199",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 27,
+    "body": 1990103,
+    "panel": "E199",
+    "native": {
+      "grasped": false,
+      "success": false,
+      "lifted": false,
+      "collision": true
+    },
+    "lower": {
+      "grasped": false,
+      "success": false,
+      "lifted": false,
+      "collision": false
+    }
+  },
+  {
+    "case": 28,
+    "body": 1990103,
+    "panel": "E199",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": false,
+      "success": false,
+      "lifted": false,
+      "collision": false
+    }
+  },
+  {
+    "case": 29,
+    "body": 1990103,
+    "panel": "E199",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 30,
+    "body": 1990103,
+    "panel": "E199",
+    "native": {
+      "grasped": false,
+      "success": false,
+      "lifted": false,
+      "collision": false
+    },
+    "lower": {
+      "grasped": false,
+      "success": false,
+      "lifted": false,
+      "collision": false
+    }
+  },
+  {
+    "case": 31,
+    "body": 1990103,
+    "panel": "E199",
+    "native": {
+      "grasped": false,
+      "success": false,
+      "lifted": false,
+      "collision": false
+    },
+    "lower": {
+      "grasped": false,
+      "success": false,
+      "lifted": false,
+      "collision": false
+    }
+  },
+  {
+    "case": 32,
+    "body": 1990104,
+    "panel": "E199",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 33,
+    "body": 1990104,
+    "panel": "E199",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 34,
+    "body": 1990104,
+    "panel": "E199",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 35,
+    "body": 1990104,
+    "panel": "E199",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 36,
+    "body": 1990104,
+    "panel": "E199",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 37,
+    "body": 1990104,
+    "panel": "E199",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 38,
+    "body": 1990104,
+    "panel": "E199",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 39,
+    "body": 1990104,
+    "panel": "E199",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": false,
+      "lifted": true,
+      "collision": true
+    }
+  },
+  {
+    "case": 40,
+    "body": 1990105,
+    "panel": "E199",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 41,
+    "body": 1990105,
+    "panel": "E199",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 42,
+    "body": 1990105,
+    "panel": "E199",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 43,
+    "body": 1990105,
+    "panel": "E199",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": false,
+      "success": false,
+      "lifted": false,
+      "collision": true
+    }
+  },
+  {
+    "case": 44,
+    "body": 1990105,
+    "panel": "E199",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 45,
+    "body": 1990105,
+    "panel": "E199",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 46,
+    "body": 1990105,
+    "panel": "E199",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 47,
+    "body": 1990105,
+    "panel": "E199",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 48,
+    "body": 1990106,
+    "panel": "E199",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 49,
+    "body": 1990106,
+    "panel": "E199",
+    "native": {
+      "grasped": true,
+      "success": false,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": false,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 50,
+    "body": 1990106,
+    "panel": "E199",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 51,
+    "body": 1990106,
+    "panel": "E199",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 52,
+    "body": 1990106,
+    "panel": "E199",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 53,
+    "body": 1990106,
+    "panel": "E199",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 54,
+    "body": 1990106,
+    "panel": "E199",
+    "native": {
+      "grasped": true,
+      "success": false,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": false,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 55,
+    "body": 1990106,
+    "panel": "E199",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 56,
+    "body": 1990107,
+    "panel": "E199",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 57,
+    "body": 1990107,
+    "panel": "E199",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 58,
+    "body": 1990107,
+    "panel": "E199",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 59,
+    "body": 1990107,
+    "panel": "E199",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": false,
+      "success": false,
+      "lifted": false,
+      "collision": false
+    }
+  },
+  {
+    "case": 60,
+    "body": 1990107,
+    "panel": "E199",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 61,
+    "body": 1990107,
+    "panel": "E199",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 62,
+    "body": 1990107,
+    "panel": "E199",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    }
+  },
+  {
+    "case": 63,
+    "body": 1990107,
+    "panel": "E199",
+    "native": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    },
+    "lower": {
+      "grasped": true,
+      "success": true,
+      "lifted": true,
+      "collision": false
+    }
+  }
+]

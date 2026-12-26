@@ -8909,3 +8909,7 @@ On E198 the immediate switch completed 69/104 versus 72 for E120, including 4 re
 ## E202 · Same-arm grasp divergence and crossed calibration
 
 All 29 no-grasp E120 failures had same-arm grasp controls on 8 arms. The first geometry separation preceded pad contact in both native trials for 29 pairs. Only 0 failures received a positive closing command during close. Swapping calibration rescued 2 failed placements. [Report](../../outputs/ease_grasp_divergence_v1/report.md) · [Videos](../../outputs/ease_grasp_divergence_v1/videos/index.html)
+
+## E203 · Lowering the approach waypoint with recovery frozen
+
+Lowering only the approach waypoint by 30 mm rescued 3 complete tasks and lost 11 on 168 matched placements. Of the original 29 no-grasp failures, 2 grasped and 0 completed the full task. [Report](../../outputs/ease_lower_approach_v1/report.md) · [Videos](../../outputs/ease_lower_approach_v1/videos/index.html)

@@ -424,5 +424,11 @@
     "folder": "outputs/ease_grasp_divergence_v1",
     "report_exists": true,
     "videos": 29
+  },
+  {
+    "experiment": "E203",
+    "folder": "outputs/ease_lower_approach_v1",
+    "report_exists": true,
+    "videos": 21
   }
 ]

@@ -1,0 +1,6 @@
+{
+  "study": "E203",
+  "design": "Exploratory intervention chosen from archived E202 pre-close geometry. Both panels' original outcomes already known. Frozen specification before new treatment outcomes.",
+  "treatment": "Move only the approach target from nominal 0.330 m to 0.300 m. Same XY, all subsequent waypoints, budgets, gripper sequence, calibration, E120, controller and bounded recovery. No new sensing, privileged planner or parameters. This tests a shorter final descent without modifying any grasp checks.",
+  "evaluation": "All 168 placements from E198 and E199. Count paired grasps, complete pick-and-place, collisions, rescued no-grasp cases and lost prior successes, including body and panel splits. Candidate requires positive net full task gains on BOTH panels and no increase in collisions on either before promotion. Fixed comparison; save failures regardless of outcome."
+}

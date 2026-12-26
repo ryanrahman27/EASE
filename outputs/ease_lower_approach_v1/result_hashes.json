@@ -1,0 +1,12 @@
+{
+  "lock.json": "17a0a9683fcd1ba8ff2427938356e0d8398dcad1218b91df68202eadfcff0b85",
+  "paired.json": "1539f38e52eaf5d236db016cbb16d927d5deafc3aa425085080854a8fe9fba93",
+  "protocol.json": "a0dab2f0d45a6b66f6dcf49665bb23c22e1cdd8357069d7e6ac3d9bc1c590c53",
+  "summary.json": "d494a452f09775c4ac12e65564451ee07aaea5ae5160dce4d94b7b3602fade6a",
+  "report.md": "740e6fd1002e4069ae48ca8c863f4486e3e40f51167194d429bcebd65f01331b",
+  "per_arm.csv": "819986ed027ad301bfd24cc2b65e583ad67509351b7b647652fce06871488c28",
+  "videos/manifest.json": "e979cb965cd598183d71769f9ba4a836eb2557fe907b6e6cb58e034b9cf88eea",
+  "source/grasp_comparison_report.py": "88961e1dcf2d9211c04942a1784d81fda0947fff71a584ba86fb110c242df6ba",
+  "source/grasp_comparison_videos.py": "b6c38ffea7debf51c61e18abf5d0e5ae07d53b9700b7c55e13a6f5509d175949",
+  "source/lower_approach_panel.py": "a8304da104375a3620a6bcdf8c054484eab49669ad6a88b2dfe0f9f580e53d81"
+}
