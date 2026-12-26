@@ -1,0 +1,3976 @@
+[
+  {
+    "panel": "E198",
+    "arm": 1850104,
+    "failure": 22,
+    "control": 20,
+    "controls": [
+      20,
+      16,
+      17,
+      19,
+      18,
+      21,
+      23
+    ],
+    "distance_mm": 78.38439193339818,
+    "control_completed": true,
+    "bracket": true,
+    "seed_case": 22,
+    "seed": 198022,
+    "same_measured_calibration": true,
+    "final_mm": 9.798048991674772,
+    "original_mm": 78.38439193339818,
+    "midpoints": [
+      {
+        "weight": 0.5,
+        "case": 22,
+        "folder": "outputs/ease_grasp_boundary_v1/E198/pair_22/mid_0",
+        "stem": "22_e120_ensemble_frozen_bias",
+        "grasped": true,
+        "success": false,
+        "calibration_equal": true
+      },
+      {
+        "weight": 0.25,
+        "case": 22,
+        "folder": "outputs/ease_grasp_boundary_v1/E198/pair_22/mid_1",
+        "stem": "22_e120_ensemble_frozen_bias",
+        "grasped": false,
+        "success": false,
+        "calibration_equal": true
+      },
+      {
+        "weight": 0.375,
+        "case": 22,
+        "folder": "outputs/ease_grasp_boundary_v1/E198/pair_22/mid_2",
+        "stem": "22_e120_ensemble_frozen_bias",
+        "grasped": false,
+        "success": false,
+        "calibration_equal": true
+      }
+    ],
+    "failed_endpoint": {
+      "weight": 0.375,
+      "case": 22,
+      "folder": "outputs/ease_grasp_boundary_v1/E198/pair_22/mid_2",
+      "stem": "22_e120_ensemble_frozen_bias",
+      "grasped": false,
+      "success": false,
+      "calibration_equal": true
+    },
+    "grasp_endpoint": {
+      "weight": 0.5,
+      "case": 22,
+      "folder": "outputs/ease_grasp_boundary_v1/E198/pair_22/mid_0",
+      "stem": "22_e120_ensemble_frozen_bias",
+      "grasped": true,
+      "success": false,
+      "calibration_equal": true
+    },
+    "first": {
+      "phase": "descend",
+      "phase_command": 13,
+      "fail_command": 93,
+      "control_command": 93,
+      "alignment": "three consecutive phase-matched commands",
+      "signals": [
+        "xy"
+      ],
+      "failure": {
+        "xy": 22.173489028242525,
+        "height": 9.811216794750083,
+        "axis": 0.07130015315604968,
+        "push": 1.1702081520291703
+      },
+      "control": {
+        "xy": 14.162345464136472,
+        "height": 7.855420862641766,
+        "axis": 0.06415445410363885,
+        "push": 4.440892098500626e-13
+      }
+    },
+    "near_first_phase": "descend",
+    "original_first_phase": "approach",
+    "near_failure": {
+      "xy_m": [
+        0.2723998720520907,
+        0.006437304964970945
+      ],
+      "preclose": {
+        "xy_mm": 10.880414551602758,
+        "cube_gap_mm": 7.7509284276243475,
+        "height_mm": 0.8155145343536896,
+        "axis": 0.0416279195403209,
+        "cube_motion_mm": 13.740539058448645
+      },
+      "end_descent": {
+        "xy_mm": 10.341013373895262,
+        "cube_gap_mm": 8.109652107455817,
+        "height_mm": 1.32036563637411,
+        "axis": 0.0424495955874861,
+        "cube_motion_mm": 13.740539058232596
+      },
+      "grasped": false,
+      "placed": false
+    },
+    "near_grasp": {
+      "xy_m": [
+        0.2782074679400365,
+        -0.0014540570242914247
+      ],
+      "preclose": {
+        "xy_mm": 7.876293699157214,
+        "cube_gap_mm": 7.876293699156774,
+        "height_mm": 0.752438472580802,
+        "axis": 0.02419222772595596,
+        "cube_motion_mm": 4.440892098500626e-13
+      },
+      "end_descent": {
+        "xy_mm": 7.44725359771627,
+        "cube_gap_mm": 7.447253597715833,
+        "height_mm": 0.27456719286020337,
+        "axis": 0.025388120443707266,
+        "cube_motion_mm": 4.440892098500626e-13
+      },
+      "grasped": true,
+      "placed": false
+    }
+  },
+  {
+    "panel": "E198",
+    "arm": 1850111,
+    "failure": 69,
+    "control": 67,
+    "controls": [
+      67,
+      71,
+      66,
+      70,
+      65,
+      64,
+      68
+    ],
+    "distance_mm": 84.88885016143206,
+    "control_completed": true,
+    "bracket": true,
+    "seed_case": 69,
+    "seed": 198069,
+    "same_measured_calibration": true,
+    "final_mm": 5.305553135089504,
+    "original_mm": 84.88885016143206,
+    "midpoints": [
+      {
+        "weight": 0.5,
+        "case": 69,
+        "folder": "outputs/ease_grasp_boundary_v1/E198/pair_69/mid_0",
+        "stem": "69_e120_ensemble_frozen_bias",
+        "grasped": true,
+        "success": true,
+        "calibration_equal": true
+      },
+      {
+        "weight": 0.25,
+        "case": 69,
+        "folder": "outputs/ease_grasp_boundary_v1/E198/pair_69/mid_1",
+        "stem": "69_e120_ensemble_frozen_bias",
+        "grasped": true,
+        "success": false,
+        "calibration_equal": true
+      },
+      {
+        "weight": 0.125,
+        "case": 69,
+        "folder": "outputs/ease_grasp_boundary_v1/E198/pair_69/mid_2",
+        "stem": "69_e120_ensemble_frozen_bias",
+        "grasped": false,
+        "success": false,
+        "calibration_equal": true
+      },
+      {
+        "weight": 0.1875,
+        "case": 69,
+        "folder": "outputs/ease_grasp_boundary_v1/E198/pair_69/mid_3",
+        "stem": "69_e120_ensemble_frozen_bias",
+        "grasped": false,
+        "success": false,
+        "calibration_equal": true
+      }
+    ],
+    "failed_endpoint": {
+      "weight": 0.1875,
+      "case": 69,
+      "folder": "outputs/ease_grasp_boundary_v1/E198/pair_69/mid_3",
+      "stem": "69_e120_ensemble_frozen_bias",
+      "grasped": false,
+      "success": false,
+      "calibration_equal": true
+    },
+    "grasp_endpoint": {
+      "weight": 0.25,
+      "case": 69,
+      "folder": "outputs/ease_grasp_boundary_v1/E198/pair_69/mid_1",
+      "stem": "69_e120_ensemble_frozen_bias",
+      "grasped": true,
+      "success": false,
+      "calibration_equal": true
+    },
+    "first": {
+      "phase": "descend",
+      "phase_command": 1,
+      "fail_command": 81,
+      "control_command": 81,
+      "alignment": "three consecutive phase-matched commands",
+      "signals": [
+        "xy"
+      ],
+      "failure": {
+        "xy": 101.71698271879556,
+        "height": 48.93086213149411,
+        "axis": 0.1888954751615866,
+        "push": 4.440892098500626e-13
+      },
+      "control": {
+        "xy": 88.20142665985706,
+        "height": 49.623704710915206,
+        "axis": 0.1549058845323197,
+        "push": 4.440892098500626e-13
+      }
+    },
+    "near_first_phase": "descend",
+    "original_first_phase": "approach",
+    "near_failure": {
+      "xy_m": [
+        0.27014857829877437,
+        -0.10150344485239081
+      ],
+      "preclose": {
+        "xy_mm": 32.86621655616774,
+        "cube_gap_mm": 32.86621655616776,
+        "height_mm": 3.194069284228107,
+        "axis": 0.06175568737804049,
+        "cube_motion_mm": 4.440892098500626e-13
+      },
+      "end_descent": {
+        "xy_mm": 33.531888564072815,
+        "cube_gap_mm": 33.53188856407283,
+        "height_mm": 3.1785675611721853,
+        "axis": 0.061548957257699106,
+        "cube_motion_mm": 4.440892098500626e-13
+      },
+      "grasped": false,
+      "placed": false
+    },
+    "near_grasp": {
+      "xy_m": [
+        0.2750469317309441,
+        -0.0994650563411375
+      ],
+      "preclose": {
+        "xy_mm": 5.106518990632612,
+        "cube_gap_mm": 5.106518990632217,
+        "height_mm": 2.656686202077152,
+        "axis": 0.04277419851422327,
+        "cube_motion_mm": 4.440892098500626e-13
+      },
+      "end_descent": {
+        "xy_mm": 5.218078158023868,
+        "cube_gap_mm": 5.218078158023499,
+        "height_mm": 2.7150219746248094,
+        "axis": 0.04212625291503242,
+        "cube_motion_mm": 4.440892098500626e-13
+      },
+      "grasped": true,
+      "placed": false
+    }
+  },
+  {
+    "panel": "E198",
+    "arm": 1850112,
+    "failure": 73,
+    "control": 72,
+    "controls": [
+      72,
+      77,
+      76,
+      75
+    ],
+    "distance_mm": 81.80925487714539,
+    "control_completed": true,
+    "bracket": true,
+    "seed_case": 73,
+    "seed": 198073,
+    "same_measured_calibration": true,
+    "final_mm": 5.113078429821587,
+    "original_mm": 81.80925487714539,
+    "midpoints": [
+      {
+        "weight": 0.5,
+        "case": 73,
+        "folder": "outputs/ease_grasp_boundary_v1/E198/pair_73/mid_0",
+        "stem": "73_e120_ensemble_frozen_bias",
+        "grasped": true,
+        "success": true,
+        "calibration_equal": true
+      },
+      {
+        "weight": 0.25,
+        "case": 73,
+        "folder": "outputs/ease_grasp_boundary_v1/E198/pair_73/mid_1",
+        "stem": "73_e120_ensemble_frozen_bias",
+        "grasped": true,
+        "success": true,
+        "calibration_equal": true
+      },
+      {
+        "weight": 0.125,
+        "case": 73,
+        "folder": "outputs/ease_grasp_boundary_v1/E198/pair_73/mid_2",
+        "stem": "73_e120_ensemble_frozen_bias",
+        "grasped": false,
+        "success": false,
+        "calibration_equal": true
+      },
+      {
+        "weight": 0.1875,
+        "case": 73,
+        "folder": "outputs/ease_grasp_boundary_v1/E198/pair_73/mid_3",
+        "stem": "73_e120_ensemble_frozen_bias",
+        "grasped": false,
+        "success": false,
+        "calibration_equal": true
+      }
+    ],
+    "failed_endpoint": {
+      "weight": 0.1875,
+      "case": 73,
+      "folder": "outputs/ease_grasp_boundary_v1/E198/pair_73/mid_3",
+      "stem": "73_e120_ensemble_frozen_bias",
+      "grasped": false,
+      "success": false,
+      "calibration_equal": true
+    },
+    "grasp_endpoint": {
+      "weight": 0.25,
+      "case": 73,
+      "folder": "outputs/ease_grasp_boundary_v1/E198/pair_73/mid_1",
+      "stem": "73_e120_ensemble_frozen_bias",
+      "grasped": true,
+      "success": true,
+      "calibration_equal": true
+    },
+    "first": {
+      "phase": "descend",
+      "phase_command": 24,
+      "fail_command": 58,
+      "control_command": 54,
+      "alignment": "three consecutive phase-matched commands",
+      "signals": [
+        "height"
+      ],
+      "failure": {
+        "xy": 17.089175919084667,
+        "height": 42.97474741602686,
+        "axis": 0.2397354390632212,
+        "push": 3.7646793404546966e-10
+      },
+      "control": {
+        "xy": 23.61524722725973,
+        "height": 30.774427995439503,
+        "axis": 0.2578604597723229,
+        "push": 4.440892098500626e-13
+      }
+    },
+    "near_first_phase": "descend",
+    "original_first_phase": "approach",
+    "near_failure": {
+      "xy_m": [
+        0.2769159717268529,
+        -0.018550703520917013
+      ],
+      "preclose": {
+        "xy_mm": 48.14141355650849,
+        "cube_gap_mm": 48.14141355659542,
+        "height_mm": 14.636254666808457,
+        "axis": 0.4047552052552457,
+        "cube_motion_mm": 2.4790500405150653e-10
+      },
+      "end_descent": {
+        "xy_mm": 47.96335469600481,
+        "cube_gap_mm": 47.96335469619337,
+        "height_mm": 14.892052160847546,
+        "axis": 0.40301859950367575,
+        "cube_motion_mm": 5.363574063753458e-10
+      },
+      "grasped": false,
+      "placed": false
+    },
+    "near_grasp": {
+      "xy_m": [
+        0.2813202164479265,
+        -0.015953358825578703
+      ],
+      "preclose": {
+        "xy_mm": 4.649526973990072,
+        "cube_gap_mm": 6.684818869614943,
+        "height_mm": 0.4635054232755287,
+        "axis": 0.06410034988750081,
+        "cube_motion_mm": 3.1059585668828817
+      },
+      "end_descent": {
+        "xy_mm": 5.04292941834488,
+        "cube_gap_mm": 7.042930059974334,
+        "height_mm": 0.05216872975577491,
+        "axis": 0.06438475466177825,
+        "cube_motion_mm": 3.1059585669100565
+      },
+      "grasped": true,
+      "placed": true
+    }
+  },
+  {
+    "panel": "E198",
+    "arm": 1850112,
+    "failure": 74,
+    "control": 72,
+    "controls": [
+      72,
+      77,
+      75,
+      76
+    ],
+    "distance_mm": 101.35011335649122,
+    "control_completed": true,
+    "bracket": true,
+    "seed_case": 74,
+    "seed": 198074,
+    "same_measured_calibration": true,
+    "final_mm": 6.334382084780701,
+    "original_mm": 101.35011335649122,
+    "midpoints": [
+      {
+        "weight": 0.5,
+        "case": 74,
+        "folder": "outputs/ease_grasp_boundary_v1/E198/pair_74/mid_0",
+        "stem": "74_e120_ensemble_frozen_bias",
+        "grasped": false,
+        "success": false,
+        "calibration_equal": true
+      },
+      {
+        "weight": 0.75,
+        "case": 74,
+        "folder": "outputs/ease_grasp_boundary_v1/E198/pair_74/mid_1",
+        "stem": "74_e120_ensemble_frozen_bias",
+        "grasped": true,
+        "success": false,
+        "calibration_equal": true
+      },
+      {
+        "weight": 0.625,
+        "case": 74,
+        "folder": "outputs/ease_grasp_boundary_v1/E198/pair_74/mid_2",
+        "stem": "74_e120_ensemble_frozen_bias",
+        "grasped": false,
+        "success": false,
+        "calibration_equal": true
+      },
+      {
+        "weight": 0.6875,
+        "case": 74,
+        "folder": "outputs/ease_grasp_boundary_v1/E198/pair_74/mid_3",
+        "stem": "74_e120_ensemble_frozen_bias",
+        "grasped": true,
+        "success": false,
+        "calibration_equal": true
+      }
+    ],
+    "failed_endpoint": {
+      "weight": 0.625,
+      "case": 74,
+      "folder": "outputs/ease_grasp_boundary_v1/E198/pair_74/mid_2",
+      "stem": "74_e120_ensemble_frozen_bias",
+      "grasped": false,
+      "success": false,
+      "calibration_equal": true
+    },
+    "grasp_endpoint": {
+      "weight": 0.6875,
+      "case": 74,
+      "folder": "outputs/ease_grasp_boundary_v1/E198/pair_74/mid_3",
+      "stem": "74_e120_ensemble_frozen_bias",
+      "grasped": true,
+      "success": false,
+      "calibration_equal": true
+    },
+    "first": null,
+    "near_first_phase": "none",
+    "original_first_phase": "approach",
+    "near_failure": {
+      "xy_m": [
+        0.36040398694284437,
+        0.042715990198504195
+      ],
+      "preclose": {
+        "xy_mm": 5.09482642203585,
+        "cube_gap_mm": 5.0948264220362764,
+        "height_mm": 10.213756352611236,
+        "axis": 0.10356215854160737,
+        "cube_motion_mm": 4.440892098500626e-13
+      },
+      "end_descent": {
+        "xy_mm": 5.237605060077938,
+        "cube_gap_mm": 5.237605060078356,
+        "height_mm": 9.827036191554562,
+        "axis": 0.1015386984974964,
+        "cube_motion_mm": 4.440892098500626e-13
+      },
+      "grasped": false,
+      "placed": false
+    },
+    "near_grasp": {
+      "xy_m": [
+        0.356031847969172,
+        0.03813245475183366
+      ],
+      "preclose": {
+        "xy_mm": 6.33214507605815,
+        "cube_gap_mm": 6.332145076058584,
+        "height_mm": 7.381544149226482,
+        "axis": 0.06616837255992905,
+        "cube_motion_mm": 4.440892098500626e-13
+      },
+      "end_descent": {
+        "xy_mm": 6.479145128913535,
+        "cube_gap_mm": 6.479145128913959,
+        "height_mm": 7.001636736738065,
+        "axis": 0.06445306546191326,
+        "cube_motion_mm": 4.440892098500626e-13
+      },
+      "grasped": true,
+      "placed": false
+    }
+  },
+  {
+    "panel": "E198",
+    "arm": 1850112,
+    "failure": 78,
+    "control": 72,
+    "controls": [
+      72,
+      77,
+      75,
+      76
+    ],
+    "distance_mm": 129.82039166883806,
+    "control_completed": true,
+    "bracket": true,
+    "seed_case": 78,
+    "seed": 198078,
+    "same_measured_calibration": true,
+    "final_mm": 8.113774479302378,
+    "original_mm": 129.82039166883806,
+    "midpoints": [
+      {
+        "weight": 0.5,
+        "case": 78,
+        "folder": "outputs/ease_grasp_boundary_v1/E198/pair_78/mid_0",
+        "stem": "78_e120_ensemble_frozen_bias",
+        "grasped": false,
+        "success": false,
+        "calibration_equal": true
+      },
+      {
+        "weight": 0.75,
+        "case": 78,
+        "folder": "outputs/ease_grasp_boundary_v1/E198/pair_78/mid_1",
+        "stem": "78_e120_ensemble_frozen_bias",
+        "grasped": true,
+        "success": false,
+        "calibration_equal": true
+      },
+      {
+        "weight": 0.625,
+        "case": 78,
+        "folder": "outputs/ease_grasp_boundary_v1/E198/pair_78/mid_2",
+        "stem": "78_e120_ensemble_frozen_bias",
+        "grasped": false,
+        "success": false,
+        "calibration_equal": true
+      },
+      {
+        "weight": 0.6875,
+        "case": 78,
+        "folder": "outputs/ease_grasp_boundary_v1/E198/pair_78/mid_3",
+        "stem": "78_e120_ensemble_frozen_bias",
+        "grasped": true,
+        "success": false,
+        "calibration_equal": true
+      }
+    ],
+    "failed_endpoint": {
+      "weight": 0.625,
+      "case": 78,
+      "folder": "outputs/ease_grasp_boundary_v1/E198/pair_78/mid_2",
+      "stem": "78_e120_ensemble_frozen_bias",
+      "grasped": false,
+      "success": false,
+      "calibration_equal": true
+    },
+    "grasp_endpoint": {
+      "weight": 0.6875,
+      "case": 78,
+      "folder": "outputs/ease_grasp_boundary_v1/E198/pair_78/mid_3",
+      "stem": "78_e120_ensemble_frozen_bias",
+      "grasped": true,
+      "success": false,
+      "calibration_equal": true
+    },
+    "first": null,
+    "near_first_phase": "none",
+    "original_first_phase": "approach",
+    "near_failure": {
+      "xy_m": [
+        0.3595499215734653,
+        0.05675894940391604
+      ],
+      "preclose": {
+        "xy_mm": 7.108797722772089,
+        "cube_gap_mm": 7.1087977227725245,
+        "height_mm": 12.109672408088578,
+        "axis": 0.09770886044672918,
+        "cube_motion_mm": 4.440892098500626e-13
+      },
+      "end_descent": {
+        "xy_mm": 6.6011647456259395,
+        "cube_gap_mm": 6.601164745626377,
+        "height_mm": 11.749005162485727,
+        "axis": 0.09697382150936512,
+        "cube_motion_mm": 4.440892098500626e-13
+      },
+      "grasped": false,
+      "placed": false
+    },
+    "near_grasp": {
+      "xy_m": [
+        0.3553201268280228,
+        0.04983492075634352
+      ],
+      "preclose": {
+        "xy_mm": 6.0295936002285995,
+        "cube_gap_mm": 6.029593600229035,
+        "height_mm": 10.102663945100065,
+        "axis": 0.07472764317274086,
+        "cube_motion_mm": 4.440892098500626e-13
+      },
+      "end_descent": {
+        "xy_mm": 5.500055389641116,
+        "cube_gap_mm": 5.500055389641558,
+        "height_mm": 9.691810278774026,
+        "axis": 0.07377635606008995,
+        "cube_motion_mm": 4.440892098500626e-13
+      },
+      "grasped": true,
+      "placed": false
+    }
+  },
+  {
+    "panel": "E198",
+    "arm": 1850112,
+    "failure": 79,
+    "control": 75,
+    "controls": [
+      75,
+      72,
+      76,
+      77
+    ],
+    "distance_mm": 80.76220028240004,
+    "control_completed": true,
+    "bracket": true,
+    "seed_case": 79,
+    "seed": 198079,
+    "same_measured_calibration": true,
+    "final_mm": 5.047637517650003,
+    "original_mm": 80.76220028240004,
+    "midpoints": [
+      {
+        "weight": 0.5,
+        "case": 79,
+        "folder": "outputs/ease_grasp_boundary_v1/E198/pair_79/mid_0",
+        "stem": "79_e120_ensemble_frozen_bias",
+        "grasped": false,
+        "success": false,
+        "calibration_equal": true
+      },
+      {
+        "weight": 0.75,
+        "case": 79,
+        "folder": "outputs/ease_grasp_boundary_v1/E198/pair_79/mid_1",
+        "stem": "79_e120_ensemble_frozen_bias",
+        "grasped": false,
+        "success": false,
+        "calibration_equal": true
+      },
+      {
+        "weight": 0.875,
+        "case": 79,
+        "folder": "outputs/ease_grasp_boundary_v1/E198/pair_79/mid_2",
+        "stem": "79_e120_ensemble_frozen_bias",
+        "grasped": false,
+        "success": false,
+        "calibration_equal": true
+      },
+      {
+        "weight": 0.9375,
+        "case": 79,
+        "folder": "outputs/ease_grasp_boundary_v1/E198/pair_79/mid_3",
+        "stem": "79_e120_ensemble_frozen_bias",
+        "grasped": false,
+        "success": false,
+        "calibration_equal": true
+      }
+    ],
+    "failed_endpoint": {
+      "weight": 0.9375,
+      "case": 79,
+      "folder": "outputs/ease_grasp_boundary_v1/E198/pair_79/mid_3",
+      "stem": "79_e120_ensemble_frozen_bias",
+      "grasped": false,
+      "success": false,
+      "calibration_equal": true
+    },
+    "grasp_endpoint": {
+      "weight": 1.0,
+      "case": 75,
+      "folder": "outputs/ease_grasp_divergence_v1/E198/xy_75_seed_79",
+      "stem": "75_e120_ensemble_frozen_bias",
+      "grasped": true,
+      "success": true
+    },
+    "first": null,
+    "near_first_phase": "none",
+    "original_first_phase": "approach",
+    "near_failure": {
+      "xy_m": [
+        0.37690478353369833,
+        -0.1143802783206156
+      ],
+      "preclose": {
+        "xy_mm": 10.694994081782482,
+        "cube_gap_mm": 10.694994081782925,
+        "height_mm": 3.168562916020412,
+        "axis": 0.07240777997103484,
+        "cube_motion_mm": 4.440892098500626e-13
+      },
+      "end_descent": {
+        "xy_mm": 10.5077524478647,
+        "cube_gap_mm": 10.507752447865144,
+        "height_mm": 2.784532847014687,
+        "axis": 0.07278629704171921,
+        "cube_motion_mm": 4.440892098500626e-13
+      },
+      "grasped": false,
+      "placed": false
+    },
+    "near_grasp": {
+      "xy_m": [
+        0.37389468944128157,
+        -0.11843218874218044
+      ],
+      "preclose": {
+        "xy_mm": 8.383721060191055,
+        "cube_gap_mm": 8.3837210601915,
+        "height_mm": 5.1468671823454155,
+        "axis": 0.05299983828266674,
+        "cube_motion_mm": 4.440892098500626e-13
+      },
+      "end_descent": {
+        "xy_mm": 8.262600347313535,
+        "cube_gap_mm": 8.26260034731398,
+        "height_mm": 4.746077037999841,
+        "axis": 0.05383020265643175,
+        "cube_motion_mm": 4.440892098500626e-13
+      },
+      "grasped": true,
+      "placed": true
+    }
+  },
+  {
+    "panel": "E198",
+    "arm": 1850113,
+    "failure": 80,
+    "control": 87,
+    "controls": [
+      87,
+      84,
+      81
+    ],
+    "distance_mm": 44.575247982003226,
+    "control_completed": true,
+    "bracket": false,
+    "reason": "Neither seed has opposite endpoint grasps"
+  },
+  {
+    "panel": "E198",
+    "arm": 1850113,
+    "failure": 82,
+    "control": 81,
+    "controls": [
+      81,
+      87,
+      84
+    ],
+    "distance_mm": 111.65149190926049,
+    "control_completed": true,
+    "bracket": true,
+    "seed_case": 82,
+    "seed": 198082,
+    "same_measured_calibration": true,
+    "final_mm": 6.97821824432878,
+    "original_mm": 111.65149190926049,
+    "midpoints": [
+      {
+        "weight": 0.5,
+        "case": 82,
+        "folder": "outputs/ease_grasp_boundary_v1/E198/pair_82/mid_0",
+        "stem": "82_e120_ensemble_frozen_bias",
+        "grasped": true,
+        "success": true,
+        "calibration_equal": true
+      },
+      {
+        "weight": 0.25,
+        "case": 82,
+        "folder": "outputs/ease_grasp_boundary_v1/E198/pair_82/mid_1",
+        "stem": "82_e120_ensemble_frozen_bias",
+        "grasped": false,
+        "success": false,
+        "calibration_equal": true
+      },
+      {
+        "weight": 0.375,
+        "case": 82,
+        "folder": "outputs/ease_grasp_boundary_v1/E198/pair_82/mid_2",
+        "stem": "82_e120_ensemble_frozen_bias",
+        "grasped": false,
+        "success": false,
+        "calibration_equal": true
+      },
+      {
+        "weight": 0.4375,
+        "case": 82,
+        "folder": "outputs/ease_grasp_boundary_v1/E198/pair_82/mid_3",
+        "stem": "82_e120_ensemble_frozen_bias",
+        "grasped": true,
+        "success": true,
+        "calibration_equal": true
+      }
+    ],
+    "failed_endpoint": {
+      "weight": 0.375,
+      "case": 82,
+      "folder": "outputs/ease_grasp_boundary_v1/E198/pair_82/mid_2",
+      "stem": "82_e120_ensemble_frozen_bias",
+      "grasped": false,
+      "success": false,
+      "calibration_equal": true
+    },
+    "grasp_endpoint": {
+      "weight": 0.4375,
+      "case": 82,
+      "folder": "outputs/ease_grasp_boundary_v1/E198/pair_82/mid_3",
+      "stem": "82_e120_ensemble_frozen_bias",
+      "grasped": true,
+      "success": true,
+      "calibration_equal": true
+    },
+    "first": {
+      "phase": "descend",
+      "phase_command": 100,
+      "fail_command": 125,
+      "control_command": 49,
+      "alignment": "phase endpoints",
+      "signals": [
+        "xy",
+        "axis"
+      ],
+      "failure": {
+        "xy": 16.50406861341463,
+        "height": 1.3079626133933875,
+        "axis": 0.16050566245358394,
+        "push": 4.440892098500626e-13
+      },
+      "control": {
+        "xy": 4.254845812529842,
+        "height": 5.675062465858222,
+        "axis": 0.06800967255578375,
+        "push": 4.4430599737083416e-13
+      }
+    },
+    "near_first_phase": "descend",
+    "original_first_phase": "approach",
+    "near_failure": {
+      "xy_m": [
+        0.3539193258646014,
+        0.10741185648258122
+      ],
+      "preclose": {
+        "xy_mm": 16.933695614752548,
+        "cube_gap_mm": 16.933695614752914,
+        "height_mm": 1.0831117611266317,
+        "axis": 0.15877478070553608,
+        "cube_motion_mm": 4.440892098500626e-13
+      },
+      "end_descent": {
+        "xy_mm": 16.50406861341463,
+        "cube_gap_mm": 16.504068613415,
+        "height_mm": 1.3079626133933875,
+        "axis": 0.16050566245358394,
+        "cube_motion_mm": 4.440892098500626e-13
+      },
+      "grasped": false,
+      "placed": false
+    },
+    "near_grasp": {
+      "xy_m": [
+        0.3488702530978741,
+        0.10259497013746412
+      ],
+      "preclose": {
+        "xy_mm": 4.602188566712629,
+        "cube_gap_mm": 4.602188566713071,
+        "height_mm": 5.8407126123318776,
+        "axis": 0.0677933603897738,
+        "cube_motion_mm": 4.4430599737083416e-13
+      },
+      "end_descent": {
+        "xy_mm": 4.254845812529842,
+        "cube_gap_mm": 4.254845812530287,
+        "height_mm": 5.675062465858222,
+        "axis": 0.06800967255578375,
+        "cube_motion_mm": 4.4430599737083416e-13
+      },
+      "grasped": true,
+      "placed": true
+    }
+  },
+  {
+    "panel": "E198",
+    "arm": 1850113,
+    "failure": 83,
+    "control": 84,
+    "controls": [
+      84,
+      87,
+      81
+    ],
+    "distance_mm": 159.01148160518827,
+    "control_completed": true,
+    "bracket": true,
+    "seed_case": 83,
+    "seed": 198083,
+    "same_measured_calibration": true,
+    "final_mm": 9.938217600324267,
+    "original_mm": 159.01148160518827,
+    "midpoints": [
+      {
+        "weight": 0.5,
+        "case": 83,
+        "folder": "outputs/ease_grasp_boundary_v1/E198/pair_83/mid_0",
+        "stem": "83_e120_ensemble_frozen_bias",
+        "grasped": false,
+        "success": false,
+        "calibration_equal": true
+      },
+      {
+        "weight": 0.75,
+        "case": 83,
+        "folder": "outputs/ease_grasp_boundary_v1/E198/pair_83/mid_1",
+        "stem": "83_e120_ensemble_frozen_bias",
+        "grasped": true,
+        "success": true,
+        "calibration_equal": true
+      },
+      {
+        "weight": 0.625,
+        "case": 83,
+        "folder": "outputs/ease_grasp_boundary_v1/E198/pair_83/mid_2",
+        "stem": "83_e120_ensemble_frozen_bias",
+        "grasped": false,
+        "success": false,
+        "calibration_equal": true
+      },
+      {
+        "weight": 0.6875,
+        "case": 83,
+        "folder": "outputs/ease_grasp_boundary_v1/E198/pair_83/mid_3",
+        "stem": "83_e120_ensemble_frozen_bias",
+        "grasped": true,
+        "success": true,
+        "calibration_equal": true
+      }
+    ],
+    "failed_endpoint": {
+      "weight": 0.625,
+      "case": 83,
+      "folder": "outputs/ease_grasp_boundary_v1/E198/pair_83/mid_2",
+      "stem": "83_e120_ensemble_frozen_bias",
+      "grasped": false,
+      "success": false,
+      "calibration_equal": true
+    },
+    "grasp_endpoint": {
+      "weight": 0.6875,
+      "case": 83,
+      "folder": "outputs/ease_grasp_boundary_v1/E198/pair_83/mid_3",
+      "stem": "83_e120_ensemble_frozen_bias",
+      "grasped": true,
+      "success": true,
+      "calibration_equal": true
+    },
+    "first": {
+      "phase": "descend",
+      "phase_command": 100,
+      "fail_command": 116,
+      "control_command": 38,
+      "alignment": "phase endpoints",
+      "signals": [
+        "xy",
+        "axis"
+      ],
+      "failure": {
+        "xy": 21.2679326711552,
+        "height": 1.828075368074944,
+        "axis": 0.16451123382525962,
+        "push": 5.4340824507277175
+      },
+      "control": {
+        "xy": 3.778104539214487,
+        "height": 4.934071128753159,
+        "axis": 0.04778430704065524,
+        "push": 4.440892098500626e-13
+      }
+    },
+    "near_first_phase": "descend",
+    "original_first_phase": "approach",
+    "near_failure": {
+      "xy_m": [
+        0.3580761073480408,
+        -0.08855751168851957
+      ],
+      "preclose": {
+        "xy_mm": 21.033807811467625,
+        "cube_gap_mm": 23.766201593526766,
+        "height_mm": 1.4884648529228661,
+        "axis": 0.1652269443673112,
+        "cube_motion_mm": 5.4340824507142305
+      },
+      "end_descent": {
+        "xy_mm": 21.2679326711552,
+        "cube_gap_mm": 23.95326955002818,
+        "height_mm": 1.828075368074944,
+        "axis": 0.16451123382525962,
+        "cube_motion_mm": 5.4340824507277175
+      },
+      "grasped": false,
+      "placed": false
+    },
+    "near_grasp": {
+      "xy_m": [
+        0.3486518127285959,
+        -0.0854030164836892
+      ],
+      "preclose": {
+        "xy_mm": 3.5536843131537608,
+        "cube_gap_mm": 3.553684313154137,
+        "height_mm": 5.34117200052997,
+        "axis": 0.04898773092591537,
+        "cube_motion_mm": 4.440892098500626e-13
+      },
+      "end_descent": {
+        "xy_mm": 3.778104539214487,
+        "cube_gap_mm": 3.77810453921488,
+        "height_mm": 4.934071128753159,
+        "axis": 0.04778430704065524,
+        "cube_motion_mm": 4.440892098500626e-13
+      },
+      "grasped": true,
+      "placed": true
+    }
+  },
+  {
+    "panel": "E198",
+    "arm": 1850113,
+    "failure": 85,
+    "control": 84,
+    "controls": [
+      84,
+      87,
+      81
+    ],
+    "distance_mm": 156.1505185271123,
+    "control_completed": true,
+    "bracket": true,
+    "seed_case": 85,
+    "seed": 198085,
+    "same_measured_calibration": true,
+    "final_mm": 9.759407407944519,
+    "original_mm": 156.1505185271123,
+    "midpoints": [
+      {
+        "weight": 0.5,
+        "case": 85,
+        "folder": "outputs/ease_grasp_boundary_v1/E198/pair_85/mid_0",
+        "stem": "85_e120_ensemble_frozen_bias",
+        "grasped": false,
+        "success": false,
+        "calibration_equal": true
+      },
+      {
+        "weight": 0.75,
+        "case": 85,
+        "folder": "outputs/ease_grasp_boundary_v1/E198/pair_85/mid_1",
+        "stem": "85_e120_ensemble_frozen_bias",
+        "grasped": true,
+        "success": true,
+        "calibration_equal": true
+      },
+      {
+        "weight": 0.625,
+        "case": 85,
+        "folder": "outputs/ease_grasp_boundary_v1/E198/pair_85/mid_2",
+        "stem": "85_e120_ensemble_frozen_bias",
+        "grasped": false,
+        "success": false,
+        "calibration_equal": true
+      },
+      {
+        "weight": 0.6875,
+        "case": 85,
+        "folder": "outputs/ease_grasp_boundary_v1/E198/pair_85/mid_3",
+        "stem": "85_e120_ensemble_frozen_bias",
+        "grasped": true,
+        "success": true,
+        "calibration_equal": true
+      }
+    ],
+    "failed_endpoint": {
+      "weight": 0.625,
+      "case": 85,
+      "folder": "outputs/ease_grasp_boundary_v1/E198/pair_85/mid_2",
+      "stem": "85_e120_ensemble_frozen_bias",
+      "grasped": false,
+      "success": false,
+      "calibration_equal": true
+    },
+    "grasp_endpoint": {
+      "weight": 0.6875,
+      "case": 85,
+      "folder": "outputs/ease_grasp_boundary_v1/E198/pair_85/mid_3",
+      "stem": "85_e120_ensemble_frozen_bias",
+      "grasped": true,
+      "success": true,
+      "calibration_equal": true
+    },
+    "first": {
+      "phase": "descend",
+      "phase_command": 20,
+      "fail_command": 36,
+      "control_command": 37,
+      "alignment": "three consecutive phase-matched commands",
+      "signals": [
+        "xy"
+      ],
+      "failure": {
+        "xy": 12.431444332008372,
+        "height": 1.1575191018625697,
+        "axis": 0.079726160892197,
+        "push": 4.440892098500626e-13
+      },
+      "control": {
+        "xy": 2.743210998456819,
+        "height": 5.813082727991054,
+        "axis": 0.04224706152042881,
+        "push": 4.440892098500626e-13
+      }
+    },
+    "near_first_phase": "descend",
+    "original_first_phase": "approach",
+    "near_failure": {
+      "xy_m": [
+        0.3549547059040899,
+        -0.09360332241556343
+      ],
+      "preclose": {
+        "xy_mm": 21.417008742980258,
+        "cube_gap_mm": 3.3468099280477284,
+        "height_mm": 36.90922104999083,
+        "axis": 0.017688481558120948,
+        "cube_motion_mm": 19.666140365822226
+      },
+      "end_descent": {
+        "xy_mm": 20.673525521453854,
+        "cube_gap_mm": 1.82284363774069,
+        "height_mm": 35.35294200266392,
+        "axis": 0.009341313439690208,
+        "cube_motion_mm": 19.666140365459444
+      },
+      "grasped": false,
+      "placed": false
+    },
+    "near_grasp": {
+      "xy_m": [
+        0.3460506448586369,
+        -0.08960785875622576
+      ],
+      "preclose": {
+        "xy_mm": 1.6373702205241214,
+        "cube_gap_mm": 1.6373702205244904,
+        "height_mm": 6.1653770304934135,
+        "axis": 0.04938014139985009,
+        "cube_motion_mm": 4.440892098500626e-13
+      },
+      "end_descent": {
+        "xy_mm": 2.4940921361005346,
+        "cube_gap_mm": 2.4940921361009223,
+        "height_mm": 5.222488504307093,
+        "axis": 0.045474597861010234,
+        "cube_motion_mm": 4.440892098500626e-13
+      },
+      "grasped": true,
+      "placed": true
+    }
+  },
+  {
+    "panel": "E198",
+    "arm": 1850113,
+    "failure": 86,
+    "control": 81,
+    "controls": [
+      81,
+      87,
+      84
+    ],
+    "distance_mm": 113.77425136787093,
+    "control_completed": true,
+    "bracket": true,
+    "seed_case": 86,
+    "seed": 198086,
+    "same_measured_calibration": true,
+    "final_mm": 7.110890710491933,
+    "original_mm": 113.77425136787093,
+    "midpoints": [
+      {
+        "weight": 0.5,
+        "case": 86,
+        "folder": "outputs/ease_grasp_boundary_v1/E198/pair_86/mid_0",
+        "stem": "86_e120_ensemble_frozen_bias",
+        "grasped": true,
+        "success": true,
+        "calibration_equal": true
+      },
+      {
+        "weight": 0.25,
+        "case": 86,
+        "folder": "outputs/ease_grasp_boundary_v1/E198/pair_86/mid_1",
+        "stem": "86_e120_ensemble_frozen_bias",
+        "grasped": false,
+        "success": false,
+        "calibration_equal": true
+      },
+      {
+        "weight": 0.375,
+        "case": 86,
+        "folder": "outputs/ease_grasp_boundary_v1/E198/pair_86/mid_2",
+        "stem": "86_e120_ensemble_frozen_bias",
+        "grasped": true,
+        "success": true,
+        "calibration_equal": true
+      },
+      {
+        "weight": 0.3125,
+        "case": 86,
+        "folder": "outputs/ease_grasp_boundary_v1/E198/pair_86/mid_3",
+        "stem": "86_e120_ensemble_frozen_bias",
+        "grasped": true,
+        "success": true,
+        "calibration_equal": true
+      }
+    ],
+    "failed_endpoint": {
+      "weight": 0.25,
+      "case": 86,
+      "folder": "outputs/ease_grasp_boundary_v1/E198/pair_86/mid_1",
+      "stem": "86_e120_ensemble_frozen_bias",
+      "grasped": false,
+      "success": false,
+      "calibration_equal": true
+    },
+    "grasp_endpoint": {
+      "weight": 0.3125,
+      "case": 86,
+      "folder": "outputs/ease_grasp_boundary_v1/E198/pair_86/mid_3",
+      "stem": "86_e120_ensemble_frozen_bias",
+      "grasped": true,
+      "success": true,
+      "calibration_equal": true
+    },
+    "first": {
+      "phase": "descend",
+      "phase_command": 77,
+      "fail_command": 109,
+      "control_command": 106,
+      "alignment": "three consecutive phase-matched commands",
+      "signals": [
+        "xy"
+      ],
+      "failure": {
+        "xy": 13.561096609146627,
+        "height": 4.567526639593589,
+        "axis": 0.12272709147540345,
+        "push": 4.449557262054371e-13
+      },
+      "control": {
+        "xy": 5.386228225490242,
+        "height": 8.313091072526008,
+        "axis": 0.07489416833381508,
+        "push": 4.4430599737083416e-13
+      }
+    },
+    "near_first_phase": "descend",
+    "original_first_phase": "approach",
+    "near_failure": {
+      "xy_m": [
+        0.35294174581127435,
+        0.1287395729304548
+      ],
+      "preclose": {
+        "xy_mm": 18.40709384578194,
+        "cube_gap_mm": 18.40709384578201,
+        "height_mm": 2.0078164175255377,
+        "axis": 0.12762642064603547,
+        "cube_motion_mm": 4.449557262054371e-13
+      },
+      "end_descent": {
+        "xy_mm": 18.254479340014797,
+        "cube_gap_mm": 18.254479340014868,
+        "height_mm": 1.8430051476425735,
+        "axis": 0.1283127272635744,
+        "cube_motion_mm": 4.449557262054371e-13
+      },
+      "grasped": false,
+      "placed": false
+    },
+    "near_grasp": {
+      "xy_m": [
+        0.34881565017677885,
+        0.12294819127220104
+      ],
+      "preclose": {
+        "xy_mm": 5.464305859248542,
+        "cube_gap_mm": 5.464305859248906,
+        "height_mm": 8.450790094056776,
+        "axis": 0.07445191847157213,
+        "cube_motion_mm": 4.4430599737083416e-13
+      },
+      "end_descent": {
+        "xy_mm": 5.381730073074394,
+        "cube_gap_mm": 5.381730073074766,
+        "height_mm": 8.286328146396322,
+        "axis": 0.07508428167071216,
+        "cube_motion_mm": 4.4430599737083416e-13
+      },
+      "grasped": true,
+      "placed": true
+    }
+  },
+  {
+    "panel": "E198",
+    "arm": 1850114,
+    "failure": 90,
+    "control": 94,
+    "controls": [
+      94
+    ],
+    "distance_mm": 233.389344414774,
+    "control_completed": false,
+    "bracket": true,
+    "seed_case": 94,
+    "seed": 198094,
+    "same_measured_calibration": true,
+    "final_mm": 7.2934170129616875,
+    "original_mm": 233.389344414774,
+    "midpoints": [
+      {
+        "weight": 0.5,
+        "case": 90,
+        "folder": "outputs/ease_grasp_boundary_v1/E198/pair_90/mid_0",
+        "stem": "90_e120_ensemble_frozen_bias",
+        "grasped": false,
+        "success": false,
+        "calibration_equal": true
+      },
+      {
+        "weight": 0.75,
+        "case": 90,
+        "folder": "outputs/ease_grasp_boundary_v1/E198/pair_90/mid_1",
+        "stem": "90_e120_ensemble_frozen_bias",
+        "grasped": true,
+        "success": false,
+        "calibration_equal": true
+      },
+      {
+        "weight": 0.625,
+        "case": 90,
+        "folder": "outputs/ease_grasp_boundary_v1/E198/pair_90/mid_2",
+        "stem": "90_e120_ensemble_frozen_bias",
+        "grasped": true,
+        "success": false,
+        "calibration_equal": true
+      },
+      {
+        "weight": 0.5625,
+        "case": 90,
+        "folder": "outputs/ease_grasp_boundary_v1/E198/pair_90/mid_3",
+        "stem": "90_e120_ensemble_frozen_bias",
+        "grasped": true,
+        "success": false,
+        "calibration_equal": true
+      },
+      {
+        "weight": 0.53125,
+        "case": 90,
+        "folder": "outputs/ease_grasp_boundary_v1/E198/pair_90/mid_4",
+        "stem": "90_e120_ensemble_frozen_bias",
+        "grasped": true,
+        "success": false,
+        "calibration_equal": true
+      }
+    ],
+    "failed_endpoint": {
+      "weight": 0.5,
+      "case": 90,
+      "folder": "outputs/ease_grasp_boundary_v1/E198/pair_90/mid_0",
+      "stem": "90_e120_ensemble_frozen_bias",
+      "grasped": false,
+      "success": false,
+      "calibration_equal": true
+    },
+    "grasp_endpoint": {
+      "weight": 0.53125,
+      "case": 90,
+      "folder": "outputs/ease_grasp_boundary_v1/E198/pair_90/mid_4",
+      "stem": "90_e120_ensemble_frozen_bias",
+      "grasped": true,
+      "success": false,
+      "calibration_equal": true
+    },
+    "first": {
+      "phase": "descend",
+      "phase_command": 13,
+      "fail_command": 93,
+      "control_command": 36,
+      "alignment": "three consecutive phase-matched commands",
+      "signals": [
+        "axis"
+      ],
+      "failure": {
+        "xy": 14.842863711009558,
+        "height": 43.84817134482461,
+        "axis": 0.13541175697385785,
+        "push": 2.7755575615628914e-13
+      },
+      "control": {
+        "xy": 26.307941901477914,
+        "height": 39.83507730363334,
+        "axis": 0.04415157914289277,
+        "push": 2.7755575615628914e-13
+      }
+    },
+    "near_first_phase": "descend",
+    "original_first_phase": "approach",
+    "near_failure": {
+      "xy_m": [
+        0.3406206372833223,
+        -0.046518826196031565
+      ],
+      "preclose": {
+        "xy_mm": 29.378968411180836,
+        "cube_gap_mm": 29.378968411180924,
+        "height_mm": 29.725844456432725,
+        "axis": 0.16882153538739786,
+        "cube_motion_mm": 2.7755575615628914e-13
+      },
+      "end_descent": {
+        "xy_mm": 28.109751296520145,
+        "cube_gap_mm": 28.109751296520237,
+        "height_mm": 31.038101968022147,
+        "axis": 0.17309343010180359,
+        "cube_motion_mm": 2.7755575615628914e-13
+      },
+      "grasped": false,
+      "placed": false
+    },
+    "near_grasp": {
+      "xy_m": [
+        0.3355316364459006,
+        -0.05174338380425833
+      ],
+      "preclose": {
+        "xy_mm": 7.275076841486806,
+        "cube_gap_mm": 7.275076841487003,
+        "height_mm": 0.6268331026220986,
+        "axis": 0.039113417015866264,
+        "cube_motion_mm": 2.7755575615628914e-13
+      },
+      "end_descent": {
+        "xy_mm": 6.288393327733324,
+        "cube_gap_mm": 6.288393327733553,
+        "height_mm": 0.29390514895427655,
+        "axis": 0.040681660738009814,
+        "cube_motion_mm": 2.7755575615628914e-13
+      },
+      "grasped": true,
+      "placed": false
+    }
+  },
+  {
+    "panel": "E198",
+    "arm": 1850114,
+    "failure": 91,
+    "control": 94,
+    "controls": [
+      94
+    ],
+    "distance_mm": 173.3853232917055,
+    "control_completed": false,
+    "bracket": true,
+    "seed_case": 94,
+    "seed": 198094,
+    "same_measured_calibration": true,
+    "final_mm": 5.418291352865797,
+    "original_mm": 173.3853232917055,
+    "midpoints": [
+      {
+        "weight": 0.5,
+        "case": 91,
+        "folder": "outputs/ease_grasp_boundary_v1/E198/pair_91/mid_0",
+        "stem": "91_e120_ensemble_frozen_bias",
+        "grasped": true,
+        "success": false,
+        "calibration_equal": true
+      },
+      {
+        "weight": 0.25,
+        "case": 91,
+        "folder": "outputs/ease_grasp_boundary_v1/E198/pair_91/mid_1",
+        "stem": "91_e120_ensemble_frozen_bias",
+        "grasped": false,
+        "success": false,
+        "calibration_equal": true
+      },
+      {
+        "weight": 0.375,
+        "case": 91,
+        "folder": "outputs/ease_grasp_boundary_v1/E198/pair_91/mid_2",
+        "stem": "91_e120_ensemble_frozen_bias",
+        "grasped": true,
+        "success": false,
+        "calibration_equal": true
+      },
+      {
+        "weight": 0.3125,
+        "case": 91,
+        "folder": "outputs/ease_grasp_boundary_v1/E198/pair_91/mid_3",
+        "stem": "91_e120_ensemble_frozen_bias",
+        "grasped": false,
+        "success": false,
+        "calibration_equal": true
+      },
+      {
+        "weight": 0.34375,
+        "case": 91,
+        "folder": "outputs/ease_grasp_boundary_v1/E198/pair_91/mid_4",
+        "stem": "91_e120_ensemble_frozen_bias",
+        "grasped": false,
+        "success": false,
+        "calibration_equal": true
+      }
+    ],
+    "failed_endpoint": {
+      "weight": 0.34375,
+      "case": 91,
+      "folder": "outputs/ease_grasp_boundary_v1/E198/pair_91/mid_4",
+      "stem": "91_e120_ensemble_frozen_bias",
+      "grasped": false,
+      "success": false,
+      "calibration_equal": true
+    },
+    "grasp_endpoint": {
+      "weight": 0.375,
+      "case": 91,
+      "folder": "outputs/ease_grasp_boundary_v1/E198/pair_91/mid_2",
+      "stem": "91_e120_ensemble_frozen_bias",
+      "grasped": true,
+      "success": false,
+      "calibration_equal": true
+    },
+    "first": {
+      "phase": "descend",
+      "phase_command": 8,
+      "fail_command": 29,
+      "control_command": 29,
+      "alignment": "three consecutive phase-matched commands",
+      "signals": [
+        "xy"
+      ],
+      "failure": {
+        "xy": 20.76706636800053,
+        "height": 61.1111411992562,
+        "axis": 0.08221172763999209,
+        "push": 3.331391796911832e-13
+      },
+      "control": {
+        "xy": 12.433558090303219,
+        "height": 56.16931572754491,
+        "axis": 0.04782812762474887,
+        "push": 2.7755575615628914e-13
+      }
+    },
+    "near_first_phase": "descend",
+    "original_first_phase": "approach",
+    "near_failure": {
+      "xy_m": [
+        0.3441069261750327,
+        -0.05436832466645942
+      ],
+      "preclose": {
+        "xy_mm": 11.846360469207122,
+        "cube_gap_mm": 1.3867620474563562,
+        "height_mm": 3.3932658268194524,
+        "axis": 0.08009467701448032,
+        "cube_motion_mm": 12.34488338120308
+      },
+      "end_descent": {
+        "xy_mm": 10.574710622229409,
+        "cube_gap_mm": 3.0677273618901997,
+        "height_mm": 4.291200007918327,
+        "axis": 0.08234595620141409,
+        "cube_motion_mm": 12.344883381274572
+      },
+      "grasped": false,
+      "placed": false
+    },
+    "near_grasp": {
+      "xy_m": [
+        0.3400635784469157,
+        -0.0579751543455642
+      ],
+      "preclose": {
+        "xy_mm": 7.683950082688075,
+        "cube_gap_mm": 7.68395008268825,
+        "height_mm": 3.4394371386759492,
+        "axis": 0.07566358162916334,
+        "cube_motion_mm": 2.7755575615628914e-13
+      },
+      "end_descent": {
+        "xy_mm": 6.438039842301814,
+        "cube_gap_mm": 6.438039842302023,
+        "height_mm": 4.242820309143857,
+        "axis": 0.07773751074843308,
+        "cube_motion_mm": 2.7755575615628914e-13
+      },
+      "grasped": true,
+      "placed": false
+    }
+  },
+  {
+    "panel": "E198",
+    "arm": 1850114,
+    "failure": 92,
+    "control": 94,
+    "controls": [
+      94
+    ],
+    "distance_mm": 163.82365528558603,
+    "control_completed": false,
+    "bracket": true,
+    "seed_case": 92,
+    "seed": 198092,
+    "same_measured_calibration": true,
+    "final_mm": 5.119489227674563,
+    "original_mm": 163.82365528558603,
+    "midpoints": [
+      {
+        "weight": 0.5,
+        "case": 92,
+        "folder": "outputs/ease_grasp_boundary_v1/E198/pair_92/mid_0",
+        "stem": "92_e120_ensemble_frozen_bias",
+        "grasped": true,
+        "success": false,
+        "calibration_equal": true
+      },
+      {
+        "weight": 0.25,
+        "case": 92,
+        "folder": "outputs/ease_grasp_boundary_v1/E198/pair_92/mid_1",
+        "stem": "92_e120_ensemble_frozen_bias",
+        "grasped": false,
+        "success": false,
+        "calibration_equal": true
+      },
+      {
+        "weight": 0.375,
+        "case": 92,
+        "folder": "outputs/ease_grasp_boundary_v1/E198/pair_92/mid_2",
+        "stem": "92_e120_ensemble_frozen_bias",
+        "grasped": false,
+        "success": false,
+        "calibration_equal": true
+      },
+      {
+        "weight": 0.4375,
+        "case": 92,
+        "folder": "outputs/ease_grasp_boundary_v1/E198/pair_92/mid_3",
+        "stem": "92_e120_ensemble_frozen_bias",
+        "grasped": false,
+        "success": false,
+        "calibration_equal": true
+      },
+      {
+        "weight": 0.46875,
+        "case": 92,
+        "folder": "outputs/ease_grasp_boundary_v1/E198/pair_92/mid_4",
+        "stem": "92_e120_ensemble_frozen_bias",
+        "grasped": true,
+        "success": false,
+        "calibration_equal": true
+      }
+    ],
+    "failed_endpoint": {
+      "weight": 0.4375,
+      "case": 92,
+      "folder": "outputs/ease_grasp_boundary_v1/E198/pair_92/mid_3",
+      "stem": "92_e120_ensemble_frozen_bias",
+      "grasped": false,
+      "success": false,
+      "calibration_equal": true
+    },
+    "grasp_endpoint": {
+      "weight": 0.46875,
+      "case": 92,
+      "folder": "outputs/ease_grasp_boundary_v1/E198/pair_92/mid_4",
+      "stem": "92_e120_ensemble_frozen_bias",
+      "grasped": true,
+      "success": false,
+      "calibration_equal": true
+    },
+    "first": {
+      "phase": "descend",
+      "phase_command": 44,
+      "fail_command": 63,
+      "control_command": 65,
+      "alignment": "three consecutive phase-matched commands",
+      "signals": [
+        "height"
+      ],
+      "failure": {
+        "xy": 11.769248756992244,
+        "height": 31.807098208978925,
+        "axis": 0.17505726765140955,
+        "push": 1.8041124150158794e-13
+      },
+      "control": {
+        "xy": 10.202334069023019,
+        "height": 19.09615339179671,
+        "axis": 0.1676435679515262,
+        "push": 1.8041124150158794e-13
+      }
+    },
+    "near_first_phase": "descend",
+    "original_first_phase": "approach",
+    "near_failure": {
+      "xy_m": [
+        0.33633750179008537,
+        -0.07970285961910309
+      ],
+      "preclose": {
+        "xy_mm": 11.556626769084557,
+        "cube_gap_mm": 11.556626769084556,
+        "height_mm": 31.62021053629349,
+        "axis": 0.17742963292543742,
+        "cube_motion_mm": 1.8041124150158794e-13
+      },
+      "end_descent": {
+        "xy_mm": 11.781534078939057,
+        "cube_gap_mm": 11.781534078939057,
+        "height_mm": 31.760880044775284,
+        "axis": 0.17669879311443604,
+        "cube_motion_mm": 1.8041124150158794e-13
+      },
+      "grasped": false,
+      "placed": false
+    },
+    "near_grasp": {
+      "xy_m": [
+        0.3320518974620015,
+        -0.0825033534140229
+      ],
+      "preclose": {
+        "xy_mm": 5.117725497048621,
+        "cube_gap_mm": 5.117725497048625,
+        "height_mm": 2.0143597733255634,
+        "axis": 0.07067191617014268,
+        "cube_motion_mm": 1.8041124150158794e-13
+      },
+      "end_descent": {
+        "xy_mm": 5.151858109919515,
+        "cube_gap_mm": 5.1518581099195275,
+        "height_mm": 2.851531867259005,
+        "axis": 0.07164684017781658,
+        "cube_motion_mm": 1.8041124150158794e-13
+      },
+      "grasped": true,
+      "placed": false
+    }
+  },
+  {
+    "panel": "E198",
+    "arm": 1850114,
+    "failure": 93,
+    "control": 94,
+    "controls": [
+      94
+    ],
+    "distance_mm": 184.74545083856285,
+    "control_completed": false,
+    "bracket": true,
+    "seed_case": 93,
+    "seed": 198093,
+    "same_measured_calibration": true,
+    "final_mm": 5.773295338705089,
+    "original_mm": 184.74545083856285,
+    "midpoints": [
+      {
+        "weight": 0.5,
+        "case": 93,
+        "folder": "outputs/ease_grasp_boundary_v1/E198/pair_93/mid_0",
+        "stem": "93_e120_ensemble_frozen_bias",
+        "grasped": true,
+        "success": false,
+        "calibration_equal": true
+      },
+      {
+        "weight": 0.25,
+        "case": 93,
+        "folder": "outputs/ease_grasp_boundary_v1/E198/pair_93/mid_1",
+        "stem": "93_e120_ensemble_frozen_bias",
+        "grasped": false,
+        "success": false,
+        "calibration_equal": true
+      },
+      {
+        "weight": 0.375,
+        "case": 93,
+        "folder": "outputs/ease_grasp_boundary_v1/E198/pair_93/mid_2",
+        "stem": "93_e120_ensemble_frozen_bias",
+        "grasped": true,
+        "success": false,
+        "calibration_equal": true
+      },
+      {
+        "weight": 0.3125,
+        "case": 93,
+        "folder": "outputs/ease_grasp_boundary_v1/E198/pair_93/mid_3",
+        "stem": "93_e120_ensemble_frozen_bias",
+        "grasped": true,
+        "success": false,
+        "calibration_equal": true
+      },
+      {
+        "weight": 0.28125,
+        "case": 93,
+        "folder": "outputs/ease_grasp_boundary_v1/E198/pair_93/mid_4",
+        "stem": "93_e120_ensemble_frozen_bias",
+        "grasped": true,
+        "success": false,
+        "calibration_equal": true
+      }
+    ],
+    "failed_endpoint": {
+      "weight": 0.25,
+      "case": 93,
+      "folder": "outputs/ease_grasp_boundary_v1/E198/pair_93/mid_1",
+      "stem": "93_e120_ensemble_frozen_bias",
+      "grasped": false,
+      "success": false,
+      "calibration_equal": true
+    },
+    "grasp_endpoint": {
+      "weight": 0.28125,
+      "case": 93,
+      "folder": "outputs/ease_grasp_boundary_v1/E198/pair_93/mid_4",
+      "stem": "93_e120_ensemble_frozen_bias",
+      "grasped": true,
+      "success": false,
+      "calibration_equal": true
+    },
+    "first": {
+      "phase": "descend",
+      "phase_command": 19,
+      "fail_command": 30,
+      "control_command": 35,
+      "alignment": "three consecutive phase-matched commands",
+      "signals": [
+        "height"
+      ],
+      "failure": {
+        "xy": 5.563675258223123,
+        "height": 18.65015411027182,
+        "axis": 0.10267199748032939,
+        "push": 2.7755575615628914e-13
+      },
+      "control": {
+        "xy": 11.941852664786019,
+        "height": 5.6286324749747205,
+        "axis": 0.10739533800366838,
+        "push": 3.3306690738754696e-13
+      }
+    },
+    "near_first_phase": "descend",
+    "original_first_phase": "descend",
+    "near_failure": {
+      "xy_m": [
+        0.32202889799619827,
+        -0.006617917178588582
+      ],
+      "preclose": {
+        "xy_mm": 32.77651833398408,
+        "cube_gap_mm": 19.07858519366294,
+        "height_mm": 1.6668317751805106,
+        "axis": 0.24213222282262478,
+        "cube_motion_mm": 15.94326668359049
+      },
+      "end_descent": {
+        "xy_mm": 33.59227549703238,
+        "cube_gap_mm": 19.76565763487307,
+        "height_mm": 3.9026446336022924,
+        "axis": 0.24528893362494236,
+        "cube_motion_mm": 15.862356210776998
+      },
+      "grasped": false,
+      "placed": false
+    },
+    "near_grasp": {
+      "xy_m": [
+        0.3194108865748806,
+        -0.011763493459799886
+      ],
+      "preclose": {
+        "xy_mm": 1.7201085006401629,
+        "cube_gap_mm": 1.7201085006404864,
+        "height_mm": 4.951369313730608,
+        "axis": 0.05378340671985906,
+        "cube_motion_mm": 3.3306690738754696e-13
+      },
+      "end_descent": {
+        "xy_mm": 1.7124696233554397,
+        "cube_gap_mm": 1.7124696233557544,
+        "height_mm": 4.250707686201532,
+        "axis": 0.05249100051698799,
+        "cube_motion_mm": 3.3306690738754696e-13
+      },
+      "grasped": true,
+      "placed": false
+    }
+  },
+  {
+    "panel": "E198",
+    "arm": 1850114,
+    "failure": 95,
+    "control": 94,
+    "controls": [
+      94
+    ],
+    "distance_mm": 330.8137646101071,
+    "control_completed": false,
+    "bracket": true,
+    "seed_case": 95,
+    "seed": 198095,
+    "same_measured_calibration": true,
+    "final_mm": 5.168965072032924,
+    "original_mm": 330.8137646101071,
+    "midpoints": [
+      {
+        "weight": 0.5,
+        "case": 95,
+        "folder": "outputs/ease_grasp_boundary_v1/E198/pair_95/mid_0",
+        "stem": "95_e120_ensemble_frozen_bias",
+        "grasped": false,
+        "success": false,
+        "calibration_equal": true
+      },
+      {
+        "weight": 0.75,
+        "case": 95,
+        "folder": "outputs/ease_grasp_boundary_v1/E198/pair_95/mid_1",
+        "stem": "95_e120_ensemble_frozen_bias",
+        "grasped": true,
+        "success": false,
+        "calibration_equal": true
+      },
+      {
+        "weight": 0.625,
+        "case": 95,
+        "folder": "outputs/ease_grasp_boundary_v1/E198/pair_95/mid_2",
+        "stem": "95_e120_ensemble_frozen_bias",
+        "grasped": true,
+        "success": false,
+        "calibration_equal": true
+      },
+      {
+        "weight": 0.5625,
+        "case": 95,
+        "folder": "outputs/ease_grasp_boundary_v1/E198/pair_95/mid_3",
+        "stem": "95_e120_ensemble_frozen_bias",
+        "grasped": true,
+        "success": false,
+        "calibration_equal": true
+      },
+      {
+        "weight": 0.53125,
+        "case": 95,
+        "folder": "outputs/ease_grasp_boundary_v1/E198/pair_95/mid_4",
+        "stem": "95_e120_ensemble_frozen_bias",
+        "grasped": false,
+        "success": false,
+        "calibration_equal": true
+      },
+      {
+        "weight": 0.546875,
+        "case": 95,
+        "folder": "outputs/ease_grasp_boundary_v1/E198/pair_95/mid_5",
+        "stem": "95_e120_ensemble_frozen_bias",
+        "grasped": false,
+        "success": false,
+        "calibration_equal": true
+      }
+    ],
+    "failed_endpoint": {
+      "weight": 0.546875,
+      "case": 95,
+      "folder": "outputs/ease_grasp_boundary_v1/E198/pair_95/mid_5",
+      "stem": "95_e120_ensemble_frozen_bias",
+      "grasped": false,
+      "success": false,
+      "calibration_equal": true
+    },
+    "grasp_endpoint": {
+      "weight": 0.5625,
+      "case": 95,
+      "folder": "outputs/ease_grasp_boundary_v1/E198/pair_95/mid_3",
+      "stem": "95_e120_ensemble_frozen_bias",
+      "grasped": true,
+      "success": false,
+      "calibration_equal": true
+    },
+    "first": {
+      "phase": "descend",
+      "phase_command": 23,
+      "fail_command": 28,
+      "control_command": 28,
+      "alignment": "three consecutive phase-matched commands",
+      "signals": [
+        "height"
+      ],
+      "failure": {
+        "xy": 9.644924967675081,
+        "height": 39.24182962437028,
+        "axis": 0.19141812399583968,
+        "push": 9.766493169749424e-13
+      },
+      "control": {
+        "xy": 15.489554204414352,
+        "height": 26.678767117037484,
+        "axis": 0.2267757022939662,
+        "push": 9.749145934989656e-13
+      }
+    },
+    "near_first_phase": "descend",
+    "original_first_phase": "approach",
+    "near_failure": {
+      "xy_m": [
+        0.3447942972954713,
+        -0.007054669968241459
+      ],
+      "preclose": {
+        "xy_mm": 7.021069783373499,
+        "cube_gap_mm": 7.021069783374471,
+        "height_mm": 38.602112572656054,
+        "axis": 0.1991740733121793,
+        "cube_motion_mm": 9.766493169749424e-13
+      },
+      "end_descent": {
+        "xy_mm": 7.803388247783072,
+        "cube_gap_mm": 7.80338824778404,
+        "height_mm": 38.59620710816064,
+        "axis": 0.19766063531110056,
+        "cube_motion_mm": 9.766493169749424e-13
+      },
+      "grasped": false,
+      "placed": false
+    },
+    "near_grasp": {
+      "xy_m": [
+        0.3418426533847507,
+        -0.011298017484083468
+      ],
+      "preclose": {
+        "xy_mm": 2.5454418090836963,
+        "cube_gap_mm": 2.545441809084442,
+        "height_mm": 2.606357023283268,
+        "axis": 0.08537323626671248,
+        "cube_motion_mm": 9.749145934989656e-13
+      },
+      "end_descent": {
+        "xy_mm": 2.8130849358166543,
+        "cube_gap_mm": 2.8130849358174514,
+        "height_mm": 3.5315729738014943,
+        "axis": 0.08618361939290092,
+        "cube_motion_mm": 9.749145934989656e-13
+      },
+      "grasped": true,
+      "placed": false
+    }
+  },
+  {
+    "panel": "E198",
+    "arm": 1850115,
+    "failure": 97,
+    "control": 96,
+    "controls": [
+      96,
+      98
+    ],
+    "distance_mm": 134.46457319049426,
+    "control_completed": true,
+    "bracket": true,
+    "seed_case": 96,
+    "seed": 198096,
+    "same_measured_calibration": true,
+    "final_mm": 8.404035824405891,
+    "original_mm": 134.46457319049426,
+    "midpoints": [
+      {
+        "weight": 0.5,
+        "case": 97,
+        "folder": "outputs/ease_grasp_boundary_v1/E198/pair_97/mid_0",
+        "stem": "97_e120_ensemble_frozen_bias",
+        "grasped": false,
+        "success": false,
+        "calibration_equal": true
+      },
+      {
+        "weight": 0.75,
+        "case": 97,
+        "folder": "outputs/ease_grasp_boundary_v1/E198/pair_97/mid_1",
+        "stem": "97_e120_ensemble_frozen_bias",
+        "grasped": false,
+        "success": false,
+        "calibration_equal": true
+      },
+      {
+        "weight": 0.875,
+        "case": 97,
+        "folder": "outputs/ease_grasp_boundary_v1/E198/pair_97/mid_2",
+        "stem": "97_e120_ensemble_frozen_bias",
+        "grasped": false,
+        "success": false,
+        "calibration_equal": true
+      },
+      {
+        "weight": 0.9375,
+        "case": 97,
+        "folder": "outputs/ease_grasp_boundary_v1/E198/pair_97/mid_3",
+        "stem": "97_e120_ensemble_frozen_bias",
+        "grasped": false,
+        "success": false,
+        "calibration_equal": true
+      }
+    ],
+    "failed_endpoint": {
+      "weight": 0.9375,
+      "case": 97,
+      "folder": "outputs/ease_grasp_boundary_v1/E198/pair_97/mid_3",
+      "stem": "97_e120_ensemble_frozen_bias",
+      "grasped": false,
+      "success": false,
+      "calibration_equal": true
+    },
+    "grasp_endpoint": {
+      "weight": 1.0,
+      "case": 96,
+      "folder": "outputs/ease_grasp_divergence_v1/E198/xy_96_seed_96",
+      "stem": "96_e120_ensemble_frozen_bias",
+      "grasped": true,
+      "success": true
+    },
+    "first": {
+      "phase": "descend",
+      "phase_command": 16,
+      "fail_command": 30,
+      "control_command": 28,
+      "alignment": "three consecutive phase-matched commands",
+      "signals": [
+        "height"
+      ],
+      "failure": {
+        "xy": 7.3937517553400465,
+        "height": 64.01645190455451,
+        "axis": 0.18238127258268166,
+        "push": 4.4410276217042984e-13
+      },
+      "control": {
+        "xy": 19.241005542973934,
+        "height": 50.95981394597337,
+        "axis": 0.13209678698687893,
+        "push": 4.440892098500626e-13
+      }
+    },
+    "near_first_phase": "descend",
+    "original_first_phase": "approach",
+    "near_failure": {
+      "xy_m": [
+        0.36610092932145083,
+        -0.021033944052485088
+      ],
+      "preclose": {
+        "xy_mm": 24.53833121163407,
+        "cube_gap_mm": 24.538331211634308,
+        "height_mm": 45.706230688135676,
+        "axis": 0.2779070269237152,
+        "cube_motion_mm": 4.4410276217042984e-13
+      },
+      "end_descent": {
+        "xy_mm": 24.233771089796644,
+        "cube_gap_mm": 24.23377108979688,
+        "height_mm": 45.712223493713125,
+        "axis": 0.27582012473519774,
+        "cube_motion_mm": 4.4410276217042984e-13
+      },
+      "grasped": false,
+      "placed": false
+    },
+    "near_grasp": {
+      "xy_m": [
+        0.3604987812755058,
+        -0.02729842770313115
+      ],
+      "preclose": {
+        "xy_mm": 7.3031853527592645,
+        "cube_gap_mm": 7.303185352759433,
+        "height_mm": 1.7187498003907176,
+        "axis": 0.0247717857140309,
+        "cube_motion_mm": 4.440892098500626e-13
+      },
+      "end_descent": {
+        "xy_mm": 3.677129025508323,
+        "cube_gap_mm": 3.6771290255084947,
+        "height_mm": 0.7498843290984492,
+        "axis": 0.012517396079879815,
+        "cube_motion_mm": 4.440892098500626e-13
+      },
+      "grasped": true,
+      "placed": true
+    }
+  },
+  {
+    "panel": "E198",
+    "arm": 1850115,
+    "failure": 99,
+    "control": 96,
+    "controls": [
+      96,
+      98
+    ],
+    "distance_mm": 181.2420853154571,
+    "control_completed": true,
+    "bracket": true,
+    "seed_case": 96,
+    "seed": 198096,
+    "same_measured_calibration": true,
+    "final_mm": 5.6638151661080345,
+    "original_mm": 181.2420853154571,
+    "midpoints": [
+      {
+        "weight": 0.5,
+        "case": 99,
+        "folder": "outputs/ease_grasp_boundary_v1/E198/pair_99/mid_0",
+        "stem": "99_e120_ensemble_frozen_bias",
+        "grasped": false,
+        "success": false,
+        "calibration_equal": true
+      },
+      {
+        "weight": 0.75,
+        "case": 99,
+        "folder": "outputs/ease_grasp_boundary_v1/E198/pair_99/mid_1",
+        "stem": "99_e120_ensemble_frozen_bias",
+        "grasped": false,
+        "success": false,
+        "calibration_equal": true
+      },
+      {
+        "weight": 0.875,
+        "case": 99,
+        "folder": "outputs/ease_grasp_boundary_v1/E198/pair_99/mid_2",
+        "stem": "99_e120_ensemble_frozen_bias",
+        "grasped": true,
+        "success": true,
+        "calibration_equal": true
+      },
+      {
+        "weight": 0.8125,
+        "case": 99,
+        "folder": "outputs/ease_grasp_boundary_v1/E198/pair_99/mid_3",
+        "stem": "99_e120_ensemble_frozen_bias",
+        "grasped": false,
+        "success": false,
+        "calibration_equal": true
+      },
+      {
+        "weight": 0.84375,
+        "case": 99,
+        "folder": "outputs/ease_grasp_boundary_v1/E198/pair_99/mid_4",
+        "stem": "99_e120_ensemble_frozen_bias",
+        "grasped": false,
+        "success": false,
+        "calibration_equal": true
+      }
+    ],
+    "failed_endpoint": {
+      "weight": 0.84375,
+      "case": 99,
+      "folder": "outputs/ease_grasp_boundary_v1/E198/pair_99/mid_4",
+      "stem": "99_e120_ensemble_frozen_bias",
+      "grasped": false,
+      "success": false,
+      "calibration_equal": true
+    },
+    "grasp_endpoint": {
+      "weight": 0.875,
+      "case": 99,
+      "folder": "outputs/ease_grasp_boundary_v1/E198/pair_99/mid_2",
+      "stem": "99_e120_ensemble_frozen_bias",
+      "grasped": true,
+      "success": true,
+      "calibration_equal": true
+    },
+    "first": {
+      "phase": "descend",
+      "phase_command": 7,
+      "fail_command": 16,
+      "control_command": 17,
+      "alignment": "three consecutive phase-matched commands",
+      "signals": [
+        "xy"
+      ],
+      "failure": {
+        "xy": 14.354046644272696,
+        "height": 68.11393013582101,
+        "axis": 0.045610268156877666,
+        "push": 4.997300461696934e-13
+      },
+      "control": {
+        "xy": 3.6578788259843127,
+        "height": 68.76118010876564,
+        "axis": 0.09710472840246129,
+        "push": 4.4430599737083416e-13
+      }
+    },
+    "near_first_phase": "descend",
+    "original_first_phase": "approach",
+    "near_failure": {
+      "xy_m": [
+        0.3561781238563427,
+        0.0006891047955032321
+      ],
+      "preclose": {
+        "xy_mm": 37.50415923259704,
+        "cube_gap_mm": 39.413372153219406,
+        "height_mm": 14.749080380232094,
+        "axis": 0.40663944398224405,
+        "cube_motion_mm": 4.223722294608689
+      },
+      "end_descent": {
+        "xy_mm": 37.62134601433579,
+        "cube_gap_mm": 39.1892494621763,
+        "height_mm": 14.780095225160384,
+        "axis": 0.40574805759002164,
+        "cube_motion_mm": 3.39511160725016
+      },
+      "grasped": false,
+      "placed": false
+    },
+    "near_grasp": {
+      "xy_m": [
+        0.3570422553401753,
+        -0.004908401704223644
+      ],
+      "preclose": {
+        "xy_mm": 6.806684219282942,
+        "cube_gap_mm": 6.806684219283138,
+        "height_mm": 1.4556940000945706,
+        "axis": 0.023632141072199474,
+        "cube_motion_mm": 4.4430599737083416e-13
+      },
+      "end_descent": {
+        "xy_mm": 3.411575636759009,
+        "cube_gap_mm": 3.411575636759207,
+        "height_mm": 0.6492911054826744,
+        "axis": 0.01187349083778213,
+        "cube_motion_mm": 4.4430599737083416e-13
+      },
+      "grasped": true,
+      "placed": true
+    }
+  },
+  {
+    "panel": "E198",
+    "arm": 1850115,
+    "failure": 100,
+    "control": 96,
+    "controls": [
+      96,
+      98
+    ],
+    "distance_mm": 50.215634435297865,
+    "control_completed": true,
+    "bracket": true,
+    "seed_case": 96,
+    "seed": 198096,
+    "same_measured_calibration": true,
+    "final_mm": 6.276954304412233,
+    "original_mm": 50.215634435297865,
+    "midpoints": [
+      {
+        "weight": 0.5,
+        "case": 100,
+        "folder": "outputs/ease_grasp_boundary_v1/E198/pair_100/mid_0",
+        "stem": "100_e120_ensemble_frozen_bias",
+        "grasped": false,
+        "success": false,
+        "calibration_equal": true
+      },
+      {
+        "weight": 0.75,
+        "case": 100,
+        "folder": "outputs/ease_grasp_boundary_v1/E198/pair_100/mid_1",
+        "stem": "100_e120_ensemble_frozen_bias",
+        "grasped": false,
+        "success": false,
+        "calibration_equal": true
+      },
+      {
+        "weight": 0.875,
+        "case": 100,
+        "folder": "outputs/ease_grasp_boundary_v1/E198/pair_100/mid_2",
+        "stem": "100_e120_ensemble_frozen_bias",
+        "grasped": false,
+        "success": false,
+        "calibration_equal": true
+      }
+    ],
+    "failed_endpoint": {
+      "weight": 0.875,
+      "case": 100,
+      "folder": "outputs/ease_grasp_boundary_v1/E198/pair_100/mid_2",
+      "stem": "100_e120_ensemble_frozen_bias",
+      "grasped": false,
+      "success": false,
+      "calibration_equal": true
+    },
+    "grasp_endpoint": {
+      "weight": 1.0,
+      "case": 96,
+      "folder": "outputs/ease_grasp_divergence_v1/E198/xy_96_seed_96",
+      "stem": "96_e120_ensemble_frozen_bias",
+      "grasped": true,
+      "success": true
+    },
+    "first": {
+      "phase": "descend",
+      "phase_command": 18,
+      "fail_command": 32,
+      "control_command": 30,
+      "alignment": "three consecutive phase-matched commands",
+      "signals": [
+        "height"
+      ],
+      "failure": {
+        "xy": 9.261434800951381,
+        "height": 60.41692978620738,
+        "axis": 0.19107299388415705,
+        "push": 4.440892098500626e-13
+      },
+      "control": {
+        "xy": 21.602906812041297,
+        "height": 46.99053576533835,
+        "axis": 0.14192781435348784,
+        "push": 4.440892098500626e-13
+      }
+    },
+    "near_first_phase": "descend",
+    "original_first_phase": "approach",
+    "near_failure": {
+      "xy_m": [
+        0.3664678270823367,
+        -0.029240243218475716
+      ],
+      "preclose": {
+        "xy_mm": 33.64066795207351,
+        "cube_gap_mm": 33.64066795207383,
+        "height_mm": 31.257313146887512,
+        "axis": 0.33232198140637925,
+        "cube_motion_mm": 4.440892098500626e-13
+      },
+      "end_descent": {
+        "xy_mm": 33.32570565703532,
+        "cube_gap_mm": 33.32570565703564,
+        "height_mm": 31.24666292413325,
+        "axis": 0.32915648422606214,
+        "cube_motion_mm": 4.440892098500626e-13
+      },
+      "grasped": false,
+      "placed": false
+    },
+    "near_grasp": {
+      "xy_m": [
+        0.3604987812755058,
+        -0.02729842770313115
+      ],
+      "preclose": {
+        "xy_mm": 7.3031853527592645,
+        "cube_gap_mm": 7.303185352759433,
+        "height_mm": 1.7187498003907176,
+        "axis": 0.0247717857140309,
+        "cube_motion_mm": 4.440892098500626e-13
+      },
+      "end_descent": {
+        "xy_mm": 3.677129025508323,
+        "cube_gap_mm": 3.6771290255084947,
+        "height_mm": 0.7498843290984492,
+        "axis": 0.012517396079879815,
+        "cube_motion_mm": 4.440892098500626e-13
+      },
+      "grasped": true,
+      "placed": true
+    }
+  },
+  {
+    "panel": "E198",
+    "arm": 1850115,
+    "failure": 101,
+    "control": 96,
+    "controls": [
+      96,
+      98
+    ],
+    "distance_mm": 67.60651563867378,
+    "control_completed": true,
+    "bracket": true,
+    "seed_case": 96,
+    "seed": 198096,
+    "same_measured_calibration": true,
+    "final_mm": 8.450814454834223,
+    "original_mm": 67.60651563867378,
+    "midpoints": [
+      {
+        "weight": 0.5,
+        "case": 101,
+        "folder": "outputs/ease_grasp_boundary_v1/E198/pair_101/mid_0",
+        "stem": "101_e120_ensemble_frozen_bias",
+        "grasped": false,
+        "success": false,
+        "calibration_equal": true
+      },
+      {
+        "weight": 0.75,
+        "case": 101,
+        "folder": "outputs/ease_grasp_boundary_v1/E198/pair_101/mid_1",
+        "stem": "101_e120_ensemble_frozen_bias",
+        "grasped": true,
+        "success": true,
+        "calibration_equal": true
+      },
+      {
+        "weight": 0.625,
+        "case": 101,
+        "folder": "outputs/ease_grasp_boundary_v1/E198/pair_101/mid_2",
+        "stem": "101_e120_ensemble_frozen_bias",
+        "grasped": false,
+        "success": false,
+        "calibration_equal": true
+      }
+    ],
+    "failed_endpoint": {
+      "weight": 0.625,
+      "case": 101,
+      "folder": "outputs/ease_grasp_boundary_v1/E198/pair_101/mid_2",
+      "stem": "101_e120_ensemble_frozen_bias",
+      "grasped": false,
+      "success": false,
+      "calibration_equal": true
+    },
+    "grasp_endpoint": {
+      "weight": 0.75,
+      "case": 101,
+      "folder": "outputs/ease_grasp_boundary_v1/E198/pair_101/mid_1",
+      "stem": "101_e120_ensemble_frozen_bias",
+      "grasped": true,
+      "success": true,
+      "calibration_equal": true
+    },
+    "first": {
+      "phase": "descend",
+      "phase_command": 8,
+      "fail_command": 22,
+      "control_command": 21,
+      "alignment": "three consecutive phase-matched commands",
+      "signals": [
+        "xy"
+      ],
+      "failure": {
+        "xy": 22.242229622482576,
+        "height": 66.94438344279807,
+        "axis": 0.0563372561116222,
+        "push": 4.440892098500626e-13
+      },
+      "control": {
+        "xy": 13.791652643015961,
+        "height": 67.43812330734855,
+        "axis": 0.06073163388285192,
+        "push": 4.996003610813204e-13
+      }
+    },
+    "near_first_phase": "descend",
+    "original_first_phase": "approach",
+    "near_failure": {
+      "xy_m": [
+        0.3512955081700405,
+        -0.05092142812002433
+      ],
+      "preclose": {
+        "xy_mm": 70.44335581724467,
+        "cube_gap_mm": 82.34341144288864,
+        "height_mm": 10.068751292755751,
+        "axis": 0.39069975237379256,
+        "cube_motion_mm": 16.134634240967642
+      },
+      "end_descent": {
+        "xy_mm": 70.18065088948563,
+        "cube_gap_mm": 56.683219182502434,
+        "height_mm": 10.771248576339598,
+        "axis": 0.39632469462179126,
+        "cube_motion_mm": 13.588465332979421
+      },
+      "grasped": false,
+      "placed": false
+    },
+    "near_grasp": {
+      "xy_m": [
+        0.35436326587186223,
+        -0.0430470946477266
+      ],
+      "preclose": {
+        "xy_mm": 6.729588041287086,
+        "cube_gap_mm": 6.729588041287243,
+        "height_mm": 1.4016100434965373,
+        "axis": 0.023597181285877355,
+        "cube_motion_mm": 4.996003610813204e-13
+      },
+      "end_descent": {
+        "xy_mm": 3.381922933340709,
+        "cube_gap_mm": 3.3819229333408676,
+        "height_mm": 0.6144010420734147,
+        "axis": 0.011893046672042934,
+        "cube_motion_mm": 4.996003610813204e-13
+      },
+      "grasped": true,
+      "placed": true
+    }
+  },
+  {
+    "panel": "E198",
+    "arm": 1850115,
+    "failure": 102,
+    "control": 96,
+    "controls": [
+      96,
+      98
+    ],
+    "distance_mm": 184.77485224027023,
+    "control_completed": true,
+    "bracket": true,
+    "seed_case": 96,
+    "seed": 198096,
+    "same_measured_calibration": true,
+    "final_mm": 5.774214132508445,
+    "original_mm": 184.77485224027023,
+    "midpoints": [
+      {
+        "weight": 0.5,
+        "case": 102,
+        "folder": "outputs/ease_grasp_boundary_v1/E198/pair_102/mid_0",
+        "stem": "102_e120_ensemble_frozen_bias",
+        "grasped": false,
+        "success": false,
+        "calibration_equal": true
+      },
+      {
+        "weight": 0.75,
+        "case": 102,
+        "folder": "outputs/ease_grasp_boundary_v1/E198/pair_102/mid_1",
+        "stem": "102_e120_ensemble_frozen_bias",
+        "grasped": false,
+        "success": false,
+        "calibration_equal": true
+      },
+      {
+        "weight": 0.875,
+        "case": 102,
+        "folder": "outputs/ease_grasp_boundary_v1/E198/pair_102/mid_2",
+        "stem": "102_e120_ensemble_frozen_bias",
+        "grasped": false,
+        "success": false,
+        "calibration_equal": true
+      },
+      {
+        "weight": 0.9375,
+        "case": 102,
+        "folder": "outputs/ease_grasp_boundary_v1/E198/pair_102/mid_3",
+        "stem": "102_e120_ensemble_frozen_bias",
+        "grasped": false,
+        "success": false,
+        "calibration_equal": true
+      },
+      {
+        "weight": 0.96875,
+        "case": 102,
+        "folder": "outputs/ease_grasp_boundary_v1/E198/pair_102/mid_4",
+        "stem": "102_e120_ensemble_frozen_bias",
+        "grasped": true,
+        "success": true,
+        "calibration_equal": true
+      }
+    ],
+    "failed_endpoint": {
+      "weight": 0.9375,
+      "case": 102,
+      "folder": "outputs/ease_grasp_boundary_v1/E198/pair_102/mid_3",
+      "stem": "102_e120_ensemble_frozen_bias",
+      "grasped": false,
+      "success": false,
+      "calibration_equal": true
+    },
+    "grasp_endpoint": {
+      "weight": 0.96875,
+      "case": 102,
+      "folder": "outputs/ease_grasp_boundary_v1/E198/pair_102/mid_4",
+      "stem": "102_e120_ensemble_frozen_bias",
+      "grasped": true,
+      "success": true,
+      "calibration_equal": true
+    },
+    "first": {
+      "phase": "descend",
+      "phase_command": 73,
+      "fail_command": 84,
+      "control_command": 85,
+      "alignment": "three consecutive phase-matched commands",
+      "signals": [
+        "xy"
+      ],
+      "failure": {
+        "xy": 32.46977778344183,
+        "height": 21.936932172448852,
+        "axis": 0.2206114521751892,
+        "push": 4.4414341665036824e-13
+      },
+      "control": {
+        "xy": 24.250585336528538,
+        "height": 111.20930990864098,
+        "axis": 0.2899180978554113,
+        "push": 4.4410276217042984e-13
+      }
+    },
+    "near_first_phase": "descend",
+    "original_first_phase": "approach",
+    "near_failure": {
+      "xy_m": [
+        0.3602984938225123,
+        -0.015751736387935512
+      ],
+      "preclose": {
+        "xy_mm": 39.904908592220025,
+        "cube_gap_mm": 39.904908592220465,
+        "height_mm": 15.071420829540994,
+        "axis": 0.22067525711749414,
+        "cube_motion_mm": 4.4414341665036824e-13
+      },
+      "end_descent": {
+        "xy_mm": 39.79962942369945,
+        "cube_gap_mm": 39.79962942369989,
+        "height_mm": 15.137486406352153,
+        "axis": 0.21712741583336054,
+        "cube_motion_mm": 4.4414341665036824e-13
+      },
+      "grasped": false,
+      "placed": false
+    },
+    "near_grasp": {
+      "xy_m": [
+        0.360398637549009,
+        -0.02152508204553333
+      ],
+      "preclose": {
+        "xy_mm": 7.290311109318258,
+        "cube_gap_mm": 7.290311109318428,
+        "height_mm": 1.6508088273308186,
+        "axis": 0.024603966202764806,
+        "cube_motion_mm": 4.4410276217042984e-13
+      },
+      "end_descent": {
+        "xy_mm": 3.6714248786766244,
+        "cube_gap_mm": 3.671424878676798,
+        "height_mm": 0.6937479196478247,
+        "axis": 0.012384864419786645,
+        "cube_motion_mm": 4.4410276217042984e-13
+      },
+      "grasped": true,
+      "placed": true
+    }
+  },
+  {
+    "panel": "E198",
+    "arm": 1850115,
+    "failure": 103,
+    "control": 96,
+    "controls": [
+      96,
+      98
+    ],
+    "distance_mm": 139.050526884489,
+    "control_completed": true,
+    "bracket": true,
+    "seed_case": 96,
+    "seed": 198096,
+    "same_measured_calibration": true,
+    "final_mm": 8.690657930280562,
+    "original_mm": 139.050526884489,
+    "midpoints": [
+      {
+        "weight": 0.5,
+        "case": 103,
+        "folder": "outputs/ease_grasp_boundary_v1/E198/pair_103/mid_0",
+        "stem": "103_e120_ensemble_frozen_bias",
+        "grasped": true,
+        "success": true,
+        "calibration_equal": true
+      },
+      {
+        "weight": 0.25,
+        "case": 103,
+        "folder": "outputs/ease_grasp_boundary_v1/E198/pair_103/mid_1",
+        "stem": "103_e120_ensemble_frozen_bias",
+        "grasped": true,
+        "success": true,
+        "calibration_equal": true
+      },
+      {
+        "weight": 0.125,
+        "case": 103,
+        "folder": "outputs/ease_grasp_boundary_v1/E198/pair_103/mid_2",
+        "stem": "103_e120_ensemble_frozen_bias",
+        "grasped": false,
+        "success": false,
+        "calibration_equal": true
+      },
+      {
+        "weight": 0.1875,
+        "case": 103,
+        "folder": "outputs/ease_grasp_boundary_v1/E198/pair_103/mid_3",
+        "stem": "103_e120_ensemble_frozen_bias",
+        "grasped": false,
+        "success": false,
+        "calibration_equal": true
+      }
+    ],
+    "failed_endpoint": {
+      "weight": 0.1875,
+      "case": 103,
+      "folder": "outputs/ease_grasp_boundary_v1/E198/pair_103/mid_3",
+      "stem": "103_e120_ensemble_frozen_bias",
+      "grasped": false,
+      "success": false,
+      "calibration_equal": true
+    },
+    "grasp_endpoint": {
+      "weight": 0.25,
+      "case": 103,
+      "folder": "outputs/ease_grasp_boundary_v1/E198/pair_103/mid_1",
+      "stem": "103_e120_ensemble_frozen_bias",
+      "grasped": true,
+      "success": true,
+      "calibration_equal": true
+    },
+    "first": {
+      "phase": "descend",
+      "phase_command": 7,
+      "fail_command": 37,
+      "control_command": 34,
+      "alignment": "three consecutive phase-matched commands",
+      "signals": [
+        "height"
+      ],
+      "failure": {
+        "xy": 8.920672786066948,
+        "height": 64.26691219969854,
+        "axis": 0.03406853267489384,
+        "push": 4.440892098500626e-13
+      },
+      "control": {
+        "xy": 6.1112624656924694,
+        "height": 49.970870644757525,
+        "axis": 0.0461395447754233,
+        "push": 4.440892098500626e-13
+      }
+    },
+    "near_first_phase": "descend",
+    "original_first_phase": "approach",
+    "near_failure": {
+      "xy_m": [
+        0.2698733683514679,
+        0.04016406551704056
+      ],
+      "preclose": {
+        "xy_mm": 45.07075999623321,
+        "cube_gap_mm": 45.070759996232866,
+        "height_mm": 59.962580049447986,
+        "axis": 0.3074188464735337,
+        "cube_motion_mm": 4.440892098500626e-13
+      },
+      "end_descent": {
+        "xy_mm": 44.598396584536985,
+        "cube_gap_mm": 44.598396584536644,
+        "height_mm": 58.99060826512781,
+        "axis": 0.3089551733834941,
+        "cube_motion_mm": 4.440892098500626e-13
+      },
+      "grasped": false,
+      "placed": false
+    },
+    "near_grasp": {
+      "xy_m": [
+        0.27684455396100927,
+        0.03497464296164274
+      ],
+      "preclose": {
+        "xy_mm": 9.787165508094777,
+        "cube_gap_mm": 9.787165508094334,
+        "height_mm": 7.819998110349335,
+        "axis": 0.04513042787456598,
+        "cube_motion_mm": 4.440892098500626e-13
+      },
+      "end_descent": {
+        "xy_mm": 9.32382290449177,
+        "cube_gap_mm": 9.323822904491331,
+        "height_mm": 6.716000535251454,
+        "axis": 0.05023255176357226,
+        "cube_motion_mm": 4.440892098500626e-13
+      },
+      "grasped": true,
+      "placed": true
+    }
+  },
+  {
+    "panel": "E199",
+    "arm": 1990102,
+    "failure": 16,
+    "control": 21,
+    "controls": [
+      21,
+      22,
+      18,
+      17
+    ],
+    "distance_mm": 95.18952303823508,
+    "control_completed": true,
+    "bracket": true,
+    "seed_case": 16,
+    "seed": 199016,
+    "same_measured_calibration": true,
+    "final_mm": 5.9493451898896925,
+    "original_mm": 95.18952303823508,
+    "midpoints": [
+      {
+        "weight": 0.5,
+        "case": 16,
+        "folder": "outputs/ease_grasp_boundary_v1/E199/pair_16/mid_0",
+        "stem": "16_e120_ensemble_frozen_bias",
+        "grasped": true,
+        "success": true,
+        "calibration_equal": true
+      },
+      {
+        "weight": 0.25,
+        "case": 16,
+        "folder": "outputs/ease_grasp_boundary_v1/E199/pair_16/mid_1",
+        "stem": "16_e120_ensemble_frozen_bias",
+        "grasped": true,
+        "success": true,
+        "calibration_equal": true
+      },
+      {
+        "weight": 0.125,
+        "case": 16,
+        "folder": "outputs/ease_grasp_boundary_v1/E199/pair_16/mid_2",
+        "stem": "16_e120_ensemble_frozen_bias",
+        "grasped": true,
+        "success": false,
+        "calibration_equal": true
+      },
+      {
+        "weight": 0.0625,
+        "case": 16,
+        "folder": "outputs/ease_grasp_boundary_v1/E199/pair_16/mid_3",
+        "stem": "16_e120_ensemble_frozen_bias",
+        "grasped": false,
+        "success": false,
+        "calibration_equal": true
+      }
+    ],
+    "failed_endpoint": {
+      "weight": 0.0625,
+      "case": 16,
+      "folder": "outputs/ease_grasp_boundary_v1/E199/pair_16/mid_3",
+      "stem": "16_e120_ensemble_frozen_bias",
+      "grasped": false,
+      "success": false,
+      "calibration_equal": true
+    },
+    "grasp_endpoint": {
+      "weight": 0.125,
+      "case": 16,
+      "folder": "outputs/ease_grasp_boundary_v1/E199/pair_16/mid_2",
+      "stem": "16_e120_ensemble_frozen_bias",
+      "grasped": true,
+      "success": false,
+      "calibration_equal": true
+    },
+    "first": {
+      "phase": "approach",
+      "phase_command": 9,
+      "fail_command": 9,
+      "control_command": 9,
+      "alignment": "three consecutive phase-matched commands",
+      "signals": [
+        "xy"
+      ],
+      "failure": {
+        "xy": 66.17283592870079,
+        "height": 44.72644474495618,
+        "axis": 0.15190458150221267,
+        "push": 4.440892098500626e-13
+      },
+      "control": {
+        "xy": 40.19591428423686,
+        "height": 26.226597976077127,
+        "axis": 0.09983588584756009,
+        "push": 4.440892098500626e-13
+      }
+    },
+    "near_first_phase": "approach",
+    "original_first_phase": "approach",
+    "near_failure": {
+      "xy_m": [
+        0.3523801737861666,
+        0.10259348162452679
+      ],
+      "preclose": {
+        "xy_mm": 51.241351085986274,
+        "cube_gap_mm": 22.487595102193144,
+        "height_mm": 4.4644059334018324,
+        "axis": 0.10526884409061034,
+        "cube_motion_mm": 29.691122935614295
+      },
+      "end_descent": {
+        "xy_mm": 51.58614503183522,
+        "cube_gap_mm": 23.13768746956409,
+        "height_mm": 4.272318556451326,
+        "axis": 0.10462883480416711,
+        "cube_motion_mm": 29.269333979055087
+      },
+      "grasped": false,
+      "placed": false
+    },
+    "near_grasp": {
+      "xy_m": [
+        0.35079195609504576,
+        0.09686004698601608
+      ],
+      "preclose": {
+        "xy_mm": 3.7444124193635226,
+        "cube_gap_mm": 3.744412419363881,
+        "height_mm": 8.399416735237752,
+        "axis": 0.08625551803598455,
+        "cube_motion_mm": 4.440892098500626e-13
+      },
+      "end_descent": {
+        "xy_mm": 3.910341371055128,
+        "cube_gap_mm": 3.910341371055513,
+        "height_mm": 8.058462285484847,
+        "axis": 0.08583685803049268,
+        "cube_motion_mm": 4.440892098500626e-13
+      },
+      "grasped": true,
+      "placed": false
+    }
+  },
+  {
+    "panel": "E199",
+    "arm": 1990102,
+    "failure": 20,
+    "control": 18,
+    "controls": [
+      18,
+      21,
+      17,
+      22
+    ],
+    "distance_mm": 59.10156332907309,
+    "control_completed": true,
+    "bracket": true,
+    "seed_case": 20,
+    "seed": 199020,
+    "same_measured_calibration": true,
+    "final_mm": 7.387695416134136,
+    "original_mm": 59.10156332907309,
+    "midpoints": [
+      {
+        "weight": 0.5,
+        "case": 20,
+        "folder": "outputs/ease_grasp_boundary_v1/E199/pair_20/mid_0",
+        "stem": "20_e120_ensemble_frozen_bias",
+        "grasped": true,
+        "success": true,
+        "calibration_equal": true
+      },
+      {
+        "weight": 0.25,
+        "case": 20,
+        "folder": "outputs/ease_grasp_boundary_v1/E199/pair_20/mid_1",
+        "stem": "20_e120_ensemble_frozen_bias",
+        "grasped": true,
+        "success": false,
+        "calibration_equal": true
+      },
+      {
+        "weight": 0.125,
+        "case": 20,
+        "folder": "outputs/ease_grasp_boundary_v1/E199/pair_20/mid_2",
+        "stem": "20_e120_ensemble_frozen_bias",
+        "grasped": false,
+        "success": false,
+        "calibration_equal": true
+      }
+    ],
+    "failed_endpoint": {
+      "weight": 0.125,
+      "case": 20,
+      "folder": "outputs/ease_grasp_boundary_v1/E199/pair_20/mid_2",
+      "stem": "20_e120_ensemble_frozen_bias",
+      "grasped": false,
+      "success": false,
+      "calibration_equal": true
+    },
+    "grasp_endpoint": {
+      "weight": 0.25,
+      "case": 20,
+      "folder": "outputs/ease_grasp_boundary_v1/E199/pair_20/mid_1",
+      "stem": "20_e120_ensemble_frozen_bias",
+      "grasped": true,
+      "success": false,
+      "calibration_equal": true
+    },
+    "first": null,
+    "near_first_phase": "none",
+    "original_first_phase": "descend",
+    "near_failure": {
+      "xy_m": [
+        0.3779796953770358,
+        -0.004680652879010653
+      ],
+      "preclose": {
+        "xy_mm": 13.375758421416817,
+        "cube_gap_mm": 13.375758421417215,
+        "height_mm": 12.667652977675747,
+        "axis": 0.07887431602608512,
+        "cube_motion_mm": 4.440892098500626e-13
+      },
+      "end_descent": {
+        "xy_mm": 12.772383671094543,
+        "cube_gap_mm": 12.772383671094946,
+        "height_mm": 12.942082994123528,
+        "axis": 0.0796343310261126,
+        "cube_motion_mm": 4.440892098500626e-13
+      },
+      "grasped": false,
+      "placed": false
+    },
+    "near_grasp": {
+      "xy_m": [
+        0.37059554306498566,
+        -0.004451877456349264
+      ],
+      "preclose": {
+        "xy_mm": 5.989305818280164,
+        "cube_gap_mm": 5.989305818280495,
+        "height_mm": 8.627817940463078,
+        "axis": 0.05923097599812555,
+        "cube_motion_mm": 4.440892098500626e-13
+      },
+      "end_descent": {
+        "xy_mm": 5.625240610002958,
+        "cube_gap_mm": 5.625240610003305,
+        "height_mm": 8.500975016511674,
+        "axis": 0.059252685463423924,
+        "cube_motion_mm": 4.440892098500626e-13
+      },
+      "grasped": true,
+      "placed": false
+    }
+  },
+  {
+    "panel": "E199",
+    "arm": 1990102,
+    "failure": 23,
+    "control": 18,
+    "controls": [
+      18,
+      21,
+      17,
+      22
+    ],
+    "distance_mm": 143.70396020652564,
+    "control_completed": true,
+    "bracket": true,
+    "seed_case": 23,
+    "seed": 199023,
+    "same_measured_calibration": true,
+    "final_mm": 8.981497512907852,
+    "original_mm": 143.70396020652564,
+    "midpoints": [
+      {
+        "weight": 0.5,
+        "case": 23,
+        "folder": "outputs/ease_grasp_boundary_v1/E199/pair_23/mid_0",
+        "stem": "23_e120_ensemble_frozen_bias",
+        "grasped": true,
+        "success": false,
+        "calibration_equal": true
+      },
+      {
+        "weight": 0.25,
+        "case": 23,
+        "folder": "outputs/ease_grasp_boundary_v1/E199/pair_23/mid_1",
+        "stem": "23_e120_ensemble_frozen_bias",
+        "grasped": false,
+        "success": false,
+        "calibration_equal": true
+      },
+      {
+        "weight": 0.375,
+        "case": 23,
+        "folder": "outputs/ease_grasp_boundary_v1/E199/pair_23/mid_2",
+        "stem": "23_e120_ensemble_frozen_bias",
+        "grasped": false,
+        "success": false,
+        "calibration_equal": true
+      },
+      {
+        "weight": 0.4375,
+        "case": 23,
+        "folder": "outputs/ease_grasp_boundary_v1/E199/pair_23/mid_3",
+        "stem": "23_e120_ensemble_frozen_bias",
+        "grasped": true,
+        "success": false,
+        "calibration_equal": true
+      }
+    ],
+    "failed_endpoint": {
+      "weight": 0.375,
+      "case": 23,
+      "folder": "outputs/ease_grasp_boundary_v1/E199/pair_23/mid_2",
+      "stem": "23_e120_ensemble_frozen_bias",
+      "grasped": false,
+      "success": false,
+      "calibration_equal": true
+    },
+    "grasp_endpoint": {
+      "weight": 0.4375,
+      "case": 23,
+      "folder": "outputs/ease_grasp_boundary_v1/E199/pair_23/mid_3",
+      "stem": "23_e120_ensemble_frozen_bias",
+      "grasped": true,
+      "success": false,
+      "calibration_equal": true
+    },
+    "first": {
+      "phase": "descend",
+      "phase_command": 47,
+      "fail_command": 68,
+      "control_command": 66,
+      "alignment": "three consecutive phase-matched commands",
+      "signals": [
+        "xy"
+      ],
+      "failure": {
+        "xy": 15.26363076348643,
+        "height": 16.696508898131903,
+        "axis": 0.1244704428897712,
+        "push": 4.440892098500626e-13
+      },
+      "control": {
+        "xy": 7.066581800844539,
+        "height": 18.237825952456987,
+        "axis": 0.10057569478715836,
+        "push": 4.440892098500626e-13
+      }
+    },
+    "near_first_phase": "descend",
+    "original_first_phase": "descend",
+    "near_failure": {
+      "xy_m": [
+        0.38858363639221605,
+        -0.06778093286905985
+      ],
+      "preclose": {
+        "xy_mm": 11.785514269794731,
+        "cube_gap_mm": 11.785514269794959,
+        "height_mm": 8.242137710460534,
+        "axis": 0.03282105540547661,
+        "cube_motion_mm": 4.440892098500626e-13
+      },
+      "end_descent": {
+        "xy_mm": 5.908669826560749,
+        "cube_gap_mm": 5.908669826560978,
+        "height_mm": 4.157124679796842,
+        "axis": 0.01654661148431709,
+        "cube_motion_mm": 4.440892098500626e-13
+      },
+      "grasped": false,
+      "placed": false
+    },
+    "near_grasp": {
+      "xy_m": [
+        0.38235433567226296,
+        -0.06131076207419196
+      ],
+      "preclose": {
+        "xy_mm": 7.083063248790423,
+        "cube_gap_mm": 7.083063248790839,
+        "height_mm": 17.939227399342062,
+        "axis": 0.10089182826578702,
+        "cube_motion_mm": 4.440892098500626e-13
+      },
+      "end_descent": {
+        "xy_mm": 7.0819161694706105,
+        "cube_gap_mm": 7.0819161694710315,
+        "height_mm": 18.223260755535374,
+        "axis": 0.1013164097655636,
+        "cube_motion_mm": 4.440892098500626e-13
+      },
+      "grasped": true,
+      "placed": false
+    }
+  },
+  {
+    "panel": "E199",
+    "arm": 1990103,
+    "failure": 24,
+    "control": 29,
+    "controls": [
+      29,
+      26,
+      28,
+      25
+    ],
+    "distance_mm": 95.18952303823508,
+    "control_completed": true,
+    "bracket": true,
+    "seed_case": 24,
+    "seed": 199024,
+    "same_measured_calibration": true,
+    "final_mm": 5.9493451898896925,
+    "original_mm": 95.18952303823508,
+    "midpoints": [
+      {
+        "weight": 0.5,
+        "case": 24,
+        "folder": "outputs/ease_grasp_boundary_v1/E199/pair_24/mid_0",
+        "stem": "24_e120_ensemble_frozen_bias",
+        "grasped": true,
+        "success": true,
+        "calibration_equal": true
+      },
+      {
+        "weight": 0.25,
+        "case": 24,
+        "folder": "outputs/ease_grasp_boundary_v1/E199/pair_24/mid_1",
+        "stem": "24_e120_ensemble_frozen_bias",
+        "grasped": true,
+        "success": true,
+        "calibration_equal": true
+      },
+      {
+        "weight": 0.125,
+        "case": 24,
+        "folder": "outputs/ease_grasp_boundary_v1/E199/pair_24/mid_2",
+        "stem": "24_e120_ensemble_frozen_bias",
+        "grasped": true,
+        "success": true,
+        "calibration_equal": true
+      },
+      {
+        "weight": 0.0625,
+        "case": 24,
+        "folder": "outputs/ease_grasp_boundary_v1/E199/pair_24/mid_3",
+        "stem": "24_e120_ensemble_frozen_bias",
+        "grasped": false,
+        "success": false,
+        "calibration_equal": true
+      }
+    ],
+    "failed_endpoint": {
+      "weight": 0.0625,
+      "case": 24,
+      "folder": "outputs/ease_grasp_boundary_v1/E199/pair_24/mid_3",
+      "stem": "24_e120_ensemble_frozen_bias",
+      "grasped": false,
+      "success": false,
+      "calibration_equal": true
+    },
+    "grasp_endpoint": {
+      "weight": 0.125,
+      "case": 24,
+      "folder": "outputs/ease_grasp_boundary_v1/E199/pair_24/mid_2",
+      "stem": "24_e120_ensemble_frozen_bias",
+      "grasped": true,
+      "success": true,
+      "calibration_equal": true
+    },
+    "first": {
+      "phase": "descend",
+      "phase_command": 55,
+      "fail_command": 79,
+      "control_command": 78,
+      "alignment": "three consecutive phase-matched commands",
+      "signals": [
+        "xy"
+      ],
+      "failure": {
+        "xy": 19.534189380872647,
+        "height": 1.3561864195910933,
+        "axis": 0.13556678653565574,
+        "push": 4.440892098500626e-13
+      },
+      "control": {
+        "xy": 10.903904084830653,
+        "height": 3.621959908584188,
+        "axis": 0.07351080988552386,
+        "push": 0.08183121098343225
+      }
+    },
+    "near_first_phase": "descend",
+    "original_first_phase": "approach",
+    "near_failure": {
+      "xy_m": [
+        0.3523801737861666,
+        0.10259348162452679
+      ],
+      "preclose": {
+        "xy_mm": 35.32565983525078,
+        "cube_gap_mm": 35.32565983525087,
+        "height_mm": 1.380213123544527,
+        "axis": 0.19895817434073437,
+        "cube_motion_mm": 4.440892098500626e-13
+      },
+      "end_descent": {
+        "xy_mm": 34.9031267136041,
+        "cube_gap_mm": 34.903126713604195,
+        "height_mm": 0.9793291736379939,
+        "axis": 0.1966213324893138,
+        "cube_motion_mm": 4.440892098500626e-13
+      },
+      "grasped": false,
+      "placed": false
+    },
+    "near_grasp": {
+      "xy_m": [
+        0.35079195609504576,
+        0.09686004698601608
+      ],
+      "preclose": {
+        "xy_mm": 7.581926351642221,
+        "cube_gap_mm": 7.50940717834309,
+        "height_mm": 1.1860768601622829,
+        "axis": 0.06939302248244679,
+        "cube_motion_mm": 0.0818312111363717
+      },
+      "end_descent": {
+        "xy_mm": 7.288035913090975,
+        "cube_gap_mm": 7.213915663346854,
+        "height_mm": 1.3810211852225418,
+        "axis": 0.0667910688280458,
+        "cube_motion_mm": 0.08183121077844831
+      },
+      "grasped": true,
+      "placed": true
+    }
+  },
+  {
+    "panel": "E199",
+    "arm": 1990103,
+    "failure": 27,
+    "control": 28,
+    "controls": [
+      28,
+      29,
+      26,
+      25
+    ],
+    "distance_mm": 104.98473360049414,
+    "control_completed": true,
+    "bracket": true,
+    "seed_case": 28,
+    "seed": 199028,
+    "same_measured_calibration": true,
+    "final_mm": 6.561545850030884,
+    "original_mm": 104.98473360049414,
+    "midpoints": [
+      {
+        "weight": 0.5,
+        "case": 27,
+        "folder": "outputs/ease_grasp_boundary_v1/E199/pair_27/mid_0",
+        "stem": "27_e120_ensemble_frozen_bias",
+        "grasped": false,
+        "success": false,
+        "calibration_equal": true
+      },
+      {
+        "weight": 0.75,
+        "case": 27,
+        "folder": "outputs/ease_grasp_boundary_v1/E199/pair_27/mid_1",
+        "stem": "27_e120_ensemble_frozen_bias",
+        "grasped": false,
+        "success": false,
+        "calibration_equal": true
+      },
+      {
+        "weight": 0.875,
+        "case": 27,
+        "folder": "outputs/ease_grasp_boundary_v1/E199/pair_27/mid_2",
+        "stem": "27_e120_ensemble_frozen_bias",
+        "grasped": true,
+        "success": true,
+        "calibration_equal": true
+      },
+      {
+        "weight": 0.8125,
+        "case": 27,
+        "folder": "outputs/ease_grasp_boundary_v1/E199/pair_27/mid_3",
+        "stem": "27_e120_ensemble_frozen_bias",
+        "grasped": false,
+        "success": false,
+        "calibration_equal": true
+      }
+    ],
+    "failed_endpoint": {
+      "weight": 0.8125,
+      "case": 27,
+      "folder": "outputs/ease_grasp_boundary_v1/E199/pair_27/mid_3",
+      "stem": "27_e120_ensemble_frozen_bias",
+      "grasped": false,
+      "success": false,
+      "calibration_equal": true
+    },
+    "grasp_endpoint": {
+      "weight": 0.875,
+      "case": 27,
+      "folder": "outputs/ease_grasp_boundary_v1/E199/pair_27/mid_2",
+      "stem": "27_e120_ensemble_frozen_bias",
+      "grasped": true,
+      "success": true,
+      "calibration_equal": true
+    },
+    "first": {
+      "phase": "descend",
+      "phase_command": 12,
+      "fail_command": 35,
+      "control_command": 33,
+      "alignment": "three consecutive phase-matched commands",
+      "signals": [
+        "xy"
+      ],
+      "failure": {
+        "xy": 21.223906560584133,
+        "height": 33.40973347812981,
+        "axis": 0.19176492909131815,
+        "push": 4.440892098500626e-13
+      },
+      "control": {
+        "xy": 12.242093965654655,
+        "height": 36.2529686055269,
+        "axis": 0.2003960108213772,
+        "push": 4.440892098500626e-13
+      }
+    },
+    "near_first_phase": "descend",
+    "original_first_phase": "approach",
+    "near_failure": {
+      "xy_m": [
+        0.3984001492230042,
+        0.009839802111989468
+      ],
+      "preclose": {
+        "xy_mm": 71.28723979975415,
+        "cube_gap_mm": 71.28723979975445,
+        "height_mm": 7.588249728412793,
+        "axis": 0.324010954380031,
+        "cube_motion_mm": 4.440892098500626e-13
+      },
+      "end_descent": {
+        "xy_mm": 71.11164703557026,
+        "cube_gap_mm": 71.11164703557057,
+        "height_mm": 7.422204897262585,
+        "axis": 0.32213197312757674,
+        "cube_motion_mm": 4.440892098500626e-13
+      },
+      "grasped": false,
+      "placed": false
+    },
+    "near_grasp": {
+      "xy_m": [
+        0.3940547153783648,
+        0.004923391974102298
+      ],
+      "preclose": {
+        "xy_mm": 6.772576152964208,
+        "cube_gap_mm": 6.7725761529644615,
+        "height_mm": 0.9786931825722378,
+        "axis": 0.026746498935312366,
+        "cube_motion_mm": 4.440892098500626e-13
+      },
+      "end_descent": {
+        "xy_mm": 3.4364836589373864,
+        "cube_gap_mm": 3.4364836589376435,
+        "height_mm": 0.3876194345431294,
+        "axis": 0.01348071324359538,
+        "cube_motion_mm": 4.440892098500626e-13
+      },
+      "grasped": true,
+      "placed": true
+    }
+  },
+  {
+    "panel": "E199",
+    "arm": 1990103,
+    "failure": 30,
+    "control": 29,
+    "controls": [
+      29,
+      26,
+      28,
+      25
+    ],
+    "distance_mm": 144.8348337977497,
+    "control_completed": true,
+    "bracket": true,
+    "seed_case": 30,
+    "seed": 199030,
+    "same_measured_calibration": true,
+    "final_mm": 9.052177112359356,
+    "original_mm": 144.8348337977497,
+    "midpoints": [
+      {
+        "weight": 0.5,
+        "case": 30,
+        "folder": "outputs/ease_grasp_boundary_v1/E199/pair_30/mid_0",
+        "stem": "30_e120_ensemble_frozen_bias",
+        "grasped": true,
+        "success": true,
+        "calibration_equal": true
+      },
+      {
+        "weight": 0.25,
+        "case": 30,
+        "folder": "outputs/ease_grasp_boundary_v1/E199/pair_30/mid_1",
+        "stem": "30_e120_ensemble_frozen_bias",
+        "grasped": false,
+        "success": false,
+        "calibration_equal": true
+      },
+      {
+        "weight": 0.375,
+        "case": 30,
+        "folder": "outputs/ease_grasp_boundary_v1/E199/pair_30/mid_2",
+        "stem": "30_e120_ensemble_frozen_bias",
+        "grasped": false,
+        "success": false,
+        "calibration_equal": true
+      },
+      {
+        "weight": 0.4375,
+        "case": 30,
+        "folder": "outputs/ease_grasp_boundary_v1/E199/pair_30/mid_3",
+        "stem": "30_e120_ensemble_frozen_bias",
+        "grasped": true,
+        "success": false,
+        "calibration_equal": true
+      }
+    ],
+    "failed_endpoint": {
+      "weight": 0.375,
+      "case": 30,
+      "folder": "outputs/ease_grasp_boundary_v1/E199/pair_30/mid_2",
+      "stem": "30_e120_ensemble_frozen_bias",
+      "grasped": false,
+      "success": false,
+      "calibration_equal": true
+    },
+    "grasp_endpoint": {
+      "weight": 0.4375,
+      "case": 30,
+      "folder": "outputs/ease_grasp_boundary_v1/E199/pair_30/mid_3",
+      "stem": "30_e120_ensemble_frozen_bias",
+      "grasped": true,
+      "success": false,
+      "calibration_equal": true
+    },
+    "first": {
+      "phase": "descend",
+      "phase_command": 28,
+      "fail_command": 55,
+      "control_command": 58,
+      "alignment": "three consecutive phase-matched commands",
+      "signals": [
+        "xy",
+        "height"
+      ],
+      "failure": {
+        "xy": 39.56319906548463,
+        "height": 46.88818167459519,
+        "axis": 0.1429674482992713,
+        "push": 4.440892098500626e-13
+      },
+      "control": {
+        "xy": 29.29621945162569,
+        "height": 33.18925104928155,
+        "axis": 0.12524446382213442,
+        "push": 4.4430599737083416e-13
+      }
+    },
+    "near_first_phase": "descend",
+    "original_first_phase": "approach",
+    "near_failure": {
+      "xy_m": [
+        0.27720983261438686,
+        0.09114173638342055
+      ],
+      "preclose": {
+        "xy_mm": 40.92050825081439,
+        "cube_gap_mm": 40.920508250814095,
+        "height_mm": 46.63456035746183,
+        "axis": 0.1438551771947413,
+        "cube_motion_mm": 4.440892098500626e-13
+      },
+      "end_descent": {
+        "xy_mm": 40.5173189008936,
+        "cube_gap_mm": 40.51731890089331,
+        "height_mm": 46.960551072040836,
+        "axis": 0.14534591862130808,
+        "cube_motion_mm": 4.440892098500626e-13
+      },
+      "grasped": false,
+      "placed": false
+    },
+    "near_grasp": {
+      "xy_m": [
+        0.28234454019488364,
+        0.08368675894976509
+      ],
+      "preclose": {
+        "xy_mm": 6.829254835138678,
+        "cube_gap_mm": 6.829254835138256,
+        "height_mm": 5.289833107956526,
+        "axis": 0.039759426485996584,
+        "cube_motion_mm": 4.4430599737083416e-13
+      },
+      "end_descent": {
+        "xy_mm": 6.509889500548433,
+        "cube_gap_mm": 6.509889500548009,
+        "height_mm": 5.484434773865093,
+        "axis": 0.04101610334478827,
+        "cube_motion_mm": 4.4430599737083416e-13
+      },
+      "grasped": true,
+      "placed": false
+    }
+  },
+  {
+    "panel": "E199",
+    "arm": 1990103,
+    "failure": 31,
+    "control": 28,
+    "controls": [
+      28,
+      26,
+      29,
+      25
+    ],
+    "distance_mm": 109.49599397124557,
+    "control_completed": true,
+    "bracket": true,
+    "seed_case": 28,
+    "seed": 199028,
+    "same_measured_calibration": true,
+    "final_mm": 6.843499623202848,
+    "original_mm": 109.49599397124557,
+    "midpoints": [
+      {
+        "weight": 0.5,
+        "case": 31,
+        "folder": "outputs/ease_grasp_boundary_v1/E199/pair_31/mid_0",
+        "stem": "31_e120_ensemble_frozen_bias",
+        "grasped": false,
+        "success": false,
+        "calibration_equal": true
+      },
+      {
+        "weight": 0.75,
+        "case": 31,
+        "folder": "outputs/ease_grasp_boundary_v1/E199/pair_31/mid_1",
+        "stem": "31_e120_ensemble_frozen_bias",
+        "grasped": false,
+        "success": false,
+        "calibration_equal": true
+      },
+      {
+        "weight": 0.875,
+        "case": 31,
+        "folder": "outputs/ease_grasp_boundary_v1/E199/pair_31/mid_2",
+        "stem": "31_e120_ensemble_frozen_bias",
+        "grasped": false,
+        "success": false,
+        "calibration_equal": true
+      },
+      {
+        "weight": 0.9375,
+        "case": 31,
+        "folder": "outputs/ease_grasp_boundary_v1/E199/pair_31/mid_3",
+        "stem": "31_e120_ensemble_frozen_bias",
+        "grasped": true,
+        "success": true,
+        "calibration_equal": true
+      }
+    ],
+    "failed_endpoint": {
+      "weight": 0.875,
+      "case": 31,
+      "folder": "outputs/ease_grasp_boundary_v1/E199/pair_31/mid_2",
+      "stem": "31_e120_ensemble_frozen_bias",
+      "grasped": false,
+      "success": false,
+      "calibration_equal": true
+    },
+    "grasp_endpoint": {
+      "weight": 0.9375,
+      "case": 31,
+      "folder": "outputs/ease_grasp_boundary_v1/E199/pair_31/mid_3",
+      "stem": "31_e120_ensemble_frozen_bias",
+      "grasped": true,
+      "success": true,
+      "calibration_equal": true
+    },
+    "first": {
+      "phase": "descend",
+      "phase_command": 7,
+      "fail_command": 27,
+      "control_command": 26,
+      "alignment": "three consecutive phase-matched commands",
+      "signals": [
+        "xy"
+      ],
+      "failure": {
+        "xy": 33.300376272204204,
+        "height": 44.09855052603717,
+        "axis": 0.07885312680725927,
+        "push": 4.4414341665036824e-13
+      },
+      "control": {
+        "xy": 24.042668409184515,
+        "height": 42.04081999268361,
+        "axis": 0.07539902993382502,
+        "push": 4.4410276217042984e-13
+      }
+    },
+    "near_first_phase": "descend",
+    "original_first_phase": "approach",
+    "near_failure": {
+      "xy_m": [
+        0.39043829681694203,
+        -0.01762099446874644
+      ],
+      "preclose": {
+        "xy_mm": 79.28726198557825,
+        "cube_gap_mm": 64.37632692958026,
+        "height_mm": 5.091513918493801,
+        "axis": 0.28174520813389015,
+        "cube_motion_mm": 16.940830490196515
+      },
+      "end_descent": {
+        "xy_mm": 79.15188046213699,
+        "cube_gap_mm": 63.75802282663905,
+        "height_mm": 4.9117583420590085,
+        "axis": 0.28025715488956526,
+        "cube_motion_mm": 17.52328083474783
+      },
+      "grasped": false,
+      "placed": false
+    },
+    "near_grasp": {
+      "xy_m": [
+        0.387901072253014,
+        -0.01126521138520924
+      ],
+      "preclose": {
+        "xy_mm": 12.471119846235567,
+        "cube_gap_mm": 5.63008653941893,
+        "height_mm": 0.2550332127589372,
+        "axis": 0.02417048996786131,
+        "cube_motion_mm": 6.8904868986160634
+      },
+      "end_descent": {
+        "xy_mm": 9.698863497740957,
+        "cube_gap_mm": 2.8452594890455405,
+        "height_mm": 0.03665132436617147,
+        "axis": 0.012106744112062114,
+        "cube_motion_mm": 6.890486898768163
+      },
+      "grasped": true,
+      "placed": true
+    }
+  }
+]

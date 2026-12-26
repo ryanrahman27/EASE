@@ -1,0 +1,82 @@
+{
+  "panel": "E198",
+  "arm": 1850114,
+  "failure": 90,
+  "control": 94,
+  "controls": [
+    94
+  ],
+  "distance_mm": 233.389344414774,
+  "control_completed": false,
+  "bracket": true,
+  "seed_case": 94,
+  "seed": 198094,
+  "same_measured_calibration": true,
+  "final_mm": 7.2934170129616875,
+  "original_mm": 233.389344414774,
+  "midpoints": [
+    {
+      "weight": 0.5,
+      "case": 90,
+      "folder": "outputs/ease_grasp_boundary_v1/E198/pair_90/mid_0",
+      "stem": "90_e120_ensemble_frozen_bias",
+      "grasped": false,
+      "success": false,
+      "calibration_equal": true
+    },
+    {
+      "weight": 0.75,
+      "case": 90,
+      "folder": "outputs/ease_grasp_boundary_v1/E198/pair_90/mid_1",
+      "stem": "90_e120_ensemble_frozen_bias",
+      "grasped": true,
+      "success": false,
+      "calibration_equal": true
+    },
+    {
+      "weight": 0.625,
+      "case": 90,
+      "folder": "outputs/ease_grasp_boundary_v1/E198/pair_90/mid_2",
+      "stem": "90_e120_ensemble_frozen_bias",
+      "grasped": true,
+      "success": false,
+      "calibration_equal": true
+    },
+    {
+      "weight": 0.5625,
+      "case": 90,
+      "folder": "outputs/ease_grasp_boundary_v1/E198/pair_90/mid_3",
+      "stem": "90_e120_ensemble_frozen_bias",
+      "grasped": true,
+      "success": false,
+      "calibration_equal": true
+    },
+    {
+      "weight": 0.53125,
+      "case": 90,
+      "folder": "outputs/ease_grasp_boundary_v1/E198/pair_90/mid_4",
+      "stem": "90_e120_ensemble_frozen_bias",
+      "grasped": true,
+      "success": false,
+      "calibration_equal": true
+    }
+  ],
+  "failed_endpoint": {
+    "weight": 0.5,
+    "case": 90,
+    "folder": "outputs/ease_grasp_boundary_v1/E198/pair_90/mid_0",
+    "stem": "90_e120_ensemble_frozen_bias",
+    "grasped": false,
+    "success": false,
+    "calibration_equal": true
+  },
+  "grasp_endpoint": {
+    "weight": 0.53125,
+    "case": 90,
+    "folder": "outputs/ease_grasp_boundary_v1/E198/pair_90/mid_4",
+    "stem": "90_e120_ensemble_frozen_bias",
+    "grasped": true,
+    "success": false,
+    "calibration_equal": true
+  }
+}

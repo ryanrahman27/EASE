@@ -1,0 +1,15 @@
+{
+  "panel": "E198",
+  "arm": 1850113,
+  "failure": 80,
+  "control": 87,
+  "controls": [
+    87,
+    84,
+    81
+  ],
+  "distance_mm": 44.575247982003226,
+  "control_completed": true,
+  "bracket": false,
+  "reason": "Neither seed has opposite endpoint grasps"
+}

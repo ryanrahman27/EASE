@@ -1,0 +1,146 @@
+{
+  "overall": {
+    "pairs": 29,
+    "bracketed": 28,
+    "midpoints": 116,
+    "same_cal": 28,
+    "median_final_mm": 6.702522736616865,
+    "phases": {
+      "descend": 23,
+      "none": 4,
+      "approach": 1
+    },
+    "close_gap_failure_mm": 23.126898347859957,
+    "close_gap_grasp_mm": 6.707203455451093
+  },
+  "by_arm": {
+    "1850104": {
+      "pairs": 1,
+      "bracketed": 1,
+      "midpoints": 3,
+      "same_cal": 1,
+      "median_final_mm": 9.798048991674772,
+      "phases": {
+        "descend": 1
+      },
+      "close_gap_failure_mm": 7.7509284276243475,
+      "close_gap_grasp_mm": 7.876293699156774
+    },
+    "1850111": {
+      "pairs": 1,
+      "bracketed": 1,
+      "midpoints": 4,
+      "same_cal": 1,
+      "median_final_mm": 5.305553135089504,
+      "phases": {
+        "descend": 1
+      },
+      "close_gap_failure_mm": 32.86621655616776,
+      "close_gap_grasp_mm": 5.106518990632217
+    },
+    "1850112": {
+      "pairs": 4,
+      "bracketed": 4,
+      "midpoints": 16,
+      "same_cal": 4,
+      "median_final_mm": 5.723730257301144,
+      "phases": {
+        "descend": 1,
+        "none": 3
+      },
+      "close_gap_failure_mm": 8.901895902277724,
+      "close_gap_grasp_mm": 6.508481972836764
+    },
+    "1850113": {
+      "pairs": 5,
+      "bracketed": 4,
+      "midpoints": 16,
+      "same_cal": 4,
+      "median_final_mm": 8.435149059218226,
+      "phases": {
+        "descend": 4
+      },
+      "close_gap_failure_mm": 17.67039473026746,
+      "close_gap_grasp_mm": 4.0779364399336036
+    },
+    "1850114": {
+      "pairs": 5,
+      "bracketed": 5,
+      "midpoints": 26,
+      "same_cal": 5,
+      "median_final_mm": 5.418291352865797,
+      "phases": {
+        "descend": 5
+      },
+      "close_gap_failure_mm": 11.556626769084556,
+      "close_gap_grasp_mm": 5.117725497048625
+    },
+    "1850115": {
+      "pairs": 6,
+      "bracketed": 6,
+      "midpoints": 24,
+      "same_cal": 6,
+      "median_final_mm": 7.340495064409062,
+      "phases": {
+        "descend": 6
+      },
+      "close_gap_failure_mm": 39.65914037271993,
+      "close_gap_grasp_mm": 7.296748231038931
+    },
+    "1990102": {
+      "pairs": 3,
+      "bracketed": 3,
+      "midpoints": 11,
+      "same_cal": 3,
+      "median_final_mm": 7.387695416134136,
+      "phases": {
+        "approach": 1,
+        "none": 1,
+        "descend": 1
+      },
+      "close_gap_failure_mm": 13.375758421417215,
+      "close_gap_grasp_mm": 5.989305818280495
+    },
+    "1990103": {
+      "pairs": 4,
+      "bracketed": 4,
+      "midpoints": 16,
+      "same_cal": 4,
+      "median_final_mm": 6.702522736616865,
+      "phases": {
+        "descend": 4
+      },
+      "close_gap_failure_mm": 52.64841759019718,
+      "close_gap_grasp_mm": 6.800915494051359
+    }
+  },
+  "by_panel": {
+    "E198": {
+      "pairs": 22,
+      "bracketed": 21,
+      "midpoints": 89,
+      "same_cal": 21,
+      "median_final_mm": 6.334382084780701,
+      "phases": {
+        "descend": 18,
+        "none": 3
+      },
+      "close_gap_failure_mm": 19.07858519366294,
+      "close_gap_grasp_mm": 6.684818869614943
+    },
+    "E199": {
+      "pairs": 7,
+      "bracketed": 7,
+      "midpoints": 27,
+      "same_cal": 7,
+      "median_final_mm": 6.843499623202848,
+      "phases": {
+        "approach": 1,
+        "none": 1,
+        "descend": 5
+      },
+      "close_gap_failure_mm": 35.32565983525087,
+      "close_gap_grasp_mm": 6.7725761529644615
+    }
+  }
+}

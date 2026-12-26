@@ -430,5 +430,11 @@
     "folder": "outputs/ease_lower_approach_v1",
     "report_exists": true,
     "videos": 21
+  },
+  {
+    "experiment": "E204",
+    "folder": "outputs/ease_grasp_boundary_v1",
+    "report_exists": true,
+    "videos": 28
   }
 ]

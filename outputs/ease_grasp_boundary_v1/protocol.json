@@ -1,0 +1,6 @@
+{
+  "study": "E204",
+  "selection": "All 29 matched pairs. Prefer the native failure seed if moving to the successful XY rescues grasp. Else use the control seed if moving it to failure XY loses the grasp. Otherwise record no fixed-seed bracket.",
+  "intervention": "For a bracket retain one observed failure and one observed grasp at each iteration. Simulate their XY midpoint, linearly interpolating the original transport target as well. Use the same home, body, calibrated seed, E120 and recovery. Replace the endpoint with the same observed grasp label. Stop at Euclidean separation <=10 mm or six bisections. This finds one local pair with opposite outcomes and assumes no global monotonicity.",
+  "diagnostic": "Recompute the E202 phase-aligned divergence and pre-close geometry at the final bracket. Verify equal measured calibration and initial estimator for both endpoints. Outcome-guided diagnostics do not estimate population success. Save every midpoint and final success/failure video."
+}

@@ -1,0 +1,17 @@
+{
+  "lock.json": "61f904920cfeadb762f1880f35cc90ff4acab7d6bacde617aee0149241c8d67b",
+  "paired_results.json": "1597829363b46677cb188b73c907faf9668a2fe5f5afe2511662f5513d2f4274",
+  "protocol.json": "f36a2951e19335ed22d73dd765266b5f61b246da51bab6fb383a413fc4e4e155",
+  "summary.json": "34eb62e68213d9bd259be2c483fb1b368ccae17a1b6df7f0f8d8f2dd2cf6a6c4",
+  "report.md": "cf28492598c7bba7ea9a8591c9db6b2867df7264ecbc3cc0d9e309623d3d4add",
+  "per_arm.csv": "5fddebbfa4df62b1ac57bd520cf3f4b65c62e1ae6bfa891b0946f1278201e989",
+  "per_pair.csv": "0cfb796b1a3374731dff5f2095c7c30aa50d55dd1d95c1d3e2e6d67a4d0a2ddb",
+  "videos/manifest.json": "2d572338b0ce97e196f22af56e50b5d0eec074109af3677f6655306ba3abfe52",
+  "source/grasp_boundary_replay.py": "7a978c0f49255d6ece8bb9aa155264ae4fc3605e8b798bd3b670c6cc2167b50a",
+  "source/grasp_boundary_report.py": "177131be386bc121f8cf0d77c3bd378241debac023557b6b44628a0b2dc83cb4",
+  "source/grasp_comparison_videos.py": "b6c38ffea7debf51c61e18abf5d0e5ae07d53b9700b7c55e13a6f5509d175949",
+  "source/grasp_divergence_analysis.py": "6f990536b824e054da442657b2200598d0ecef1e6b0ef98e98dcbe19ccccacc5",
+  "source/grasp_divergence_replay.py": "0f539f7eae33729bb0e16af0e1c15df73130b18d13f7659b7cb56a3f71dcbff2",
+  "pair_100_descent.png": "c8fdbcdb2b7df79f0da32e396063ceccfee878c7e09efc0f7702b67499021a3f",
+  "source/grasp_boundary_figure.py": "367c0afc109d43d31c379f449c6989c8fd59e18bfb66f392b4df3b1553f00e4e"
+}

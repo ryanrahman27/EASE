@@ -1,0 +1,9 @@
+{
+  "weight": 0.25,
+  "case": 16,
+  "folder": "outputs/ease_grasp_boundary_v1/E199/pair_16/mid_1",
+  "stem": "16_e120_ensemble_frozen_bias",
+  "grasped": true,
+  "success": true,
+  "calibration_equal": true
+}

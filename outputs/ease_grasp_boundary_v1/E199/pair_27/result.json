@@ -1,0 +1,76 @@
+{
+  "panel": "E199",
+  "arm": 1990103,
+  "failure": 27,
+  "control": 28,
+  "controls": [
+    28,
+    29,
+    26,
+    25
+  ],
+  "distance_mm": 104.98473360049414,
+  "control_completed": true,
+  "bracket": true,
+  "seed_case": 28,
+  "seed": 199028,
+  "same_measured_calibration": true,
+  "final_mm": 6.561545850030884,
+  "original_mm": 104.98473360049414,
+  "midpoints": [
+    {
+      "weight": 0.5,
+      "case": 27,
+      "folder": "outputs/ease_grasp_boundary_v1/E199/pair_27/mid_0",
+      "stem": "27_e120_ensemble_frozen_bias",
+      "grasped": false,
+      "success": false,
+      "calibration_equal": true
+    },
+    {
+      "weight": 0.75,
+      "case": 27,
+      "folder": "outputs/ease_grasp_boundary_v1/E199/pair_27/mid_1",
+      "stem": "27_e120_ensemble_frozen_bias",
+      "grasped": false,
+      "success": false,
+      "calibration_equal": true
+    },
+    {
+      "weight": 0.875,
+      "case": 27,
+      "folder": "outputs/ease_grasp_boundary_v1/E199/pair_27/mid_2",
+      "stem": "27_e120_ensemble_frozen_bias",
+      "grasped": true,
+      "success": true,
+      "calibration_equal": true
+    },
+    {
+      "weight": 0.8125,
+      "case": 27,
+      "folder": "outputs/ease_grasp_boundary_v1/E199/pair_27/mid_3",
+      "stem": "27_e120_ensemble_frozen_bias",
+      "grasped": false,
+      "success": false,
+      "calibration_equal": true
+    }
+  ],
+  "failed_endpoint": {
+    "weight": 0.8125,
+    "case": 27,
+    "folder": "outputs/ease_grasp_boundary_v1/E199/pair_27/mid_3",
+    "stem": "27_e120_ensemble_frozen_bias",
+    "grasped": false,
+    "success": false,
+    "calibration_equal": true
+  },
+  "grasp_endpoint": {
+    "weight": 0.875,
+    "case": 27,
+    "folder": "outputs/ease_grasp_boundary_v1/E199/pair_27/mid_2",
+    "stem": "27_e120_ensemble_frozen_bias",
+    "grasped": true,
+    "success": true,
+    "calibration_equal": true
+  }
+}

@@ -8913,3 +8913,7 @@ All 29 no-grasp E120 failures had same-arm grasp controls on 8 arms. The first g
 ## E203 · Lowering the approach waypoint with recovery frozen
 
 Lowering only the approach waypoint by 30 mm rescued 3 complete tasks and lost 11 on 168 matched placements. Of the original 29 no-grasp failures, 2 grasped and 0 completed the full task. [Report](../../outputs/ease_lower_approach_v1/report.md) · [Videos](../../outputs/ease_lower_approach_v1/videos/index.html)
+
+## E204 · Fixed-seed local grasp boundaries
+
+28/29 original pairs yielded opposite grasps at fixed calibration within 10 mm. Median final separation was 6.7 mm across 116 new midpoint rollouts. [Report](../../outputs/ease_grasp_boundary_v1/report.md) · [Videos](../../outputs/ease_grasp_boundary_v1/videos/index.html)
