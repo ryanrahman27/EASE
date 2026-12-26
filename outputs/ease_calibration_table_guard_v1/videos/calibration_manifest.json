@@ -1,0 +1,26 @@
+[
+  {
+    "file": "release_case07_calibration.mp4",
+    "caption": "Fresh 7 \u00b7 calibration \u00b7 Single command, 0.10 mm",
+    "frames": 128,
+    "sha256": "28da36c4e92509e140856d68c3ea47f1e5cd5253f3a273826b78a5523a768b04"
+  },
+  {
+    "file": "release_minimal_case07_calibration.mp4",
+    "caption": "Fresh 7 \u00b7 calibration \u00b7 Single command, 0.01 mm",
+    "frames": 128,
+    "sha256": "ea05b7a234fcf8d8b23d0f7bc6e45ad086deed3f204bf2977261ea0f53d9c7ff"
+  },
+  {
+    "file": "release_block_case07_calibration.mp4",
+    "caption": "Fresh 7 \u00b7 calibration \u00b7 Four-command offset",
+    "frames": 128,
+    "sha256": "e24f1bb1ef92f3c9c84c56cdfe580156605e2d803ebb13a80f257755a557a51f"
+  },
+  {
+    "file": "release_mirror_case07_calibration.mp4",
+    "caption": "Fresh 7 \u00b7 calibration \u00b7 Mirrored four-command probe",
+    "frames": 128,
+    "sha256": "e4f72cafd24edeca994e749b003539806d981d465a8597579a9ad704812eb767"
+  }
+]

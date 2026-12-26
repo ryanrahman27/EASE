@@ -1,0 +1,362 @@
+[
+  {
+    "mode": "pads",
+    "group": "fresh",
+    "case": 2,
+    "file": "pads_fresh_02.mp4"
+  },
+  {
+    "mode": "pads",
+    "group": "fresh",
+    "case": 5,
+    "file": "pads_fresh_05.mp4"
+  },
+  {
+    "mode": "pads",
+    "group": "fresh",
+    "case": 3,
+    "file": "pads_fresh_03.mp4"
+  },
+  {
+    "mode": "pads",
+    "group": "fresh",
+    "case": 6,
+    "file": "pads_fresh_06.mp4"
+  },
+  {
+    "mode": "pads",
+    "group": "fresh",
+    "case": 10,
+    "file": "pads_fresh_10.mp4"
+  },
+  {
+    "mode": "pads",
+    "group": "old",
+    "case": 0,
+    "file": "pads_old_00.mp4"
+  },
+  {
+    "mode": "pads",
+    "group": "old",
+    "case": 2,
+    "file": "pads_old_02.mp4"
+  },
+  {
+    "mode": "pads",
+    "group": "old",
+    "case": 4,
+    "file": "pads_old_04.mp4"
+  },
+  {
+    "mode": "release",
+    "group": "fresh",
+    "case": 7,
+    "file": "release_fresh_07.mp4"
+  },
+  {
+    "mode": "release",
+    "group": "fresh",
+    "case": 3,
+    "file": "release_fresh_03.mp4"
+  },
+  {
+    "mode": "release",
+    "group": "fresh",
+    "case": 6,
+    "file": "release_fresh_06.mp4"
+  },
+  {
+    "mode": "release",
+    "group": "fresh",
+    "case": 10,
+    "file": "release_fresh_10.mp4"
+  },
+  {
+    "mode": "release",
+    "group": "old",
+    "case": 0,
+    "file": "release_old_00.mp4"
+  },
+  {
+    "mode": "release",
+    "group": "old",
+    "case": 2,
+    "file": "release_old_02.mp4"
+  },
+  {
+    "mode": "release",
+    "group": "old",
+    "case": 4,
+    "file": "release_old_04.mp4"
+  },
+  {
+    "mode": "pads_minimal",
+    "group": "fresh",
+    "case": 2,
+    "file": "pads_fresh_02.mp4"
+  },
+  {
+    "mode": "pads_minimal",
+    "group": "fresh",
+    "case": 5,
+    "file": "pads_fresh_05.mp4"
+  },
+  {
+    "mode": "pads_minimal",
+    "group": "fresh",
+    "case": 3,
+    "file": "pads_fresh_03.mp4"
+  },
+  {
+    "mode": "pads_minimal",
+    "group": "fresh",
+    "case": 6,
+    "file": "pads_fresh_06.mp4"
+  },
+  {
+    "mode": "pads_minimal",
+    "group": "fresh",
+    "case": 10,
+    "file": "pads_fresh_10.mp4"
+  },
+  {
+    "mode": "pads_minimal",
+    "group": "old",
+    "case": 0,
+    "file": "pads_old_00.mp4"
+  },
+  {
+    "mode": "pads_minimal",
+    "group": "old",
+    "case": 2,
+    "file": "pads_old_02.mp4"
+  },
+  {
+    "mode": "pads_minimal",
+    "group": "old",
+    "case": 4,
+    "file": "pads_old_04.mp4"
+  },
+  {
+    "mode": "release_minimal",
+    "group": "fresh",
+    "case": 7,
+    "file": "release_minimal_fresh_07.mp4"
+  },
+  {
+    "mode": "release_minimal",
+    "group": "fresh",
+    "case": 3,
+    "file": "release_fresh_03.mp4"
+  },
+  {
+    "mode": "release_minimal",
+    "group": "fresh",
+    "case": 6,
+    "file": "release_fresh_06.mp4"
+  },
+  {
+    "mode": "release_minimal",
+    "group": "fresh",
+    "case": 10,
+    "file": "release_fresh_10.mp4"
+  },
+  {
+    "mode": "release_minimal",
+    "group": "old",
+    "case": 0,
+    "file": "release_old_00.mp4"
+  },
+  {
+    "mode": "release_minimal",
+    "group": "old",
+    "case": 2,
+    "file": "release_old_02.mp4"
+  },
+  {
+    "mode": "release_minimal",
+    "group": "old",
+    "case": 4,
+    "file": "release_old_04.mp4"
+  },
+  {
+    "mode": "pads_block",
+    "group": "fresh",
+    "case": 2,
+    "file": "pads_fresh_02.mp4"
+  },
+  {
+    "mode": "pads_block",
+    "group": "fresh",
+    "case": 5,
+    "file": "pads_fresh_05.mp4"
+  },
+  {
+    "mode": "pads_block",
+    "group": "fresh",
+    "case": 3,
+    "file": "pads_fresh_03.mp4"
+  },
+  {
+    "mode": "pads_block",
+    "group": "fresh",
+    "case": 6,
+    "file": "pads_fresh_06.mp4"
+  },
+  {
+    "mode": "pads_block",
+    "group": "fresh",
+    "case": 10,
+    "file": "pads_fresh_10.mp4"
+  },
+  {
+    "mode": "pads_block",
+    "group": "old",
+    "case": 0,
+    "file": "pads_old_00.mp4"
+  },
+  {
+    "mode": "pads_block",
+    "group": "old",
+    "case": 2,
+    "file": "pads_old_02.mp4"
+  },
+  {
+    "mode": "pads_block",
+    "group": "old",
+    "case": 4,
+    "file": "pads_old_04.mp4"
+  },
+  {
+    "mode": "release_block",
+    "group": "fresh",
+    "case": 7,
+    "file": "release_block_fresh_07.mp4"
+  },
+  {
+    "mode": "release_block",
+    "group": "fresh",
+    "case": 3,
+    "file": "release_fresh_03.mp4"
+  },
+  {
+    "mode": "release_block",
+    "group": "fresh",
+    "case": 6,
+    "file": "release_fresh_06.mp4"
+  },
+  {
+    "mode": "release_block",
+    "group": "fresh",
+    "case": 10,
+    "file": "release_fresh_10.mp4"
+  },
+  {
+    "mode": "release_block",
+    "group": "old",
+    "case": 0,
+    "file": "release_old_00.mp4"
+  },
+  {
+    "mode": "release_block",
+    "group": "old",
+    "case": 2,
+    "file": "release_old_02.mp4"
+  },
+  {
+    "mode": "release_block",
+    "group": "old",
+    "case": 4,
+    "file": "release_old_04.mp4"
+  },
+  {
+    "mode": "pads_mirror",
+    "group": "fresh",
+    "case": 2,
+    "file": "pads_fresh_02.mp4"
+  },
+  {
+    "mode": "pads_mirror",
+    "group": "fresh",
+    "case": 5,
+    "file": "pads_fresh_05.mp4"
+  },
+  {
+    "mode": "pads_mirror",
+    "group": "fresh",
+    "case": 3,
+    "file": "pads_fresh_03.mp4"
+  },
+  {
+    "mode": "pads_mirror",
+    "group": "fresh",
+    "case": 6,
+    "file": "pads_fresh_06.mp4"
+  },
+  {
+    "mode": "pads_mirror",
+    "group": "fresh",
+    "case": 10,
+    "file": "pads_fresh_10.mp4"
+  },
+  {
+    "mode": "pads_mirror",
+    "group": "old",
+    "case": 0,
+    "file": "pads_old_00.mp4"
+  },
+  {
+    "mode": "pads_mirror",
+    "group": "old",
+    "case": 2,
+    "file": "pads_old_02.mp4"
+  },
+  {
+    "mode": "pads_mirror",
+    "group": "old",
+    "case": 4,
+    "file": "pads_old_04.mp4"
+  },
+  {
+    "mode": "release_mirror",
+    "group": "fresh",
+    "case": 7,
+    "file": "release_mirror_fresh_07.mp4"
+  },
+  {
+    "mode": "release_mirror",
+    "group": "fresh",
+    "case": 3,
+    "file": "release_fresh_03.mp4"
+  },
+  {
+    "mode": "release_mirror",
+    "group": "fresh",
+    "case": 6,
+    "file": "release_fresh_06.mp4"
+  },
+  {
+    "mode": "release_mirror",
+    "group": "fresh",
+    "case": 10,
+    "file": "release_fresh_10.mp4"
+  },
+  {
+    "mode": "release_mirror",
+    "group": "old",
+    "case": 0,
+    "file": "release_old_00.mp4"
+  },
+  {
+    "mode": "release_mirror",
+    "group": "old",
+    "case": 2,
+    "file": "release_old_02.mp4"
+  },
+  {
+    "mode": "release_mirror",
+    "group": "old",
+    "case": 4,
+    "file": "release_old_04.mp4"
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "experiment": "E218",
+  "scope": "Calibration-only changes, on previously evaluated simulated six-joint fitting arm 1850115. Full E217 release branch on fresh 7; E217 pad branch on fresh 2 and 5; six earlier successes checked on both branches. Historical cases 0, 2, 4 and fresh cases 3, 6, 10 are distinct placements.",
+  "fixed": "Reuse original home, calibration seed, 32 open-gripper calibration commands, random offset schedule, E120 weights, task and recovery code, guards and full-episode scoring. E120 receives each actually executed command and measured response; changed calibration may change the initial estimate and measured bias. Each run holds its measured bias fixed during task execution.",
+  "single": "Preview 20 MuJoCo steps per calibration command on a scratch state. Retain nominal unless a link/table contact or zero clearance is predicted. Correct along the closest link's signed-distance gradient, using bounded search for positive clearance and 0.10 mm terminal separation.",
+  "minimal": "Exploratory follow-up with a 0.01 mm terminal target and the same single-command rule.",
+  "block": "Exploratory follow-up previewing the whole four-command excitation at each block start, then retaining a common safe joint-target offset throughout the block. Terminal target 0.10 mm.",
+  "mirror": "Exploratory follow-up preserving the excitation amplitude. If the four-command nominal probe is unsafe, reflect its joint target about the calibration home and preview that block. Use it if it satisfies the clearance criteria and command bounds; otherwise try the same gradient correction as the block variant. Case number and eventual task outcome are not inputs.",
+  "verification": "Pair against archived E217 parents. Check calibration prefix, closed-loop execution, contact geometry over the physical 2 ms substeps, strict score and original frozen parameters. For every unmodified run compare full trial, action history and every saved state exactly. The distinct controllers inherited from E217 are labeled separately."
+}

@@ -514,5 +514,11 @@
     "folder": "outputs/ease_contact_phase_guards_v1",
     "report_exists": true,
     "videos": 16
+  },
+  {
+    "experiment": "E218",
+    "folder": "outputs/ease_calibration_table_guard_v1",
+    "report_exists": true,
+    "videos": 22
   }
 ]

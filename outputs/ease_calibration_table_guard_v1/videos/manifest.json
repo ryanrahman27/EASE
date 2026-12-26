@@ -1,0 +1,134 @@
+[
+  {
+    "file": "release_mirror_case07_calibration.mp4",
+    "caption": "Fresh 7 \u00b7 calibration \u00b7 Mirrored four-command probe",
+    "frames": 128,
+    "sha256": "e4f72cafd24edeca994e749b003539806d981d465a8597579a9ad704812eb767"
+  },
+  {
+    "file": "release_mirror_fresh_07.mp4",
+    "frames": 88,
+    "sha256": "06145fe623a9906f2612a7e7b9878a705a824b5bb2217f10d261dc0ca6034c83",
+    "caption": "Fresh 7 \u00b7 Mirrored four-command probe \u00b7 release \u00b7 full success"
+  },
+  {
+    "file": "pads_fresh_02.mp4",
+    "frames": 143,
+    "sha256": "b31db811e5b4e210bd31df524c14c9468fe6a9655eaf1e53816ef3db96eeaf53",
+    "caption": "Fresh 2 \u00b7 Prior success, identical trajectory \u00b7 pads \u00b7 full success"
+  },
+  {
+    "file": "pads_fresh_05.mp4",
+    "frames": 102,
+    "sha256": "6b3b8143c8445806a0771cf281e2182f4a56f61cbe6a0f4ca909853b2a792432",
+    "caption": "Fresh 5 \u00b7 Prior success, identical trajectory \u00b7 pads \u00b7 full success"
+  },
+  {
+    "file": "pads_fresh_03.mp4",
+    "frames": 69,
+    "sha256": "b86159e0c43150917755f9a27749cab5a039aa86d742119f486ed4a61ba00f26",
+    "caption": "Fresh 3 \u00b7 Prior success, identical trajectory \u00b7 pads \u00b7 full success"
+  },
+  {
+    "file": "pads_fresh_06.mp4",
+    "frames": 101,
+    "sha256": "bd38ad608569ef194d970c48761582b9b15a485e23e91a708c4925003a3d8b34",
+    "caption": "Fresh 6 \u00b7 Prior success, identical trajectory \u00b7 pads \u00b7 full success"
+  },
+  {
+    "file": "pads_fresh_10.mp4",
+    "frames": 82,
+    "sha256": "c376db405db2310cca365d69989a257682620c4f817c83e8447b36efe497d386",
+    "caption": "Fresh 10 \u00b7 Prior success, identical trajectory \u00b7 pads \u00b7 full success"
+  },
+  {
+    "file": "pads_old_00.mp4",
+    "frames": 67,
+    "sha256": "11af87e18a8a9a1b5f41b699d8d15d5ca45d15a1e47f4ae50997c8a58fe15230",
+    "caption": "Old 0 \u00b7 Prior success, identical trajectory \u00b7 pads \u00b7 full success"
+  },
+  {
+    "file": "pads_old_02.mp4",
+    "frames": 79,
+    "sha256": "a347071793ee3545edac6a6c0fa030e4f2e2dd99712e8649ae7a6d6842f99749",
+    "caption": "Old 2 \u00b7 Prior success, identical trajectory \u00b7 pads \u00b7 full success"
+  },
+  {
+    "file": "pads_old_04.mp4",
+    "frames": 94,
+    "sha256": "e37e6216a4dcbc6626cb6094b3e2d7ea57ba732b417a83aeadbbca9c70da7134",
+    "caption": "Old 4 \u00b7 Prior success, identical trajectory \u00b7 pads \u00b7 full success"
+  },
+  {
+    "file": "release_fresh_07.mp4",
+    "frames": 91,
+    "sha256": "33b267f74c5872726c836bc85004e37459aecaeb0b75c2bd196fcaef7af3ef40",
+    "caption": "Fresh 7 \u00b7 Single command, 0.10 mm \u00b7 release \u00b7 episode failed"
+  },
+  {
+    "file": "release_fresh_03.mp4",
+    "frames": 76,
+    "sha256": "4b960bce353290f2625e033162d39d74f1ac9087481c3f0a8c9e6dce2a8c48f0",
+    "caption": "Fresh 3 \u00b7 Prior success, identical trajectory \u00b7 release \u00b7 full success"
+  },
+  {
+    "file": "release_fresh_06.mp4",
+    "frames": 101,
+    "sha256": "bf400b159904ed5932f5407ec35b28c087554a5f1097cf6ba98874c61a1da691",
+    "caption": "Fresh 6 \u00b7 Prior success, identical trajectory \u00b7 release \u00b7 full success"
+  },
+  {
+    "file": "release_fresh_10.mp4",
+    "frames": 82,
+    "sha256": "42f8dda1885904ca2fa45ba7c8a1e31f6773a817b39c277b3b4b112e8ec16260",
+    "caption": "Fresh 10 \u00b7 Prior success, identical trajectory \u00b7 release \u00b7 full success"
+  },
+  {
+    "file": "release_old_00.mp4",
+    "frames": 67,
+    "sha256": "dae08aa907549a4905aabd07174451cec1ec5e45e5354c50dca9498a0cf06984",
+    "caption": "Old 0 \u00b7 Prior success, identical trajectory \u00b7 release \u00b7 full success"
+  },
+  {
+    "file": "release_old_02.mp4",
+    "frames": 79,
+    "sha256": "181289829ec31171546ab28797cba4874fcee4a49ca61e896ca6d5198937b2fb",
+    "caption": "Old 2 \u00b7 Prior success, identical trajectory \u00b7 release \u00b7 full success"
+  },
+  {
+    "file": "release_old_04.mp4",
+    "frames": 94,
+    "sha256": "19da8a7481e97ac89d9bc010bfafc7726e8704f0cee4079e4aa37535c7c4f414",
+    "caption": "Old 4 \u00b7 Prior success, identical trajectory \u00b7 release \u00b7 full success"
+  },
+  {
+    "file": "release_minimal_fresh_07.mp4",
+    "frames": 89,
+    "sha256": "54f2e9577fd29a1c3463dd25942ab5f13e13a1b01ea9a53e2e4d6b330f6904b6",
+    "caption": "Fresh 7 \u00b7 Single command, 0.01 mm \u00b7 release \u00b7 episode failed"
+  },
+  {
+    "file": "release_block_fresh_07.mp4",
+    "frames": 90,
+    "sha256": "182c63679e47a602868ac5389a69f74ea2e4c098b1924ba224b4486fa4eadb13",
+    "caption": "Fresh 7 \u00b7 Four-command offset \u00b7 release \u00b7 episode failed"
+  },
+  {
+    "file": "release_case07_calibration.mp4",
+    "caption": "Fresh 7 \u00b7 calibration \u00b7 Single command, 0.10 mm",
+    "frames": 128,
+    "sha256": "28da36c4e92509e140856d68c3ea47f1e5cd5253f3a273826b78a5523a768b04"
+  },
+  {
+    "file": "release_minimal_case07_calibration.mp4",
+    "caption": "Fresh 7 \u00b7 calibration \u00b7 Single command, 0.01 mm",
+    "frames": 128,
+    "sha256": "ea05b7a234fcf8d8b23d0f7bc6e45ad086deed3f204bf2977261ea0f53d9c7ff"
+  },
+  {
+    "file": "release_block_case07_calibration.mp4",
+    "caption": "Fresh 7 \u00b7 calibration \u00b7 Four-command offset",
+    "frames": 128,
+    "sha256": "e24f1bb1ef92f3c9c84c56cdfe580156605e2d803ebb13a80f257755a557a51f"
+  }
+]
