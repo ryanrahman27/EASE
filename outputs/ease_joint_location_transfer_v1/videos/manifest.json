@@ -1,0 +1,144 @@
+{
+  "videos": [
+    {
+      "file": "joint1_22710000.webm",
+      "episode": 22710000,
+      "site": 1,
+      "label": "J1: both pass",
+      "frames": 165,
+      "sha256": "01784e6cce2f5d4932dfeafdd5a438d53750610c0e313dfd2b7b11e1da53805c",
+      "E120_pass": true,
+      "ridge_pass": true
+    },
+    {
+      "file": "joint1_22710011.webm",
+      "episode": 22710011,
+      "site": 1,
+      "label": "J1: only E120 passes",
+      "frames": 165,
+      "sha256": "97e65827c3de408050cd6169b9f1efa6b3c5bb34374c3f026a19f3596ceee33c",
+      "E120_pass": true,
+      "ridge_pass": false
+    },
+    {
+      "file": "joint1_22710001.webm",
+      "episode": 22710001,
+      "site": 1,
+      "label": "J1: only ridge passes",
+      "frames": 165,
+      "sha256": "44c6e7399fc46aa5d355695ff56ae0813e35a5edf5937b128f8b1a3d74497696",
+      "E120_pass": false,
+      "ridge_pass": true
+    },
+    {
+      "file": "joint1_22710010.webm",
+      "episode": 22710010,
+      "site": 1,
+      "label": "J1: both fail",
+      "frames": 165,
+      "sha256": "aa56b00a3bd8fbc2c52ccd8a045bda8d019749eabc466832071e6910001e6a99",
+      "E120_pass": false,
+      "ridge_pass": false
+    },
+    {
+      "file": "joint2_22710010.webm",
+      "episode": 22710010,
+      "site": 2,
+      "label": "J2: both pass",
+      "frames": 165,
+      "sha256": "5d88abdef1c05e7f0a994c99c568e15892661643d1a0fc215b2d18635080ea44",
+      "E120_pass": true,
+      "ridge_pass": true
+    },
+    {
+      "file": "joint2_22710000.webm",
+      "episode": 22710000,
+      "site": 2,
+      "label": "J2: both fail",
+      "frames": 165,
+      "sha256": "175edf02671d0e008aa2c6c657ad986dc13b8b18a4151fdef326001d7de110a9",
+      "E120_pass": false,
+      "ridge_pass": false
+    },
+    {
+      "file": "joint3_22710000.webm",
+      "episode": 22710000,
+      "site": 3,
+      "label": "J3: only E120 passes",
+      "frames": 165,
+      "sha256": "87a80618a85236149ca1e9eabe48daac4568361086112ab3277181edae13ea7e",
+      "E120_pass": true,
+      "ridge_pass": false
+    },
+    {
+      "file": "joint3_22710011.webm",
+      "episode": 22710011,
+      "site": 3,
+      "label": "J3: both fail",
+      "frames": 165,
+      "sha256": "68e4d2cae3d861aa629a61137de71ae68981477cbabafaec65b8ac14f5b7f75f",
+      "E120_pass": false,
+      "ridge_pass": false
+    },
+    {
+      "file": "joint4_22710001.webm",
+      "episode": 22710001,
+      "site": 4,
+      "label": "J4: both pass",
+      "frames": 165,
+      "sha256": "de1b894aa58ad3602b03782c00a64b04e1d385e43d8989e3ed4a4880e0d02160",
+      "E120_pass": true,
+      "ridge_pass": true
+    },
+    {
+      "file": "joint4_22710000.webm",
+      "episode": 22710000,
+      "site": 4,
+      "label": "J4: both fail",
+      "frames": 165,
+      "sha256": "ed8b104f82c9594f0e5bc2749178e91e3d464acd88114df2d98324fca96517e3",
+      "E120_pass": false,
+      "ridge_pass": false
+    },
+    {
+      "file": "joint5_22710001.webm",
+      "episode": 22710001,
+      "site": 5,
+      "label": "J5: both pass",
+      "frames": 165,
+      "sha256": "c7c1f302553c2f8ce37a493bf23abef07aaf16f26221e9aed676adc4714305e1",
+      "E120_pass": true,
+      "ridge_pass": true
+    },
+    {
+      "file": "joint5_22710000.webm",
+      "episode": 22710000,
+      "site": 5,
+      "label": "J5: both fail",
+      "frames": 165,
+      "sha256": "75d0df13542327c08afd51bee8af437676b7afbeda8d9387d120a67931d9103c",
+      "E120_pass": false,
+      "ridge_pass": false
+    },
+    {
+      "file": "joint6_22710000.webm",
+      "episode": 22710000,
+      "site": 6,
+      "label": "J6: only E120 passes",
+      "frames": 165,
+      "sha256": "472b0ea83e0c1be66123f508d759dfdc848551455f0d5ce51318ed3fa7e44981",
+      "E120_pass": true,
+      "ridge_pass": false
+    },
+    {
+      "file": "joint6_22710021.webm",
+      "episode": 22710021,
+      "site": 6,
+      "label": "J6: both fail",
+      "frames": 165,
+      "sha256": "5bfd48b567e0edaac5f405e67f1c333304b547cb6f6361786b82d0bd5b68f103",
+      "E120_pass": false,
+      "ridge_pass": false
+    }
+  ]
+}

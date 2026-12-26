@@ -568,5 +568,11 @@
     "folder": "outputs/ease_tracking_resistance_v1",
     "report_exists": true,
     "videos": 4
+  },
+  {
+    "experiment": "E227",
+    "folder": "outputs/ease_joint_location_transfer_v1",
+    "report_exists": true,
+    "videos": 14
   }
 ]

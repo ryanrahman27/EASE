@@ -1,0 +1,602 @@
+[
+  {
+    "family": "ZXYZXX",
+    "site": 1,
+    "tip_difference_m": 2.6508048541261923e-11
+  },
+  {
+    "family": "ZXYZXX",
+    "site": 2,
+    "tip_difference_m": 3.673620718941442e-11
+  },
+  {
+    "family": "ZXYZXX",
+    "site": 3,
+    "tip_difference_m": 2.1368651955965517e-12
+  },
+  {
+    "family": "ZXYZXX",
+    "site": 4,
+    "tip_difference_m": 3.7672036330550407e-10
+  },
+  {
+    "family": "ZXYZXX",
+    "site": 5,
+    "tip_difference_m": 3.318948638668218e-10
+  },
+  {
+    "family": "ZXYZXX",
+    "site": 6,
+    "tip_difference_m": 3.708573494655934e-10
+  },
+  {
+    "family": "ZXYZZY",
+    "site": 1,
+    "tip_difference_m": 9.022965605673098e-12
+  },
+  {
+    "family": "ZXYZZY",
+    "site": 2,
+    "tip_difference_m": 2.343802307166546e-10
+  },
+  {
+    "family": "ZXYZZY",
+    "site": 3,
+    "tip_difference_m": 9.99369475464969e-11
+  },
+  {
+    "family": "ZXYZZY",
+    "site": 4,
+    "tip_difference_m": 2.609641442707114e-10
+  },
+  {
+    "family": "ZXYZZY",
+    "site": 5,
+    "tip_difference_m": 2.344565270117276e-10
+  },
+  {
+    "family": "ZXYZZY",
+    "site": 6,
+    "tip_difference_m": 1.6710987529921518e-11
+  },
+  {
+    "family": "ZXYXYX",
+    "site": 1,
+    "tip_difference_m": 3.7257582384926465e-12
+  },
+  {
+    "family": "ZXYXYX",
+    "site": 2,
+    "tip_difference_m": 2.1612456005798257e-13
+  },
+  {
+    "family": "ZXYXYX",
+    "site": 3,
+    "tip_difference_m": 2.279847525895126e-13
+  },
+  {
+    "family": "ZXYXYX",
+    "site": 4,
+    "tip_difference_m": 9.08970095502945e-11
+  },
+  {
+    "family": "ZXYXYX",
+    "site": 5,
+    "tip_difference_m": 3.3307071399962174e-12
+  },
+  {
+    "family": "ZXYXYX",
+    "site": 6,
+    "tip_difference_m": 1.0669770319360475e-10
+  },
+  {
+    "family": "ZYZYXZ",
+    "site": 1,
+    "tip_difference_m": 4.4473297524562084e-11
+  },
+  {
+    "family": "ZYZYXZ",
+    "site": 2,
+    "tip_difference_m": 1.6574905238568089e-12
+  },
+  {
+    "family": "ZYZYXZ",
+    "site": 3,
+    "tip_difference_m": 1.429456093691629e-10
+  },
+  {
+    "family": "ZYZYXZ",
+    "site": 4,
+    "tip_difference_m": 4.5722685131120616e-11
+  },
+  {
+    "family": "ZYZYXZ",
+    "site": 5,
+    "tip_difference_m": 3.1166598385949653e-10
+  },
+  {
+    "family": "ZYZYXZ",
+    "site": 6,
+    "tip_difference_m": 1.1881857064047457e-10
+  },
+  {
+    "family": "ZXXXXX",
+    "site": 1,
+    "tip_difference_m": 1.1830765580658345e-10
+  },
+  {
+    "family": "ZXXXXX",
+    "site": 2,
+    "tip_difference_m": 3.85742550674313e-11
+  },
+  {
+    "family": "ZXXXXX",
+    "site": 3,
+    "tip_difference_m": 7.935705964616569e-12
+  },
+  {
+    "family": "ZXXXXX",
+    "site": 4,
+    "tip_difference_m": 6.848243403731462e-11
+  },
+  {
+    "family": "ZXXXXX",
+    "site": 5,
+    "tip_difference_m": 2.8234506145096297e-10
+  },
+  {
+    "family": "ZXXXXX",
+    "site": 6,
+    "tip_difference_m": 3.7211024896166235e-10
+  },
+  {
+    "family": "ZXZYXX",
+    "site": 1,
+    "tip_difference_m": 1.05527775480302e-11
+  },
+  {
+    "family": "ZXZYXX",
+    "site": 2,
+    "tip_difference_m": 2.448782787817768e-11
+  },
+  {
+    "family": "ZXZYXX",
+    "site": 3,
+    "tip_difference_m": 5.355817358633267e-12
+  },
+  {
+    "family": "ZXZYXX",
+    "site": 4,
+    "tip_difference_m": 4.597823960819615e-12
+  },
+  {
+    "family": "ZXZYXX",
+    "site": 5,
+    "tip_difference_m": 1.7436703768412237e-10
+  },
+  {
+    "family": "ZXZYXX",
+    "site": 6,
+    "tip_difference_m": 4.341756226796649e-10
+  },
+  {
+    "family": "ZXXYXY",
+    "site": 1,
+    "tip_difference_m": 6.956575129603865e-12
+  },
+  {
+    "family": "ZXXYXY",
+    "site": 2,
+    "tip_difference_m": 4.191994040417353e-12
+  },
+  {
+    "family": "ZXXYXY",
+    "site": 3,
+    "tip_difference_m": 5.6648291082663984e-12
+  },
+  {
+    "family": "ZXXYXY",
+    "site": 4,
+    "tip_difference_m": 9.077187773794493e-12
+  },
+  {
+    "family": "ZXXYXY",
+    "site": 5,
+    "tip_difference_m": 1.1196868822717288e-10
+  },
+  {
+    "family": "ZXXYXY",
+    "site": 6,
+    "tip_difference_m": 2.7788147551510935e-12
+  },
+  {
+    "family": "ZXYXXZ",
+    "site": 1,
+    "tip_difference_m": 3.782494870022548e-12
+  },
+  {
+    "family": "ZXYXXZ",
+    "site": 2,
+    "tip_difference_m": 1.225116436569764e-11
+  },
+  {
+    "family": "ZXYXXZ",
+    "site": 3,
+    "tip_difference_m": 3.0506105850125205e-12
+  },
+  {
+    "family": "ZXYXXZ",
+    "site": 4,
+    "tip_difference_m": 8.699551207937265e-11
+  },
+  {
+    "family": "ZXYXXZ",
+    "site": 5,
+    "tip_difference_m": 2.6109857929371032e-09
+  },
+  {
+    "family": "ZXYXXZ",
+    "site": 6,
+    "tip_difference_m": 7.129469739467579e-10
+  },
+  {
+    "family": "ZXXZZX",
+    "site": 1,
+    "tip_difference_m": 2.990034770713943e-11
+  },
+  {
+    "family": "ZXXZZX",
+    "site": 2,
+    "tip_difference_m": 6.644705356083926e-12
+  },
+  {
+    "family": "ZXXZZX",
+    "site": 3,
+    "tip_difference_m": 6.793901409039437e-11
+  },
+  {
+    "family": "ZXXZZX",
+    "site": 4,
+    "tip_difference_m": 5.8112431393030346e-11
+  },
+  {
+    "family": "ZXXZZX",
+    "site": 5,
+    "tip_difference_m": 2.308768355236652e-10
+  },
+  {
+    "family": "ZXXZZX",
+    "site": 6,
+    "tip_difference_m": 1.3242813713227092e-10
+  },
+  {
+    "family": "ZXXXYY",
+    "site": 1,
+    "tip_difference_m": 3.550389701128906e-12
+  },
+  {
+    "family": "ZXXXYY",
+    "site": 2,
+    "tip_difference_m": 5.4153219701213665e-14
+  },
+  {
+    "family": "ZXXXYY",
+    "site": 3,
+    "tip_difference_m": 5.6328663563673935e-12
+  },
+  {
+    "family": "ZXXXYY",
+    "site": 4,
+    "tip_difference_m": 2.5860179658131557e-11
+  },
+  {
+    "family": "ZXXXYY",
+    "site": 5,
+    "tip_difference_m": 3.3278610436912797e-10
+  },
+  {
+    "family": "ZXXXYY",
+    "site": 6,
+    "tip_difference_m": 7.968690934070206e-13
+  },
+  {
+    "family": "ZXXZZY",
+    "site": 1,
+    "tip_difference_m": 4.0606340491456244e-10
+  },
+  {
+    "family": "ZXXZZY",
+    "site": 2,
+    "tip_difference_m": 4.967965766974037e-12
+  },
+  {
+    "family": "ZXXZZY",
+    "site": 3,
+    "tip_difference_m": 6.485379091001765e-10
+  },
+  {
+    "family": "ZXXZZY",
+    "site": 4,
+    "tip_difference_m": 5.726300467882829e-11
+  },
+  {
+    "family": "ZXXZZY",
+    "site": 5,
+    "tip_difference_m": 2.7572407636254774e-10
+  },
+  {
+    "family": "ZXXZZY",
+    "site": 6,
+    "tip_difference_m": 3.8302048282382445e-11
+  },
+  {
+    "family": "ZXZXXZ",
+    "site": 1,
+    "tip_difference_m": 1.386746639958639e-10
+  },
+  {
+    "family": "ZXZXXZ",
+    "site": 2,
+    "tip_difference_m": 1.4649286358153897e-11
+  },
+  {
+    "family": "ZXZXXZ",
+    "site": 3,
+    "tip_difference_m": 1.9166308059786443e-12
+  },
+  {
+    "family": "ZXZXXZ",
+    "site": 4,
+    "tip_difference_m": 2.7073886276921584e-10
+  },
+  {
+    "family": "ZXZXXZ",
+    "site": 5,
+    "tip_difference_m": 2.1691793682594834e-09
+  },
+  {
+    "family": "ZXZXXZ",
+    "site": 6,
+    "tip_difference_m": 4.6390973688156547e-10
+  },
+  {
+    "family": "ZXXYYY",
+    "site": 1,
+    "tip_difference_m": 1.631139146237069e-11
+  },
+  {
+    "family": "ZXXYYY",
+    "site": 2,
+    "tip_difference_m": 2.0139715962345416e-13
+  },
+  {
+    "family": "ZXXYYY",
+    "site": 3,
+    "tip_difference_m": 2.4158654040539197e-12
+  },
+  {
+    "family": "ZXXYYY",
+    "site": 4,
+    "tip_difference_m": 6.636367327079193e-11
+  },
+  {
+    "family": "ZXXYYY",
+    "site": 5,
+    "tip_difference_m": 1.3313879221089203e-11
+  },
+  {
+    "family": "ZXXYYY",
+    "site": 6,
+    "tip_difference_m": 7.040740634523225e-13
+  },
+  {
+    "family": "ZXXZXZ",
+    "site": 1,
+    "tip_difference_m": 3.4072453183358825e-11
+  },
+  {
+    "family": "ZXXZXZ",
+    "site": 2,
+    "tip_difference_m": 3.667031276815381e-11
+  },
+  {
+    "family": "ZXXZXZ",
+    "site": 3,
+    "tip_difference_m": 8.893650233924876e-11
+  },
+  {
+    "family": "ZXXZXZ",
+    "site": 4,
+    "tip_difference_m": 2.0894927325194528e-10
+  },
+  {
+    "family": "ZXXZXZ",
+    "site": 5,
+    "tip_difference_m": 9.846897143425762e-10
+  },
+  {
+    "family": "ZXXZXZ",
+    "site": 6,
+    "tip_difference_m": 3.7449042573741905e-10
+  },
+  {
+    "family": "ZYZXYZ",
+    "site": 1,
+    "tip_difference_m": 6.343487918817723e-12
+  },
+  {
+    "family": "ZYZXYZ",
+    "site": 2,
+    "tip_difference_m": 1.7407767086586282e-13
+  },
+  {
+    "family": "ZYZXYZ",
+    "site": 3,
+    "tip_difference_m": 6.598536276285238e-12
+  },
+  {
+    "family": "ZYZXYZ",
+    "site": 4,
+    "tip_difference_m": 1.8106840437381766e-09
+  },
+  {
+    "family": "ZYZXYZ",
+    "site": 5,
+    "tip_difference_m": 1.818746534962327e-10
+  },
+  {
+    "family": "ZYZXYZ",
+    "site": 6,
+    "tip_difference_m": 2.4909651310226625e-10
+  },
+  {
+    "family": "ZXXYXX",
+    "site": 1,
+    "tip_difference_m": 2.2127338936353374e-11
+  },
+  {
+    "family": "ZXXYXX",
+    "site": 2,
+    "tip_difference_m": 7.773029116440741e-12
+  },
+  {
+    "family": "ZXXYXX",
+    "site": 3,
+    "tip_difference_m": 4.291056585761624e-11
+  },
+  {
+    "family": "ZXXYXX",
+    "site": 4,
+    "tip_difference_m": 4.387056042786802e-12
+  },
+  {
+    "family": "ZXXYXX",
+    "site": 5,
+    "tip_difference_m": 3.6214665294087317e-10
+  },
+  {
+    "family": "ZXXYXX",
+    "site": 6,
+    "tip_difference_m": 2.787137607169518e-10
+  },
+  {
+    "family": "ZYZYXX",
+    "site": 1,
+    "tip_difference_m": 2.6591979102562222e-11
+  },
+  {
+    "family": "ZYZYXX",
+    "site": 2,
+    "tip_difference_m": 8.016426709163092e-13
+  },
+  {
+    "family": "ZYZYXX",
+    "site": 3,
+    "tip_difference_m": 5.440748820882314e-11
+  },
+  {
+    "family": "ZYZYXX",
+    "site": 4,
+    "tip_difference_m": 1.7161714505319872e-12
+  },
+  {
+    "family": "ZYZYXX",
+    "site": 5,
+    "tip_difference_m": 6.749940190137196e-11
+  },
+  {
+    "family": "ZYZYXX",
+    "site": 6,
+    "tip_difference_m": 4.109803946031618e-10
+  },
+  {
+    "family": "ZXZZZY",
+    "site": 1,
+    "tip_difference_m": 1.5771333066588186e-11
+  },
+  {
+    "family": "ZXZZZY",
+    "site": 2,
+    "tip_difference_m": 3.4613604899796406e-09
+  },
+  {
+    "family": "ZXZZZY",
+    "site": 3,
+    "tip_difference_m": 7.784607837187337e-10
+  },
+  {
+    "family": "ZXZZZY",
+    "site": 4,
+    "tip_difference_m": 7.772032598454908e-10
+  },
+  {
+    "family": "ZXZZZY",
+    "site": 5,
+    "tip_difference_m": 3.3074625382147105e-10
+  },
+  {
+    "family": "ZXZZZY",
+    "site": 6,
+    "tip_difference_m": 7.659289387898628e-12
+  },
+  {
+    "family": "ZYXZXX",
+    "site": 1,
+    "tip_difference_m": 5.1773006815308286e-12
+  },
+  {
+    "family": "ZYXZXX",
+    "site": 2,
+    "tip_difference_m": 2.6334228325351724e-13
+  },
+  {
+    "family": "ZYXZXX",
+    "site": 3,
+    "tip_difference_m": 3.01985469962721e-11
+  },
+  {
+    "family": "ZYXZXX",
+    "site": 4,
+    "tip_difference_m": 8.833397328457588e-12
+  },
+  {
+    "family": "ZYXZXX",
+    "site": 5,
+    "tip_difference_m": 6.128283068726977e-11
+  },
+  {
+    "family": "ZYXZXX",
+    "site": 6,
+    "tip_difference_m": 1.735898268894516e-10
+  },
+  {
+    "family": "ZXZZXX",
+    "site": 1,
+    "tip_difference_m": 9.49287789347971e-12
+  },
+  {
+    "family": "ZXZZXX",
+    "site": 2,
+    "tip_difference_m": 5.229368620366945e-12
+  },
+  {
+    "family": "ZXZZXX",
+    "site": 3,
+    "tip_difference_m": 3.339622802872929e-11
+  },
+  {
+    "family": "ZXZZXX",
+    "site": 4,
+    "tip_difference_m": 1.1810313587292382e-10
+  },
+  {
+    "family": "ZXZZXX",
+    "site": 5,
+    "tip_difference_m": 4.409282384687617e-11
+  },
+  {
+    "family": "ZXZZXX",
+    "site": 6,
+    "tip_difference_m": 2.642641560360579e-10
+  }
+]
