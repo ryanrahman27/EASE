@@ -394,5 +394,11 @@
     "folder": "outputs/ease_calibration_switch_prediction_v1",
     "report_exists": true,
     "videos": 8
+  },
+  {
+    "experiment": "E198",
+    "folder": "outputs/ease_calibration_prospective_v1",
+    "report_exists": true,
+    "videos": 22
   }
 ]

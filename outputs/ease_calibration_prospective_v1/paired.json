@@ -1,0 +1,2706 @@
+[
+  {
+    "case": 0,
+    "body": 1850100,
+    "block": 0,
+    "eligible": true,
+    "fallback": null,
+    "raw_choice": "baseline",
+    "choice": "baseline",
+    "scores": [
+      -0.07469010459722457,
+      -0.09445125238721627
+    ],
+    "success": {
+      "baseline": true,
+      "a3": true,
+      "a6": true
+    },
+    "chosen_success": true,
+    "collision": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "k3": 43,
+    "k6": 46
+  },
+  {
+    "case": 1,
+    "body": 1850100,
+    "block": 0,
+    "eligible": true,
+    "fallback": null,
+    "raw_choice": "baseline",
+    "choice": "baseline",
+    "scores": [
+      -0.12809721846119243,
+      -0.13572941428919327
+    ],
+    "success": {
+      "baseline": true,
+      "a3": true,
+      "a6": true
+    },
+    "chosen_success": true,
+    "collision": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "k3": 27,
+    "k6": 30
+  },
+  {
+    "case": 2,
+    "body": 1850100,
+    "block": 0,
+    "eligible": true,
+    "fallback": null,
+    "raw_choice": "baseline",
+    "choice": "baseline",
+    "scores": [
+      -0.1084909366591616,
+      -0.12460266250212361
+    ],
+    "success": {
+      "baseline": true,
+      "a3": true,
+      "a6": true
+    },
+    "chosen_success": true,
+    "collision": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "k3": 24,
+    "k6": 27
+  },
+  {
+    "case": 3,
+    "body": 1850100,
+    "block": 0,
+    "eligible": true,
+    "fallback": null,
+    "raw_choice": "baseline",
+    "choice": "baseline",
+    "scores": [
+      -0.13133869774010656,
+      -0.13176976182934586
+    ],
+    "success": {
+      "baseline": true,
+      "a3": true,
+      "a6": true
+    },
+    "chosen_success": true,
+    "collision": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "k3": 20,
+    "k6": 23
+  },
+  {
+    "case": 4,
+    "body": 1850100,
+    "block": 1,
+    "eligible": true,
+    "fallback": null,
+    "raw_choice": "baseline",
+    "choice": "baseline",
+    "scores": [
+      -0.1405352526076,
+      -0.12209790190330336
+    ],
+    "success": {
+      "baseline": true,
+      "a3": true,
+      "a6": true
+    },
+    "chosen_success": true,
+    "collision": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "k3": 21,
+    "k6": 24
+  },
+  {
+    "case": 5,
+    "body": 1850100,
+    "block": 1,
+    "eligible": true,
+    "fallback": null,
+    "raw_choice": "baseline",
+    "choice": "baseline",
+    "scores": [
+      -0.14624524487150029,
+      -0.15577027748609143
+    ],
+    "success": {
+      "baseline": true,
+      "a3": true,
+      "a6": true
+    },
+    "chosen_success": true,
+    "collision": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "k3": 26,
+    "k6": 29
+  },
+  {
+    "case": 6,
+    "body": 1850100,
+    "block": 1,
+    "eligible": true,
+    "fallback": null,
+    "raw_choice": "baseline",
+    "choice": "baseline",
+    "scores": [
+      -0.09107063135105431,
+      -0.09611811393960057
+    ],
+    "success": {
+      "baseline": true,
+      "a3": true,
+      "a6": true
+    },
+    "chosen_success": true,
+    "collision": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "k3": 36,
+    "k6": 39
+  },
+  {
+    "case": 7,
+    "body": 1850100,
+    "block": 1,
+    "eligible": true,
+    "fallback": null,
+    "raw_choice": "baseline",
+    "choice": "baseline",
+    "scores": [
+      -0.09086816534982087,
+      -0.06744679148266909
+    ],
+    "success": {
+      "baseline": true,
+      "a3": true,
+      "a6": true
+    },
+    "chosen_success": true,
+    "collision": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "k3": 27,
+    "k6": 30
+  },
+  {
+    "case": 8,
+    "body": 1850101,
+    "block": 0,
+    "eligible": true,
+    "fallback": null,
+    "raw_choice": "a3",
+    "choice": "a3",
+    "scores": [
+      0.119600534381531,
+      -0.031757292317222345
+    ],
+    "success": {
+      "baseline": true,
+      "a3": true,
+      "a6": true
+    },
+    "chosen_success": true,
+    "collision": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "k3": 30,
+    "k6": 33
+  },
+  {
+    "case": 9,
+    "body": 1850101,
+    "block": 0,
+    "eligible": true,
+    "fallback": null,
+    "raw_choice": "a3",
+    "choice": "a3",
+    "scores": [
+      0.07233032317150331,
+      -0.0768186226618724
+    ],
+    "success": {
+      "baseline": true,
+      "a3": true,
+      "a6": true
+    },
+    "chosen_success": true,
+    "collision": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "k3": 50,
+    "k6": 53
+  },
+  {
+    "case": 10,
+    "body": 1850101,
+    "block": 0,
+    "eligible": true,
+    "fallback": null,
+    "raw_choice": "a3",
+    "choice": "a3",
+    "scores": [
+      0.1315392524509108,
+      -0.10659098199567267
+    ],
+    "success": {
+      "baseline": true,
+      "a3": true,
+      "a6": true
+    },
+    "chosen_success": true,
+    "collision": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "k3": 23,
+    "k6": 26
+  },
+  {
+    "case": 11,
+    "body": 1850101,
+    "block": 0,
+    "eligible": true,
+    "fallback": null,
+    "raw_choice": "baseline",
+    "choice": "baseline",
+    "scores": [
+      0.022717172473400805,
+      0.0025867829913369667
+    ],
+    "success": {
+      "baseline": true,
+      "a3": true,
+      "a6": true
+    },
+    "chosen_success": true,
+    "collision": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "k3": 23,
+    "k6": 26
+  },
+  {
+    "case": 12,
+    "body": 1850101,
+    "block": 1,
+    "eligible": true,
+    "fallback": null,
+    "raw_choice": "baseline",
+    "choice": "baseline",
+    "scores": [
+      0.026158238688237544,
+      -0.0739187912664182
+    ],
+    "success": {
+      "baseline": true,
+      "a3": true,
+      "a6": true
+    },
+    "chosen_success": true,
+    "collision": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "k3": 58,
+    "k6": 61
+  },
+  {
+    "case": 13,
+    "body": 1850101,
+    "block": 1,
+    "eligible": true,
+    "fallback": null,
+    "raw_choice": "a3",
+    "choice": "a3",
+    "scores": [
+      0.050442052223232114,
+      -0.10173726640363843
+    ],
+    "success": {
+      "baseline": true,
+      "a3": true,
+      "a6": true
+    },
+    "chosen_success": true,
+    "collision": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "k3": 28,
+    "k6": 31
+  },
+  {
+    "case": 14,
+    "body": 1850101,
+    "block": 1,
+    "eligible": true,
+    "fallback": null,
+    "raw_choice": "baseline",
+    "choice": "baseline",
+    "scores": [
+      0.025331212585941953,
+      -0.1154118715252812
+    ],
+    "success": {
+      "baseline": true,
+      "a3": true,
+      "a6": true
+    },
+    "chosen_success": true,
+    "collision": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "k3": 37,
+    "k6": 40
+  },
+  {
+    "case": 15,
+    "body": 1850101,
+    "block": 1,
+    "eligible": false,
+    "fallback": "early_contact",
+    "raw_choice": "baseline",
+    "choice": "baseline",
+    "scores": [
+      0.0212989702648968,
+      -0.04663958332882849
+    ],
+    "success": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "chosen_success": false,
+    "collision": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "k3": 83,
+    "k6": 86
+  },
+  {
+    "case": 16,
+    "body": 1850104,
+    "block": 0,
+    "eligible": true,
+    "fallback": null,
+    "raw_choice": "baseline",
+    "choice": "baseline",
+    "scores": [
+      -0.06087397320061688,
+      -0.0169331818201397
+    ],
+    "success": {
+      "baseline": true,
+      "a3": true,
+      "a6": true
+    },
+    "chosen_success": true,
+    "collision": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "k3": 19,
+    "k6": 22
+  },
+  {
+    "case": 17,
+    "body": 1850104,
+    "block": 0,
+    "eligible": true,
+    "fallback": null,
+    "raw_choice": "baseline",
+    "choice": "baseline",
+    "scores": [
+      0.0011846715232233657,
+      -0.017381903997449804
+    ],
+    "success": {
+      "baseline": true,
+      "a3": true,
+      "a6": true
+    },
+    "chosen_success": true,
+    "collision": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "k3": 25,
+    "k6": 28
+  },
+  {
+    "case": 18,
+    "body": 1850104,
+    "block": 0,
+    "eligible": true,
+    "fallback": null,
+    "raw_choice": "baseline",
+    "choice": "baseline",
+    "scores": [
+      -0.0015475033054123122,
+      -0.013815324292071423
+    ],
+    "success": {
+      "baseline": true,
+      "a3": true,
+      "a6": true
+    },
+    "chosen_success": true,
+    "collision": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "k3": 34,
+    "k6": 37
+  },
+  {
+    "case": 19,
+    "body": 1850104,
+    "block": 0,
+    "eligible": true,
+    "fallback": null,
+    "raw_choice": "baseline",
+    "choice": "baseline",
+    "scores": [
+      -0.020330860942267333,
+      -0.027960466045962064
+    ],
+    "success": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "chosen_success": false,
+    "collision": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "k3": 30,
+    "k6": 33
+  },
+  {
+    "case": 20,
+    "body": 1850104,
+    "block": 1,
+    "eligible": true,
+    "fallback": null,
+    "raw_choice": "baseline",
+    "choice": "baseline",
+    "scores": [
+      0.005933253949996116,
+      -0.02903034912305171
+    ],
+    "success": {
+      "baseline": true,
+      "a3": true,
+      "a6": true
+    },
+    "chosen_success": true,
+    "collision": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "k3": 83,
+    "k6": 86
+  },
+  {
+    "case": 21,
+    "body": 1850104,
+    "block": 1,
+    "eligible": true,
+    "fallback": null,
+    "raw_choice": "baseline",
+    "choice": "baseline",
+    "scores": [
+      0.010469865023850944,
+      0.020079514075012652
+    ],
+    "success": {
+      "baseline": true,
+      "a3": true,
+      "a6": true
+    },
+    "chosen_success": true,
+    "collision": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "k3": 28,
+    "k6": 31
+  },
+  {
+    "case": 22,
+    "body": 1850104,
+    "block": 1,
+    "eligible": true,
+    "fallback": null,
+    "raw_choice": "baseline",
+    "choice": "baseline",
+    "scores": [
+      -0.01270941930283659,
+      -0.027657701968223074
+    ],
+    "success": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "chosen_success": false,
+    "collision": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "k3": 83,
+    "k6": 86
+  },
+  {
+    "case": 23,
+    "body": 1850104,
+    "block": 1,
+    "eligible": true,
+    "fallback": null,
+    "raw_choice": "baseline",
+    "choice": "baseline",
+    "scores": [
+      0.013179022953860468,
+      -0.010109675926716593
+    ],
+    "success": {
+      "baseline": true,
+      "a3": true,
+      "a6": true
+    },
+    "chosen_success": true,
+    "collision": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "k3": 54,
+    "k6": 57
+  },
+  {
+    "case": 24,
+    "body": 1850105,
+    "block": 0,
+    "eligible": true,
+    "fallback": null,
+    "raw_choice": "baseline",
+    "choice": "baseline",
+    "scores": [
+      -0.023897606160962863,
+      -0.033606360252353376
+    ],
+    "success": {
+      "baseline": true,
+      "a3": true,
+      "a6": true
+    },
+    "chosen_success": true,
+    "collision": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "k3": 25,
+    "k6": 28
+  },
+  {
+    "case": 25,
+    "body": 1850105,
+    "block": 0,
+    "eligible": true,
+    "fallback": null,
+    "raw_choice": "baseline",
+    "choice": "baseline",
+    "scores": [
+      -0.030196708203396126,
+      -0.02523303842300006
+    ],
+    "success": {
+      "baseline": true,
+      "a3": true,
+      "a6": true
+    },
+    "chosen_success": true,
+    "collision": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "k3": 32,
+    "k6": 35
+  },
+  {
+    "case": 26,
+    "body": 1850105,
+    "block": 0,
+    "eligible": true,
+    "fallback": null,
+    "raw_choice": "baseline",
+    "choice": "baseline",
+    "scores": [
+      -0.014003509054628558,
+      -0.03085562033582296
+    ],
+    "success": {
+      "baseline": true,
+      "a3": true,
+      "a6": true
+    },
+    "chosen_success": true,
+    "collision": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "k3": 39,
+    "k6": 42
+  },
+  {
+    "case": 27,
+    "body": 1850105,
+    "block": 0,
+    "eligible": true,
+    "fallback": null,
+    "raw_choice": "baseline",
+    "choice": "baseline",
+    "scores": [
+      -0.019963154487655375,
+      -0.03527514215037954
+    ],
+    "success": {
+      "baseline": true,
+      "a3": true,
+      "a6": true
+    },
+    "chosen_success": true,
+    "collision": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "k3": 17,
+    "k6": 20
+  },
+  {
+    "case": 28,
+    "body": 1850105,
+    "block": 1,
+    "eligible": true,
+    "fallback": null,
+    "raw_choice": "baseline",
+    "choice": "baseline",
+    "scores": [
+      -0.016819129346939122,
+      -0.026723718392757546
+    ],
+    "success": {
+      "baseline": true,
+      "a3": true,
+      "a6": true
+    },
+    "chosen_success": true,
+    "collision": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "k3": 62,
+    "k6": 65
+  },
+  {
+    "case": 29,
+    "body": 1850105,
+    "block": 1,
+    "eligible": true,
+    "fallback": null,
+    "raw_choice": "baseline",
+    "choice": "baseline",
+    "scores": [
+      -0.031786821351932504,
+      -0.047436664835812735
+    ],
+    "success": {
+      "baseline": true,
+      "a3": true,
+      "a6": true
+    },
+    "chosen_success": true,
+    "collision": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "k3": 24,
+    "k6": 27
+  },
+  {
+    "case": 30,
+    "body": 1850105,
+    "block": 1,
+    "eligible": true,
+    "fallback": null,
+    "raw_choice": "baseline",
+    "choice": "baseline",
+    "scores": [
+      -0.017772194860550455,
+      -0.03231881574076431
+    ],
+    "success": {
+      "baseline": true,
+      "a3": true,
+      "a6": true
+    },
+    "chosen_success": true,
+    "collision": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "k3": 17,
+    "k6": 20
+  },
+  {
+    "case": 31,
+    "body": 1850105,
+    "block": 1,
+    "eligible": true,
+    "fallback": null,
+    "raw_choice": "baseline",
+    "choice": "baseline",
+    "scores": [
+      -0.02628266959877487,
+      -0.04684052928737216
+    ],
+    "success": {
+      "baseline": true,
+      "a3": true,
+      "a6": true
+    },
+    "chosen_success": true,
+    "collision": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "k3": 28,
+    "k6": 31
+  },
+  {
+    "case": 32,
+    "body": 1850106,
+    "block": 0,
+    "eligible": true,
+    "fallback": null,
+    "raw_choice": "baseline",
+    "choice": "baseline",
+    "scores": [
+      -0.05370358877578606,
+      -0.019663967055443248
+    ],
+    "success": {
+      "baseline": true,
+      "a3": true,
+      "a6": true
+    },
+    "chosen_success": true,
+    "collision": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "k3": 46,
+    "k6": 49
+  },
+  {
+    "case": 33,
+    "body": 1850106,
+    "block": 0,
+    "eligible": true,
+    "fallback": null,
+    "raw_choice": "baseline",
+    "choice": "baseline",
+    "scores": [
+      -0.03961622144710787,
+      -0.016299206689635422
+    ],
+    "success": {
+      "baseline": true,
+      "a3": true,
+      "a6": true
+    },
+    "chosen_success": true,
+    "collision": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "k3": 47,
+    "k6": 50
+  },
+  {
+    "case": 34,
+    "body": 1850106,
+    "block": 0,
+    "eligible": true,
+    "fallback": null,
+    "raw_choice": "baseline",
+    "choice": "baseline",
+    "scores": [
+      -0.05369049289726202,
+      -0.06096848428139871
+    ],
+    "success": {
+      "baseline": true,
+      "a3": true,
+      "a6": true
+    },
+    "chosen_success": true,
+    "collision": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "k3": 27,
+    "k6": 30
+  },
+  {
+    "case": 35,
+    "body": 1850106,
+    "block": 0,
+    "eligible": true,
+    "fallback": null,
+    "raw_choice": "baseline",
+    "choice": "baseline",
+    "scores": [
+      -0.06432957637933988,
+      -0.020041029890705955
+    ],
+    "success": {
+      "baseline": true,
+      "a3": true,
+      "a6": true
+    },
+    "chosen_success": true,
+    "collision": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "k3": 26,
+    "k6": 29
+  },
+  {
+    "case": 36,
+    "body": 1850106,
+    "block": 1,
+    "eligible": true,
+    "fallback": null,
+    "raw_choice": "baseline",
+    "choice": "baseline",
+    "scores": [
+      -0.05543141876487208,
+      -0.027036171981904392
+    ],
+    "success": {
+      "baseline": true,
+      "a3": false,
+      "a6": true
+    },
+    "chosen_success": true,
+    "collision": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "k3": 29,
+    "k6": 32
+  },
+  {
+    "case": 37,
+    "body": 1850106,
+    "block": 1,
+    "eligible": true,
+    "fallback": null,
+    "raw_choice": "baseline",
+    "choice": "baseline",
+    "scores": [
+      -0.05372933519837919,
+      -0.013767470457130965
+    ],
+    "success": {
+      "baseline": true,
+      "a3": true,
+      "a6": true
+    },
+    "chosen_success": true,
+    "collision": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "k3": 9,
+    "k6": 12
+  },
+  {
+    "case": 38,
+    "body": 1850106,
+    "block": 1,
+    "eligible": true,
+    "fallback": null,
+    "raw_choice": "baseline",
+    "choice": "baseline",
+    "scores": [
+      -0.051643350523847914,
+      -0.017650329238207245
+    ],
+    "success": {
+      "baseline": true,
+      "a3": true,
+      "a6": true
+    },
+    "chosen_success": true,
+    "collision": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "k3": 16,
+    "k6": 19
+  },
+  {
+    "case": 39,
+    "body": 1850106,
+    "block": 1,
+    "eligible": true,
+    "fallback": null,
+    "raw_choice": "baseline",
+    "choice": "baseline",
+    "scores": [
+      -0.059757544702168944,
+      -0.020774209334928045
+    ],
+    "success": {
+      "baseline": true,
+      "a3": true,
+      "a6": true
+    },
+    "chosen_success": true,
+    "collision": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "k3": 37,
+    "k6": 40
+  },
+  {
+    "case": 40,
+    "body": 1850107,
+    "block": 0,
+    "eligible": true,
+    "fallback": null,
+    "raw_choice": "baseline",
+    "choice": "baseline",
+    "scores": [
+      0.025647229191377876,
+      0.028341914933401498
+    ],
+    "success": {
+      "baseline": true,
+      "a3": true,
+      "a6": true
+    },
+    "chosen_success": true,
+    "collision": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "k3": 20,
+    "k6": 23
+  },
+  {
+    "case": 41,
+    "body": 1850107,
+    "block": 0,
+    "eligible": true,
+    "fallback": null,
+    "raw_choice": "baseline",
+    "choice": "baseline",
+    "scores": [
+      -0.004324189211274801,
+      -0.00030331606524069965
+    ],
+    "success": {
+      "baseline": true,
+      "a3": false,
+      "a6": true
+    },
+    "chosen_success": true,
+    "collision": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "k3": 83,
+    "k6": 86
+  },
+  {
+    "case": 42,
+    "body": 1850107,
+    "block": 0,
+    "eligible": true,
+    "fallback": null,
+    "raw_choice": "baseline",
+    "choice": "baseline",
+    "scores": [
+      0.011630022528665771,
+      0.013111081225747993
+    ],
+    "success": {
+      "baseline": true,
+      "a3": true,
+      "a6": true
+    },
+    "chosen_success": true,
+    "collision": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "k3": 39,
+    "k6": 42
+  },
+  {
+    "case": 43,
+    "body": 1850107,
+    "block": 0,
+    "eligible": true,
+    "fallback": null,
+    "raw_choice": "baseline",
+    "choice": "baseline",
+    "scores": [
+      0.00788223730279369,
+      0.014069552137047157
+    ],
+    "success": {
+      "baseline": true,
+      "a3": true,
+      "a6": true
+    },
+    "chosen_success": true,
+    "collision": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "k3": 25,
+    "k6": 28
+  },
+  {
+    "case": 44,
+    "body": 1850107,
+    "block": 1,
+    "eligible": true,
+    "fallback": null,
+    "raw_choice": "baseline",
+    "choice": "baseline",
+    "scores": [
+      -0.008732425651356998,
+      0.020316275143949604
+    ],
+    "success": {
+      "baseline": true,
+      "a3": true,
+      "a6": true
+    },
+    "chosen_success": true,
+    "collision": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "k3": 18,
+    "k6": 21
+  },
+  {
+    "case": 45,
+    "body": 1850107,
+    "block": 1,
+    "eligible": true,
+    "fallback": null,
+    "raw_choice": "baseline",
+    "choice": "baseline",
+    "scores": [
+      -0.027689333248627823,
+      0.02650398320941664
+    ],
+    "success": {
+      "baseline": true,
+      "a3": true,
+      "a6": true
+    },
+    "chosen_success": true,
+    "collision": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "k3": 21,
+    "k6": 24
+  },
+  {
+    "case": 46,
+    "body": 1850107,
+    "block": 1,
+    "eligible": true,
+    "fallback": null,
+    "raw_choice": "baseline",
+    "choice": "baseline",
+    "scores": [
+      0.010813885757566394,
+      0.03629516177313758
+    ],
+    "success": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "chosen_success": false,
+    "collision": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "k3": 83,
+    "k6": 86
+  },
+  {
+    "case": 47,
+    "body": 1850107,
+    "block": 1,
+    "eligible": true,
+    "fallback": null,
+    "raw_choice": "baseline",
+    "choice": "baseline",
+    "scores": [
+      0.0010298502865465943,
+      0.004223461695141897
+    ],
+    "success": {
+      "baseline": true,
+      "a3": true,
+      "a6": true
+    },
+    "chosen_success": true,
+    "collision": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "k3": 47,
+    "k6": 50
+  },
+  {
+    "case": 48,
+    "body": 1850108,
+    "block": 0,
+    "eligible": true,
+    "fallback": null,
+    "raw_choice": "a3",
+    "choice": "a3",
+    "scores": [
+      0.05551998822870465,
+      0.02688224954575576
+    ],
+    "success": {
+      "baseline": true,
+      "a3": true,
+      "a6": true
+    },
+    "chosen_success": true,
+    "collision": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "k3": 25,
+    "k6": 28
+  },
+  {
+    "case": 49,
+    "body": 1850108,
+    "block": 0,
+    "eligible": true,
+    "fallback": null,
+    "raw_choice": "baseline",
+    "choice": "baseline",
+    "scores": [
+      0.00011746322106482437,
+      0.03598545070249716
+    ],
+    "success": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "chosen_success": false,
+    "collision": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "k3": 83,
+    "k6": 86
+  },
+  {
+    "case": 50,
+    "body": 1850108,
+    "block": 0,
+    "eligible": true,
+    "fallback": null,
+    "raw_choice": "baseline",
+    "choice": "baseline",
+    "scores": [
+      0.02469920335726382,
+      0.010244177061629858
+    ],
+    "success": {
+      "baseline": true,
+      "a3": true,
+      "a6": true
+    },
+    "chosen_success": true,
+    "collision": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "k3": 23,
+    "k6": 26
+  },
+  {
+    "case": 51,
+    "body": 1850108,
+    "block": 0,
+    "eligible": true,
+    "fallback": null,
+    "raw_choice": "baseline",
+    "choice": "baseline",
+    "scores": [
+      0.034076762791173006,
+      0.011735300635763803
+    ],
+    "success": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "chosen_success": false,
+    "collision": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "k3": 83,
+    "k6": 86
+  },
+  {
+    "case": 52,
+    "body": 1850108,
+    "block": 1,
+    "eligible": true,
+    "fallback": null,
+    "raw_choice": "a3",
+    "choice": "a3",
+    "scores": [
+      0.06567927351833883,
+      0.04987615120034175
+    ],
+    "success": {
+      "baseline": true,
+      "a3": true,
+      "a6": true
+    },
+    "chosen_success": true,
+    "collision": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "k3": 34,
+    "k6": 37
+  },
+  {
+    "case": 53,
+    "body": 1850108,
+    "block": 1,
+    "eligible": true,
+    "fallback": null,
+    "raw_choice": "a3",
+    "choice": "a3",
+    "scores": [
+      0.0695488508986391,
+      0.030760526825344785
+    ],
+    "success": {
+      "baseline": true,
+      "a3": true,
+      "a6": true
+    },
+    "chosen_success": true,
+    "collision": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "k3": 18,
+    "k6": 21
+  },
+  {
+    "case": 54,
+    "body": 1850108,
+    "block": 1,
+    "eligible": true,
+    "fallback": null,
+    "raw_choice": "baseline",
+    "choice": "baseline",
+    "scores": [
+      0.04039483118566677,
+      0.002211650462466592
+    ],
+    "success": {
+      "baseline": true,
+      "a3": true,
+      "a6": true
+    },
+    "chosen_success": true,
+    "collision": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "k3": 60,
+    "k6": 63
+  },
+  {
+    "case": 55,
+    "body": 1850108,
+    "block": 1,
+    "eligible": true,
+    "fallback": null,
+    "raw_choice": "baseline",
+    "choice": "baseline",
+    "scores": [
+      0.041485664281631744,
+      -0.008701736473510528
+    ],
+    "success": {
+      "baseline": true,
+      "a3": true,
+      "a6": true
+    },
+    "chosen_success": true,
+    "collision": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "k3": 32,
+    "k6": 35
+  },
+  {
+    "case": 56,
+    "body": 1850109,
+    "block": 0,
+    "eligible": true,
+    "fallback": null,
+    "raw_choice": "baseline",
+    "choice": "baseline",
+    "scores": [
+      -0.15967403910029693,
+      -0.0732555870626197
+    ],
+    "success": {
+      "baseline": true,
+      "a3": false,
+      "a6": false
+    },
+    "chosen_success": true,
+    "collision": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "k3": 83,
+    "k6": 86
+  },
+  {
+    "case": 57,
+    "body": 1850109,
+    "block": 0,
+    "eligible": false,
+    "fallback": "early_contact",
+    "raw_choice": "baseline",
+    "choice": "baseline",
+    "scores": [
+      -0.09793851784012146,
+      -0.05719596709711104
+    ],
+    "success": {
+      "baseline": true,
+      "a3": true,
+      "a6": true
+    },
+    "chosen_success": true,
+    "collision": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "k3": 83,
+    "k6": 86
+  },
+  {
+    "case": 58,
+    "body": 1850109,
+    "block": 0,
+    "eligible": true,
+    "fallback": null,
+    "raw_choice": "baseline",
+    "choice": "baseline",
+    "scores": [
+      -0.1503371548749725,
+      -0.07943991525984337
+    ],
+    "success": {
+      "baseline": true,
+      "a3": true,
+      "a6": true
+    },
+    "chosen_success": true,
+    "collision": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "k3": 40,
+    "k6": 43
+  },
+  {
+    "case": 59,
+    "body": 1850109,
+    "block": 0,
+    "eligible": true,
+    "fallback": null,
+    "raw_choice": "baseline",
+    "choice": "baseline",
+    "scores": [
+      -0.08779352618698719,
+      -0.12290017108512824
+    ],
+    "success": {
+      "baseline": true,
+      "a3": true,
+      "a6": true
+    },
+    "chosen_success": true,
+    "collision": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "k3": 22,
+    "k6": 25
+  },
+  {
+    "case": 60,
+    "body": 1850109,
+    "block": 1,
+    "eligible": true,
+    "fallback": null,
+    "raw_choice": "baseline",
+    "choice": "baseline",
+    "scores": [
+      -0.20277306827503622,
+      -0.06060259923739379
+    ],
+    "success": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "chosen_success": false,
+    "collision": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "k3": 83,
+    "k6": 86
+  },
+  {
+    "case": 61,
+    "body": 1850109,
+    "block": 1,
+    "eligible": true,
+    "fallback": null,
+    "raw_choice": "baseline",
+    "choice": "baseline",
+    "scores": [
+      -0.14178528985372452,
+      -0.08145821011216783
+    ],
+    "success": {
+      "baseline": true,
+      "a3": true,
+      "a6": true
+    },
+    "chosen_success": true,
+    "collision": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "k3": 42,
+    "k6": 45
+  },
+  {
+    "case": 62,
+    "body": 1850109,
+    "block": 1,
+    "eligible": true,
+    "fallback": null,
+    "raw_choice": "baseline",
+    "choice": "baseline",
+    "scores": [
+      -0.11189402039322437,
+      -0.05773248167228774
+    ],
+    "success": {
+      "baseline": true,
+      "a3": true,
+      "a6": true
+    },
+    "chosen_success": true,
+    "collision": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "k3": 12,
+    "k6": 15
+  },
+  {
+    "case": 63,
+    "body": 1850109,
+    "block": 1,
+    "eligible": true,
+    "fallback": null,
+    "raw_choice": "baseline",
+    "choice": "baseline",
+    "scores": [
+      -0.09477945129830216,
+      -0.06014817298238554
+    ],
+    "success": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "chosen_success": false,
+    "collision": {
+      "baseline": true,
+      "a3": true,
+      "a6": true
+    },
+    "k3": 68,
+    "k6": 71
+  },
+  {
+    "case": 64,
+    "body": 1850111,
+    "block": 0,
+    "eligible": true,
+    "fallback": null,
+    "raw_choice": "baseline",
+    "choice": "baseline",
+    "scores": [
+      -0.11018772803296686,
+      -0.09695222813166321
+    ],
+    "success": {
+      "baseline": true,
+      "a3": false,
+      "a6": true
+    },
+    "chosen_success": true,
+    "collision": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "k3": 27,
+    "k6": 30
+  },
+  {
+    "case": 65,
+    "body": 1850111,
+    "block": 0,
+    "eligible": true,
+    "fallback": null,
+    "raw_choice": "baseline",
+    "choice": "baseline",
+    "scores": [
+      -0.1044387096469193,
+      -0.04966921888408023
+    ],
+    "success": {
+      "baseline": true,
+      "a3": true,
+      "a6": true
+    },
+    "chosen_success": true,
+    "collision": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "k3": 32,
+    "k6": 35
+  },
+  {
+    "case": 66,
+    "body": 1850111,
+    "block": 0,
+    "eligible": false,
+    "fallback": "early_contact",
+    "raw_choice": "baseline",
+    "choice": "baseline",
+    "scores": [
+      -0.14779689979089083,
+      -0.07670241729524967
+    ],
+    "success": {
+      "baseline": true,
+      "a3": true,
+      "a6": true
+    },
+    "chosen_success": true,
+    "collision": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "k3": 55,
+    "k6": 58
+  },
+  {
+    "case": 67,
+    "body": 1850111,
+    "block": 0,
+    "eligible": true,
+    "fallback": null,
+    "raw_choice": "baseline",
+    "choice": "baseline",
+    "scores": [
+      -0.10780069782234049,
+      -0.060348668556571644
+    ],
+    "success": {
+      "baseline": true,
+      "a3": true,
+      "a6": true
+    },
+    "chosen_success": true,
+    "collision": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "k3": 20,
+    "k6": 23
+  },
+  {
+    "case": 68,
+    "body": 1850111,
+    "block": 1,
+    "eligible": true,
+    "fallback": null,
+    "raw_choice": "baseline",
+    "choice": "baseline",
+    "scores": [
+      -0.11452690544565612,
+      -0.09085384688886528
+    ],
+    "success": {
+      "baseline": true,
+      "a3": true,
+      "a6": true
+    },
+    "chosen_success": true,
+    "collision": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "k3": 52,
+    "k6": 55
+  },
+  {
+    "case": 69,
+    "body": 1850111,
+    "block": 1,
+    "eligible": true,
+    "fallback": null,
+    "raw_choice": "baseline",
+    "choice": "baseline",
+    "scores": [
+      -0.14229540854226985,
+      -0.08909892309931422
+    ],
+    "success": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "chosen_success": false,
+    "collision": {
+      "baseline": true,
+      "a3": false,
+      "a6": false
+    },
+    "k3": 83,
+    "k6": 86
+  },
+  {
+    "case": 70,
+    "body": 1850111,
+    "block": 1,
+    "eligible": true,
+    "fallback": null,
+    "raw_choice": "baseline",
+    "choice": "baseline",
+    "scores": [
+      -0.12527130028837494,
+      -0.03928638187860873
+    ],
+    "success": {
+      "baseline": true,
+      "a3": true,
+      "a6": true
+    },
+    "chosen_success": true,
+    "collision": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "k3": 23,
+    "k6": 26
+  },
+  {
+    "case": 71,
+    "body": 1850111,
+    "block": 1,
+    "eligible": true,
+    "fallback": null,
+    "raw_choice": "baseline",
+    "choice": "baseline",
+    "scores": [
+      -0.11095352094344031,
+      -0.0670496077671412
+    ],
+    "success": {
+      "baseline": true,
+      "a3": true,
+      "a6": true
+    },
+    "chosen_success": true,
+    "collision": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "k3": 83,
+    "k6": 86
+  },
+  {
+    "case": 72,
+    "body": 1850112,
+    "block": 0,
+    "eligible": true,
+    "fallback": null,
+    "raw_choice": "baseline",
+    "choice": "baseline",
+    "scores": [
+      -0.04306839613351225,
+      -0.04680582368433603
+    ],
+    "success": {
+      "baseline": true,
+      "a3": true,
+      "a6": true
+    },
+    "chosen_success": true,
+    "collision": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "k3": 10,
+    "k6": 13
+  },
+  {
+    "case": 73,
+    "body": 1850112,
+    "block": 0,
+    "eligible": true,
+    "fallback": null,
+    "raw_choice": "baseline",
+    "choice": "baseline",
+    "scores": [
+      -0.01642864881211308,
+      -0.049689790200383145
+    ],
+    "success": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "chosen_success": false,
+    "collision": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "k3": 83,
+    "k6": 86
+  },
+  {
+    "case": 74,
+    "body": 1850112,
+    "block": 0,
+    "eligible": true,
+    "fallback": null,
+    "raw_choice": "baseline",
+    "choice": "baseline",
+    "scores": [
+      -0.08972505145536432,
+      -0.08580204399565965
+    ],
+    "success": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "chosen_success": false,
+    "collision": {
+      "baseline": true,
+      "a3": false,
+      "a6": true
+    },
+    "k3": 35,
+    "k6": 38
+  },
+  {
+    "case": 75,
+    "body": 1850112,
+    "block": 0,
+    "eligible": true,
+    "fallback": null,
+    "raw_choice": "baseline",
+    "choice": "baseline",
+    "scores": [
+      -0.05609335024061858,
+      -0.0665453449183205
+    ],
+    "success": {
+      "baseline": true,
+      "a3": true,
+      "a6": true
+    },
+    "chosen_success": true,
+    "collision": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "k3": 28,
+    "k6": 31
+  },
+  {
+    "case": 76,
+    "body": 1850112,
+    "block": 1,
+    "eligible": true,
+    "fallback": null,
+    "raw_choice": "baseline",
+    "choice": "baseline",
+    "scores": [
+      -0.02315374605364393,
+      -0.04792967257956006
+    ],
+    "success": {
+      "baseline": true,
+      "a3": true,
+      "a6": true
+    },
+    "chosen_success": true,
+    "collision": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "k3": 39,
+    "k6": 42
+  },
+  {
+    "case": 77,
+    "body": 1850112,
+    "block": 1,
+    "eligible": true,
+    "fallback": null,
+    "raw_choice": "baseline",
+    "choice": "baseline",
+    "scores": [
+      -0.042580665428315054,
+      -0.03691516647644019
+    ],
+    "success": {
+      "baseline": true,
+      "a3": true,
+      "a6": true
+    },
+    "chosen_success": true,
+    "collision": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "k3": 25,
+    "k6": 28
+  },
+  {
+    "case": 78,
+    "body": 1850112,
+    "block": 1,
+    "eligible": true,
+    "fallback": null,
+    "raw_choice": "baseline",
+    "choice": "baseline",
+    "scores": [
+      -0.046934871357892025,
+      -0.06463579503951103
+    ],
+    "success": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "chosen_success": false,
+    "collision": {
+      "baseline": true,
+      "a3": false,
+      "a6": true
+    },
+    "k3": 39,
+    "k6": 42
+  },
+  {
+    "case": 79,
+    "body": 1850112,
+    "block": 1,
+    "eligible": true,
+    "fallback": null,
+    "raw_choice": "baseline",
+    "choice": "baseline",
+    "scores": [
+      -0.050042156017474436,
+      -0.03557029480385665
+    ],
+    "success": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "chosen_success": false,
+    "collision": {
+      "baseline": true,
+      "a3": false,
+      "a6": false
+    },
+    "k3": 43,
+    "k6": 46
+  },
+  {
+    "case": 80,
+    "body": 1850113,
+    "block": 0,
+    "eligible": true,
+    "fallback": null,
+    "raw_choice": "baseline",
+    "choice": "baseline",
+    "scores": [
+      -0.04162870435516804,
+      -0.02535810362730919
+    ],
+    "success": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "chosen_success": false,
+    "collision": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "k3": 29,
+    "k6": 32
+  },
+  {
+    "case": 81,
+    "body": 1850113,
+    "block": 0,
+    "eligible": true,
+    "fallback": null,
+    "raw_choice": "baseline",
+    "choice": "baseline",
+    "scores": [
+      -0.07913730262562642,
+      -0.06825849614184587
+    ],
+    "success": {
+      "baseline": true,
+      "a3": true,
+      "a6": true
+    },
+    "chosen_success": true,
+    "collision": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "k3": 19,
+    "k6": 22
+  },
+  {
+    "case": 82,
+    "body": 1850113,
+    "block": 0,
+    "eligible": true,
+    "fallback": null,
+    "raw_choice": "baseline",
+    "choice": "baseline",
+    "scores": [
+      -0.04279250127618388,
+      -0.04702801768423906
+    ],
+    "success": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "chosen_success": false,
+    "collision": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "k3": 35,
+    "k6": 38
+  },
+  {
+    "case": 83,
+    "body": 1850113,
+    "block": 0,
+    "eligible": true,
+    "fallback": null,
+    "raw_choice": "baseline",
+    "choice": "baseline",
+    "scores": [
+      -0.05567170110434119,
+      -0.04508644389103453
+    ],
+    "success": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "chosen_success": false,
+    "collision": {
+      "baseline": true,
+      "a3": false,
+      "a6": false
+    },
+    "k3": 83,
+    "k6": 86
+  },
+  {
+    "case": 84,
+    "body": 1850113,
+    "block": 1,
+    "eligible": true,
+    "fallback": null,
+    "raw_choice": "baseline",
+    "choice": "baseline",
+    "scores": [
+      -0.04898078096327245,
+      -0.0563472595522807
+    ],
+    "success": {
+      "baseline": true,
+      "a3": true,
+      "a6": true
+    },
+    "chosen_success": true,
+    "collision": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "k3": 28,
+    "k6": 31
+  },
+  {
+    "case": 85,
+    "body": 1850113,
+    "block": 1,
+    "eligible": true,
+    "fallback": null,
+    "raw_choice": "baseline",
+    "choice": "baseline",
+    "scores": [
+      -0.05096642171043195,
+      -0.06221449251919646
+    ],
+    "success": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "chosen_success": false,
+    "collision": {
+      "baseline": true,
+      "a3": true,
+      "a6": true
+    },
+    "k3": 83,
+    "k6": 86
+  },
+  {
+    "case": 86,
+    "body": 1850113,
+    "block": 1,
+    "eligible": true,
+    "fallback": null,
+    "raw_choice": "baseline",
+    "choice": "baseline",
+    "scores": [
+      -0.04015818048236755,
+      -0.04073413066782093
+    ],
+    "success": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "chosen_success": false,
+    "collision": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "k3": 41,
+    "k6": 44
+  },
+  {
+    "case": 87,
+    "body": 1850113,
+    "block": 1,
+    "eligible": true,
+    "fallback": null,
+    "raw_choice": "baseline",
+    "choice": "baseline",
+    "scores": [
+      -0.051559398757316674,
+      -0.0646782814755546
+    ],
+    "success": {
+      "baseline": true,
+      "a3": true,
+      "a6": true
+    },
+    "chosen_success": true,
+    "collision": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "k3": 83,
+    "k6": 86
+  },
+  {
+    "case": 88,
+    "body": 1850114,
+    "block": 0,
+    "eligible": true,
+    "fallback": null,
+    "raw_choice": "baseline",
+    "choice": "baseline",
+    "scores": [
+      -0.2291566192576709,
+      -0.1839034667192861
+    ],
+    "success": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "chosen_success": false,
+    "collision": {
+      "baseline": true,
+      "a3": true,
+      "a6": true
+    },
+    "k3": 54,
+    "k6": 57
+  },
+  {
+    "case": 89,
+    "body": 1850114,
+    "block": 0,
+    "eligible": true,
+    "fallback": null,
+    "raw_choice": "baseline",
+    "choice": "baseline",
+    "scores": [
+      -0.24372023584093377,
+      -0.21454802123881953
+    ],
+    "success": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "chosen_success": false,
+    "collision": {
+      "baseline": true,
+      "a3": true,
+      "a6": true
+    },
+    "k3": 27,
+    "k6": 30
+  },
+  {
+    "case": 90,
+    "body": 1850114,
+    "block": 0,
+    "eligible": true,
+    "fallback": null,
+    "raw_choice": "baseline",
+    "choice": "baseline",
+    "scores": [
+      -0.2617365871282382,
+      -0.19698459946570246
+    ],
+    "success": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "chosen_success": false,
+    "collision": {
+      "baseline": true,
+      "a3": true,
+      "a6": true
+    },
+    "k3": 83,
+    "k6": 86
+  },
+  {
+    "case": 91,
+    "body": 1850114,
+    "block": 0,
+    "eligible": true,
+    "fallback": null,
+    "raw_choice": "baseline",
+    "choice": "baseline",
+    "scores": [
+      -0.20714154875798108,
+      -0.168270630084597
+    ],
+    "success": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "chosen_success": false,
+    "collision": {
+      "baseline": true,
+      "a3": true,
+      "a6": true
+    },
+    "k3": 83,
+    "k6": 86
+  },
+  {
+    "case": 92,
+    "body": 1850114,
+    "block": 1,
+    "eligible": true,
+    "fallback": null,
+    "raw_choice": "baseline",
+    "choice": "baseline",
+    "scores": [
+      -0.1845239440036554,
+      -0.1533626316726229
+    ],
+    "success": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "chosen_success": false,
+    "collision": {
+      "baseline": true,
+      "a3": true,
+      "a6": true
+    },
+    "k3": 83,
+    "k6": 86
+  },
+  {
+    "case": 93,
+    "body": 1850114,
+    "block": 1,
+    "eligible": true,
+    "fallback": null,
+    "raw_choice": "baseline",
+    "choice": "baseline",
+    "scores": [
+      -0.28707045857776187,
+      -0.2297742483620089
+    ],
+    "success": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "chosen_success": false,
+    "collision": {
+      "baseline": true,
+      "a3": true,
+      "a6": true
+    },
+    "k3": 14,
+    "k6": 17
+  },
+  {
+    "case": 94,
+    "body": 1850114,
+    "block": 1,
+    "eligible": true,
+    "fallback": null,
+    "raw_choice": "baseline",
+    "choice": "baseline",
+    "scores": [
+      -0.19799131831685823,
+      -0.17161205530912407
+    ],
+    "success": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "chosen_success": false,
+    "collision": {
+      "baseline": true,
+      "a3": true,
+      "a6": true
+    },
+    "k3": 49,
+    "k6": 52
+  },
+  {
+    "case": 95,
+    "body": 1850114,
+    "block": 1,
+    "eligible": true,
+    "fallback": null,
+    "raw_choice": "baseline",
+    "choice": "baseline",
+    "scores": [
+      -0.20764741252602287,
+      -0.16686654494310327
+    ],
+    "success": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "chosen_success": false,
+    "collision": {
+      "baseline": true,
+      "a3": true,
+      "a6": true
+    },
+    "k3": 83,
+    "k6": 86
+  },
+  {
+    "case": 96,
+    "body": 1850115,
+    "block": 0,
+    "eligible": true,
+    "fallback": null,
+    "raw_choice": "baseline",
+    "choice": "baseline",
+    "scores": [
+      0.012217595632263182,
+      -0.006285517802938907
+    ],
+    "success": {
+      "baseline": true,
+      "a3": false,
+      "a6": true
+    },
+    "chosen_success": true,
+    "collision": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "k3": 15,
+    "k6": 18
+  },
+  {
+    "case": 97,
+    "body": 1850115,
+    "block": 0,
+    "eligible": true,
+    "fallback": null,
+    "raw_choice": "baseline",
+    "choice": "baseline",
+    "scores": [
+      -0.011377306841510565,
+      -0.025526836351751375
+    ],
+    "success": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "chosen_success": false,
+    "collision": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "k3": 83,
+    "k6": 86
+  },
+  {
+    "case": 98,
+    "body": 1850115,
+    "block": 0,
+    "eligible": true,
+    "fallback": null,
+    "raw_choice": "baseline",
+    "choice": "baseline",
+    "scores": [
+      -0.01086649909037832,
+      -0.0230010630753795
+    ],
+    "success": {
+      "baseline": true,
+      "a3": false,
+      "a6": false
+    },
+    "chosen_success": true,
+    "collision": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "k3": 58,
+    "k6": 61
+  },
+  {
+    "case": 99,
+    "body": 1850115,
+    "block": 0,
+    "eligible": true,
+    "fallback": null,
+    "raw_choice": "baseline",
+    "choice": "baseline",
+    "scores": [
+      0.022622921138939572,
+      0.002289181250036184
+    ],
+    "success": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "chosen_success": false,
+    "collision": {
+      "baseline": true,
+      "a3": true,
+      "a6": true
+    },
+    "k3": 32,
+    "k6": 35
+  },
+  {
+    "case": 100,
+    "body": 1850115,
+    "block": 1,
+    "eligible": true,
+    "fallback": null,
+    "raw_choice": "baseline",
+    "choice": "baseline",
+    "scores": [
+      -0.005739950854179171,
+      -0.03032269063912572
+    ],
+    "success": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "chosen_success": false,
+    "collision": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "k3": 56,
+    "k6": 59
+  },
+  {
+    "case": 101,
+    "body": 1850115,
+    "block": 1,
+    "eligible": true,
+    "fallback": null,
+    "raw_choice": "baseline",
+    "choice": "baseline",
+    "scores": [
+      -0.0034950405489797814,
+      -0.018427484401898928
+    ],
+    "success": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "chosen_success": false,
+    "collision": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "k3": 24,
+    "k6": 27
+  },
+  {
+    "case": 102,
+    "body": 1850115,
+    "block": 1,
+    "eligible": true,
+    "fallback": null,
+    "raw_choice": "baseline",
+    "choice": "baseline",
+    "scores": [
+      -0.018254812791076915,
+      -0.02316770222332732
+    ],
+    "success": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "chosen_success": false,
+    "collision": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "k3": 83,
+    "k6": 86
+  },
+  {
+    "case": 103,
+    "body": 1850115,
+    "block": 1,
+    "eligible": true,
+    "fallback": null,
+    "raw_choice": "baseline",
+    "choice": "baseline",
+    "scores": [
+      0.015338334807277735,
+      -0.006580488712279459
+    ],
+    "success": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "chosen_success": false,
+    "collision": {
+      "baseline": true,
+      "a3": true,
+      "a6": true
+    },
+    "k3": 50,
+    "k6": 53
+  }
+]

@@ -1,0 +1,56 @@
+[
+  {
+    "category": "Kept success",
+    "case": 0,
+    "body": 1850100,
+    "block": 0,
+    "eligible": true,
+    "fallback": null,
+    "raw_choice": "baseline",
+    "choice": "baseline",
+    "scores": [
+      -0.07469010459722457,
+      -0.09445125238721627
+    ],
+    "success": {
+      "baseline": true,
+      "a3": true,
+      "a6": true
+    },
+    "chosen_success": true,
+    "collision": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "k3": 43,
+    "k6": 46
+  },
+  {
+    "category": "All continuations failed",
+    "case": 19,
+    "body": 1850104,
+    "block": 0,
+    "eligible": true,
+    "fallback": null,
+    "raw_choice": "baseline",
+    "choice": "baseline",
+    "scores": [
+      -0.020330860942267333,
+      -0.027960466045962064
+    ],
+    "success": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "chosen_success": false,
+    "collision": {
+      "baseline": false,
+      "a3": false,
+      "a6": false
+    },
+    "k3": 30,
+    "k6": 33
+  }
+]

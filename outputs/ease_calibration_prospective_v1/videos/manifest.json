@@ -1,0 +1,222 @@
+[
+  {
+    "case": 0,
+    "body": 1850100,
+    "category": "Kept success",
+    "success": true,
+    "choice": "baseline",
+    "file": "arm_1850100_case_0.mp4",
+    "sha256": "8e9ddabdbcdcb8df22d41b13a4f724bcb60e3025ab7a85455fe8837bdfd2bf7a",
+    "frames": 66
+  },
+  {
+    "case": 8,
+    "body": 1850101,
+    "category": "Task completed",
+    "success": true,
+    "choice": "a3",
+    "file": "arm_1850101_case_8.mp4",
+    "sha256": "b3d2c5b865a0508b66cd34299ecd3e1a5d1219e4c55b5f38c99d2d5203a690c1",
+    "frames": 62
+  },
+  {
+    "case": 15,
+    "body": 1850101,
+    "category": "Task failed",
+    "success": false,
+    "choice": "baseline",
+    "file": "arm_1850101_case_15.mp4",
+    "sha256": "b648cadb74e232e67d31fc4eb7410e7c33af2f7b3ffad8f5abdf5138360c979f",
+    "frames": 117
+  },
+  {
+    "case": 16,
+    "body": 1850104,
+    "category": "Task completed",
+    "success": true,
+    "choice": "baseline",
+    "file": "arm_1850104_case_16.mp4",
+    "sha256": "048741ea654e6c264b3c2604a65b73ce033f5d1f00fa7537dd5bb08bacefc739",
+    "frames": 58
+  },
+  {
+    "case": 19,
+    "body": 1850104,
+    "category": "All continuations failed",
+    "success": false,
+    "choice": "baseline",
+    "file": "arm_1850104_case_19.mp4",
+    "sha256": "05c0a9cc48a9cfae656a6f8f9d242799f634370c8adc187d2d19d17e5f4a5afd",
+    "frames": 95
+  },
+  {
+    "case": 24,
+    "body": 1850105,
+    "category": "Task completed",
+    "success": true,
+    "choice": "baseline",
+    "file": "arm_1850105_case_24.mp4",
+    "sha256": "bb8830623bdd02503381da97b9344e4475b49b0b0a2d9276b364a56a8ab9454b",
+    "frames": 59
+  },
+  {
+    "case": 32,
+    "body": 1850106,
+    "category": "Task completed",
+    "success": true,
+    "choice": "baseline",
+    "file": "arm_1850106_case_32.mp4",
+    "sha256": "86a57b9126a7c453299118da7dadf25131115e63ec61c10ec6b86177a8ccde7f",
+    "frames": 60
+  },
+  {
+    "case": 40,
+    "body": 1850107,
+    "category": "Task completed",
+    "success": true,
+    "choice": "baseline",
+    "file": "arm_1850107_case_40.mp4",
+    "sha256": "6091fc886ae15a222ed59d06d63281a9df3a7bb681d6b883749426c8f8ed3fd4",
+    "frames": 56
+  },
+  {
+    "case": 46,
+    "body": 1850107,
+    "category": "Task failed",
+    "success": false,
+    "choice": "baseline",
+    "file": "arm_1850107_case_46.mp4",
+    "sha256": "1363a4c37d6310fb1d1b95f299612761e3bc7a707622c7d420944b5a9c073cb5",
+    "frames": 118
+  },
+  {
+    "case": 48,
+    "body": 1850108,
+    "category": "Task completed",
+    "success": true,
+    "choice": "a3",
+    "file": "arm_1850108_case_48.mp4",
+    "sha256": "01f67bec1d30ecb4ba93ad0f0c712eb166c15c7e05ac970d6081e00b3fa4867a",
+    "frames": 71
+  },
+  {
+    "case": 49,
+    "body": 1850108,
+    "category": "Task failed",
+    "success": false,
+    "choice": "baseline",
+    "file": "arm_1850108_case_49.mp4",
+    "sha256": "8bf2bad5f95e7c6a18e2329744694ae842dc155a314b77c7c7713f3cf6f40b12",
+    "frames": 121
+  },
+  {
+    "case": 56,
+    "body": 1850109,
+    "category": "Task completed",
+    "success": true,
+    "choice": "baseline",
+    "file": "arm_1850109_case_56.mp4",
+    "sha256": "e493125c9e6b74039f1d68b032d11f750611d97c98a9ceeeed8c1c25a58ea526",
+    "frames": 116
+  },
+  {
+    "case": 60,
+    "body": 1850109,
+    "category": "Task failed",
+    "success": false,
+    "choice": "baseline",
+    "file": "arm_1850109_case_60.mp4",
+    "sha256": "24d24cf032cadac635f29f1e7f5e2aa857b05d9b2661def388aa897d07f365d8",
+    "frames": 107
+  },
+  {
+    "case": 64,
+    "body": 1850111,
+    "category": "Task completed",
+    "success": true,
+    "choice": "baseline",
+    "file": "arm_1850111_case_64.mp4",
+    "sha256": "cf9c264901776e8471b8196bec19d7311744d1d02a239b5646577d2fd94a9f5f",
+    "frames": 87
+  },
+  {
+    "case": 69,
+    "body": 1850111,
+    "category": "Task failed",
+    "success": false,
+    "choice": "baseline",
+    "file": "arm_1850111_case_69.mp4",
+    "sha256": "18e0af7221e8c5349edcee0f5cfbd8a0325ef86470e5685d454a0cd784fe0c63",
+    "frames": 165
+  },
+  {
+    "case": 72,
+    "body": 1850112,
+    "category": "Task completed",
+    "success": true,
+    "choice": "baseline",
+    "file": "arm_1850112_case_72.mp4",
+    "sha256": "b0dbac95b30dd89d54d6967f0b22914452b5f96ab64c437057e870ed893ebe7c",
+    "frames": 61
+  },
+  {
+    "case": 73,
+    "body": 1850112,
+    "category": "Task failed",
+    "success": false,
+    "choice": "baseline",
+    "file": "arm_1850112_case_73.mp4",
+    "sha256": "4d0c276e28c845ae31adcc198aaf34ed5db6e7d5335e031bbdb7435559070e2d",
+    "frames": 132
+  },
+  {
+    "case": 80,
+    "body": 1850113,
+    "category": "Task failed",
+    "success": false,
+    "choice": "baseline",
+    "file": "arm_1850113_case_80.mp4",
+    "sha256": "d1d82bce20d5b5d2c1014153fa478958eaf4ac14e08561b514b90df65b8f781e",
+    "frames": 123
+  },
+  {
+    "case": 81,
+    "body": 1850113,
+    "category": "Task completed",
+    "success": true,
+    "choice": "baseline",
+    "file": "arm_1850113_case_81.mp4",
+    "sha256": "59f3ccff1eb8ca71a6ffc503f96fc091613605192f33adc78c4ccf459ff10763",
+    "frames": 57
+  },
+  {
+    "case": 88,
+    "body": 1850114,
+    "category": "Task failed",
+    "success": false,
+    "choice": "baseline",
+    "file": "arm_1850114_case_88.mp4",
+    "sha256": "50ea9ae6ef3c425317f4c71c5be89480e57980c20ff00fdab21c9bc0678464c6",
+    "frames": 126
+  },
+  {
+    "case": 96,
+    "body": 1850115,
+    "category": "Task completed",
+    "success": true,
+    "choice": "baseline",
+    "file": "arm_1850115_case_96.mp4",
+    "sha256": "751d54ba5fcf24da3c8c43c5ae7a0ddccdb98a0d1af176b3fba2651a6251a974",
+    "frames": 132
+  },
+  {
+    "case": 97,
+    "body": 1850115,
+    "category": "Task failed",
+    "success": false,
+    "choice": "baseline",
+    "file": "arm_1850115_case_97.mp4",
+    "sha256": "57a6cf83632ed2fcf45670a17ecf37a573e2710668a76426de4f5983782a8971",
+    "frames": 132
+  }
+]
