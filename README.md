@@ -4,6 +4,16 @@ Cross-embodiment robot control research. The [technical report](examples/ease_fm
 
 The iteration history is a retrospective import. Commits labeled Archive contain saved protocols, reports, report excerpts or available source snapshots associated with each documented experiment. The import date is the commit date. The workspace snapshot includes the current EASE modules and tests. Some experiments depend on earlier generated outputs, model weights, MuJoCo assets and a CUDA-enabled Python environment. Raw simulation outputs and checkpoints are stored separately.
 
+## E234 · How much joint motion does Cartesian tracking require on an unfamiliar arm?
+
+[Conference manuscript](papers/ease-romoco/main.pdf) · [LaTeX source](papers/ease-romoco/source.zip) · [Report](outputs/ease_motion_factorial_v1/report.md) · [Videos](outputs/ease_motion_factorial_v1/videos/index.html)
+
+On 128 fresh paths on the simulated UR5e and KUKA iiwa 14, retaining full discounted history saved 0.704 rad of joint travel on average. Extending displacements from one command to two saved 0.379 rad. We held discount, calibration and servo settings fixed. Combining both changes saved travel on 126 of 128 paths and minimized mean travel and error. One-command displacements with full history passed 63 paths versus 59 for two commands with full history.
+
+[Experiment summary](history/E234.md) · [Per-arm results](outputs/ease_motion_factorial_v1/means.csv) · [Paired contrasts](outputs/ease_motion_factorial_v1/contrasts.csv) · [Supplement with 31 replays](papers/ease-romoco/supplement.zip)
+
+The checkout includes all E234 development and test traces and eight new success and failure videos. Open the galleries locally after cloning or extracting the supplement. Run `python papers/ease-romoco/verify.py` with NumPy to reproduce the main comparisons from the CSV files. The [inventory](history/artifacts/E234.json) lists the file checksums.
+
 ## Paper and experiments through E233
 
 [Read the paper](papers/ease-motion/main.pdf) · [LaTeX source](papers/ease-motion/source.zip) · [Supplement with data and replay galleries](papers/ease-motion/supplement.zip) · [E233 report](outputs/ease_efficient_ik_v1/report.md)

@@ -9039,3 +9039,9 @@ On 128 fresh non-repeating paths, fully matching travel in offline replays gave 
 ## E233 · Test efficient motion estimation and pace on held-out arms
 
 On 128 simulated paths on UR5e and KUKA iiwa 14, two-step ridge reduced joint travel by 22.7% versus one-step ridge. Both passed 62 paths, gaining five and losing five. Model IK passed 79. In a separate 64-path pace study, doubling time raised two-step passes from 30 to 62. [Pace videos](../../outputs/ease_efficient_ik_v1/pace/videos/index.html) · [Manuscript](../../papers/ease-motion/main.pdf) [Report](../../outputs/ease_efficient_ik_v1/report.md) · [Videos](../../outputs/ease_efficient_ik_v1/videos/index.html)
+
+## E234 · Separate displacement interval from history length
+
+On 128 fresh paths on the simulated UR5e and KUKA iiwa 14, retaining full discounted history saved 0.704 rad of joint travel on average. Extending displacements from one command to two saved 0.379 rad. We held discount, calibration and servo settings fixed. Combining both changes saved travel on 126 of 128 paths and minimized mean travel and error. One-command displacements with full history passed 63 paths versus 59 for two commands with full history.
+
+[Conference manuscript](../../papers/ease-romoco/main.pdf) · [LaTeX source](../../papers/ease-romoco/source.zip) · [Report](../../outputs/ease_motion_factorial_v1/report.md) · [Videos](../../outputs/ease_motion_factorial_v1/videos/index.html)

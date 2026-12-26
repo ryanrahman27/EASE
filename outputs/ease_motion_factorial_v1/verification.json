@@ -1,0 +1,5 @@
+{
+  "n_commands": 92160,
+  "max_error_rad": 1.0236256287043943e-13,
+  "check": "Batch augmented least squares from archived states and noise, identical probe scaling and limits. Recomputed path RMSE and summed travel."
+}

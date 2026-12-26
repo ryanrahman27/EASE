@@ -1,0 +1,34 @@
+{
+  "study": "E234",
+  "methods": {
+    "L1S": [
+      1,
+      12
+    ],
+    "L1L": [
+      1,
+      null
+    ],
+    "L2S": [
+      2,
+      12
+    ],
+    "L2L": [
+      2,
+      null
+    ]
+  },
+  "discount": 0.96,
+  "ridge": 0.0001,
+  "gain_damping_smoothing": [
+    1.0,
+    0.15,
+    0.0
+  ],
+  "mujoco": "3.8.0",
+  "numpy": "2.2.6",
+  "controls": "E233 servo, 8 common probes then 120 commands. Lag in commands. Window counts displacement pairs. No retuning.",
+  "outcomes": "Travel rad and XYZ RMSE mm. Secondary pass at <=10 mm. Average paired differences for lag two minus one, long minus short, and difference of lag effects (long minus short).",
+  "inference": "20,000 paired path resamples by design, equal weight, seed 234, pointwise percentile intervals. Separate arm estimates.",
+  "video": "First example per arm and pass combination of L2L vs L2S in pose order."
+}

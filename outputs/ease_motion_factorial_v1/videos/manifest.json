@@ -1,0 +1,146 @@
+[
+  {
+    "arm": "UR5e",
+    "pose": 0,
+    "scenario": "L2S",
+    "seed": 2340400,
+    "file": "UR5e_L2S_pose01.webm",
+    "sha256": "74466bd98a0dd60d70592cdfba2e5ece8169de2263476517c3b4dfc0d0e018e6",
+    "frames": 160,
+    "max_replay_error_m": 0.0,
+    "passed": [
+      false,
+      false
+    ],
+    "rmse_mm": [
+      15.32944340584312,
+      24.21298805277059
+    ]
+  },
+  {
+    "arm": "UR5e",
+    "pose": 8,
+    "scenario": "L2S",
+    "seed": 2340408,
+    "file": "UR5e_L2S_pose09.webm",
+    "sha256": "025a24d2577e745f20e0d03695ed3e0325d96b97ecdae078d7b7f6e1c1d3b4ee",
+    "frames": 160,
+    "max_replay_error_m": 0.0,
+    "passed": [
+      false,
+      true
+    ],
+    "rmse_mm": [
+      19.95010310854178,
+      9.47324366225325
+    ]
+  },
+  {
+    "arm": "UR5e",
+    "pose": 19,
+    "scenario": "L2S",
+    "seed": 2340419,
+    "file": "UR5e_L2S_pose20.webm",
+    "sha256": "930c7b3536fa7db7531a589952a3dd20fecd7f599f33f55c107494c19c88929d",
+    "frames": 160,
+    "max_replay_error_m": 0.0,
+    "passed": [
+      true,
+      true
+    ],
+    "rmse_mm": [
+      7.818652249128354,
+      5.4475720508651175
+    ]
+  },
+  {
+    "arm": "UR5e",
+    "pose": 59,
+    "scenario": "L2S",
+    "seed": 2340459,
+    "file": "UR5e_L2S_pose60.webm",
+    "sha256": "5a2643141ccffdae53520b4f40f5cc86c99dfc0ff5b87ecac0e538ee7d139b2d",
+    "frames": 160,
+    "max_replay_error_m": 0.0,
+    "passed": [
+      true,
+      false
+    ],
+    "rmse_mm": [
+      7.143306379079569,
+      15.590108816142617
+    ]
+  },
+  {
+    "arm": "iiwa14",
+    "pose": 0,
+    "scenario": "L2S",
+    "seed": 2340500,
+    "file": "iiwa14_L2S_pose01.webm",
+    "sha256": "a7f15bc96270ac0267eae38a0a0accb9ca29a7c5f123a17a28218e442c0cd80c",
+    "frames": 160,
+    "max_replay_error_m": 0.0,
+    "passed": [
+      true,
+      true
+    ],
+    "rmse_mm": [
+      3.7061217769354227,
+      4.099706617798156
+    ]
+  },
+  {
+    "arm": "iiwa14",
+    "pose": 2,
+    "scenario": "L2S",
+    "seed": 2340502,
+    "file": "iiwa14_L2S_pose03.webm",
+    "sha256": "8459b0d21c2f6a04ea3ce545584d5cf9c57eed04862764d7469e6193702f0ae9",
+    "frames": 160,
+    "max_replay_error_m": 0.0,
+    "passed": [
+      false,
+      true
+    ],
+    "rmse_mm": [
+      12.191381591556485,
+      9.798965335611015
+    ]
+  },
+  {
+    "arm": "iiwa14",
+    "pose": 10,
+    "scenario": "L2S",
+    "seed": 2340510,
+    "file": "iiwa14_L2S_pose11.webm",
+    "sha256": "05321880e4fbe5407c793246f74560064e4100c71bad0106bbfdfac4bd95e38f",
+    "frames": 160,
+    "max_replay_error_m": 0.0,
+    "passed": [
+      false,
+      false
+    ],
+    "rmse_mm": [
+      13.021022160032757,
+      11.923866559217153
+    ]
+  },
+  {
+    "arm": "iiwa14",
+    "pose": 21,
+    "scenario": "L2S",
+    "seed": 2340521,
+    "file": "iiwa14_L2S_pose22.webm",
+    "sha256": "5d90a9f416a424cf72db7ec8c3b3e12ee51479ea34886eee677e120df3f2279d",
+    "frames": 160,
+    "max_replay_error_m": 0.0,
+    "passed": [
+      true,
+      false
+    ],
+    "rmse_mm": [
+      9.94219041047364,
+      10.128465179726545
+    ]
+  }
+]
