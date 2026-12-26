@@ -1,0 +1,10 @@
+{
+  "lengths": [
+    100,
+    272
+  ],
+  "paired": 92,
+  "solver_evaluations": 47504,
+  "fallback_evaluations": 0,
+  "matched_prior_commands": 9
+}

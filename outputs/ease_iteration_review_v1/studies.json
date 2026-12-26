@@ -460,5 +460,11 @@
     "folder": "outputs/ease_joint4_descent_v1",
     "report_exists": true,
     "videos": 12
+  },
+  {
+    "experiment": "E209",
+    "folder": "outputs/ease_joint4_motion_estimates_v1",
+    "report_exists": true,
+    "videos": 2
   }
 ]

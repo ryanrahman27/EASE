@@ -1,0 +1,14 @@
+[
+  {
+    "file": "descent_estimates.mp4",
+    "frames": 194,
+    "sha256": "2c7b97323431234c16cd6f6686cc6ace1e92648b072a2f495b15da887513ac9a",
+    "caption": "Joint 4 at first divergence"
+  },
+  {
+    "file": "complete_pair.mp4",
+    "frames": 187,
+    "sha256": "cba55475586be0b7a0bfe4054067fab870bff60b41c51456ded53febe70895b9",
+    "caption": "Full missed grasp and successful placement"
+  }
+]

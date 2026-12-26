@@ -1,0 +1,49 @@
+{
+  "experiment": "E209",
+  "output": "outputs/ease_joint4_motion_estimates_v1",
+  "file_count": 33,
+  "videos": 2,
+  "archive_parts": [
+    {
+      "file": "E209-results.zip",
+      "bytes": 3199067,
+      "sha256": "4fcfc4e02b376ef9e71a96b9fcc3ed3eaf63d1f661f395dbe575ac0b134b0475",
+      "files": {
+        "outputs/ease_joint4_motion_estimates_v1/baseline/failed_endpoint/actions/100_e120_ensemble_frozen_bias.json": "d6772e4bceb3bf43742891048fd219cf6c59c779202f5fd7bee1fbbcb773e4b3",
+        "outputs/ease_joint4_motion_estimates_v1/baseline/failed_endpoint/descent.json": "31c783000cad997d31c21691974d49af35bd4af79c65acbbb02928fb80305ef1",
+        "outputs/ease_joint4_motion_estimates_v1/baseline/failed_endpoint/outcome.json": "10711ad97432f82ab3fcd598bceb4d46ace11d7d94f5e165b52ab41582390ed8",
+        "outputs/ease_joint4_motion_estimates_v1/baseline/failed_endpoint/states/100_e120_ensemble_frozen_bias.npz": "39146e9d1b2e006d91401f5bdb26c50dfc57319649c4905f0ba3db9eff97be7b",
+        "outputs/ease_joint4_motion_estimates_v1/baseline/failed_endpoint/states/100_e120_ensemble_frozen_bias.xml": "7302eb6b29b391f20fa584b8c3894abfedf3e496bf265e3fdd13ac1be4c0e6df",
+        "outputs/ease_joint4_motion_estimates_v1/baseline/failed_endpoint/trials/100_e120_ensemble_frozen_bias.json": "c5b176f5942b18342c8e5fedf99bc1f9cd96ad05e7d0c291110d9abbc2e20c1b",
+        "outputs/ease_joint4_motion_estimates_v1/baseline/grasp_endpoint/actions/96_e120_ensemble_frozen_bias.json": "98d17623f59c61d3a5e2b32fa048c1e6c2adbce2e75a43922e78ce5f0ed2e1bb",
+        "outputs/ease_joint4_motion_estimates_v1/baseline/grasp_endpoint/descent.json": "8b912f1db16357703d3911dfb1ff7759fac909d3b1e7cf4a5a3926cc823bd5cb",
+        "outputs/ease_joint4_motion_estimates_v1/baseline/grasp_endpoint/outcome.json": "f5ab7dcee828624da793a785389a757b1348b71b700ba5a875a4f596ea024ec3",
+        "outputs/ease_joint4_motion_estimates_v1/baseline/grasp_endpoint/planning/25.json": "1be4f2ae4e81d22a92a0d11fc9258692c25fac4bc2bf74a4433cd9e47c0de69a",
+        "outputs/ease_joint4_motion_estimates_v1/baseline/grasp_endpoint/states/96_e120_ensemble_frozen_bias.npz": "83eda4a256b54fdac18c3e7d206d40b386818b61ecaea0838248a19d0553d2b1",
+        "outputs/ease_joint4_motion_estimates_v1/baseline/grasp_endpoint/states/96_e120_ensemble_frozen_bias.xml": "6feaaf973e459b018826df716dc7700c81841cb3f6fc87e7db6cc340fce0185f",
+        "outputs/ease_joint4_motion_estimates_v1/baseline/grasp_endpoint/trials/96_e120_ensemble_frozen_bias.json": "6d42105c4dd7cfd59978ea882272a5855b13a517cf611f365f01d4636b23cafb",
+        "outputs/ease_joint4_motion_estimates_v1/checks.json": "bc116312d9ed08eac65fba09ab6fe97f8272184b9b9b3b8b842dda4e271fb4ab",
+        "outputs/ease_joint4_motion_estimates_v1/descent_metric.png": "da0b563d40f05a8f5de75215e881099b802db2376e5d3158d3e88aa0143dd5fe",
+        "outputs/ease_joint4_motion_estimates_v1/estimates_and_motion.csv": "55a515b9f02d95c19814f5c1d1caa25dc81da393288dfcdb2b21e610ec0a25c9",
+        "outputs/ease_joint4_motion_estimates_v1/geometric_x_reference.csv": "b78709d1fe107b96cb92ec6c9edfb589846b35328c4fecfbaefd7213c23ceb59",
+        "outputs/ease_joint4_motion_estimates_v1/hashes.json": "071d0de89d0dba3952501c1f91d8088e0a3dce730dde78eb14708271d41a305e",
+        "outputs/ease_joint4_motion_estimates_v1/history_block_swaps.csv": "fa43c629a1ff26284c91524b0cbf2acf171481b85ab15e47881789077de7c6b6",
+        "outputs/ease_joint4_motion_estimates_v1/history_verification.json": "7e89ca50d3d3eef1ae3b9f7b801f81f36c2403331955d22844be53b42dbf3ebf",
+        "outputs/ease_joint4_motion_estimates_v1/inputs.json": "5cb70fd380d5e6748afadc61c97fbe3199c0bd2e7b7a4c9e31a8c83437d9b053",
+        "outputs/ease_joint4_motion_estimates_v1/metric_contributions.csv": "58e2b6d0346c6139a4f135a371c3fe40875e2f75594d6db4ad74508163934833",
+        "outputs/ease_joint4_motion_estimates_v1/report.md": "4003711a1127a85af17e33df2197f00ec22c129a7a4fcb5fadfba5b95ea4b75c",
+        "outputs/ease_joint4_motion_estimates_v1/single_entry_swaps.csv": "e90c6d5c19be927acf476398d6742d6eeb681d7a8bba0e61f3d65dc6d97793ea",
+        "outputs/ease_joint4_motion_estimates_v1/source/joint4_metric_attribution.py": "0a1579b9604df87694a69311b0c93641451a4a3f3ac55c8f246ebf7755b32b87",
+        "outputs/ease_joint4_motion_estimates_v1/source/joint4_metric_checks.py": "a628c51a5682f61a67b50cd0bffff022929c31836ec27c92a4ec46aad2cd78d6",
+        "outputs/ease_joint4_motion_estimates_v1/source/joint4_metric_history.py": "e53f4093571062910a671eb6446ea7b30d838d26cc7679c7c1b4ca202c619aec",
+        "outputs/ease_joint4_motion_estimates_v1/source/joint4_metric_media.py": "a37094f68f8203cc88df617f04b1f13c59353b897436ac2e41d55b9eaa41cfe2",
+        "outputs/ease_joint4_motion_estimates_v1/source/joint4_motion_estimates.py": "653b52e8d2540f0a48eb47f84b54e90eabe51862cffdc83960c7a477bbdf2df6",
+        "outputs/ease_joint4_motion_estimates_v1/videos/complete_pair.mp4": "cba55475586be0b7a0bfe4054067fab870bff60b41c51456ded53febe70895b9",
+        "outputs/ease_joint4_motion_estimates_v1/videos/descent_estimates.mp4": "2c7b97323431234c16cd6f6686cc6ace1e92648b072a2f495b15da887513ac9a",
+        "outputs/ease_joint4_motion_estimates_v1/videos/index.html": "39afda90334f47e2cf0754a42fdbb1f4b8bd777afea67c3b5e9b0b888d08d0ff",
+        "outputs/ease_joint4_motion_estimates_v1/videos/manifest.json": "416ae44308d2391c97cdbc7d8d1070f73d0d397c1912954832f27219f434cb4f"
+      },
+      "download": "https://github.com/ryanrahman27/EASE/releases/download/e196-e233-artifacts/E209-results.zip"
+    }
+  ]
+}
