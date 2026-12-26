@@ -1,0 +1,59 @@
+{
+  "groups": {
+    "train": [
+      "ZYYXYX",
+      "ZYXYYX",
+      "ZYXYXY",
+      "ZYXYZY",
+      "ZYZXXY",
+      "ZYYZYY",
+      "ZYZYYZ",
+      "ZYYYZX",
+      "ZYZXYY",
+      "ZYXXZY",
+      "ZYZZZX",
+      "ZYXZZZ",
+      "ZYYXZX",
+      "ZYXZZY",
+      "ZYZZXY",
+      "ZYYZZZ",
+      "ZYZXZZ",
+      "ZYZXXZ",
+      "ZYXZYX",
+      "ZYXXYX"
+    ],
+    "held": [
+      "ZYXYXZ",
+      "ZYZZZY",
+      "ZYXXXX",
+      "ZYZXXX",
+      "ZYYZZX",
+      "ZYXZYZ",
+      "ZYZZYZ",
+      "ZYZZZZ",
+      "ZYYYZZ",
+      "ZYXZXZ",
+      "ZYZYZX",
+      "ZYYZYX"
+    ]
+  },
+  "archive_catalogs": [
+    "outputs\\ease_arm_pick_place_unseen_v1\\axis_catalog.json",
+    "outputs\\ease_arm_pick_place_v1\\axis_catalog.json",
+    "outputs\\ease_arm_pick_place_v2\\axis_catalog.json",
+    "outputs\\ease_direction_expanded_v1\\axis_catalog.json",
+    "outputs\\ease_direction_newbody_v1\\axis_catalog.json",
+    "outputs\\ease_direction_novelaxis_v1\\axis_catalog.json",
+    "outputs\\ease_fresh_recovery_v1\\axis_catalog.json",
+    "outputs\\ease_fresh_retreat_v1\\axis_catalog.json",
+    "outputs\\ease_matched_unseen_diagnosis_v1\\axis_catalog.json",
+    "outputs\\ease_release_selector_v1\\axis_catalog.json",
+    "outputs\\ease_unseen_estimator_v1\\axis_catalog.json",
+    "outputs\\ease_unseen_progress_v1\\axis_catalog.json",
+    "outputs\\ease_commissioning_axis_shift_v1\\axes.json"
+  ],
+  "design": "20 training axis families and 12 distinct held-out axis families; four new physical bodies per family and three postures per body. Held axis sequences absent from all archived catalogs audited at lock. Eight E222 commands physically replayed per branch; identical full calibration state and true Cartesian travel required. Fresh XYZ Gaussian observation noise SD 0.5 mm during calibration and tracking. Six-DoF gravity-compensated free-space position tracking with robot collisions disabled. No task/recovery-controller changes.",
+  "target": "60 x 40 ms moving, reachable Cartesian targets generated from a smooth joint-space loop about the post-calibration pose. Identical noisy measurements at calibration and coupled noise draws afterwards. Only current desired Cartesian position is given to servo. No target joint trajectories or target-arm parameters enter estimators.",
+  "methods": "Learned history network ranks five prototype/ridge blends by supervised closed-loop tracking cost. Three fixed seeds averaged. Candidates use the unchanged E222 parameters; the E223 comparator uses cutoff 42.98. Include pure ridge, prototype, training-best constant blend, fixed-calibration E120 reference ensemble, and a privileged exact local Jacobian reference. The primary test isolates the eight-command decision: fixed motion maps, live Cartesian feedback. Also report online E120 with reference ensemble recomputed from the latest 32 measured transitions.",
+  "inference": "Primary endpoint: true XYZ tracking RMSE in mm, equal weights per step, pose, body and family (root taken within episode). Gain = E223 minus learned. 20000 paired whole-family bootstrap draws, positive lower 2.5th percentile, >=0.10 mm and >=10% lower mean error to advance. Secondary pass threshold episode RMSE <=5 mm. Preserve all episodes. No model selection on held families. Show largest gain, largest regression and median paired episode; add missing pass/fail category if observed."
+}

@@ -1,0 +1,9 @@
+{
+  "direction": "online ridge minus online E120",
+  "mean_mm": 0.22763975408663353,
+  "ci": [
+    -0.011423690232219206,
+    0.5199616717190841
+  ],
+  "relative_percent": 3.0175079348170506
+}

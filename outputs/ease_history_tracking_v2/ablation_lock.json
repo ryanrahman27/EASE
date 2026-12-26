@@ -1,0 +1,9 @@
+{
+  "source": "78bd415339c390d52a344a663ac4b944f40662c36ae7e5f5352d287552316316",
+  "rule": {
+    "cutoff": 433.9618220087862,
+    "left": 1,
+    "right": 0
+  },
+  "protocol": "Secondary controls, specified without inspecting held costs. Execute the five fixed calibration-only blends on each held case, verify original branch equality. Compare learned choice to threshold/weights fit to mean training RMSE using only the minimum library mismatch (at least 24 fitting episodes per side). Also use the mean cost of the three alternate learned choices from other held bodies of the same family and pose index (or from all other families within pose index), substituting only the chosen weight and preserving the recipient body's measured maps. No held outcome enters these assignments. Per-family bootstrap descriptive."
+}

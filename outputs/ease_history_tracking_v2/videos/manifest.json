@@ -1,0 +1,39 @@
+{
+  "videos": [
+    {
+      "file": "tracking_0.webm",
+      "label": "least favorable",
+      "episode": 22500372,
+      "frames": 101,
+      "sha256": "7720cb10d2d811f9d304165a8302c8122d960aa7ccd2d94de4a8253bd1e54b7f"
+    },
+    {
+      "file": "tracking_1.webm",
+      "label": "median difference",
+      "episode": 22500382,
+      "frames": 101,
+      "sha256": "76a1769e1e60a661549a1be26b762c3f6f40bd5dc81147ad36e832937e4bf164"
+    },
+    {
+      "file": "tracking_2.webm",
+      "label": "most favorable",
+      "episode": 22500160,
+      "frames": 101,
+      "sha256": "db4f859d9d04b0c3beccc9e05e81af906272a4820b8fc9e895ae909773af52fd"
+    },
+    {
+      "file": "tracking_3.webm",
+      "label": "learned within 5 mm",
+      "episode": 22500010,
+      "frames": 101,
+      "sha256": "4c55147831b896b2d30f981be6fe09f4fc9d70babf33d32ef35a572084418159"
+    },
+    {
+      "file": "online.webm",
+      "label": "matched online updates",
+      "episode": 22500280,
+      "frames": 101,
+      "sha256": "df0025ef7052bbee92c416ca6f169d06039f9829486f0efa598d6bbf5919d37c"
+    }
+  ]
+}

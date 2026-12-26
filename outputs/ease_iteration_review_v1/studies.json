@@ -550,5 +550,11 @@
     "folder": "outputs/ease_commissioning_axis_shift_v1",
     "report_exists": true,
     "videos": 1
+  },
+  {
+    "experiment": "E224",
+    "folder": "outputs/ease_history_tracking_v2",
+    "report_exists": true,
+    "videos": 5
   }
 ]

@@ -1,0 +1,4 @@
+{
+  "source": "ac47d7ee4388b3ac1f7ee078b89b6452cd357987393622d31078c687d601c84e",
+  "protocol": "Secondary pre-analysis tracking control. Keep the model and E223 decisions frozen, then give both the same online analytical update. Fit centered measured absolute XYZ vs joints on the latest 32 executed tracking transitions, regularized to the original eight-command map at fixed strength 0.0001 rad^2. The first action must reproduce its calibration-only branch. Preserve the native ridge-initialized control, all paired outcomes and executed states. No tuning on test data."
+}
